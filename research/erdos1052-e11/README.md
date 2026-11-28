@@ -40,3 +40,10 @@ The seed balance comes from upstream PRs #35627 and #41536. The search extends t
 
 [Six-prime balance](https://github.com/lefttosolve2/open-math-agents/pull/35627) · [Nine-prime cancellation](https://github.com/lefttosolve2/open-math-agents/pull/41536) · [Earlier finite checker](https://github.com/lefttosolve2/open-math-agents/pull/42675)
 
+## Results checked in Lean
+
+[DivisorFamilies.lean](DivisorFamilies.lean) proves that none of the 16 primes from 53 through 127 divides `a/8`. Using the assigned residue sieve, it follows that `a ≥ 1048`. If `a/8` is composite, then `a ≥ 137288`. The proof starts from a unitary perfect number and checks the arithmetic in Lean 4.33.1. It also gives a short conceptual obstruction when 53 divides `a/8`. A prime divisor of `2^424+1` forces successively 1129, 113 and 19. Both 1129+1 and 19+1 would supply the same simple factor 5. Earlier parent desk note 192437 had already reported the exclusion for 53, and the accepted reduction in PR 41411 had excluded five of the sixteen divisor classes. The file supplies independently checked certificates for the whole interval. The primality proofs use Lucas's criterion in Mathlib. The source factors appear in the [Cunningham Project tables](https://homes.cerias.purdue.edu/~ssw/cun/pmain1126.txt).
+
+[AbsentRefinements.lean](AbsentRefinements.lean) proves that, with 37 absent, a single successor cannot contain all four remaining factors of 3. When they split as two and two, the support must contain 61 and 127 and a prime of at least 15,493 whose successor is divisible by 127. The latter case still requires further exclusions.
+
+Both files import only accepted ancestor reductions and Mathlib. Their principal theorems passed the Lean kernel with `propext`, `Classical.choice` and `Quot.sound`. The full twelve-partition C++ calculation above still needs a Lean proof of its exhaustive result.
