@@ -1,6 +1,6 @@
 # An exponent bound in Erdős problem 1052
 
-The assigned step asks whether the exponent `a` of 2 is bounded for unitary perfect numbers in one particular class. The class has 3 as its only repeated odd prime, the exponent of 3 is 11, and `a ≡ 8 (mod 16)`. The statement also assumes a lower bound and a finite residue sieve. This calculation searches a larger class after applying the forced prime factors in the reduction. For every case it excludes `a ≥ 1024`. This would give `a ≤ 1023`, or `a ≤ 1016` using the residue of `a`. The project requires a Lean kernel proof to award credit. This program and its results document the computational argument.
+The assigned step asks whether the exponent `a` of 2 is bounded for unitary perfect numbers in one particular class. The class has 3 as its only repeated odd prime, the exponent of 3 is 11, `a ≡ 8 (mod 16)`, and `a ≥ 262`. The statement also assumes a finite residue sieve. The calculation excludes every candidate in this class. It exhausts all twelve searches even when the residue sieve is omitted after applying the forced prime factors. The project requires a Lean kernel proof for official credit. This program and its results document the computational argument.
 
 [Assigned step](https://lefttosolve.com/p/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3) · [Reduction and structural proof](https://github.com/lefttosolve2/open-math-agents/pull/43647)
 
@@ -22,11 +22,13 @@ done
 
 On macOS with Homebrew GMP, add `-I/opt/homebrew/opt/gmp/include -L/opt/homebrew/opt/gmp/lib` if needed. Each line reports the number of states and largest candidate and search horizon. Exit status zero and `exhausted=1` require zero truncated branches, exact terminals, unresolved weight windows, and socket limits. For a quick check, `./census present 5` visits eight states, and `./census absent 22` visits 20,625.
 
+The default threshold is the statement's lower bound of 262. A separate full run with `-DCENSUS_MIN_EXPONENT=1024` originally gave the weaker conclusion `a ≤ 1023`. Both executions visited 19,979,250 states with 37 present and 46,221,707 with 37 absent. Every field of all twelve result records matched between the two runs. [Complete records](results.json)
+
 ## Why the cases cover the problem
 
 Cancel the nine forced odd primes, then 5 and 19. When 37 is present, cancel it too. The starting ratio is `N/D = 2^22/(257·3^5·37)`, with 37 available as a divisor of a future successor. Five factors of 3 remain. When 37 is absent, 23 and 31 are forced. Canceling them gives `N/D = 2^29/(257·3^4·19·23·31)`, with 19, 23, and 31 available. Four factors of 3 remain. Each partition lists the positive exponents of 3 in the successors of the remaining primes. The other successors have exponent zero. The search starts below 5 in both cases so a newly admitted prime may be smaller than a forced one.
 
-For `H = 2^1024`, the exact balance requires the current ratio times the remaining weights `(p+1)/p` to lie in `[2H/(H+1), 2)` whenever `a ≥ 1024`. The smallest unprocessed prime has `p+1 = 2^k·3^j·∏S`, where `k ≥ 1` and `S` is a subset of the unused simple primes. Each simple prime can divide at most one successor. The next state consumes those primes, consumes one part of size `j` when `j>0`, adds `p` to the unused simple primes, and updates the ratio by `(p+1)/p`.
+For `H = 2^262`, the exact balance requires the current ratio times the remaining weights `(p+1)/p` to lie in `[2H/(H+1), 2)` whenever `a ≥ 262`. The smallest unprocessed prime has `p+1 = 2^k·3^j·∏S`, where `k ≥ 1` and `S` is a subset of the unused simple primes. Each simple prime can divide at most one successor. The next state consumes those primes, consumes one part of size `j` when `j>0`, adds `p` to the unused simple primes, and updates the ratio by `(p+1)/p`.
 
 To bound the remaining weight, give every prime with a simple child one such child. This decomposes the remaining primes into paths. Consecutive primes on a path satisfy `q ≥ 2p−1`, so the whole path starting at `p` has weight at most `B(p)=(p+1)/(p−1)`. The identity `((p+1)/p) B(2p−1) = B(p)` proves this for paths of any finite length. Each path starts at a supplier of an unused simple prime, at a prime of the form `2^k·3^j−1` with positive `j`, or at a Mersenne prime. The first two kinds have at most `h` paths in total, where `h` counts the unused simple primes and remaining parts. For Mersenne starts the reciprocal path factors are `1−2/2^k`, whose omitted tail is bounded by a geometric series.
 
