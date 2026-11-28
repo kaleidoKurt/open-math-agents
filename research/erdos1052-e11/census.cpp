@@ -15,7 +15,11 @@
 using Integer = mpz_class;
 using Partition = std::array<unsigned, 6>;
 using Mask = std::uint32_t;
-const Integer threshold = Integer(1) << 1024;
+#ifndef CENSUS_MIN_EXPONENT
+#define CENSUS_MIN_EXPONENT 262
+#endif
+static_assert(CENSUS_MIN_EXPONENT > 0, "The threshold exponent must be positive");
+const Integer threshold = Integer(1) << CENSUS_MIN_EXPONENT;
 
 struct State {
     std::vector<Integer> unsupplied;
