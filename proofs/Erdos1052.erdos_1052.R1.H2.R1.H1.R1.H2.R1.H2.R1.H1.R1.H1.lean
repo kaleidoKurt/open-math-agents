@@ -1756,7 +1756,6 @@ end FiveLarge
 
 namespace FiveLarge
 open FivePreorder
-set_option maxRecDepth 100000 in
 private def steps29 : List Step := [
 .node 3 8 [⟨7,3,0,[]⟩],
 .node 7 31 [⟨13,1,0,[7]⟩,⟨19,2,1,[]⟩,⟨31,5,0,[]⟩],
@@ -2160,7 +2159,6 @@ set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
 theorem closed_29 : ¬ Viable (fiveCfg [3,29,79,157,313]) (fiveRoot [3,29,79,157,313] [29] 1) :=
   close_chunk (fiveCfg [3,29,79,157,313]) (fiveRoot [3,29,79,157,313] [29] 1) steps29 [] (by decide) (closed_nil _)
-set_option maxRecDepth 100000 in
 private def steps41 : List Step := [
 .node 3 33 [⟨19,2,1,[]⟩,⟨31,5,0,[]⟩],
 .node 19 31 [⟨31,5,0,[]⟩],
@@ -2175,7 +2173,6 @@ set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
 theorem closed_41 : ¬ Viable (fiveCfg [3,7,41,79,157,313]) (fiveRoot [3,7,41,79,157,313] [41] 2) :=
   close_chunk (fiveCfg [3,7,41,79,157,313]) (fiveRoot [3,7,41,79,157,313] [41] 2) steps41 [] (by decide) (closed_nil _)
-set_option maxRecDepth 100000 in
 private def steps83 : List Step := [
 .node 3 27 [⟨19,2,1,[]⟩],
 .node 19 31 [⟨31,5,0,[]⟩],
@@ -2186,7 +2183,6 @@ set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
 theorem closed_83 : ¬ Viable (fiveCfg [3,7,79,83,157,313]) (fiveRoot [3,7,79,83,157,313] [83] 2) :=
   close_chunk (fiveCfg [3,7,79,83,157,313]) (fiveRoot [3,7,79,83,157,313] [83] 2) steps83 [] (by decide) (closed_nil _)
-set_option maxRecDepth 100000 in
 private def steps113 : List Step := [
 .node 3 8 [⟨7,3,0,[]⟩],
 .node 7 31 [⟨13,1,0,[7]⟩,⟨31,5,0,[]⟩],
@@ -2203,7 +2199,6 @@ set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
 theorem closed_113 : ¬ Viable (fiveCfg [3,19,79,113,157,313]) (fiveRoot [3,19,79,113,157,313] [113] 1) :=
   close_chunk (fiveCfg [3,19,79,113,157,313]) (fiveRoot [3,19,79,113,157,313] [113] 1) steps113 [] (by decide) (closed_nil _)
-set_option maxRecDepth 100000 in
 private def steps149 : List Step := [
 .node 3 3 []
 ]
@@ -2211,7 +2206,6 @@ set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
 theorem closed_149 : ¬ Viable (fiveCfg [3,79,149,157,313]) (fiveRoot [3,79,149,157,313] [149] 0) :=
   close_chunk (fiveCfg [3,79,149,157,313]) (fiveRoot [3,79,149,157,313] [149] 0) steps149 [] (by decide) (closed_nil _)
-set_option maxRecDepth 100000 in
 private def steps167 : List Step := [
 .node 3 25 [⟨19,2,1,[]⟩],
 .node 19 31 [⟨31,5,0,[]⟩],
@@ -2222,7 +2216,6 @@ set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
 theorem closed_167 : ¬ Viable (fiveCfg [3,7,79,157,167,313]) (fiveRoot [3,7,79,157,167,313] [167] 2) :=
   close_chunk (fiveCfg [3,7,79,157,167,313]) (fiveRoot [3,7,79,157,167,313] [167] 2) steps167 [] (by decide) (closed_nil _)
-set_option maxRecDepth 100000 in
 private def steps191 : List Step := [
 .node 3 13 [⟨7,3,0,[]⟩],
 .node 7 31 [⟨13,1,0,[7]⟩,⟨19,2,1,[]⟩,⟨31,5,0,[]⟩],
@@ -2275,7 +2268,6 @@ set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
 theorem closed_191 : ¬ Viable (fiveCfg [3,79,157,191,313]) (fiveRoot [3,79,157,191,313] [191] 2) :=
   close_chunk (fiveCfg [3,79,157,191,313]) (fiveRoot [3,79,157,191,313] [191] 2) steps191 [] (by decide) (closed_nil _)
-set_option maxRecDepth 100000 in
 private def steps227 : List Step := [
 .node 3 8 [⟨7,3,0,[]⟩],
 .node 7 31 [⟨13,1,0,[7]⟩,⟨31,5,0,[]⟩],
@@ -2290,7 +2282,6 @@ set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
 theorem closed_227 : ¬ Viable (fiveCfg [3,19,79,157,227,313]) (fiveRoot [3,19,79,157,227,313] [227] 1) :=
   close_chunk (fiveCfg [3,19,79,157,227,313]) (fiveRoot [3,19,79,157,227,313] [227] 1) steps227 [] (by decide) (closed_nil _)
-set_option maxRecDepth 100000 in
 private def steps239 : List Step := [
 .node 3 7 [⟨7,3,0,[]⟩],
 .node 7 25 [⟨13,1,0,[7]⟩,⟨19,2,1,[]⟩],
@@ -2329,7 +2320,6 @@ set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
 theorem closed_239 : ¬ Viable (fiveCfg [3,79,157,239,313]) (fiveRoot [3,79,157,239,313] [239] 1) :=
   close_chunk (fiveCfg [3,79,157,239,313]) (fiveRoot [3,79,157,239,313] [239] 1) steps239 [] (by decide) (closed_nil _)
-set_option maxRecDepth 100000 in
 private def steps311 : List Step := [
 .node 5 31 [⟨19,2,1,[]⟩,⟨31,5,0,[]⟩],
 .node 19 40 [⟨31,5,0,[]⟩,⟨37,1,0,[19]⟩],
@@ -2350,7 +2340,6 @@ set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
 theorem closed_311 : ¬ Viable (fiveCfg [3,7,13,79,157,311,313]) (fiveRoot [3,7,13,79,157,311,313] [311] 2) :=
   close_chunk (fiveCfg [3,7,13,79,157,311,313]) (fiveRoot [3,7,13,79,157,311,313] [311] 2) steps311 [] (by decide) (closed_nil _)
-set_option maxRecDepth 100000 in
 private def steps383 : List Step := [
 .node 3 13 [⟨7,3,0,[]⟩],
 .node 7 31 [⟨13,1,0,[7]⟩,⟨19,2,1,[]⟩,⟨31,5,0,[]⟩],
@@ -2396,7 +2385,6 @@ set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
 theorem closed_383 : ¬ Viable (fiveCfg [3,79,157,313,383]) (fiveRoot [3,79,157,313,383] [383] 2) :=
   close_chunk (fiveCfg [3,79,157,313,383]) (fiveRoot [3,79,157,313,383] [383] 2) steps383 [] (by decide) (closed_nil _)
-set_option maxRecDepth 100000 in
 private def steps389 : List Step := [
 .node 5 22 [⟨19,2,1,[]⟩],
 .node 19 31 [⟨31,5,0,[]⟩],
@@ -2413,7 +2401,6 @@ set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
 theorem closed_389 : ¬ Viable (fiveCfg [3,7,13,79,157,313,389]) (fiveRoot [3,7,13,79,157,313,389] [389] 1) :=
   close_chunk (fiveCfg [3,7,13,79,157,313,389]) (fiveRoot [3,7,13,79,157,313,389] [389] 1) steps389 [] (by decide) (closed_nil _)
-set_option maxRecDepth 100000 in
 private def steps419 : List Step := [
 .node 3 12 []
 ]
@@ -2421,7 +2408,6 @@ set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
 theorem closed_419 : ¬ Viable (fiveCfg [3,7,79,157,313,419]) (fiveRoot [3,7,79,157,313,419] [419] 1) :=
   close_chunk (fiveCfg [3,7,79,157,313,419]) (fiveRoot [3,7,79,157,313,419] [419] 1) steps419 [] (by decide) (closed_nil _)
-set_option maxRecDepth 100000 in
 private def steps443 : List Step := [
 .node 3 9 [⟨7,3,0,[]⟩],
 .node 7 31 [⟨13,1,0,[7]⟩,⟨31,5,0,[]⟩],
@@ -2440,7 +2426,6 @@ set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
 theorem closed_443 : ¬ Viable (fiveCfg [3,19,37,79,157,313,443]) (fiveRoot [3,19,37,79,157,313,443] [443] 1) :=
   close_chunk (fiveCfg [3,19,37,79,157,313,443]) (fiveRoot [3,19,37,79,157,313,443] [443] 1) steps443 [] (by decide) (closed_nil _)
-set_option maxRecDepth 100000 in
 private def steps479 : List Step := [
 .node 3 7 [⟨7,3,0,[]⟩],
 .node 7 25 [⟨13,1,0,[7]⟩,⟨19,2,1,[]⟩],
@@ -2475,7 +2460,6 @@ set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
 theorem closed_479 : ¬ Viable (fiveCfg [3,79,157,313,479]) (fiveRoot [3,79,157,313,479] [479] 1) :=
   close_chunk (fiveCfg [3,79,157,313,479]) (fiveRoot [3,79,157,313,479] [479] 1) steps479 [] (by decide) (closed_nil _)
-set_option maxRecDepth 100000 in
 private def steps569 : List Step := [
 .node 3 7 [⟨7,3,0,[]⟩],
 .node 7 17 [⟨13,1,0,[7]⟩],
@@ -2486,7 +2470,6 @@ set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
 theorem closed_569 : ¬ Viable (fiveCfg [3,19,79,157,313,569]) (fiveRoot [3,19,79,157,313,569] [569] 0) :=
   close_chunk (fiveCfg [3,19,79,157,313,569]) (fiveRoot [3,19,79,157,313,569] [569] 0) steps569 [] (by decide) (closed_nil _)
-set_option maxRecDepth 100000 in
 private def steps599 : List Step := [
 .node 3 3 []
 ]
@@ -2494,7 +2477,6 @@ set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
 theorem closed_599 : ¬ Viable (fiveCfg [3,79,157,313,599]) (fiveRoot [3,79,157,313,599] [599] 0) :=
   close_chunk (fiveCfg [3,79,157,313,599]) (fiveRoot [3,79,157,313,599] [599] 0) steps599 [] (by decide) (closed_nil _)
-set_option maxRecDepth 100000 in
 private def steps617 : List Step := [
 .node 5 31 [⟨19,2,1,[]⟩,⟨31,5,0,[]⟩],
 .node 19 43 [⟨31,5,0,[]⟩,⟨37,1,0,[19]⟩],
@@ -2517,7 +2499,6 @@ set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
 theorem closed_617 : ¬ Viable (fiveCfg [3,7,13,79,103,157,313,617]) (fiveRoot [3,7,13,79,103,157,313,617] [617] 2) :=
   close_chunk (fiveCfg [3,7,13,79,103,157,313,617]) (fiveRoot [3,7,13,79,103,157,313,617] [617] 2) steps617 [] (by decide) (closed_nil _)
-set_option maxRecDepth 100000 in
 private def steps743 : List Step := [
 .node 3 15 [⟨7,3,0,[]⟩],
 .node 7 31 [⟨13,1,0,[7]⟩,⟨19,2,1,[]⟩],
@@ -3338,2096 +3319,4396 @@ theorem three_state_59 {P : Finset ℕ} (fam : Family P 59)
 
 end FiveBridge
 
-/-! Decode each node's stored upper endpoint and child primes.
-The old proof checker independently verifies every decoded step. -/
-namespace FivePack
-open FiveLarge FivePreorder
-
-def valBound (p : Nat) : Nat → Nat → Nat
-  | 0, _ => 0
-  | k+1, n => if n%p=0 then 1 + valBound p k (n/p) else 0
-
-def edgeOf (s : St) (p : Nat) : Edge :=
-  ⟨p, valBound 2 60 (p+1), valBound 5 s.b (p+1), s.slots.filter (fun r => (p+1)%r==0)⟩
-
-def low (cfg : Cfg) (s : St) : Nat :=
-  max s.last (s.w.n*cfg.upper.d / (cfg.upper.n*s.w.d-s.w.n*cfg.upper.d))
-
-def expand (cfg : Cfg) : Nat → List Nat → List St → List Step
-  | k+1, x::xs, s::ss =>
-    if x=0 then .ref :: expand cfg k xs ss
-    else
-      let n := x%256
-      let es := (xs.take n).map (edgeOf s)
-      .node (low cfg s) (x/256) es :: expand cfg k (xs.drop n) (es.map (next s) ++ ss)
-  | _, _, _ => []
-
-end FivePack
-
 /-! Branches with 13 supplied by the power of two. -/
 namespace FiveLarge.ThreePacked.Tree59
 open FivePreorder
-private abbrev cfg := fiveCfg [3,7,13,59,79,157,313]
-private def root0 : St := ⟨3,[59],1,⟨106685644800,62529612873⟩⟩
-private def st0 : List Step := FivePack.expand cfg 15 [7938,19,31,7937,31,25602,37,61,32515,61,73,127,50690,73,127,92161,127,217089,487,288000,93184,46593,127,81152,48640,33025,127,36352,8704] [root0]
+abbrev N := Step.node
+abbrev R := Step.ref
+abbrev Ba : Edge := ⟨127,7,0,[]⟩
+abbrev cfg := fiveCfg [3,7,13,59,79,157,313]
+def r0 : St := ⟨3,[59],1,⟨106685644800,62529612873⟩⟩
+def l0 : List Step := [
+N 5 31 [⟨19,2,1,[]⟩,⟨31,5,0,[]⟩],N 19 31 [⟨31,5,0,[]⟩],N 31 100 [⟨37,1,0,[19]⟩,⟨61,1,0,[31]⟩],N 37 127 [⟨61,1,0,[31]⟩,⟨73,1,0,[37]⟩,Ba],N 61 198 [⟨73,1,0,[37]⟩,Ba],N 73 360 [Ba],N 127 848 [⟨487,3,0,[61]⟩],N 487 1125 [],N 127 364 [],N 73 182 [Ba],N 127 317 [],N 127 190 [],N 61 129 [Ba],N 127 142 [],N 31 34 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done0 : ¬Viable cfg root0 :=
-  close_chunk cfg root0 st0 [] (by decide +kernel)
+theorem d0 : ¬Viable cfg r0 :=
+  close_chunk cfg r0 l0 [] (by decide +kernel)
     (closed_nil _)
 end FiveLarge.ThreePacked.Tree59
 namespace FiveLarge.ThreePacked
-theorem closed_59 : ¬Viable (fiveCfg [3,7,13,59,79,157,313]) (fiveRoot [3,7,13,59,79,157,313] [59] 1) := Tree59.done0
+theorem closed_59 : ¬Viable (fiveCfg [3,7,13,59,79,157,313]) (fiveRoot [3,7,13,59,79,157,313] [59] 1) := Tree59.d0
 end FiveLarge.ThreePacked
 
 /-! Branches with 13 supplied by the power of two. -/
 namespace FiveLarge.ThreePacked.Tree47
 open FivePreorder
-private abbrev cfg := fiveCfg [3,7,13,47,79,157,313]
-private def root0 : St := ⟨3,[47],2,⟨85348515840,49811725509⟩⟩
-private def st0 : List Step := FivePack.expand cfg 95 [8706,19,31,16386,31,37,35587,37,61,127,50691,61,73,127,76802,73,127,158722,127,487,509702,487,751,1279,1459,1879,1951,779013,751,1279,1459,1879,2539,1369604,1279,1459,2539,5119,2189315,2557,6007,8191,2495492,5113,6007,8191,9343,3026691,6007,8191,9343,3844354,8191,9343,5635076,9343,15583,16381,18541,6876162,15583,16381,7479809,16381,8911104,7338496,5734402,16381,18541,6290177,18541,4746496,4746496,5765889,18541,4746496,4746496,4335105,15583,4487680,4193795,9343,15583,16381,5082370,15583,16381,5235713,16381,5503744,4979712,4238337,16381,4193536,4193536,3139072,2883330,8191,9343,3931649,9343,4634114,15583,16381,4986369,16381,4979712,4717568,2989568,3145217,9343,3438080,2541056,2114305,8191,2358784,2227712,1680642,2917,6007,2146818,6007,8191,2114305,8191,2489856,2227712,1633792,1299969,5077,1299712,1310464,1063937,2557,1186304,793601,2917,793344,691200,649984,660740,1279,1459,1951,2539,818434,1951,2557,936449,2557,1063424,858880,583425,1951,624128,686593,2539,649984,649984,552449,1951,561664,396800,481024,499456,171264,146177,487,140032,71169,127,123904,75008,38914,127,151,54785,151,62720,38656,38400,27137,73,32513,127,32512,18177,61,20224] [root0]
+abbrev N := Step.node
+abbrev R := Step.ref
+abbrev Aa : Nat := 8191
+abbrev Ab : Nat := 16381
+abbrev Ac : Nat := 9343
+abbrev Ad : Nat := 15583
+abbrev Ae : Nat := 18541
+abbrev Ba : Edge := ⟨Ab,1,0,[Aa]⟩
+abbrev Bb : Edge := ⟨Aa,13,0,[]⟩
+abbrev Bc : Edge := ⟨Ac,7,0,[73]⟩
+abbrev Bd : Edge := ⟨127,7,0,[]⟩
+abbrev Be : Edge := ⟨Ad,5,0,[487]⟩
+abbrev Bf : Edge := ⟨1951,5,0,[61]⟩
+abbrev Bg : Edge := ⟨6007,3,0,[751]⟩
+abbrev Bh : Edge := ⟨1279,8,1,[]⟩
+abbrev Bi : Edge := ⟨1459,2,1,[73]⟩
+abbrev Bj : Edge := ⟨2539,2,1,[127]⟩
+abbrev Bk : Edge := ⟨2557,1,0,[1279]⟩
+abbrev Bl : Edge := ⟨Ae,1,0,[73,127]⟩
+abbrev Bm : Edge := ⟨487,3,0,[61]⟩
+abbrev Ua : Step := N Ae Ae []
+abbrev Ub : Step := N 2539 2539 []
+abbrev cfg := fiveCfg [3,7,13,47,79,157,313]
+def r0 : St := ⟨3,[47],2,⟨85348515840,49811725509⟩⟩
+def l0 : List Step := [
+N 6 34 [⟨19,2,1,[]⟩,⟨31,5,0,[]⟩],N 19 64 [⟨31,5,0,[]⟩,⟨37,1,0,[19]⟩],N 31 139 [⟨37,1,0,[19]⟩,⟨61,1,0,[31]⟩,Bd],N 37 198 [⟨61,1,0,[31]⟩,⟨73,1,0,[37]⟩,Bd],N 61 300 [⟨73,1,0,[37]⟩,Bd],N 73 620 [Bd,Bm],N 176 1991 [Bm,⟨751,4,0,[47]⟩,Bh,Bi,⟨1879,3,1,[47]⟩,Bf],N 487 3043 [⟨751,4,0,[47]⟩,Bh,Bi,⟨1879,3,1,[47]⟩,Bj],N 751 5350 [Bh,Bi,Bj,⟨5119,10,1,[]⟩],N 1279 8552 [Bk,Bg,Bb],N 2557 9748 [⟨5113,1,0,[2557]⟩,Bg,Bb,Bc],N 5113 11823 [Bg,Bb,Bc],N 6007 15017 [Bb,Bc],N Aa 22012 [Bc,Be,Ba,Bl],N Ac 26860 [Be,Ba],N Ad 29218 [Ba],N Ab 34809 [],N Ab 28666 [],N Ad 22400 [Ba,Bl],N Ab 24571 [Bl],Ua,Ua,N Ab 22523 [Bl],Ua,Ua,N Ac 16934 [Be],N Ad 17530 [],N Aa 16382 [Bc,Be,Ba],N Ac 19853 [Be,Ba],N Ad 20452 [Ba],N Ab 21499 [],N Ab 19452 [],N Ad 16556 [Ba],N Ab Ab [],N Ab Ab [],N Ac 12262 [],N 6007 11263 [Bb,Bc],N Aa 15358 [Bc],N Ac 18102 [Be,Ba],N Ad 19478 [Ba],N Ab 19452 [],N Ab 18428 [],N Ac 11678 [],N Aa 12286 [Bc],N Ac 13430 [],N Ac 9926 [],N 6007 8259 [Bb],N Aa 9214 [],N Aa 8702 [],N 1459 6565 [⟨2917,1,0,[1459]⟩,Bg],N 2917 8386 [Bg,Bb],N 6007 8259 [Bb],N Aa 9726 [],N Aa 8702 [],N 6007 6382 [],N 2539 5078 [⟨5077,1,0,[2539]⟩],N 5077 5077 [],N 5119 5119 [],N 1279 4156 [Bk],N 2557 4634 [],N 1459 3100 [⟨2917,1,0,[1459]⟩],N 2917 3099 [],N 1879 2700 [],Ub,N 751 2581 [Bh,Bi,Bf,Bj],N 1279 3197 [Bf,Bk],N 1951 3658 [Bk],N 2557 4154 [],N 2557 3355 [],N 1459 2279 [Bf],N 1951 2438 [],N 1951 2682 [Bj],Ub,Ub,N 1279 2158 [Bf],N 1951 2194 [],N 1459 1550 [],N 1879 1879 [],N 1951 1951 [],N 487 669 [],N 127 571 [Bm],N 487 547 [],N 73 278 [Bd],N 127 484 [],N 127 293 [],N 61 152 [Bd,⟨151,3,0,[19]⟩],N 127 214 [⟨151,3,0,[19]⟩],N 151 245 [],N 151 151 [],N 127 150 [],N 37 106 [⟨73,1,0,[37]⟩],N 73 127 [Bd],N 127 127 [],N 31 71 [⟨61,1,0,[31]⟩],N 61 79 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done0 : ¬Viable cfg root0 :=
-  close_chunk cfg root0 st0 [] (by decide +kernel)
+theorem d0 : ¬Viable cfg r0 :=
+  close_chunk cfg r0 l0 [] (by decide +kernel)
     (closed_nil _)
 end FiveLarge.ThreePacked.Tree47
 namespace FiveLarge.ThreePacked
-theorem closed_47 : ¬Viable (fiveCfg [3,7,13,47,79,157,313]) (fiveRoot [3,7,13,47,79,157,313] [47] 2) := Tree47.done0
+theorem closed_47 : ¬Viable (fiveCfg [3,7,13,47,79,157,313]) (fiveRoot [3,7,13,47,79,157,313] [47] 2) := Tree47.d0
 end FiveLarge.ThreePacked
 
 /-! Branches with 13 supplied by the power of two. -/
 namespace FiveLarge.ThreePacked.Tree11
 open FivePreorder
-private abbrev cfg := fiveCfg [3,7,11,13,79,157,313]
-private def root0 : St := ⟨524287,[31,439,607,8191,131071,524287],0,⟨2056562911332674942965074886656000,1029929618363707914017366617058643⟩⟩
-private def st0 : List Step := FivePack.expand cfg 92 [1140848389,602143,1048447,1048573,3596287,4194271,2275907588,1048447,1048573,3596287,4194271,12456942593,16777183,17179835393,67108351,17179737856,12450252032,2992110594,4194271,7192573,4093608449,7192573,5293733633,16777183,5368698368,3452434944,2885658112,1677515012,1048573,2096893,3596287,4194271,3407687172,2096893,3596287,4194271,8126401,7073006339,3596287,4194271,8126401,18970300419,7192573,8126401,67108351,128469030915,57540583,67108351,260046847,406307309059,260046847,520029463,1272971263,628273182211,1272971263,2147477503,2147483647,753598987522,2147477503,2147483647,790271720961,2147483647,1065151888896,927712935424,652833160706,2147483647,2545923103,824633720321,2545923103,651756314368,651756314368,755914243585,2545923103,651756314368,432664513025,1272971263,468453424640,407350803968,296727797507,260046847,520029463,536866807,474325448706,536866807,1272971263,558341479171,1272971263,2147477503,2147483647,631393746434,2147477503,2147483647,652833160705,2147483647,858993458688,790273981952,584113880577,2147483647,687194766848,652835028480,509188505088,307857441793,536866807,395133969665,1272971263,407350803968,369364363009,1272971263,366615723520,153947733248,62856011264,19327204864,15300907778,27871231,33554167,16499768577,33554167,19864066560,18253466625,66085303,16917837568,8321434625,16252801,10401792512,4948490755,4194271,7192573,8126401,7650350081,7192573,12313684737,33554167,12884800000,6329464065,8126401,6761165569,16252801,8061389056,5200896513,16252801,5200896256,4831800064,3120537856,2415620611,3596287,4194271,8126401,2819488771,4194271,7192573,8126401,3690958337,7192573,4258002944,3107191297,8126401,2600448256,2470425856,2684333312,2080358656,1956379906,4194271,7192573,2281683201,7192573,2416704256,1956379648,1879033344,1677716738,3596287,4194271,1956379906,4194271,7192573,2281683201,7192573,2416704256,1956379648,1879033344,1150811649,4194271,1207949824,1140841472] [root0]
+abbrev N := Step.node
+abbrev R := Step.ref
+abbrev Aa : Nat := 8191
+abbrev Ab : Nat := 524287
+abbrev Ac : Nat := 131071
+abbrev Ad : Nat := 4194271
+abbrev Ae : Nat := 16381
+abbrev Af : Nat := 1048573
+abbrev Ag : Nat := 33554167
+abbrev Ah : Nat := 16777183
+abbrev Ai : Nat := 262111
+abbrev Aj : Nat := 699007
+abbrev Ak : Nat := 3596287
+abbrev Al : Nat := 33548287
+abbrev Am : Nat := 1951
+abbrev An : Nat := 7192573
+abbrev Ao : Nat := 1213
+abbrev Ap : Nat := 1048447
+abbrev Aq : Nat := 19423
+abbrev Ar : Nat := 1279
+abbrev As : Nat := 3967
+abbrev At : Nat := 2147483647
+abbrev Au : Nat := 8126401
+abbrev Av : Nat := 67108351
+abbrev Aw : Nat := 8126431
+abbrev Ax : Nat := 40903
+abbrev Ay : Nat := 2096893
+abbrev Az : Nat := 2557
+abbrev AA : Nat := 11184127
+abbrev AB : Nat := 253951
+abbrev AC : Nat := 3995647
+abbrev AD : Nat := 4813183
+abbrev AE : Nat := 12703
+abbrev AF : Nat := 524221
+abbrev AG : Nat := 1759
+abbrev AH : Nat := 7927
+abbrev AI : Nat := 9943873
+abbrev AJ : Nat := 720763
+abbrev AK : Nat := 7933
+abbrev AL : Nat := 55791691
+abbrev AM : Nat := 9397
+abbrev AN : Nat := 17479327
+abbrev AO : Nat := 16252861
+abbrev AP : Nat := 1799731
+abbrev AQ : Nat := 1272971263
+abbrev AR : Nat := 5113
+abbrev AS : Nat := 602143
+abbrev AT : Nat := 57540583
+abbrev AU : Nat := 112507
+abbrev AV : Nat := 15493
+abbrev AW : Nat := 7928863
+abbrev AX : Nat := 536866807
+abbrev AY : Nat := 63487
+abbrev AZ : Nat := 155383
+abbrev Aab : Nat := 89391103
+abbrev Abb : Nat := 249727
+abbrev Acb : Nat := 16252801
+abbrev Adb : Nat := 16249951
+abbrev Aeb : Nat := 65011447
+abbrev Afb : Nat := 133303
+abbrev Agb : Nat := 2147477503
+abbrev Ahb : Nat := 300823
+abbrev Aib : Nat := 10738303
+abbrev Ajb : Nat := 2727528871
+abbrev Akb : Nat := 2545923103
+abbrev Alb : Nat := 105890047
+abbrev Amb : Nat := 260046847
+abbrev Anb : Nat := 162303103
+abbrev Aob : Nat := 38505463
+abbrev Apb : Nat := 32505727
+abbrev Aqb : Nat := 13663231
+abbrev Arb : Nat := 90166183
+abbrev Asb : Nat := 22368253
+abbrev Atb : Nat := 22368223
+abbrev Aub : Nat := 8319974911
+abbrev Ba : Edge := ⟨Aa,13,0,[]⟩
+abbrev Bb : Edge := ⟨Ab,19,0,[]⟩
+abbrev Bc : Edge := ⟨Ad,5,0,[Ac]⟩
+abbrev Bd : Edge := ⟨Af,1,0,[Ab]⟩
+abbrev Be : Edge := ⟨Ae,1,0,[Aa]⟩
+abbrev Bf : Edge := ⟨Ac,17,0,[]⟩
+abbrev Bg : Edge := ⟨Ag,3,0,[Ad]⟩
+abbrev Bh : Edge := ⟨Ah,5,0,[Ab]⟩
+abbrev Bi : Edge := ⟨Aj,7,0,[43,127]⟩
+abbrev Bj : Edge := ⟨Ai,5,0,[Aa]⟩
+abbrev Bk : Edge := ⟨Al,11,0,[Ae]⟩
+abbrev Bl : Edge := ⟨Ak,13,0,[439]⟩
+abbrev Bm : Edge := ⟨At,31,0,[]⟩
+abbrev Bn : Edge := ⟨An,1,0,[Ak]⟩
+abbrev Bo : Edge := ⟨Aq,5,0,[607]⟩
+abbrev Bp : Edge := ⟨Ap,7,0,[Aa]⟩
+abbrev Bq : Edge := ⟨Ay,1,0,[Ap]⟩
+abbrev Br : Edge := ⟨Av,9,0,[Ac]⟩
+abbrev Bs : Edge := ⟨Au,1,0,[31,Ac]⟩
+abbrev Bt : Edge := ⟨As,7,0,[31]⟩
+abbrev Bu : Edge := ⟨AC,11,0,[Am]⟩
+abbrev Bv : Edge := ⟨AF,1,0,[Ai]⟩
+abbrev Bw : Edge := ⟨Ar,8,1,[]⟩
+abbrev Bx : Edge := ⟨AA,11,0,[43,127]⟩
+abbrev By : Edge := ⟨AI,1,0,[607,Aa]⟩
+abbrev Bz : Edge := ⟨AH,3,0,[991]⟩
+abbrev BA : Edge := ⟨AJ,2,0,[11,Ae]⟩
+abbrev BB : Edge := ⟨127,7,0,[]⟩
+abbrev BC : Edge := ⟨AT,3,0,[An]⟩
+abbrev BD : Edge := ⟨AQ,21,0,[607]⟩
+abbrev BE : Edge := ⟨Aw,5,0,[AB]⟩
+abbrev BF : Edge := ⟨AO,1,0,[Aw]⟩
+abbrev BG : Edge := ⟨AP,2,0,[11,Ax]⟩
+abbrev BH : Edge := ⟨AS,5,0,[31,607]⟩
+abbrev BI : Edge := ⟨AK,1,0,[As]⟩
+abbrev BJ : Edge := ⟨Az,1,0,[Ar]⟩
+abbrev BK : Edge := ⟨AU,2,0,[11,Az]⟩
+abbrev BL : Edge := ⟨AD,7,0,[31,Ao]⟩
+abbrev BM : Edge := ⟨AL,2,0,[11,31,Ax]⟩
+abbrev BN : Edge := ⟨AN,5,0,[43,AE]⟩
+abbrev BO : Edge := ⟨AX,3,0,[Av]⟩
+abbrev BP : Edge := ⟨AY,11,0,[31]⟩
+abbrev BQ : Edge := ⟨AZ,3,0,[Aq]⟩
+abbrev BR : Edge := ⟨AG,5,1,[11]⟩
+abbrev BS : Edge := ⟨5119,10,1,[]⟩
+abbrev BT : Edge := ⟨5503,7,0,[43]⟩
+abbrev BU : Edge := ⟨AM,1,0,[37,127]⟩
+abbrev BV : Edge := ⟨Abb,7,0,[Am]⟩
+abbrev BW : Edge := ⟨199,3,2,[]⟩
+abbrev BX : Edge := ⟨Acb,1,0,[Au]⟩
+abbrev BY : Edge := ⟨20479,12,1,[]⟩
+abbrev BZ : Edge := ⟨AW,5,0,[127,Am]⟩
+abbrev Bab : Edge := ⟨AV,1,0,[61,127]⟩
+abbrev Bbb : Edge := ⟨Agb,11,0,[Af]⟩
+abbrev Bcb : Edge := ⟨AB,13,0,[31]⟩
+abbrev Bdb : Edge := ⟨Aeb,3,0,[Aw]⟩
+abbrev Beb : Edge := ⟨AR,1,0,[Az]⟩
+abbrev Bfb : Edge := ⟨Aab,18,0,[11,31]⟩
+abbrev Bgb : Edge := ⟨859,2,1,[43]⟩
+abbrev Bhb : Edge := ⟨Aib,7,0,[43,Am]⟩
+abbrev Bib : Edge := ⟨AE,5,0,[397]⟩
+abbrev Bjb : Edge := ⟨487,3,0,[61]⟩
+abbrev Bkb : Edge := ⟨Amb,23,0,[31]⟩
+abbrev Blb : Edge := ⟨Apb,7,0,[AB]⟩
+abbrev Bmb : Edge := ⟨507901,1,0,[AB]⟩
+abbrev Bnb : Edge := ⟨991,5,0,[31]⟩
+abbrev Bob : Edge := ⟨Afb,3,0,[19,877]⟩
+abbrev Bpb : Edge := ⟨Ax,3,0,[AR]⟩
+abbrev Bqb : Edge := ⟨40927,5,0,[Ar]⟩
+abbrev Brb : Edge := ⟨Ao,1,0,[607]⟩
+abbrev Bsb : Edge := ⟨7039,7,1,[11]⟩
+abbrev Btb : Edge := ⟨3517,1,0,[AG]⟩
+abbrev Bub : Edge := ⟨Adb,5,0,[31,Ae]⟩
+abbrev Bvb : Edge := ⟨Aob,3,0,[AD]⟩
+abbrev Bwb : Edge := ⟨19801,1,0,[9901]⟩
+abbrev Bxb : Edge := ⟨3343,4,0,[11,19]⟩
+abbrev Byb : Edge := ⟨151,3,0,[19]⟩
+abbrev Bzb : Edge := ⟨2539,2,1,[127]⟩
+abbrev BAb : Edge := ⟨109,1,1,[11]⟩
+abbrev BBb : Edge := ⟨18793,1,0,[AM]⟩
+abbrev BCb : Edge := ⟨Ajb,3,0,[43,AW]⟩
+abbrev BDb : Edge := ⟨34141,1,0,[43,397]⟩
+abbrev BEb : Edge := ⟨Akb,5,0,[607,Ac]⟩
+abbrev BFb : Edge := ⟨63463,3,0,[AK]⟩
+abbrev BGb : Edge := ⟨2029567,11,0,[991]⟩
+abbrev BHb : Edge := ⟨635961343,19,0,[Ao]⟩
+abbrev BIb : Edge := ⟨Aqb,10,0,[11,Ao]⟩
+abbrev BJb : Edge := ⟨Anb,7,0,[31,Ax]⟩
+abbrev BKb : Edge := ⟨Alb,8,0,[11,31,Ao]⟩
+abbrev BLb : Edge := ⟨Ahb,3,0,[31,Ao]⟩
+abbrev BMb : Edge := ⟨2406583,3,0,[Ahb]⟩
+abbrev BNb : Edge := ⟨10159,4,1,[127]⟩
+abbrev BOb : Edge := ⟨33292033,1,0,[127,Ac]⟩
+abbrev BPb : Edge := ⟨Arb,3,0,[43,Ai]⟩
+abbrev BQb : Edge := ⟨15607,3,0,[Am]⟩
+abbrev Za : List Edge := [Ba]
+abbrev Zb : List Edge := [Bd]
+abbrev Zc : List Edge := [Be]
+abbrev Zd : List Edge := [Bc]
+abbrev Ze : List Edge := [Bb]
+abbrev Zf : List Edge := [BI,Ba]
+abbrev Ua : Step := N Aj Aj []
+abbrev Ub : Step := N Af 1703930 []
+abbrev Uc : Step := N Ab 557054 []
+abbrev Ud : Step := N Ai 278492 []
+abbrev Ue : Step := N Aa 10750 []
+abbrev Uf : Step := N Aa Aa []
+abbrev Ug : Step := N Aab Aab []
+abbrev Uh : Step := N AD AD []
+abbrev Ui : Step := N Ab 688126 []
+abbrev Uj : Step := N Ad 4980696 []
+abbrev Uk : Step := N AV AV []
+abbrev Ul : Step := N Akb Akb []
+abbrev Um : Step := N Ad 7339974 []
+abbrev Un : Step := N Ag 165673699 []
+abbrev Uo : Step := N Ad 5242838 []
+abbrev Up : Step := N Ak 4045822 []
+abbrev Uq : Step := N Af 2818039 []
+abbrev Ur : Step := N Afb Afb []
+abbrev Us : Step := N Aa 23548 Zc
+abbrev Ut : Step := N Ae 27642 []
+abbrev Uu : Step := N AH 8422 Za
+abbrev Uv : Step := N As As []
+abbrev Uw : Step := N Ad 9699251 []
+abbrev Ux : Step := N Af 1507323 []
+abbrev Uy : Step := N Aa 12798 []
+abbrev Uz : Step := N 7039 7039 []
+abbrev UA : Step := N Al 46128894 []
+abbrev UB : Step := N Alb Alb []
+abbrev UC : Step := N AL AL []
+abbrev UD : Step := N AK 8428 Za
+abbrev UE : Step := N Aa 8702 []
+abbrev UF : Step := N 3343 3343 []
+abbrev UG : Step := N 5503 8254 Za
+abbrev UH : Step := N AN AN []
+abbrev UI : Step := N AA AA []
+abbrev UJ : Step := N AC 4994558 Zd
+abbrev UK : Step := N 199 199 []
+abbrev UL : Step := N 635961343 834699262 []
+abbrev cfg := fiveCfg [3,7,11,13,79,157,313]
+def r0 : St := ⟨Ab,[31,439,607,Aa,Ac,Ab],0,⟨2056562911332674942965074886656000,1029929618363707914017366617058643⟩⟩
+def l0 : List Step := [
+N Ab 4456439 [BH,Bp,Bd,Bl,Bc],N 856893 8890264 [Bp,Bd,Bl,Bc],N 4690114 48659932 [Bh],N Ah 67108732 [Br],N Av Av [],N 4687595 48633797 [],N Ak 11687932 [Bc,Bn],N Ad 15990658 [Bn],N An 20678647 [Bh],N Ah 20971478 [],N An 13486074 [],N Ad 11272102 [],N Ap 6552793 [Bd,Bq,Bl,Bc],N 1086635 13311278 [Bq,Bl,Bc,Bs],N 2255423 27628931 [Bl,Bc,Bs],N 6049203 74102736 [Bn,Bs,Br],N 38053623 501832152 [BC,Br,Bkb],N 112363747 1587137926 [Bkb,⟨520029463,3,0,[31,Ay]⟩,BD],N Amb 2454192118 [BD,Bbb,Bm],N AQ 2943746045 [Bbb,Bm],N Agb 3086998910 [Bm],N At 4160749566 [],N At 3623878654 [],N Agb 2550129534 [Bm,BEb],N At 3221225470 [BEb],Ul,Ul,N At 2952790014 [BEb],Ul,N 520029463 1690095754 [BD],N AQ 1829896190 [],N AQ 1591214078 [],N 87893305 1159092959 [Bkb,⟨520029463,3,0,[31,Ay]⟩,BO],N Amb 1852833784 [BO,BD],N AX 2181021403 [BD,Bbb,Bm],N AQ 2466381822 [Bbb,Bm],N Agb 2550129534 [Bm],N At 3355443198 [],N At 3087007742 [],N Agb 2281694846 [Bm],N At 2684354558 [],N At 2550136830 [],N AQ 1989017598 [],N 520029463 1202568132 [BO],N AX 1543492069 [BD],N AQ 1591214078 [],N AX 1442829543 [BD],N AQ 1432092670 [],N Amb 601358333 [],N 23665667 245531294 [],N Av 75496894 [],N 4879116 59769171 [⟨27871231,11,0,[31,439]⟩,Bg],N 27871231 64452221 [Bg],N Ag 77594010 [],N Ag 71302604 [⟨66085303,3,0,[31,439,607]⟩],N 66085303 66085303 [],N Au 32505604 [BX],N Acb 40632002 [],N Ak 19330042 [Bc,Bn,Bs],N Ad 29884180 [Bn],N An 48100331 [Bg],N Ag 50331250 [],N An 24724469 [Bs],N Au 26410803 [BX],N Acb 31489801 [],N Au 20316002 [BX],N Acb 20316001 [],N Ad 18874219 [],N Au 12189601 [],N Ay 9436018 [Bl,Bc,Bs],N Ak 11013628 [Bc,Bn,Bs],N Ad 14417806 [Bn],N An 16632824 [],N An 12137466 [Bs],N Au 10158001 [],N Au 9650101 [],N Ad 10485677 [],N Au Au [],N Ak 7642109 [Bc,Bn],N Ad 8912825 [Bn],N An 9440251 [],N An 7642108 [],Um,N Af 6553581 [Bl,Bc],N Ak 7642109 [Bc,Bn],N Ad 8912825 [Bn],N An 9440251 [],N An 7642108 [],Um,N Ak 4495358 Zd,N Ad 4718554 [],N Ad 4456412 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done0 : ¬Viable cfg root0 :=
-  close_chunk cfg root0 st0 [] (by decide +kernel)
+theorem d0 : ¬Viable cfg r0 :=
+  close_chunk cfg r0 l0 [] (by decide +kernel)
     (closed_nil _)
-private def root1 : St := ⟨131071,[31,439,607,8191,131071],0,⟨3922582457223272214822912000,1964438596348389172375753389⟩⟩
-private def st1 : List Step := FivePack.expand cfg 94 [560915205,253951,262111,524287,602143,1048447,3331115268,3596287,4194271,8126431,9943873,4948490756,4194271,7192573,8126431,9943873,10133358597,7192573,8126431,9943873,32505727,33554167,19103473669,8126431,9943873,32505727,33554167,57540583,154391971843,57540583,65011447,260045791,1926852763395,1272971263,2147483647,5091844993,4480054864897,2147483647,24656298832640,3435973835009,5091844993,3747597914624,1629390397696,786835808771,1272971263,2080366303,2147483647,998009469954,2080366303,2147483647,1231576851201,2147483647,1889785609216,1477468748800,865432381953,2147483647,1271310318848,1065151888896,191393701888,52753736195,32505727,33554167,57540583,230436451584,211083559424,92064932608,23924214786,33554167,57540583,32748866817,57540583,42349868800,27619479808,23085266689,57540583,27619479808,19333635584,16642930692,9943873,16252861,33554167,65011447,38025127682,33554167,65011447,79350152962,65011447,260045791,200650283264,83214652928,50968974080,27824897793,33554167,42412466944,21474666753,65011447,21843845888,16642930432,11455341570,32505727,33554167,13522382337,33554167,18253466624,12884800000,9881740801,33554167,10200466432,9663599872,7019951106,8126431,9943873,10271808514,9943873,16252861,13682769153,16252861,22363936514,57540583,67108351,26698830337,67108351,33285742080,24695873024,13522380288,7795996160,6761190402,9943873,16252861,7318690305,16252861,8841556224,7541327360,4932160768,4831800066,8126431,9943873,5981052930,9943873,16252861,6364078593,16252861,7281281536,6761189888,4454854912,3770663937,9943873,3022937344,2704733440,2887207171,3596287,4194271,8126401,4142922499,4194271,7192573,8126401,6710833409,7192573,9896980225,33554167,10200466432,5293733633,8126401,5590963713,16252801,6241075456,3900672256,3892283392,2340403456,0,693668609,1048447,972958722,2096893,3596287,1342011394,3596287,4194271,1438514689,4194271,1744816640,1342166528,1035730432,721331201,2096893,738106112] [root1]
+def r1 : St := ⟨Ac,[31,439,607,Aa,Ac],0,⟨3922582457223272214822912000,1964438596348389172375753389⟩⟩
+def l1 : List Step := [
+N 211188 2191075 [Bcb,Bj,Bb,BH,Bp],N 1254185 13012169 [Bl,Bc,BE,By],N Ak 19330042 [Bc,Bn,BE,By],N Ad 39583432 [Bn,BE,By,Blb,Bg],N An 74622944 [BE,By,Blb,Bg,BC],N 53312145 603093640 [BC,Bdb,⟨260045791,5,0,[Aw]⟩],N 725471673 7526768607 [BD,Bm,⟨5091844993,1,0,[607,Ad]⟩],N 1686767645 17500214316 [Bm],N 7862340189 96313667315 [],N At 13421772793 [⟨5091844993,1,0,[607,Ad]⟩],N 5091844993 14639054354 [],N 5091844993 6364806241 [],N 296248422 3073577378 [BD,⟨2080366303,5,0,[Aeb]⟩,Bm],N AQ 3898474492 [⟨2080366303,5,0,[Aeb]⟩,Bm],N 2080366303 4810847075 [Bm],N At 7381975036 [],N At 5771362300 [],N 2080366303 3380595242 [Bm],N At 4966055933 [],N At 4160749566 [],N 260045791 747631648 [],N 24243445 206069282 [Blb,Bg,BC],N 95379326 900142389 [],N 87369023 824545154 [],N AT 359628643 [],N Apb 93453964 [Bg,BC],N Ag 127925261 [BC],N AT 165429175 [],N AT 107888593 [],N Ag 90176823 [BC],N AT 107888593 [],N AT 75522014 [],N Aw 65011448 [By,BF,Bg,Bdb],N 17474783 148535655 [Bg,Bdb],N 36466063 309961535 [Bdb,⟨260045791,5,0,[Aw]⟩],N 83050614 783790169 [],N 260045791 325057238 [],N Aeb 199097555 [],N AO 108691007 [Bg],Un,N Ag 83885417 [Bdb],N Aeb 85327523 [],N Aeb Aeb [],N AI 44747428 [Blb,Bg],N Apb 52821806 [Bg],N Ag 71302604 [],N Ag 50331250 [],N Apb 38600550 [Bg],N Ag 39845572 [],N Ag 37748437 [],N An 27421684 [BE,By],N Aw 40124252 [By,BF],N AI 53448317 [BF],N AO 87359127 [BC,Br],N AT 104292306 [Br],N Av 130022430 [],N Av 96468254 [],N AO 52821798 [],N AI 30453110 [],N Aw 26410900 [By,BF],N AI 28588634 [BF],N AO 34537329 [],N AO 29458310 [],N AI 19266253 [],N Ad 18874219 [BE,By],N Aw 23363488 [By,BF],N AI 24859682 [BF],N AO 28442506 [],N AO 26410898 [],N AI 17401777 [],N Aw 14729156 [By],N AI 11808349 [],N AI 10565365 [],N 1087051 11278153 [Bl,Bc,Bs],N Ak 16183291 [Bc,Bn,Bs],N Ad 26214193 [Bn],N An 38660079 [Bg],N Ag 39845572 [],N An 20678647 [Bs],N Au 21839702 [BX],N Acb 24379201 [],N Au 15237001 [],N Ad 15204232 [],N Au 9142201 [],R,N AS 2709643 [Bp],N Ap 3800620 [Bq,Bl],N Ay 5242232 [Bl,Bc],N Ak 5619198 Zd,N Ad 6815690 [],Uo,Up,N Ap 2817700 [Bq],N Ay 2883227 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done1 : ¬Viable cfg root1 :=
-  close_chunk cfg root1 st1 [root0] (by decide +kernel)
-    (closed_cons done0 (closed_nil _))
-private def root2 : St := ⟨8191,[31,439,607,8191],0,⟨29926929147516420096000,14987591430204920786259⟩⟩
-private def st2 : List Step := FivePack.expand cfg 64 [175986181,131071,253951,262111,524287,602143,0,247856131,262111,507901,524287,448733699,507901,524221,524287,812641538,524221,524287,2960110593,3596287,4545706497,7192573,6674707712,3611896833,3596287,5754059010,7192573,16777183,8285843969,16777183,10737396992,6174003200,780040705,524287,3333991682,3596287,8126431,4948490755,7192573,8126431,16777183,7019951106,8126431,16777183,10271808514,16252861,16777183,13522380289,16777183,19327314689,57540583,21174934272,13153311232,8053047808,6761190402,16252861,16777183,7801373185,16777183,9932092160,7516177920,5368698368,3770663936,956299266,1048573,3596287,1560276481,3596287,1726217728,978189824,325056514,524287,1048447,603978498,1048447,1048573,721331202,1048573,2096893,973075714,2096893,3596287,1241360385,3596287,1323433472,1035730432,805206784,721417984,352278016,411040770,1048447,1048573,452929025,1048573,570423553,2096893,570354688,452983296,243238915,524221,524287,602143,310338562,524287,602143,545258242,602143,1048573,693668609,1048573,973075713,3596287,1035730432,721417984,327565568,385874946,602143,1048573,414274049,1048573,503314944,436206080,202319872,243269121,602143,202319872,154148608] [root2]
+theorem d1 : ¬Viable cfg r1 :=
+  close_chunk cfg r1 l1 [r0] (by decide +kernel)
+    (closed_cons d0 (closed_nil _))
+def r2 : St := ⟨Aa,[31,439,607,Aa],0,⟨29926929147516420096000,14987591430204920786259⟩⟩
+def l2 : List Step := [
+N 80876 687446 [Bf,Bcb,Bj,Bb,BH],R,N AB 968188 [Bj,Bmb,Bb],N Ai 1752866 [Bmb,Bv,Bb],N 507901 3174381 [Bv,Bb],N 1360345 11562932 [Bl],N Ak 17756666 [Bn],N An 26073077 [],N 1359901 14108972 [Bl],N Ak 22476793 [Bn,Bh],N An 32366578 [Bh],N Ah 41942957 [],N Ah 24117200 [],N AF 3047034 Ze,N 1255268 13023405 [Bl,BE],N Ak 19330042 [Bn,BE,Bh],N An 27421684 [BE,Bh],N Aw 40124252 [BF,Bh],N AO 52821798 [Bh],N Ah 75497323 [BC],N AT 82714587 [],N Ah 51380122 [],N Ah 31457218 [],N Aw 26410900 [BF,Bh],N AO 30474114 [Bh],N Ah 38797235 [],N Ah 29360070 [],N Ah 20971478 [],N Aw 14729156 [],N Ab 3735544 [Bd,Bl],N Af 6094830 [Bl],N Ak 6743038 [],N Ak 3821054 [],N 507901 1269752 [Bb,Bp],N Ab 2359291 [Bp,Bd],N Ap 2817700 [Bd,Bq],N Af 3801077 [Bq,Bl],N Ay 4849064 [Bl],N Ak 5169662 [],Up,N Ay 3145339 [],Uq,N Ap 1376086 [],N Ab 1605628 [Bp,Bd],N Ap 1769254 Zb,N Af 2228217 [Bq],N Ay 2227948 [],N Af 1769466 [],N Ai 950152 [Bv,Bb,BH],N AF 1212260 [Bb,BH],N Ab 2129915 [BH,Bd],N AS 2709643 Zb,N Af 3801077 [Bl],Up,Uq,N AS 1279553 [],N Ab 1507324 [BH,Bd],N AS 1618258 Zb,N Af 1966074 [],Ub,N AS 790312 [],N Ab 950270 [BH],N AS 790312 [],N AS AS []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done2 : ¬Viable cfg root2 :=
-  close_chunk cfg root2 st2 [root1] (by decide +kernel)
-    (closed_cons done1 (closed_nil _))
-private def root3 : St := ⟨607,[31,439,607],0,⟨3653189593202688000,1829763329288843949⟩⟩
-private def st3 : List Step := FivePack.expand cfg 5 [13564931,8191,19423,37633,0,24550401,63487,32505344,9634048] [root3]
+theorem d2 : ¬Viable cfg r2 :=
+  close_chunk cfg r2 l2 [r1] (by decide +kernel)
+    (closed_cons d1 (closed_nil _))
+def r3 : St := ⟨607,[31,439,607],0,⟨3653189593202688000,1829763329288843949⟩⟩
+def l3 : List Step := [
+N 7437 52988 [Ba,Bo,⟨37633,1,0,[31,607]⟩],R,N Aq 95900 [BP],N AY 126974 [],N 37633 37633 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done3 : ¬Viable cfg root3 :=
-  close_chunk cfg root3 st3 [root2] (by decide +kernel)
-    (closed_cons done2 (closed_nil _))
-private def root4 : St := ⟨439,[19,31,439],0,⟨6008535515136000,3014437115797107⟩⟩
-private def st4 : List Step := FivePack.expand cfg 38 [1023237,607,877,991,3511,3967,0,2494211,1753,3967,8191,30801154,63487,75391,34536705,131071,44039680,20506112,4569858,7933,8191,6600193,8191,17823490,16381,63463,35644931,63463,131071,133303,34523650,131071,133303,46136833,133303,36258304,34125568,35651073,133303,34125568,34125568,17261824,8387585,16381,11269888,4193793,16381,4193536,2215171,3511,7927,8191,3426562,7927,8191,4692481,8191,9435906,16381,28087,13628929,28087,16627200,10335744,6028289,16381,7076352,2156033,8191,4062720,3145216,1123329,3967,1205760,1015552] [root4]
+theorem d3 : ¬Viable cfg r3 :=
+  close_chunk cfg r3 l3 [r2] (by decide +kernel)
+    (closed_cons d2 (closed_nil _))
+def r4 : St := ⟨439,[19,31,439],0,⟨6008535515136000,3014437115797107⟩⟩
+def l4 : List Step := [
+N 561 3997 [⟨607,5,0,[19]⟩,⟨877,1,0,[439]⟩,Bnb,⟨3511,3,0,[439]⟩,Bt],R,N 1559 9743 [⟨1753,1,0,[877]⟩,Bt,Ba],N 14155 120317 [BP,⟨75391,7,0,[19,31]⟩],N AY 134909 [Bf],N Ac 172030 [],N 75391 80102 [],N As 17851 Zf,N AK 25782 Za,N Aa 69623 [Be,BFb],N Ae 139238 [BFb,Bf,Bob],N 63463 134858 [Bf,Bob],N Ac 180222 [Bob],N Afb 141634 [],Ur,N Ac 139262 [Bob],Ur,Ur,N 63463 67429 [],N Aa 32764 Zc,N Ae 44023 [],N Aa 16382 Zc,N Ae Ae [],N 1294 8653 [⟨3511,3,0,[439]⟩,Bz,Ba],N 3511 13385 [Bz,Ba],N AH 18330 Za,N Aa 36859 [Be,⟨28087,3,0,[3511]⟩],N Ae 53238 [⟨28087,3,0,[3511]⟩],N 28087 64950 [],N 28087 40374 [],Us,Ut,Uu,N Aa 15870 [],N Aa 12286 [],N 3511 4388 [Bt],N As 4710 [],Uv
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done4 : ¬Viable cfg root4 :=
-  close_chunk cfg root4 st4 [root3] (by decide +kernel)
-    (closed_cons done3 (closed_nil _))
-private def root5 : St := ⟨1279,[11,607,991,1279],0,⟨10542440949693284352000,5282926862134367945499⟩⟩
-private def st5 : List Step := FivePack.expand cfg 59 [3509763,2557,7927,8191,10564868,5113,7927,8191,19423,73076482,40903,131071,252655363,131071,427327,524287,2701940739,1799731,2029567,4194271,5091746305,4194271,11517028353,33554167,12347933184,5417302273,4194271,11139983618,27348991,33554167,8751676929,33554167,9126733312,10737333248,3489633280,252977409,524287,486538241,1048573,620754945,2029567,649461248,385874945,1048573,436206080,121633793,427327,109395712,25914369,19423,47375107,112507,131071,155383,36002049,131071,67108353,155383,91986432,65011201,155383,77069824,47236096,29431299,16381,19423,112507,63648002,112507,131071,66604033,131071,102759424,96467968,51587331,112507,131071,155383,46802690,131071,155383,77593858,155383,262111,91986433,262111,100650496,79681536,49722368,71302402,155383,262111,84528129,262111,88069120,71293952,54694656,28801792,13362688,4692481,8191,7601154,16381,19423,8911105,19423,11498241,40927,11131904,8390656,5635074,16381,19423,5765889,19423,6215168,5593600] [root5]
+theorem d4 : ¬Viable cfg r4 :=
+  close_chunk cfg r4 l4 [r3] (by decide +kernel)
+    (closed_cons d3 (closed_nil _))
+def r5 : St := ⟨Ar,[11,607,991,Ar],0,⟨10542440949693284352000,5282926862134367945499⟩⟩
+def l5 : List Step := [
+N 1613 13710 [BJ,Bz,Ba],N 4373 41269 [Beb,Bz,Ba,Bo],N 30247 285455 [Bpb,Bf],N 116110 986935 [Bf,⟨427327,6,0,[11,607]⟩,Bb],N 1017297 10554456 [BG,BGb,Bc],N 2339957 19889634 Zd,N 5292752 44988392 [Bg],N Ag 48234114 [],N 2039647 21161337 Zd,N Ad 43515561 [⟨27348991,12,0,[11,607]⟩,Bg],N 27348991 34186238 [Bg],N Ag 35651302 [],N Ag 41942708 [],N Ad 13631380 [],N 427327 988193 Ze,N Ab 1900540 Zb,N Af 2424824 [BGb],N 2029567 2536958 [],N Ab 1507324 Zb,Ub,N Ac 475132 [⟨427327,6,0,[11,607]⟩],N 427327 427327 [],N 9757 101228 [Bo],N 19609 185059 [BK,Bf,BQ],N AU 140633 [Bf],N Ac 262142 [BQ],N AZ 359322 [],N Ac 253950 [BQ],N AZ 301054 [],N AZ 184516 [],N 9385 114966 [Be,Bo,BK],N 21978 248625 [BK,Bf],N AU 260172 [Bf],N Ac 401404 [],N Ac 376828 [],N Aq 201513 [BK,Bf,BQ],N AU 182823 [Bf,BQ],N Ac 303101 [BQ,Bj],N AZ 359322 [Bj],N Ai 393166 [],N Ai 311256 [],N AZ 194228 [],N Ac 278525 [BQ,Bj],N AZ 330188 [Bj],N Ai 344020 [],Ud,N AZ 213651 [],N AU AU [],N Aq 52198 [],N AH 18330 Za,N Aa 29692 [Be,Bo],N Ae 34809 [Bo],N Aq 44915 [Bqb],N 40927 43484 [],N Aq 32776 [],N Aa 22012 [Be,Bo],N Ae 22523 [Bo],N Aq 24278 [],N Aq 21850 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done5 : ¬Viable cfg root5 :=
-  close_chunk cfg root5 st5 [] (by decide +kernel)
+theorem d5 : ¬Viable cfg r5 :=
+  close_chunk cfg r5 l5 [] (by decide +kernel)
     (closed_nil _)
-private def root6 : St := ⟨991,[11,607,991],1,⟨8236281991947878400,4130513574772766181⟩⟩
-private def st6 : List Step := FivePack.expand cfg 66 [1807365,1213,1279,1759,5119,7039,3768837,1759,5119,7039,7927,8191,182289410,131071,524287,1895855108,900607,2029567,3486337,4194271,58175586307,28819423,67108351,153866623,804381419778,635961343,2147483647,1920968918017,2147483647,3917010171904,1168231103744,99857225985,153866623,105860236288,44313587200,3247307009,4194271,5301558272,1896567041,4194271,2483008256,2281683200,310377730,900607,1048573,331423233,1048573,385874688,318766080,5896962,7927,8191,9131777,8191,23720961,16381,39576321,131071,48233984,11270657,16381,14415104,3828994,7927,8191,5453569,8191,13105409,16381,20705281,56311,21623296,7207937,16381,8911104,5073153,8191,8387586,16381,20479,10483713,20479,13106432,9829888,6028291,16381,19819,20479,6552066,19819,20479,5073664,7208448,5073664,6225408,0,2223107,3517,7927,8191,2926082,7927,8191,3804929,8191,7601154,16381,19423,9697281,19423,12430592,8701440,5242114,16381,19423,5503745,19423,5904384,5282816,2156033,8191,3276288,2752000,2129410,7927,8191,2156033,8191,2096896,2096896,1801984] [root6]
+def r6 : St := ⟨991,[11,607,991],1,⟨8236281991947878400,4130513574772766181⟩⟩
+def l6 : List Step := [
+N 991 7060 [Brb,Bw,BR,BS,Bsb],N 1732 14722 [BR,BS,Bsb,Bz,Ba],N 113931 712068 [Bf,Bb],N 871257 7405684 [⟨900607,9,0,[AG]⟩,BGb,⟨3486337,1,0,[991,AG]⟩,Bc],N 26735104 227248384 [⟨28819423,5,0,[900607]⟩,Br,⟨153866623,7,0,[991,Ao]⟩],N 369660579 3142114921 [BHb,Bm],N 882798216 7503784836 [Bm],N At 15300820984 [],N At 4563402749 [],N Av 390067289 [⟨153866623,7,0,[991,Ao]⟩],N 153866623 413516548 [],N 153866623 173099950 [],N 2029567 12684793 Zd,N Ad 20709212 [],N 3486337 7408465 Zd,Uw,N Ad 8912825 [],N Ab 1212413 [⟨900607,9,0,[AG]⟩,Bd],N 900607 1294622 Zb,Ux,N Af 1245180 [],N 5119 23035 [Bz,Ba],N AH 35671 Za,N Aa 92660 Zc,N Ae 154595 [Bf],N Ac 188414 [],N Aa 44026 Zc,N Ae 56309 [],N 7039 14957 [Bz,Ba],N AH 21303 Za,N Aa 51193 Zc,N Ae 80880 [⟨56311,3,0,[7039]⟩],N 56311 84466 [],N Aa 28156 Zc,N Ae 34809 [],N AH 19817 Za,N Aa 32764 [Be,BY],N Ae 40952 [BY],N 20479 51197 [],N 20479 38398 [],N Aa 23548 [Be,⟨19819,2,1,[991]⟩,BY],N Ae 25594 [⟨19819,2,1,[991]⟩,BY],N 19819 19819 [],N 20479 28158 [],N 19819 19819 [],N 20479 24318 [],R,N AG 8684 [Btb,Bz,Ba],N 3517 11430 [Bz,Ba],N AH 14863 Za,N Aa 29692 [Be,Bo],N Ae 37880 [Bo],N Aq 48557 [],N Aq 33990 [],N Aa 20477 [Be,Bo],N Ae 21499 [Bo],N Aq 23064 [],N Aq 20636 [],Uu,Uy,Ue,N 5119 8318 [Bz,Ba],Uu,Uf,Uf,Uz
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done6 : ¬Viable cfg root6 :=
-  close_chunk cfg root6 st6 [root5] (by decide +kernel)
-    (closed_cons done5 (closed_nil _))
-private def root7 : St := ⟨8126401,[11,1213,16381,40903,524287,8126401],0,⟨517380727030821021153715412137219854707024634447057125376000,259104356357083568736928001666017385496113702336208728663337⟩⟩
-private def st7 : List Step := FivePack.expand cfg 16 [9361613828,13663231,16252801,16777183,33548287,10056137731,16252801,16777183,33548287,12742195714,16777183,33548287,19327314689,33548287,23081221120,14492859904,13153311233,33548287,13956087296,10198679040,11181926914,16777183,33548287,14763920897,33548287,16639950336,11808996864,11542701569,33548287,11808996864,9661906432] [root7]
+theorem d6 : ¬Viable cfg r6 :=
+  close_chunk cfg r6 l6 [r5] (by decide +kernel)
+    (closed_cons d5 (closed_nil _))
+def r7 : St := ⟨Au,[11,Ao,Ae,Ax,Ab,Au],0,⟨517380727030821021153715412137219854707024634447057125376000,259104356357083568736928001666017385496113702336208728663337⟩⟩
+def l7 : List Step := [
+N Au 36568804 [BIb,BX,Bh,Bk],N Aqb 39281788 [BX,Bh,Bk],N Acb 49774202 [Bh,Bk],N Ah 75497323 [Bk],N Al 90161020 [],N Al 56612734 [],N Ah 51380122 [Bk],N Al 54515966 [],N Al 39838590 [],N Acb 43679402 [Bh,Bk],N Ah 57671566 [Bk],N Al 64999806 [],UA,N Ah 45088678 [Bk],UA,N Al 37741822 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done7 : ¬Viable cfg root7 :=
-  close_chunk cfg root7 st7 [] (by decide +kernel)
+theorem d7 : ¬Viable cfg r7 :=
+  close_chunk cfg r7 l7 [] (by decide +kernel)
     (closed_nil _)
-private def root8 : St := ⟨16777183,[11,31,1213,16381,40903,131071,16777183],0,⟨1068146967803199736237977859458831934584705308038048776192000,534928217632873935090394867515777102022143058520260243985271⟩⟩
-private def st8 : List Step := FivePack.expand cfg 2 [9126787329,33548287,9125133824] [root8]
+def r8 : St := ⟨Ah,[11,31,Ao,Ae,Ax,Ac,Ah],0,⟨1068146967803199736237977859458831934584705308038048776192000,534928217632873935090394867515777102022143058520260243985271⟩⟩
+def l8 : List Step := [
+N Ah 35651513 [Bk],N Al 35645054 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done8 : ¬Viable cfg root8 :=
-  close_chunk cfg root8 st8 [] (by decide +kernel)
+theorem d8 : ¬Viable cfg r8 :=
+  close_chunk cfg r8 l8 [] (by decide +kernel)
     (closed_nil _)
-private def root9 : St := ⟨524287,[11,31,1213,16381,40903,131071,524287],0,⟨63666642018302936669108347351905536387078147801088000,31884269107207922515382640072280137972038753974386537⟩⟩
-private def st9 : List Step := FivePack.expand cfg 98 [7798294536,4194271,4813183,5586943,6618127,8126401,13663231,16249951,16777183,16051810826,4813183,5586943,6618127,13663231,16249951,16777183,32505793,33548287,33554167,55791691,192828696833,738197503,188978560768,67758924802,33548287,33554167,204929691905,635961343,213683011072,204864734209,635961343,213683011072,35809466883,16777183,33548287,33554167,198825091328,61192075265,33554167,198901261824,61202800384,20330887429,16249951,16777183,32505793,33548287,33554167,29639910402,16777183,33554167,85849298177,33554167,2339312272643,1073733343,2147483647,8319974911,13016641355778,8319974911,33279899647,31674167707136,14376916647424,4672924415745,8319974911,5724142738432,2396152774144,46170533632,34359670786,33548287,33554167,49919850754,33554167,162303103,97172867330,162303103,260046847,103873985792,108179488256,41549594368,49928600321,162303103,41549594368,22363985410,33548287,33554167,29522492417,33554167,42412466944,29527666688,26301856769,33554167,34359467008,26306466560,20539937794,16777183,33554167,30601581569,33554167,42412466944,24695866624,23085403652,33548287,33554167,55791691,89391103,27912174596,33554167,55791691,89391103,105890047,34359467011,55791691,89391103,105890047,30350679808,31465668096,27107852032,21424009216,22884122368,27107852032,27917066755,55791691,89391103,105890047,21424009216,22884122368,27107852032,16068006912,22884122368,16122873090,33548287,33554167,19860585729,33554167,23085266688,19864066560,19860585730,33554167,55791691,23085266690,55791691,89391103,15175339776,22884122368,14282672896,19864066561,55791691,14282672896,14282672896,12783813891,16777183,33548287,38505463,16374530562,33548287,38505463,19860585730,38505463,67108351,22795233793,67108351,23622139392,19327204864,17866534657,67108351,18253471232,13419314689,38505463,14786097664,12937835264,11442059266,16777183,33548287,13958616065,33548287,15566405120,11808996864,8365312257,16777183,10737396993,33548287,10735451648,0,8088632578,16249951,16777183,7799976449,16777183,9932092160,9932092161,33548287,9661906432,7539977217,16777183,9126787328,0] [root9]
+def r9 : St := ⟨Ab,[11,31,Ao,Ae,Ax,Ac,Ab],0,⟨63666642018302936669108347351905536387078147801088000,31884269107207922515382640072280137972038753974386537⟩⟩
+def l9 : List Step := [
+N 2156608 30462088 [Bc,BL,⟨5586943,14,0,[11,31]⟩,⟨6618127,4,0,[11,31,Ao]⟩,Bs,BIb,Bub,Bh],N 4439107 62702386 [BL,⟨5586943,14,0,[11,31]⟩,⟨6618127,4,0,[11,31,Ao]⟩,BIb,Bub,Bh,⟨32505793,1,0,[31,Ab]⟩,Bk,Bg,BM],N 57117505 753237097 [⟨738197503,26,0,[11]⟩],N 738197503 738197503 [],N 21606800 264683300 [Bk,Bg],N 60701923 800506609 [BHb],UL,N 60682682 800252868 [BHb],UL,N 13482480 139880730 [Bh,Bk,Bg],N 68655073 776660513 [],N Al 239031544 [Bg],N 68681375 776958054 [],N Ag 239073439 [],N Aqb 79417529 [Bub,Bh,⟨32505793,1,0,[31,Ab]⟩,Bk,Bg],N Adb 115780900 [Bh,Bg],N 32322778 335348821 [Bg],N 880765163 9137938565 [⟨1073733343,5,0,[Ag]⟩,Bm,⟨Aub,9,0,[Adb]⟩],N 4900843884 50846255296 [⟨Aub,9,0,[Adb]⟩,⟨33279899647,11,0,[Adb]⟩],N 11925514950 123727217606 [],N 33279899647 56159830654 [],N At 18253610999 [⟨Aub,9,0,[Adb]⟩],N Aub 22359932572 [],N Aub 9359971774 [],N Ag 180353647 [],N Ah 134217464 [Bk,Bg],N Al 194999417 [Bg,BJb],N Ag 379581513 [BJb,Bkb],N Anb 405757757 [],N Amb 422576126 [],N Anb Anb [],N Ag 195033595 [BJb],N Anb Anb [],N 32505793 87359318 [Bk,Bg],N Al 115322236 [Bg],Un,N Ag 115342448 [],N Al 102741628 [Bg],N Ag 134216668 [],N Ag 102759635 [],N Adb 80234132 [Bh,Bg],N Ah 119537428 [Bg],Un,N Ag 96468229 [],N Ah 90177358 [Bk,Bg,BM,Bfb],N Al 109031932 [Bg,BM,Bfb,BKb],N Ag 134216668 [BM,Bfb,BKb],N AL 118557343 [],N Aab 122912766 [],UB,N AL 83687536 [],Ug,UB,N Ag 109051042 [BM,Bfb,BKb],N AL 83687536 [],Ug,UB,N AL 62765652 [],Ug,N 32505793 62979973 [Bk,Bg],N Al 77580413 [Bg],N Ag 90176823 [],N Ag 77594010 [],N Al 77580413 [Bg,BM],N Ag 90176823 [BM,Bfb],N AL 59278671 [],Ug,UC,N Ag 77594010 [BM],UC,UC,N AD 49936773 [Bh,Bk,Bvb],N Ah 63963010 [Bk,Bvb],N Al 77580413 [Bvb,Br],N Aob 89043882 [Br],N Av 92273982 [],N Av 75496894 [],N Aob 69791151 [Br],N Av 71302622 [],N Al 52419198 [Bvb],N Aob 57758194 [],N Aob 50538419 [],N 5586943 44695544 [Bh,Bk],N Ah 54525844 [Bk],N Al 60806270 [],UA,N 6618127 32677001 [Bh],N Ah 41942957 [Bk],N Al 41935358 [],R,N Aqb 31596221 [Bub,Bh],N Adb 30468658 [Bh],N Ah 38797235 [],N Ah 38797235 [Bk],N Al 37741822 [],N Adb 29453036 [Bh],N Ah 35651513 [],R
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done9 : ¬Viable cfg root9 :=
-  close_chunk cfg root9 st9 [root7,root8] (by decide +kernel)
-    (closed_cons done7 (closed_cons done8 (closed_nil _)))
-private def root10 : St := ⟨131071,[11,31,1213,16381,40903,131071],0,⟨121434482609372971857277579025088379644542976000,60814533084375394612841134859876628587088281751⟩⟩
-private def st10 : List Step := FivePack.expand cfg 16 [1322623494,524287,720763,1654531,1799731,4194271,4813183,0,2700217091,4194271,4813183,8126401,3489633281,4813183,4004568064,2849404160,2210381056,1217734657,4194271,1207949824,1410988802,4194271,4813183,1543491585,4813183,1232174848,1232174848,1409274881,4813183,1232174848,1232174848] [root10]
+theorem d9 : ¬Viable cfg r9 :=
+  close_chunk cfg r9 l9 [r7,r8] (by decide +kernel)
+    (closed_cons d7 (closed_cons d8 (closed_nil _)))
+def r10 : St := ⟨Ac,[11,31,Ao,Ae,Ax,Ac],0,⟨121434482609372971857277579025088379644542976000,60814533084375394612841134859876628587088281751⟩⟩
+def l10 : List Step := [
+N 421755 5166498 [Bb,BA,⟨1654531,2,0,[11,31,Ao]⟩,BG,Bc,BL],R,N 1016648 10547723 [Bc,BL,Bs],N Ad 13631380 [BL],N AD 15642844 [],N AD 11130485 [],N Au 8634301 [],N 1654531 4756776 Zd,N Ad 4718554 [],N AP 5511675 [Bc,BL],N Ad 6029264 [BL],Uh,Uh,N Ad 5504980 [BL],Uh,Uh
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done10 : ¬Viable cfg root10 :=
-  close_chunk cfg root10 st10 [root9] (by decide +kernel)
-    (closed_cons done9 (closed_nil _))
-private def root11 : St := ⟨40903,[11,31,1213,16381,40903],0,⟨926471577525123381479473716927248990208000,463981606033183500643476702396995739615081⟩⟩
-private def st11 : List Step := FivePack.expand cfg 37 [265583878,131071,253951,300823,349183,524287,720763,0,434763779,507901,524287,720763,641986563,524287,720763,1799731,1518334979,720763,1048573,1799731,3323938560,2533352193,1799731,3916214528,1583762944,830318848,518322432,780138755,720763,1048573,1799731,991769601,1048573,1442836224,973075713,1799731,979053568,691096576,461288192,308042754,524287,720763,545258243,720763,1048573,1799731,634271234,1048573,2406583,872412673,2406583,962632960,616085248,721417986,1799731,2406583,575913728,693095680,460731136,265240576,290520065,524287,511704065,1048573,620754944,385874946,720763,1048573,392094977,1048573,436206080,419428864,219111680] [root11]
+theorem d10 : ¬Viable cfg r10 :=
+  close_chunk cfg r10 l10 [r9] (by decide +kernel)
+    (closed_cons d9 (closed_nil _))
+def r11 : St := ⟨Ax,[11,31,Ao,Ae,Ax],0,⟨926471577525123381479473716927248990208000,463981606033183500643476702396995739615081⟩⟩
+def l11 : List Step := [
+N 99994 1037437 [Bf,Bcb,BLb,⟨349183,10,0,[11,31]⟩,Bb,BA],R,N AB 1698296 [Bmb,Bb,BA],N 507901 2507760 [Bb,BA,BG],N Ab 5930996 [BA,Bd,BG],N 1251483 12984135 [],N Af 9895907 [BG],N AP 15297713 [],N AP 6186574 [],N AJ 3243433 [],N AP 2024697 [],N Ab 3047417 [BA,Bd,BG],N AJ 3874100 Zb,N Af 5636079 [],N Af 3801077 [BG],N AP 3824428 [],N AP 2699596 [],N AJ 1801907 [],N Ahb 1203292 [Bb,BA],N Ab 2129915 [BA,Bd,BG],N AJ 2477622 [Bd,BMb],N Af 3407862 [BMb],N 2406583 3760285 [],N 2406583 2406583 [],N Af 2818039 [BG,BMb],N AP 2249663 [],N 2406583 2707405 [],N AP AP [],N AJ 1036096 [],N 349183 1134844 Ze,N Ab 1998844 Zb,N Af 2424824 [],N Ab 1507324 [BA,Bd],N AJ 1531621 Zb,Ub,N Af 1638394 [],N AJ 855905 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done11 : ¬Viable cfg root11 :=
-  close_chunk cfg root11 st11 [root10] (by decide +kernel)
-    (closed_cons done10 (closed_nil _))
-private def root12 : St := ⟨16381,[11,31,1213,5113,16381],0,⟨22649901660598557145498575125348352000,11343461507302239460271293117790766927⟩⟩
-private def st12 : List Step := FivePack.expand cfg 19 [84065029,40903,63487,131071,253951,300823,0,138147586,131071,524287,285210370,524287,720763,411040770,720763,1048573,426691585,1048573,452983296,436206080,253708288,176160256,134216707,253951,300823,349183,138149122,507901,524287,138148865,524287,176160256,167771648,129955328,122912256,93453824,77010688] [root12]
+theorem d11 : ¬Viable cfg r11 :=
+  close_chunk cfg r11 l11 [r10] (by decide +kernel)
+    (closed_cons d10 (closed_nil _))
+def r12 : St := ⟨Ae,[11,31,Ao,AR,Ae],0,⟨22649901660598557145498575125348352000,11343461507302239460271293117790766927⟩⟩
+def l12 : List Step := [
+N 29028 328379 [Bpb,BP,Bf,Bcb,BLb],R,N AY 539639 [Bf,Bb],N Ac 1114103 [Bb,BA],N Ab 1605628 [BA,Bd],N AJ 1666764 Zb,N Af 1769466 [],Ub,N AJ 991048 [],Ui,N Ac 524284 [Bcb,BLb,⟨349183,10,0,[11,31]⟩],N AB 539645 [Bmb,Bb],N 507901 539644 Ze,Ui,N Ab 655358 [],N Ahb 507638 [],N 349183 480126 [],N AB 365054 [],N Ahb Ahb []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done12 : ¬Viable cfg root12 :=
-  close_chunk cfg root12 st12 [root11] (by decide +kernel)
-    (closed_cons done11 (closed_nil _))
-private def root13 : St := ⟨8191,[11,31,1213,5113,8191],0,⟨1382609062422082599529884942336000,692476741792457082001788237457467⟩⟩
-private def st13 : List Step := FivePack.expand cfg 10 [35349764,16381,40903,63487,131071,0,39921154,63487,131071,49773569,131071,71302401,262111,71293952,50331136,34536705,131071,44039680,33554176] [root13]
+theorem d12 : ¬Viable cfg r12 :=
+  close_chunk cfg r12 l12 [r11] (by decide +kernel)
+    (closed_cons d11 (closed_nil _))
+def r13 : St := ⟨Aa,[11,31,Ao,AR,Aa],0,⟨1382609062422082599529884942336000,692476741792457082001788237457467⟩⟩
+def l13 : List Step := [
+N 10471 138085 [Be,Bpb,BP,Bf],R,N Ax 155942 [BP,Bf],N AY 194428 [Bf],N Ac 278525 [Bj],Ud,N Ac 196606 [],N AY 134909 [Bf],N Ac 172030 [],N Ac Ac []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done13 : ¬Viable cfg root13 :=
-  close_chunk cfg root13 st13 [root12] (by decide +kernel)
-    (closed_cons done12 (closed_nil _))
-private def root14 : St := ⟨5113,[11,31,1213,5113],0,⟨168775520315195629825425408000,84541172236901120986666858437⟩⟩
-private def st14 : List Step := FivePack.expand cfg 3 [10471426,8191,40903,0,10471168] [root14]
+theorem d13 : ¬Viable cfg r13 :=
+  close_chunk cfg r13 l13 [r12] (by decide +kernel)
+    (closed_cons d12 (closed_nil _))
+def r14 : St := ⟨AR,[11,31,Ao,AR],0,⟨168775520315195629825425408000,84541172236901120986666858437⟩⟩
+def l14 : List Step := [
+N AR 40904 [Ba,Bpb],R,N Ax Ax []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done14 : ¬Viable cfg root14 :=
-  close_chunk cfg root14 st14 [root13] (by decide +kernel)
-    (closed_cons done13 (closed_nil _))
-private def root15 : St := ⟨2557,[11,31,1213,2557],0,⟨33002643784746896719872000,16534553537434211028098349⟩⟩
-private def st15 : List Step := FivePack.expand cfg 54 [5236739,3967,5113,8191,14995970,7933,8191,68954883,63463,112507,131071,138095363,112507,131071,524287,154809346,131071,524287,788179713,524287,3112128001,4194271,4294933504,234880512,224393217,524287,335543553,1048573,335543296,134217472,72004353,131071,136313601,524287,142605824,109050881,349051,89357056,74241796,112507,126943,131071,262111,82804995,126943,131071,262111,111709698,131071,262111,180353538,262111,524287,243238914,524221,524287,310338561,524287,461372417,1048573,520092160,360709121,1048573,369097472,243269120,142588162,524221,524287,142587905,524287,142605824,142605824,136313602,262111,524287,142588162,524221,524287,142587905,524287,192937472,176160256,142605824,83875328,99523074,131071,262111,136313602,262111,524287,167750914,524221,524287,167750657,524287,218103296,201326080,159383040,104844288,115342337,262111,130007040,75487744,0,9435905,16381,12842496] [root15]
+theorem d14 : ¬Viable cfg r14 :=
+  close_chunk cfg r14 l14 [r13] (by decide +kernel)
+    (closed_cons d13 (closed_nil _))
+def r15 : St := ⟨Az,[11,31,Ao,Az],0,⟨33002643784746896719872000,16534553537434211028098349⟩⟩
+def l15 : List Step := [
+N Az 20456 [Bt,Beb,Ba],N 6207 58578 Zf,N 28541 269355 [BFb,BK,Bf],N 63463 539435 [BK,Bf,Bb],N AU 604724 [Bf,Bb],N 362215 3078827 Ze,N 1171735 12156750 Zd,N Ad 16777084 [],N Ab 917502 [],N Ac 876536 Ze,N Ab 1310717 Zb,N Af 1310716 [],N Ab Ab [],N AU 281267 [Bf],N Ac 532475 Ze,Uc,N Ac 425980 [⟨349051,2,0,[11,AK]⟩],N 349051 349051 [],N 25636 290007 [BK,⟨126943,5,0,[As]⟩,Bf,Bj],N AU 323457 [⟨126943,5,0,[As]⟩,Bf,Bj],N 126943 436366 [Bf,Bj],N Ac 704506 [Bj,Bb],N Ai 950152 [Bv,Bb],N AF 1212260 Ze,N Ab 1802236 Zb,N Af 2031610 [],N Ab 1409020 Zb,N Af 1441787 [],N Ab 950270 [],N Ai 556985 [Bv,Bb],N AF 556984 Ze,Uc,Uc,N Ac 532475 [Bj,Bb],N Ai 556985 [Bv,Bb],N AF 556984 Ze,N Ab 753662 [],Ui,Uc,N Ai 327638 [],N 126943 388762 [Bf,Bj],N Ac 532475 [Bj,Bb],N Ai 655277 [Bv,Bb],N AF 655276 Ze,N Ab 851966 [],N Ab 786430 [],N Ab 622590 [],N Ai 409548 [],N Ac 450556 [Bj],N Ai 507840 [],N Ai 294874 [],R,N Aa 36859 Zc,N Ae 50166 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done15 : ¬Viable cfg root15 :=
-  close_chunk cfg root15 st15 [root14] (by decide +kernel)
-    (closed_cons done14 (closed_nil _))
-private def root16 : St := ⟨1279,[11,31,1213,1279],0,⟨12901737210612547584000,6466387773732581551857⟩⟩
-private def st16 : List Step := FivePack.expand cfg 10 [2619395,2557,3967,8191,0,3871746,7933,8191,5076993,8191,9435905,16381,12056321,40927,11786752,6421505,16381,7338496,3800576] [root16]
+theorem d15 : ¬Viable cfg r15 :=
+  close_chunk cfg r15 l15 [r14] (by decide +kernel)
+    (closed_cons d14 (closed_nil _))
+def r16 : St := ⟨Ar,[11,31,Ao,Ar],0,⟨12901737210612547584000,6466387773732581551857⟩⟩
+def l16 : List Step := [
+N Ar 10232 [BJ,Bt,Ba],R,N As 15124 Zf,N AK 19832 Za,N Aa 36859 Zc,N Ae 47095 [Bqb],N 40927 46042 [],N Aa 25084 Zc,N Ae 28666 [],N Aa 14846 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done16 : ¬Viable cfg root16 :=
-  close_chunk cfg root16 st16 [root15] (by decide +kernel)
-    (closed_cons done15 (closed_nil _))
-private def root17 : St := ⟨1213,[11,31,1213],1,⟨10079482195791052800,5055815303934778383⟩⟩
-private def st17 : List Step := FivePack.expand cfg 26 [1668868,1279,1759,3967,5119,0,2223107,3517,3967,8191,2250754,3967,8191,3490818,7933,8191,4696065,8191,10353153,16381,13628928,6028289,16381,7076352,3276288,2157826,7933,8191,2157569,8191,4193794,14071,16381,4502529,16381,4455424,4193536,3145216,2096896,1904130,5119,7039,2129410,7933,8191,2157569,8191,2489856,2358784,1801984,1719808] [root17]
+theorem d16 : ¬Viable cfg r16 :=
+  close_chunk cfg r16 l16 [r15] (by decide +kernel)
+    (closed_cons d15 (closed_nil _))
+def r17 : St := ⟨Ao,[11,31,Ao],1,⟨10079482195791052800,5055815303934778383⟩⟩
+def l17 : List Step := [
+N Ao 6519 [Bw,BR,Bt,BS],R,N AG 8684 [Btb,Bt,Ba],N 3517 8792 [Bt,Ba],N As 13636 Zf,N AK 18344 Za,N Aa 40442 Zc,N Ae 53238 [],Us,Ut,Uy,N As 8429 Zf,UD,N Aa 16382 [⟨14071,3,0,[AG]⟩,Be],N 14071 17588 Zc,N Ae 17404 [],N Ae Ae [],N Aa 12286 [],Uf,N As 7438 [BS,Bsb],N 5119 8318 Zf,UD,N Aa 9726 [],N Aa 9214 [],Uz,N 5119 6718 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done17 : ¬Viable cfg root17 :=
-  close_chunk cfg root17 st17 [root16] (by decide +kernel)
-    (closed_cons done16 (closed_nil _))
-private def root18 : St := ⟨607,[11,31,607],1,⟨8302703620915200,4168025807036091⟩⟩
-private def st18 : List Step := FivePack.expand cfg 38 [971013,619,991,1213,1279,1759,2150146,4951,8191,2693122,8191,9901,4848898,9901,16381,5861123,16381,19423,19801,6814210,19423,19801,8390657,19801,11721984,8237056,6215169,19801,6969856,6336256,4717568,2851328,3014144,0,0,1616386,2557,3967,2127363,3967,5113,8191,2157827,5113,7933,8191,2781186,7933,8191,3046145,8191,5242114,16381,19423,5241857,19423,5282816,4972288,3931648,2157569,8191,3276288,2883072,2126849,8191,2752000,2227712,1840640,1041154,3517,3967,1069057,3967,1015552,1015552] [root18]
+theorem d17 : ¬Viable cfg r17 :=
+  close_chunk cfg r17 l17 [r16] (by decide +kernel)
+    (closed_cons d16 (closed_nil _))
+def r18 : St := ⟨607,[11,31,607],1,⟨8302703620915200,4168025807036091⟩⟩
+def l18 : List Step := [
+N 607 3793 [⟨619,2,1,[31]⟩,Bnb,Brb,Bw,BR],N 1256 8399 [⟨4951,3,0,[619]⟩,Ba],N 4951 10520 [Ba,⟨9901,1,0,[4951]⟩],N Aa 18941 [⟨9901,1,0,[4951]⟩,Be],N 9901 22895 [Be,Bo,Bwb],N Ae 26618 [Bo,Bwb],N Aq 32776 [Bwb],N 19801 45789 [],N 19801 32176 [],N Aq 24278 [Bwb],N 19801 27226 [],N 19801 24751 [],N Ae 18428 [],N 9901 11138 [],N Aa 11774 [],R,R,N Ar 6314 [BJ,Bt],N Az 8310 [Bt,Beb,Ba],N As 8429 [Beb,BI,Ba],N AR 10864 Zf,N AK 11899 Za,N Aa 20477 [Be,Bo],N Ae 20476 [Bo],N Aq 20636 [],N Aq Aq [],N Aa 15358 [],UD,Uy,N Aa 11262 [],N AR 8308 Za,Ue,UE,N As 7190 [],N AG 4067 [Btb,Bt],N 3517 4176 [Bt],Uv,Uv
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done18 : ¬Viable cfg root18 :=
-  close_chunk cfg root18 st18 [root6,root17] (by decide +kernel)
-    (closed_cons done6 (closed_cons done17 (closed_nil _)))
-private def root19 : St := ⟨31,[11,19,31],1,⟨13655762534400,6866599352613⟩⟩
-private def st19 : List Step := FivePack.expand cfg 34 [594184,379,439,607,619,991,1279,1759,2089,1360899,757,991,3967,19230211,24223,46933,63487,36043522,63487,131071,40631553,131071,62914048,39845376,13516544,21331456,4151554,7927,8191,5833985,8191,14940161,16381,26209536,7601153,16381,10483712,1586688,0,0,712961,1237,1147906,2473,3343,1701121,3343,1444096,855808,776707,1279,1759,2089,1063938,2557,3343,1268225,3343,855808,855808,647168,534784,695553,2557,695296,450304,534784] [root19]
+theorem d18 : ¬Viable cfg r18 :=
+  close_chunk cfg r18 l18 [r6,r17] (by decide +kernel)
+    (closed_cons d6 (closed_cons d17 (closed_nil _)))
+def r19 : St := ⟨31,[11,19,31],1,⟨13655762534400,6866599352613⟩⟩
+def l19 : List Step := [
+N 246 2321 [⟨379,2,1,[19]⟩,⟨439,3,1,[11]⟩,⟨607,5,0,[19]⟩,⟨619,2,1,[31]⟩,Bnb,Bw,BR,⟨2089,1,1,[11,19]⟩],N 703 5316 [⟨757,1,0,[379]⟩,Bnb,Bt],N 9933 75118 [⟨24223,5,0,[757]⟩,⟨46933,1,0,[31,757]⟩,BP],N 24223 140795 [BP,Bf],N AY 158717 [Bf],N Ac 245758 [],N Ac 155646 [],N 46933 52799 [],N AY 83326 [],N 2425 16217 [Bz,Ba],N AH 22789 Za,N Aa 58360 Zc,N Ae 102381 [],N Aa 29692 Zc,N Ae 40952 [],N As 6198 [],R,R,N 619 2785 [⟨1237,1,0,[619]⟩],N 1237 4484 [⟨2473,1,0,[1237]⟩,Bxb],N 2473 6645 [Bxb],N 3343 5641 [],UF,N 991 3034 [Bw,BR,⟨2089,1,1,[11,19]⟩],N Ar 4156 [BJ,Bxb],N Az 4954 [Bxb],UF,UF,N AG 2528 [],N 2089 2089 [],N Ar 2717 [BJ],N Az 2716 [],N AG AG [],N 2089 2089 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done19 : ¬Viable cfg root19 :=
-  close_chunk cfg root19 st19 [root4,root18] (by decide +kernel)
-    (closed_cons done4 (closed_cons done18 (closed_nil _)))
-private def root20 : St := ⟨43,[19,43],1,⟨18776673484800,9524637811689⟩⟩
-private def st20 : List Step := FivePack.expand cfg 29 [123139,127,151,379,435204,379,607,859,1279,778753,757,2138882,5503,8191,2113025,8191,2752000,2096896,699140,859,1213,1279,2539,838145,1213,1532928,950786,1279,2539,1473282,2557,5503,2004482,5113,5503,2126850,5503,8191,2113025,8191,3014144,2358784,2113025,8191,2227712,1408768,731136,941057,2557,1063424,649984,439808,491008,273921,859,219904,97024] [root20]
+theorem d19 : ¬Viable cfg r19 :=
+  close_chunk cfg r19 l19 [r4,r18] (by decide +kernel)
+    (closed_cons d4 (closed_cons d18 (closed_nil _)))
+def r20 : St := ⟨43,[19,43],1,⟨18776673484800,9524637811689⟩⟩
+def l20 : List Step := [
+N 77 481 [BB,Byb,⟨379,2,1,[19]⟩],N 200 1700 [⟨379,2,1,[19]⟩,⟨607,5,0,[19]⟩,Bgb,Bw],N 427 3042 [⟨757,1,0,[379]⟩],N 983 8355 [BT,Ba],UG,Ue,Uf,N 607 2731 [Bgb,Brb,Bw,Bzb],N 859 3274 [Brb],N Ao 5988 [],N Ao 3714 [Bw,Bzb],N Ar 5755 [BJ,BT],N Az 7830 [Beb,BT],N AR 8308 [BT,Ba],UG,N Aa 11774 [],N Aa 9214 [],UG,UE,N 5503 5503 [],N 2539 2856 [],N Ar 3676 [BJ],N Az 4154 [],N 2539 2539 [],N 859 1718 [],N Ar 1918 [],N 160 1070 [Bgb],N 859 859 [],N 379 379 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done20 : ¬Viable cfg root20 :=
-  close_chunk cfg root20 st20 [] (by decide +kernel)
+theorem d20 : ¬Viable cfg r20 :=
+  close_chunk cfg r20 l20 [] (by decide +kernel)
     (closed_nil _)
-private def root21 : St := ⟨19,[11,19],1,⟨426742579200,221503204923⟩⟩
-private def st21 : List Step := FivePack.expand cfg 78 [43014,31,37,43,109,127,151,0,184835,109,127,439,272629762,516223,524287,289739776,838863873,1048573,1677740800,2050310,1279,1627,1759,2539,5119,7039,4251907,2557,8191,9397,22028802,9397,37591,136844035,112507,131071,524287,197753857,524287,461372417,1048573,671086592,333846273,524287,603978497,1048573,721417984,150994432,22253569,75181,21651968,7207938,9397,16381,7818242,16381,18793,10483714,18793,40927,13831425,40927,15715840,10477312,10223104,8387072,3758592,2420740,2539,3253,5119,8191,4042242,5077,8191,15642368,11270657,16381,18870784,4475907,5119,8191,10159,10362113,8191,44811777,131071,60816896,9435907,10159,16381,20479,11703041,16381,22540032,12842498,20479,40639,17038336,10403584,12123392,3413248,3521537,8191,6028289,16381,7076352,3800577,10159,2600704,2223106,3517,8191,3657474,8191,9397,7207938,9397,16381,8269314,16381,18793,12056321,18793,19544576,11125248,8911104,2555904,3407361,9397,2405632,2112258,5077,8191,2111745,8191,3538432,2489856,2129409,8191,2489857,9397,2405632,1801984,119296,0,33025,127,87041,151,132608,75009,151,103680,48128] [root21]
+def r21 : St := ⟨19,[11,19],1,⟨426742579200,221503204923⟩⟩
+def l21 : List Step := [
+N 27 168 [⟨31,5,0,[]⟩,⟨37,1,0,[19]⟩,⟨43,2,0,[11]⟩,BAb,BB,Byb],R,N 108 722 [BAb,BB,⟨439,3,1,[11]⟩],N 262144 1064960 [⟨516223,7,0,[37,109]⟩,Bb],N 532610 1131796 [],N 524290 3276812 Zb,N 1048588 6553675 [],N 772 8009 [Bw,⟨1627,2,0,[11,37]⟩,BR,Bzb,BS,Bsb],N 1954 16609 [BJ,Ba,BU],N 8294 86050 [BU,⟨37591,3,0,[37,127]⟩],N 70684 534547 [BK,Bf,Bb],N 190148 772476 Ze,N Ab 1802236 Zb,N Af 2621432 [],N 153422 1304087 Ze,N Ab 2359291 Zb,Uq,N Ab 589822 [],N 37591 86928 [⟨75181,1,0,[37591]⟩],N 75181 84578 [],N Aa 28156 [BU,Be],N AM 30540 [Be,BBb],N Ae 40952 [BBb,Bqb],N 18793 54029 [Bqb],N 40927 61390 [],N 40927 40927 [],N 18793 39934 [],N Ae 32762 [],N AM 14682 [],N 1627 9456 [Bzb,⟨3253,1,0,[1627]⟩,BS,Ba],N 3509 15790 [⟨5077,1,0,[2539]⟩,Ba],N 11368 61103 [],N Aa 44026 Zc,N Ae 73714 [],N 3253 17484 [BS,Ba,BNb],N 5681 40477 Za,N 18548 175046 [Bf],N Ac 237566 [],N Aa 36859 [BNb,Be,BY],N 10159 45715 Zc,N Ae 88047 [],N Ae 50166 [BY,⟨40639,6,1,[127]⟩],N 20479 66556 [],N 40639 40639 [],N 20479 47357 [],N 10159 13333 [],N 5119 13756 Za,Us,Ut,N Aa 14846 [BNb],N 10159 10159 [],N AG 8684 [Btb,Ba],N 3517 14287 [Ba,BU],N Aa 28156 [BU,Be],N AM 32302 [Be,BBb],N Ae 47095 [BBb],N 18793 76346 [],N 18793 43458 [],N Ae 34809 [],N AM 9984 [],N Aa 13310 [BU],N AM AM [],N 2539 8251 [⟨5077,1,0,[2539]⟩,Ba],N 5077 8249 Za,N Aa 13822 [],N Aa 9726 [],N 5119 8318 Za,N Aa 9726 [BU],N AM AM [],Uz,N 439 466 [],R,N 109 129 [BB],N 127 340 [Byb],N 151 518 [],N 127 293 [Byb],N 151 405 [],N 151 188 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done21 : ¬Viable cfg root21 :=
-  close_chunk cfg root21 st21 [root19,root20] (by decide +kernel)
-    (closed_cons done19 (closed_cons done20 (closed_nil _)))
-private def root22 : St := ⟨262111,[43,127,1951,12703,131071,262111],0,⟨132452584314499793437606539916019270418432000,66332452641959364955140839652495762546783363⟩⟩
-private def st22 : List Step := FivePack.expand cfg 73 [1048383492,524221,524287,699007,3995647,2893869317,3995647,4194271,7928863,10738303,11184127,3707960322,4194271,11184127,5301558274,11184127,17479327,5010488832,4474707712,3221028352,3690958339,7928863,10738303,11184127,3552130560,3264443904,3221028352,2537235968,2749005568,2863136512,3336070918,1048573,3995647,4194271,7928863,10738303,11184127,27765810183,7928863,10738303,11184127,17479327,33292033,67108351,90166183,762904046339,2147477503,2147483647,2727528871,824631361026,2147483647,2727528871,1168231103745,2727528871,1047371086336,698247390976,996432412161,2727528871,872809238528,698247390976,90978885379,33292033,67108351,206499967,443545964544,146027771650,206499967,536866807,161895973889,536866807,163207508992,146027771392,79295987200,82705241090,67108351,255721471,129921767425,255721471,151387110658,511442941,536866807,155478653953,536866807,154617640192,154617640192,81830870528,46425092354,33292033,67108351,64453375744,55834147840,32493024001,90166183,27410519296,31138274817,90166183,27410519296,24525201664,4602985220,4194271,11184127,16777183,17479327,6241074947,11184127,16777183,17479327,6621003010,16777183,22368253,6710873089,22368253,7157840896,6442056704,6710873089,17479327,5873053696,5593384448,3936812544,4563393537,17479327,4474707712,4474707712,4294933507,7928863,10738303,11184127,4313301249,16777183,4294958848,3951695360,3936812544,3171545088,2920818176,2863136512,1688800770,3995647,4194271,1981840897,4194271,2483008256,1946141696,1086815745,4194271,1073733376] [root22]
+theorem d21 : ¬Viable cfg r21 :=
+  close_chunk cfg r21 l21 [r19,r20] (by decide +kernel)
+    (closed_cons d19 (closed_cons d20 (closed_nil _)))
+def r22 : St := ⟨Ai,[43,127,Am,AE,Ac,Ai],0,⟨132452584314499793437606539916019270418432000,66332452641959364955140839652495762546783363⟩⟩
+def l22 : List Step := [
+N 334306 4095248 [Bv,Bb,Bi,Bu],N 922790 11304177 [Bu,Bc,BZ,Bhb,Bx],N AC 14484220 [Bc,Bx],N Ad 20709212 [Bx,BN],N AA 19572222 [],UH,N AA 12582142 [],N Ad 14417806 [BZ,Bhb,Bx],N AW 13875510 [],N Aib 12751734 [],N AA 12582142 [],N AW 9911078 [],N Aib Aib [],UI,N 922586 13031527 [Bd,Bu,Bc,BZ,Bhb,Bx],N 7678598 108460196 [BZ,Bhb,Bx,BN,BOb,Br,BPb],N 243272974 2980093931 [Bbb,Bm,BCb],N Agb 3221216254 [Bm,BCb],N At 4563402749 [BCb],N Ajb 4091293306 [],N Ajb Ajb [],N At 3892314110 [BCb],N Ajb 3409411088 [],N Ajb Ajb [],N 26948722 355386271 [BOb,Br,⟨206499967,7,0,[127,AE]⟩],N 141436851 1732601424 [],N Av 570420983 [⟨206499967,7,0,[127,AE]⟩,BO],N 206499967 632406148 [BO],N AX 637529332 [],N AX 570420982 [],N 206499967 309749950 [],N 24497998 323067348 [Br,⟨255721471,17,0,[Am]⟩],N Av 507506904 [⟨255721471,17,0,[Am]⟩],N 255721471 591355901 [⟨511442941,1,0,[255721471]⟩,BO],N 511442941 607338492 [BO],N AX 603975157 [],N AX 603975157 [],N 255721471 319651838 [],N AN 181348017 [BOb,Br],N 33292033 251770999 [],N Av 218102140 [],N 33292033 126925875 [BPb],N Arb 107072341 [],N Av 121633886 [BPb],N Arb 107072341 [],N Arb 95801569 [],N AC 17980411 [Bc,Bx,Bh,BN],N Ad 24379199 [Bx,Bh,BN],N AA 25863293 [Bh,⟨Asb,1,0,[AA]⟩],N Ah 26214348 [⟨Asb,1,0,[AA]⟩],N Asb 27960316 [],N Asb 25164284 [],N Ah 26214348 [BN],N AN 22941616 [],N AN 21849158 [],N AA 15378174 [],N Ah 17825756 [BN],UH,UH,N Ad 16777084 [BZ,Bhb,Bx],N AW 16848833 [Bh],N Ah Ah [],N Aib 15436310 [],N AA 15378174 [],N AW 12388848 [],N Aib 11409446 [],UI,N Aj 6596878 [Bu,Bc],N AC 7741566 Zd,Uw,N Ad 7602116 [],N AC 4245374 Zd,N Ad Ad []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done22 : ¬Viable cfg root22 :=
-  close_chunk cfg root22 st22 [] (by decide +kernel)
+theorem d22 : ¬Viable cfg r22 :=
+  close_chunk cfg r22 l22 [] (by decide +kernel)
     (closed_nil _)
-private def root23 : St := ⟨131071,[43,127,1951,8191,12703,131071],0,⟨505328196780383169933488508408692736000,253070083445408109370231847013272096733⟩⟩
-private def st23 : List Step := FivePack.expand cfg 66 [460737797,249727,262111,524287,699007,1048447,1119172356,524287,699007,1048447,4194271,4041509122,4194271,11184127,5771316739,11184127,16777183,17479327,5547326977,16777183,5905568257,22368253,6084164608,5905568257,17479327,5034045952,4754376704,3757866496,1936611586,1048447,4194271,6359029506,4194271,22368223,14817027074,22368223,33554167,19684036097,33554167,24695866624,18253466624,6442048000,2281683200,1677515010,2096893,4194271,2415620609,4194271,2885658113,11184127,2863136512,1879033344,1140841472,0,780138755,699007,1048447,1048573,961833474,1048447,1048573,1325236740,1048573,2096893,3995647,4194271,2030037251,2096893,3995647,4194271,2885324546,3995647,4194271,3707960321,4194271,5301558272,3690958336,2365422849,4194271,2885658112,2483008256,1543313154,3995647,4194271,1726119425,4194271,1946141696,1677708288,1278606849,4194271,1342166528,1275058176,1325395970,3995647,4194271,1278606849,4194271,1342166528,1275058176,922633218,1048573,2096893,1207955971,2096893,3995647,4194271,1442662146,3995647,4194271,1534328321,4194271,1677708288,1543491584,1278606849,4194271,1275058176,1275058176,1040058881,3995647,1086815745,4194271,1073733376,922744064,480916481,1048447,620680449,2096893,603905024,536804865,2096893,536804608] [root23]
+def r23 : St := ⟨Ac,[43,127,Am,Aa,AE,Ac],0,⟨505328196780383169933488508408692736000,253070083445408109370231847013272096733⟩⟩
+def l23 : List Step := [
+N 146919 1799757 [BV,Bj,Bb,Bi,Bp],N 356879 4371767 [Bb,Bi,Bp,Bc],N 1117674 15787145 [Bc,Bx],N Ad 22544206 [Bx,Bh,BN],N AA 21669246 [Bh],N Ah 23068626 [⟨Asb,1,0,[AA]⟩],N Asb 23766268 [],N Ah 23068626 [BN],N AN 19664242 [],N AN 18571784 [],N AA 14679166 [],N 729146 7564889 [Bp,Bc],N 2394213 24839959 [Bc,⟨Atb,5,0,[Aj]⟩],N 5578700 57879012 [⟨Atb,5,0,[Aj]⟩,Bg],N Atb 76890766 [Bg],N Ag 96468229 [],N Ag 71302604 [],N Atb 25164250 [],N Ad 8912825 [],N Ap 6552793 [Bq,Bc],N Ay 9436018 Zd,N Ad 11272102 [Bx],UI,Um,N Ad 4456412 [],R,N Ab 3047417 [Bi,Bp,Bd],N Aj 3757162 [Bp,Bd],N Ap 5176706 [Bd,Bq,Bu,Bc],N Af 7929833 [Bq,Bu,Bc],N Ay 11270799 [Bu,Bc],N AC 14484220 Zd,N Ad 20709212 [],N Ad 14417806 [],N AC 9239933 Zd,N Ad 11272102 [],Uw,N Ay 6028567 [Bu,Bc],N AC 6742654 Zd,N Ad 7602116 [],N Ad 6553548 [],UJ,Uo,Uj,N Af 5177328 [Bu,Bc],UJ,Uo,Uj,N Ap 3604036 [Bd,Bq],N Af 4718578 [Bq,Bu,Bc],N Ay 5635399 [Bu,Bc],N AC 5993470 Zd,N Ad 6553548 [],N Ad 6029264 [],UJ,Uj,Uj,N Ay 4062730 [Bu],N AC 4245374 Zd,N Ad Ad [],N Af 3604469 [],N Aj 1878580 [Bp],N Ap 2424533 [Bq],N Ay 2359004 [],N Ap 2096894 [Bq],N Ay Ay []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done23 : ¬Viable cfg root23 :=
-  close_chunk cfg root23 st23 [root22] (by decide +kernel)
-    (closed_cons done22 (closed_nil _))
-private def root24 : St := ⟨12703,[43,127,1951,8191,12703],0,⟨3855348181002679213970096652288000,1930786241391368871605708715225123⟩⟩
-private def st24 : List Step := FivePack.expand cfg 40 [183983621,131071,249727,262111,524287,699007,0,255720451,262111,524287,699007,390020867,524221,524287,699007,545189634,524287,699007,1140848386,699007,1048573,1937583873,1048573,6367765249,22368223,6442048000,1677716736,648678400,662698498,699007,1048573,805255937,1048573,1207955968,822081024,413811968,360709123,699007,1048447,1048573,380259586,1048447,1048573,402603521,1048573,469760512,402651904,402603521,1048573,436206080,402651904,212497920,243238915,524221,524287,699007,310338562,524287,699007,461372418,699007,1048573,480916481,1048573,620754944,536869376,268418560,360709122,699007,1048573,357891585,1048573,385874688,385874688,201313792,243269121,699007,201313792,178945792] [root24]
+theorem d23 : ¬Viable cfg r23 :=
+  close_chunk cfg r23 l23 [r22] (by decide +kernel)
+    (closed_cons d22 (closed_nil _))
+def r24 : St := ⟨AE,[43,127,Am,Aa,AE],0,⟨3855348181002679213970096652288000,1930786241391368871605708715225123⟩⟩
+def l24 : List Step := [
+N 69271 718686 [Bf,BV,Bj,Bb,Bi],R,N Abb 998908 [Bj,Bb,Bi],N Ai 1523519 [Bv,Bb,Bi],N AF 2129647 [Bb,Bi],N Ab 4456439 [Bi,Bd],N 729512 7568687 Zb,N 2397502 24874083 [⟨Atb,5,0,[Aj]⟩],N Atb 25164250 [],N Af 6553581 [],N Aj 2533900 [],N Ab 2588666 [Bi,Bd],N Aj 3145531 Zb,N Af 4718578 [],N Af 3211254 [],N Aj 1616453 [],N Ab 1409020 [Bi,Bp,Bd],N Aj 1485389 [Bp,Bd],N Ap 1572670 Zb,N Af 1835002 [],N Af 1572859 [],N Ap 1572670 Zb,Ub,N Af 1572859 [],N Aj 830070 [],N Ai 950152 [Bv,Bb,Bi],N AF 1212260 [Bb,Bi],N Ab 1802236 [Bi,Bd],N Aj 1878580 Zb,N Af 2424824 [],N Af 2097146 [],N Aj 1048510 [],N Ab 1409020 [Bi,Bd],N Aj 1398014 Zb,Ux,Ux,N Aj 786382 [],N Ab 950270 [Bi],N Aj 786382 [],Ua
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done24 : ¬Viable cfg root24 :=
-  close_chunk cfg root24 st24 [root23] (by decide +kernel)
-    (closed_cons done23 (closed_nil _))
-private def root25 : St := ⟨8191,[43,127,397,1951,8191],0,⟨303475140192276386490089472000,151994508493377066173794278141⟩⟩
-private def st25 : List Step := FivePack.expand cfg 46 [33661701,12703,15607,16381,34141,131071,0,107828226,131071,262111,150993667,262111,499423,524287,180332036,499423,524221,524287,699007,191778307,524221,524287,699007,209688066,524287,699007,310377730,699007,1048573,290786817,1048573,301988864,318766080,178945792,260046337,699007,223682048,178945792,192913154,524287,699007,260046337,699007,223682048,178945792,226491905,699007,190129664,178945792,151824385,524287,192937473,699007,178945792,176160256,117425664,97661187,34141,131071,249727,771635713,524287,2910274818,3995647,7928863,3899751424,2410374144,136313602,249727,524287,159825153,524287,184548865,699007,178945792,150994432,103886336,34960386,68281,131071,46977025,131071,71302402,249727,262111,71921153,262111,71293952,71293952,46136832,35651072] [root25]
+theorem d24 : ¬Viable cfg r24 :=
+  close_chunk cfg r24 l24 [r23] (by decide +kernel)
+    (closed_cons d23 (closed_nil _))
+def r25 : St := ⟨Aa,[43,127,397,Am,Aa],0,⟨303475140192276386490089472000,151994508493377066173794278141⟩⟩
+def l25 : List Step := [
+N 10734 131491 [Bib,BQb,Be,BDb,Bf],R,N 34384 421204 [Bf,Bj],N Ac 589819 [Bj,⟨499423,5,0,[15607]⟩,Bb],N Ai 704422 [⟨499423,5,0,[15607]⟩,Bv,Bb,Bi],N 499423 749134 [Bv,Bb,Bi],N AF 819094 [Bb,Bi],N Ab 1212413 [Bi,Bd],N Aj 1135886 Zb,N Af 1179644 [],N Af 1245180 [],Ua,N Ab 1015806 [Bi],N Aj 873758 [],Ua,N AF 753567 [Bb,Bi],N Ab 1015806 [Bi],N Aj 873758 [],Ua,N Ab 884734 [Bi],N Aj 742694 [],Ua,N 499423 593064 Ze,N Ab 753662 [Bi],Ua,Ui,N Ai 458694 [],N 31142 381489 [BDb,Bf,BV],N 354612 3014202 Ze,N 1095736 11368261 [Bu,BZ],N AC 15233404 [],N AW 9415524 [],N Ac 532475 [BV,Bb],N Abb 624317 Ze,N Ab 720894 [Bi],Ua,N Ab 589822 [],N Abb 405806 [],N 34141 136564 [⟨68281,1,0,[34141]⟩,Bf],N 68281 183504 [Bf],N Ac 278525 [BV,Bj],N Abb 280942 [Bj],Ud,Ud,N Ac 180222 [],N Ac 139262 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done25 : ¬Viable cfg root25 :=
-  close_chunk cfg root25 st25 [root24] (by decide +kernel)
-    (closed_cons done24 (closed_nil _))
-private def root26 : St := ⟨1951,[43,127,397,1951],0,⟨37045305199252488585216000,18556282321252236134024451⟩⟩
-private def st26 : List Step := FivePack.expand cfg 13 [11222021,5503,8191,12703,15607,34141,72052226,131071,249727,121633793,249727,135851265,524287,142605824,71921152,0,17479169,15607,33960705,131071,39845376,15981569,34141,14202368,8740096] [root26]
+theorem d25 : ¬Viable cfg r25 :=
+  close_chunk cfg r25 l25 [r24] (by decide +kernel)
+    (closed_cons d24 (closed_nil _))
+def r26 : St := ⟨Am,[43,127,397,Am],0,⟨37045305199252488585216000,18556282321252236134024451⟩⟩
+def l26 : List Step := [
+N 4645 43836 [BT,Ba,Bib,BQb,BDb],N 29823 281454 [Bf,BV],N Ac 475132 [BV],N Abb 530669 Ze,Uc,N Abb 280942 [],R,N AE 68278 [BQb],N 15607 132659 [Bf],N Ac 155646 [],N 15607 62428 [BDb],N 34141 55478 [],N 34141 34141 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done26 : ¬Viable cfg root26 :=
-  close_chunk cfg root26 st26 [root25] (by decide +kernel)
-    (closed_cons done25 (closed_nil _))
-private def root27 : St := ⟨397,[43,61,127,397],0,⟨18978127663551479808000,9511164695670033897501⟩⟩
-private def st27 : List Step := FivePack.expand cfg 22 [2987523,1951,5503,8191,0,4049923,8191,12703,15493,6421507,12703,15493,16381,8129795,15493,16381,31231,7932417,16381,10483712,9697281,31231,10493440,7995136,5701121,16381,6814208,7338496,4268033,15493,3966208,3966208,4455683,12703,15493,16381,4877826,15493,16381,3966208,5241856,3966208,4455424] [root27]
+theorem d26 : ¬Viable cfg r26 :=
+  close_chunk cfg r26 l26 [r25] (by decide +kernel)
+    (closed_cons d25 (closed_nil _))
+def r27 : St := ⟨397,[43,61,127,397],0,⟨18978127663551479808000,9511164695670033897501⟩⟩
+def l27 : List Step := [
+N 1373 11670 [⟨Am,5,0,[61]⟩,BT,Ba],R,N 5503 15820 [Ba,Bib,Bab],N Aa 25084 [Bib,Bab,Be],N AE 31757 [Bab,Be,⟨31231,9,0,[61]⟩],N AV 30986 Zc,N Ae 40952 [],N Ae 37880 [⟨31231,9,0,[61]⟩],N 31231 40990 [],N 31231 31231 [],N AV 22270 Zc,N Ae 26618 [],N Ae 28666 [],N AE 16672 [Bab],Uk,Uk,N Aa 17405 [Bib,Bab,Be],N AE 19054 [Bab,Be],Uk,N Ae 20476 [],Uk,N Ae 17404 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done27 : ¬Viable cfg root27 :=
-  close_chunk cfg root27 st27 [root26] (by decide +kernel)
-    (closed_cons done26 (closed_nil _))
-private def root28 : St := ⟨199,[43,61,127,199],0,⟨47683737848119296000,23957593691864065233⟩⟩
-private def st28 : List Step := FivePack.expand cfg 11 [741379,397,487,1951,0,2225667,5503,6367,8191,2113026,6367,8191,2139137,8191,3538432,2752000,2139137,8191,2620928,2227712,811520] [root28]
+theorem d27 : ¬Viable cfg r27 :=
+  close_chunk cfg r27 l27 [r26] (by decide +kernel)
+    (closed_cons d26 (closed_nil _))
+def r28 : St := ⟨199,[43,61,127,199],0,⟨47683737848119296000,23957593691864065233⟩⟩
+def l28 : List Step := [
+N 307 2896 [⟨397,1,0,[199]⟩,Bjb,⟨Am,5,0,[61]⟩],R,N 838 8694 [BT,⟨6367,5,0,[199]⟩,Ba],N 5503 8254 [⟨6367,5,0,[199]⟩,Ba],N 6367 8356 Za,N Aa 13822 [],Ue,N 6367 8356 Za,N Aa 10238 [],UE,N Am 3170 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done28 : ¬Viable cfg root28 :=
-  close_chunk cfg root28 st28 [root27] (by decide +kernel)
-    (closed_cons done27 (closed_nil _))
-private def root29 : St := ⟨127,[43,61,127],2,⟨238418689240596480,120389918049568167⟩⟩
-private def st29 : List Step := FivePack.expand cfg 8 [337156,199,487,859,1279,0,451842,859,1279,425985,1279,491008,470528,274688,327424] [root29]
+theorem d28 : ¬Viable cfg r28 :=
+  close_chunk cfg r28 l28 [r27] (by decide +kernel)
+    (closed_cons d27 (closed_nil _))
+def r29 : St := ⟨127,[43,61,127],2,⟨238418689240596480,120389918049568167⟩⟩
+def l29 : List Step := [
+N 127 1317 [BW,Bjb,Bgb,Bw],R,N 487 1765 [Bgb,Bw],N 859 1664 [Bw],N Ar 1918 [],N Ar 1838 [],N 859 1073 [],N Ar Ar []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done29 : ¬Viable cfg root29 :=
-  close_chunk cfg root29 st29 [root28] (by decide +kernel)
-    (closed_cons done28 (closed_nil _))
-private def root30 : St := ⟨61,[43,61],2,⟨1862646009692160,947952110626521⟩⟩
-private def st30 : List Step := FivePack.expand cfg 7 [132611,127,199,487,0,146178,397,487,177665,487,249344,155648,132352] [root30]
+theorem d29 : ¬Viable cfg r29 :=
+  close_chunk cfg r29 l29 [r28] (by decide +kernel)
+    (closed_cons d28 (closed_nil _))
+def r30 : St := ⟨61,[43,61],2,⟨1862646009692160,947952110626521⟩⟩
+def l30 : List Step := [
+N 61 518 [BB,BW,Bjb],R,N 199 571 [⟨397,1,0,[199]⟩,Bjb],N 397 694 [Bjb],N 487 974 [],N 487 608 [],N 487 517 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done30 : ¬Viable cfg root30 :=
-  close_chunk cfg root30 st30 [root29] (by decide +kernel)
-    (closed_cons done29 (closed_nil _))
-private def root31 : St := ⟨43,[31,43],2,⟨30042677575680,15540198534861⟩⟩
-private def st31 : List Step := FivePack.expand cfg 6 [63747,61,127,199,0,105473,199,108033,397,114176,50944] [root31]
+theorem d30 : ¬Viable cfg r30 :=
+  close_chunk cfg r30 l30 [r29] (by decide +kernel)
+    (closed_cons d29 (closed_nil _))
+def r31 : St := ⟨43,[31,43],2,⟨30042677575680,15540198534861⟩⟩
+def l31 : List Step := [
+N 43 249 [⟨61,1,0,[31]⟩,BB,BW],R,N 127 412 [BW],N 199 422 [⟨397,1,0,[199]⟩],N 397 446 [],UK
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done31 : ¬Viable cfg root31 :=
-  close_chunk cfg root31 st31 [root30] (by decide +kernel)
-    (closed_cons done30 (closed_nil _))
-private def root32 : St := ⟨31,[11,31],2,⟨682788126720,361399965927⟩⟩
-private def st32 : List Step := FivePack.expand cfg 12 [38916,43,61,109,127,0,53507,109,127,199,50433,127,99328,87041,199,76288,50944,33025,127,48640,52737,199,50944] [root32]
+theorem d31 : ¬Viable cfg r31 :=
+  close_chunk cfg r31 l31 [r30] (by decide +kernel)
+    (closed_cons d30 (closed_nil _))
+def r32 : St := ⟨31,[11,31],2,⟨682788126720,361399965927⟩⟩
+def l32 : List Step := [
+N 31 152 [⟨43,2,0,[11]⟩,⟨61,1,0,[31]⟩,BAb,BB],R,N 61 209 [BAb,BB,BW],N 109 197 [BB],N 127 388 [],N 127 340 [BW],N 199 298 [],UK,N 109 129 [BB],N 127 190 [],N 127 206 [BW],UK
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done32 : ¬Viable cfg root32 :=
-  close_chunk cfg root32 st32 [root31] (by decide +kernel)
-    (closed_cons done31 (closed_nil _))
-private def root33 : St := ⟨3,[11],2,⟨21337128960,11658063417⟩⟩
-private def st33 : List Step := FivePack.expand cfg 5 [21763,19,31,43,0,0,33537,127,32512] [root33]
+theorem d32 : ¬Viable cfg r32 :=
+  close_chunk cfg r32 l32 [r31] (by decide +kernel)
+    (closed_cons d31 (closed_nil _))
+def r33 : St := ⟨3,[11],2,⟨21337128960,11658063417⟩⟩
+def l33 : List Step := [
+N 10 85 [⟨19,2,1,[]⟩,⟨31,5,0,[]⟩,⟨43,2,0,[11]⟩],R,R,N 43 131 [BB],N 127 127 []
+]
 set_option maxHeartbeats 0 in
 set_option maxRecDepth 100000 in
-private theorem done33 : ¬Viable cfg root33 :=
-  close_chunk cfg root33 st33 [root21,root32] (by decide +kernel)
-    (closed_cons done21 (closed_cons done32 (closed_nil _)))
+theorem d33 : ¬Viable cfg r33 :=
+  close_chunk cfg r33 l33 [r21,r32] (by decide +kernel)
+    (closed_cons d21 (closed_cons d32 (closed_nil _)))
 end FiveLarge.ThreePacked.Tree11
 namespace FiveLarge.ThreePacked
-theorem closed_11 : ¬Viable (fiveCfg [3,7,11,13,79,157,313]) (fiveRoot [3,7,11,13,79,157,313] [11] 2) := Tree11.done33
+theorem closed_11 : ¬Viable (fiveCfg [3,7,11,13,79,157,313]) (fiveRoot [3,7,11,13,79,157,313] [11] 2) := Tree11.d33
 end FiveLarge.ThreePacked
 
 /-! Branches with 13 supplied by the power of two. -/
 namespace FiveLarge.ThreePacked.Tree23
 open FivePreorder
-private abbrev cfg := fiveCfg [3,7,13,23,79,157,313]
-private def root0 : St := ⟨524287,[37,733,1279,15607,131071,262111,524287],0,⟨100013551071929735800371788440833450150299153989632000,50086833540683088302162424580957878634052138782026333⟩⟩
-private def st0 : List Step := FivePack.expand cfg 59 [3840094213,2619391,3471487,4194271,6057343,10477567,6957102340,3471487,4194271,16777183,19396213,11537325058,4194271,16777183,101099336451,33554167,83820511,111087583,873454468867,1073733343,1777401343,2147483647,1236940811010,1777401343,2147483647,1478797917185,2147483647,2199023254528,1683627179008,1052221594881,2147483647,1477468748800,1168231103744,152888611841,111087583,268387600384,140414704640,14763920896,12146608643,16777183,19396213,33554167,13958616066,19396213,33554167,15206630913,33554167,17179733504,15569133312,11482557953,33554167,12347933184,11811066624,7247742977,19396213,6206788096,5896448512,4776765955,4194271,10477567,16777183,7650350082,10477567,16777183,9723182083,16777183,20955133,33554167,12348006402,20955133,33554167,15422977793,33554167,17179733504,12884800000,11399592193,33554167,12347933184,10200466432,9126787329,33554167,9126733312,5699796226,16777183,20955133,5905568257,20955133,6035078144,5699795968,4831828480,5301558276,6057343,10477567,16777183,19396213,5911966721,16777183,6174003200,6202719491,16777183,19396213,20955133,6442438146,19396213,20955133,5586109185,20955133,5364514048,6705642496,5275769856,6035078144,5368698369,19396213,4965430528,4965430528,4167451648,4191026688] [root0]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done0 : ¬Viable cfg root0 :=
-  close_chunk cfg root0 st0 [] (by decide +kernel)
-    (closed_nil _)
-private def root1 : St := ⟨262111,[37,733,1279,15607,131071,262111],0,⟨190760709899768325424903466111819172192190464000,95533235690915640292745051052110539902862628259⟩⟩
-private def st1 : List Step := FivePack.expand cfg 68 [1100736008,378583,499423,524221,524287,867871,2619391,3471487,4194271,12795829504,3703857413,2619391,3471487,4194271,6057343,10477567,6957102339,3471487,4194271,19396213,15017940224,13845737730,19396213,33554167,15206630913,33554167,18253466625,63926143,18410728960,15569133312,5896448512,4776765954,4194271,10477567,8120108545,10477567,12070157058,20955133,33554167,15422977793,33554167,18253466625,63926143,18410728960,12884800000,5699796225,20955133,5699795968,5301558275,6057343,10477567,19396213,5911966720,6202719490,19396213,20955133,4965430528,6370360320,4965430528,3876699392,4023385600,3331197189,2619391,3471487,4194271,6057343,10477567,5699794690,3471487,4194271,9780050689,4194271,80113987587,33554167,83820511,111087583,792787447811,1073733343,1777401343,2147483647,1099502943234,1777401343,2147483647,1393482652673,2147483647,2233382992640,1580547963904,966906330369,2147483647,1374389533952,1065151888896,134112817409,111087583,227507369984,113753684992,10133358593,33554167,10200466432,3999152898,4194271,10477567,6241074945,10477567,8214412289,20955133,9387899393,33554167,9663599872,4526308864,4831800066,6057343,10477567,5039709184,5029232128,3585946880,3520462336,0,1582996482,2619391,4194271,2053602306,4194271,6942967,2483008257,6942967,2666099200,1999574272,1744816640,1257307650,3471487,4194271,1055331840,1275058176,944244224,1140841472] [root1]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done1 : ¬Viable cfg root1 :=
-  close_chunk cfg root1 st1 [root0] (by decide +kernel)
-    (closed_cons done0 (closed_nil _))
-private def root2 : St := ⟨2619391,[131071,499423,524287,867871,1048447,2619391],0,⟨454197167387523523792713081144369610721786596276090915047273847062528000,227462002091862758395043604582597875388758589810523336629898969896592323⟩⟩
-private def st2 : List Step := FivePack.expand cfg 69 [11758510339,4194271,6942967,16777183,119377905410,63926143,83820511,267154405377,83820511,4437950057734,1777399807,2147483647,2682256351,8182546303,8588877823,10729025407,21775821028355,8182546303,8588877823,10729025407,143842697772802,137422045183,137437872127,219875272292610,137437872127,686657626111,432627769648642,686657626111,1099376361463,538339578870785,1099376361463,650830805985792,474930588151808,230716962373120,219900595403009,686657626111,230716962373120,113692004338177,137437872127,158328428690176,61722771091970,137422045183,137437872127,74757592579329,137437872127,87960238161152,74766202436864,15005938269187,8182546303,8588877823,10729025407,30447981886210,8588877823,10729025407,1551746167756289,686657626111,4137545113818369,14560431455263,3727470452547328,141499764344578,137422045183,137437872127,204484003232001,137437872127,332049899058689,1099376361463,351800435667968,204507553724672,28996051530241,10729025407,115392542798337,137437872127,158328428690176,25921325383168,9394506252803,8182546303,8588877823,21458050807,14924964456450,8588877823,21458050807,32951171577857,21458050807,67292447330561,137437872127,74766202436864,18883084709888,14704158832641,21458050807,18883084709888,10643193200128,5629591856130,8588877823,10729025407,6733680212993,10729025407,8411555918848,6351583040768,5496881806593,10729025407,6351583040768,4978267788800,202510354432,25564574724,16777183,63926143,67108351,83820511,52613245699,63926143,67108351,83820511,66483188482,67108351,83820511,99857225985,83820511,162276509185,536866807,163207508992,96561228544,65497750529,83820511,87173331200,61691895808,28638912002,67108351,83820511,34359475713,83820511,38892717056,30845947904,27917073921,83820511,30845947904,26822563328,15569225728] [root2]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done2 : ¬Viable cfg root2 :=
-  close_chunk cfg root2 st2 [] (by decide +kernel)
-    (closed_nil _)
-private def root3 : St := ⟨1048447,[1279,131071,499423,524287,867871,1048447],0,⟨173397936386582658797428212785398142287136326397916354271248384000,86837742853916333374835450141883313865229967504096691417928430653⟩⟩
-private def st3 : List Step := FivePack.expand cfg 79 [4836006662,2096893,2619391,4194271,6942967,10477567,16777183,18277987845,6942967,10477567,16777183,63926143,67108351,122577104387,63926143,67108351,335279617,283726210561,335279617,327232905984,267076517633,536866807,317825149440,101925003520,41192435460,16777183,20955133,63926143,67108351,204287627266,63926143,67108351,3552869521155,1777399807,2147483647,8182546303,9798555012609,8182546303,15841409642496,8671348033281,8182546303,12175628898560,4058542966272,1930506656770,1777399807,2147483647,3042908469249,2147483647,6219112641536,3195455666432,118833586178,63926143,67108351,264443676672,249922251521,536866807,292055542784,53186550785,67108351,69792684800,52612946944,28722536962,63926143,67108351,32730185217,67108351,39728143616,32212008448,18410728961,67108351,19327204864,18253471232,0,7650350083,6942967,10477567,16777183,11886359299,10477567,16777183,33554167,19111081988,16777183,20955133,33554167,63926143,28722536963,20955133,33554167,63926143,50627601154,33554167,63926143,97172867329,63926143,185130109952,66483188480,38654400257,63926143,50118095872,32730185216,26487287810,33554167,63926143,34359467009,63926143,40912731392,28638912000,23085266689,63926143,24547638784,19433547264,15569225729,33554167,18253466625,63926143,18410728960,12884800000,10226105347,16777183,20955133,33554167,12348006402,20955133,33554167,15422977793,33554167,18253466625,63926143,18410728960,13421666560,12405438465,33554167,12884800000,10200466432,9126787329,33554167,9126733312,6109810690,10477567,16777183,7711489026,16777183,20955133,9126787329,20955133,10393745920,8382052864,6710873088,5699796226,16777183,20955133,6174003201,20955133,6370360320,5699795968,5100263424] [root3]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done3 : ¬Viable cfg root3 :=
-  close_chunk cfg root3 st3 [root2] (by decide +kernel)
-    (closed_cons done2 (closed_nil _))
-private def root4 : St := ⟨867871,[1279,8191,131071,499423,524287,867871],0,⟨165385347090730926853242328456345133270449584908280004608000,82825114530268419266625256347610622058368203165345211935299⟩⟩
-private def st4 : List Step := FivePack.expand cfg 67 [2096776197,1048447,1048573,2619391,4194271,6942967,0,4835153668,2619391,4194271,6942967,10477567,11753461250,4194271,6942967,118896055554,63926143,83820511,264753218817,83820511,3818600833030,1777399807,2147477503,2147483647,2682256351,8182546303,10729025407,12125730652930,8182546303,10729025407,23696654093313,10729025407,72580607458561,137437872127,87960238161152,19569742342144,8819379068674,8182546303,10729025407,14008519270401,10729025407,21973044033536,12359837268736,10169245926402,8182546303,10729025407,15841409642497,10729025407,25921325383168,14763138959872,7124072868098,8182546303,21458050807,9426293340929,21458050807,11673179638784,7209905070848,4451305188609,10729025407,5149932195328,4119945756160,202510354432,25540712963,63926143,67108351,83820511,28638912002,67108351,83820511,34359475713,83820511,38892717056,30845947904,27917073921,83820511,30845947904,26822563328,7650350083,6942967,10477567,20952577,11886359299,10477567,20952577,33554167,19111081987,20955133,33554167,63926143,26487287810,33554167,63926143,34359467009,63926143,40912731392,28638912000,23085266689,63926143,24547638784,19433547264,12403925249,33554167,13421666560,12884800000,10226105346,20955133,33554167,12405438465,33554167,12884800000,10200466432,6704824576,6109810690,10477567,20952577,7711489025,20955133,8382052864,5363859712,5699796225,20955133,5699795968,2556525570,4194271,6942967,3288308225,6942967,3776973824,2777186560,2281683201,6942967,2443924224,1999574272] [root4]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done4 : ¬Viable cfg root4 :=
-  close_chunk cfg root4 st4 [root3] (by decide +kernel)
-    (closed_cons done3 (closed_nil _))
-private def root5 : St := ⟨2096893,[37,733,1279,131071,499423,524287,2096893],0,⟨418952440476714144178374731320315267888631549359620330847469568000,209811659942753222586489042212914278344136008980099373705785998999⟩⟩
-private def st5 : List Step := FivePack.expand cfg 19 [2885324549,2619391,3471487,4194271,6057343,10477567,3897653506,3471487,4194271,4776765954,4194271,16777183,7650350081,16777183,9126787329,33554167,9126733312,4831828480,5301558273,16777183,5368698368,3054908418,4194271,10477567,3892283393,10477567,4358667777,16777183,4294958848,3185180160,3489633282,6057343,10477567,3585946880,3520462336,2616772096,2849897984] [root5]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done5 : ¬Viable cfg root5 :=
-  close_chunk cfg root5 st5 [] (by decide +kernel)
-    (closed_nil _)
-private def root6 : St := ⟨3471487,[1279,131071,499423,524287,1048447,3471487],0,⟨693591745546330635189712851141592569148545305591665417084993536000,347351271590724255561491733571805118041812186604799689124708757341⟩⟩
-private def st6 : List Step := FivePack.expand cfg 2 [2055120129,4194271,2483008256] [root6]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done6 : ¬Viable cfg root6 :=
-  close_chunk cfg root6 st6 [] (by decide +kernel)
-    (closed_nil _)
-private def root7 : St := ⟨4194271,[37,733,1279,499423,524287,1048447,4194271],0,⟨838001582542154628193566361048446587799758321496305242088669184000,419671848186698845220550586783113007265863199753621372312435945853⟩⟩
-private def st7 : List Step := FivePack.expand cfg 2 [2483008257,6057343,2132184576] [root7]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done7 : ¬Viable cfg root7 :=
-  close_chunk cfg root7 st7 [] (by decide +kernel)
-    (closed_nil _)
-private def root8 : St := ⟨1048447,[37,733,1279,131071,499423,524287,1048447],0,⟨199796670922189745489459520281099220031452018728471887872000,100058352974020716644334757287526964105529470974484331678243⟩⟩
-private def st8 : List Step := FivePack.expand cfg 99 [2029793286,1048573,2096893,2619391,3471487,4194271,6057343,4268998918,2096893,2619391,3471487,4194271,6057343,10477567,9769267460,3471487,4194271,6057343,10477567,38206972931,63926143,67108351,111087583,47049640962,67108351,111087583,62276549633,111087583,76428256768,55099441152,49391746049,111087583,53322039808,40880230400,27452212739,10477567,33554167,63926143,106290967557,33554167,63926143,147829207,310377607,384303103,558436800774,310377607,384303103,732154117,1073733343,2147477503,2147483647,973344175364,384303103,732154117,1073733343,2147483647,4815552663041,2147483647,19486749175040,1417450370306,1073733343,2147483647,2851835758849,2147483647,6734508716800,2199023254528,1357198945281,2147483647,1992864824320,1374389533952,928476296707,1073733343,2147477503,2147483647,1236940811010,2147477503,2147483647,1477464521729,2147483647,2095944039424,1683627179009,4966041727,1509676684800,1065148841473,2147483647,1477468748800,1271310318849,4966041727,1271306682112,609152225283,1073733343,2147477503,2147483647,738728539650,2147477503,2147483647,790271720961,2147483647,1168231103744,962072673792,618473520641,2147483647,790273981952,755914243584,687189339394,2147477503,2147483647,687192800769,2147483647,858993458688,790273981952,584113880577,2147483647,687194766848,652835028480,185130109954,310377607,384303103,198641668353,384303103,227507436800,227507436800,108802296065,384303103,110679293440,89388750592,104530443776,38654400258,63926143,147829207,43981186048,37844276992,31707366912,16088302848,13243644417,20955133,16428824065,63926143,16365092608,8214409986,3471487,4194271,17696802306,63926143,67108351,18410728961,67108351,18253471232,18253471232,15940210177,33554167,19864066562,63926143,77585077,19433547264,19861779712,5554379010,4194271,10477567,10133358594,10477567,33554167,14417132034,20955133,33554167,17434670594,33554167,63926143,21474666753,63926143,22502002176,18410728960,15569133312,10200466432,6705642753,20955133,7040924416,6241074946,6057343,10477567,6978059008,7208565761,20955133,7376206592,4748956672,4693949952,0,2556525570,3471487,4194271,2721645569,4194271,3489633280,3086983168,0,0,1744514560] [root8]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done8 : ¬Viable cfg root8 :=
-  close_chunk cfg root8 st8 [root5,root6,root7] (by decide +kernel)
-    (closed_cons done5 (closed_cons done6 (closed_cons done7 (closed_nil _))))
-private def root9 : St := ⟨524287,[37,733,1279,8191,131071,499423,524287],0,⟨190564215795337246567745391551225449456198131646464000,95434822145535937099667181352540437528582246860818269⟩⟩
-private def st9 : List Step := FivePack.expand cfg 20 [1392506118,867871,1048447,1048573,2619391,3471487,4194271,0,0,2030037252,2619391,3471487,4194271,6057343,2556525570,3471487,4194271,2721645569,4194271,3489633280,3086983168,2055120129,4194271,2483008256,2483008257,6057343,2132184576,1744514560,1550679298,3471487,4194271,1444138497,4194271,1610599936,1677708288,1221963265,4194271,1207949824,1409274880] [root9]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done9 : ¬Viable cfg root9 :=
-  close_chunk cfg root9 st9 [root4,root8] (by decide +kernel)
-    (closed_cons done4 (closed_cons done8 (closed_nil _)))
-private def root10 : St := ⟨499423,[37,733,1279,8191,131071,499423],0,⟨363472396460222714553347380735827349579235328000,182027824732514704922432143754356750269570381987⟩⟩
-private def st10 : List Step := FivePack.expand cfg 18 [687205892,524287,867871,1048447,2619391,0,763726338,1048447,2619391,1023284226,2096893,2619391,1241360386,2619391,4194271,1550679297,4194271,1744816640,1342166528,1173487105,4194271,1207949824,754384384,872307714,2096893,2619391,939407874,2619391,3471487,1047756289,3471487,888700672,888700672,880115200,670564096] [root10]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done10 : ¬Viable cfg root10 :=
-  close_chunk cfg root10 st10 [root9] (by decide +kernel)
-    (closed_cons done9 (closed_nil _))
-private def root11 : St := ⟨524287,[37,733,1279,8191,15607,131071,524287],0,⟨381567997924283267459604247195219792112910336000,191090162338410399800704375554470734284528840003⟩⟩
-private def st11 : List Step := FivePack.expand cfg 68 [780138756,867871,1048447,1048573,2619391,888699907,1048447,1048573,2619391,1207810820,1048573,2096893,2619391,4194271,1912596996,2096893,2619391,4194271,6942967,2650472451,2619391,4194271,6942967,3897653506,4194271,6942967,5301558273,6942967,6776335616,4443498752,3288308226,6942967,10477567,3776973825,10477567,4023385600,3352821248,2777186561,10477567,2849897984,2430794754,4194271,6942967,2885658113,6942967,3332624128,2555011584,2147466753,6942967,2221749248,1888486912,1442662146,2619391,4194271,1802140674,4194271,6942967,2013250049,6942967,1999574272,1777399552,1543491584,1424948481,4194271,1476383232,1207949824,1207955970,2619391,4194271,1424948481,4194271,1476383232,1207949824,922025472,972958724,1048573,2096893,2619391,3471487,1325395972,2096893,2619391,3471487,4194271,1543313155,2619391,3471487,4194271,1802140674,3471487,4194271,1888488705,4194271,2147466752,2080358400,1444138497,4194271,1610599936,1677708289,6057343,1550679808,1550679298,3471487,4194271,1388594689,4194271,1476383232,1610599936,1166419457,4194271,1140841472,1342166528,1140709635,2619391,3471487,4194271,1215397378,3471487,4194271,1055331840,1275058176,944244224,1140841472,1047756289,3471487,888700672,888700672,973075714,2619391,3471487,1047756289,3471487,888700672,888700672,796294656] [root11]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done11 : ¬Viable cfg root11 :=
-  close_chunk cfg root11 st11 [] (by decide +kernel)
-    (closed_nil _)
-private def root12 : St := ⟨131071,[37,733,1279,8191,15607,131071],0,⟨727783199165884528083046430960120758272000,364476255063372541758053080763915058516669⟩⟩
-private def st12 : List Step := FivePack.expand cfg 85 [470572295,216967,262111,378583,499423,524287,867871,1048447,1292343045,499423,524287,1048447,2619391,4194271,50237214723,20952577,63926143,67108351,516495913729,1777393663,511889374720,73642916609,67108351,122405632000,69792684800,21213929732,10477567,16777183,20952577,67108351,59864028930,20955133,67108351,672330025475,1777393663,2147205121,2147483647,739395763714,2147205121,2147483647,618395074817,2147483647,927712935424,996432412160,584039792897,2147483647,755914243584,824633720320,84824955392,36507150082,20952577,67108351,65587054081,67108351,107373361408,42949344512,26484057089,67108351,30064541184,22548405760,2533047811,2096893,2619391,4194271,4294436867,2619391,4194271,10477567,10942528769,4194271,617357556226,1777393663,2147483647,654080867841,2147483647,927712935424,790273981952,6710833409,10477567,9220258818,20955133,33554167,10729028097,33554167,11274199808,9126733312,4861591040,3604281857,4194271,5771316736,3086983169,10477567,3185180160,1550679297,4194271,1744816640,1342166528,0,648133891,499423,524287,1048447,1326467331,524287,1048447,4194271,27732886531,16777183,63926143,67108351,58645357570,63926143,67108351,87962372609,67108351,146027771650,384303103,536866807,153721241089,536866807,163207508992,146027771392,84824955392,31707366913,67108351,39728143616,31138274816,2533047810,2096893,4194271,4562839041,4194271,7650350080,3288308224,1342166528,1518334979,1048447,1048573,4194271,2784675075,1048573,2096893,4194271,15082748672,4562839042,4194271,16777183,7180591617,16777183,8053047808,4563393536,3489633280,2785009665,4194271,3489633280,1610599936,872307713,2096893,972958208,0,0,472121601,1048447,570354945,2096893,570354688,570354945,2096893,570354688] [root12]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done12 : ¬Viable cfg root12 :=
-  close_chunk cfg root12 st12 [root1,root10,root11] (by decide +kernel)
-    (closed_cons done1 (closed_cons done10 (closed_cons done11 (closed_nil _))))
-private def root13 : St := ⟨15607,[37,733,1279,8191,15607],0,⟨5552545159651828980125781486206976000,2780754362623101538540585490031471939⟩⟩
-private def st13 : List Step := FivePack.expand cfg 92 [185813766,131071,216967,262111,378583,499423,524287,0,211759619,262111,499423,524287,360664579,499423,524221,524287,575335170,524221,524287,1073604610,524287,2619391,50899259905,63926143,73642916608,1299217920,1392506114,1048573,2619391,2785009666,2619391,10477567,4191025408,2682257152,1676410112,536802305,524287,1266677250,1048573,2619391,2533352193,2619391,3604281856,1550679296,662698497,1048573,872412673,2619391,922025472,271685890,524287,1048447,461372418,1048447,1048573,536804866,1048573,2096893,671086594,2096893,2619391,704555777,2619391,754384384,670564096,536804608,536869376,268402432,335543554,1048447,1048573,352278017,1048573,402651904,352320256,255820293,378583,499423,524221,524287,867871,278636803,499423,524221,524287,367575042,524221,524287,536802305,524287,1392506113,1048573,2533352192,662698497,1048573,872412672,360663809,524287,662698497,1048573,872412672,436206593,1048573,520092160,319630595,524221,524287,867871,410989058,524287,867871,662698498,867871,1048573,763726338,1048573,2619391,1023407105,2619391,1173487104,754384384,872412673,2619391,880115200,361034240,486538242,867871,1048573,513779457,1048573,620754944,570423552,249946624,310338562,524287,867871,461372418,867871,1048573,472121601,1048573,570423552,570423552,236060672,360709122,867871,1048573,333262337,1048573,369097472,385874688,222174976,175662338,499423,524287,207759873,524287,335543554,1048447,1048573,352278017,1048573,402651904,352320256,268434946,1048447,1048573,268402432,268434688,199769089,524287,310377731,867871,1048447,1048573,249946624,318727681,1048573,318766080,318766080,251657729,867871,222174976] [root13]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done13 : ¬Viable cfg root13 :=
-  close_chunk cfg root13 st13 [root12] (by decide +kernel)
-    (closed_cons done12 (closed_nil _))
-private def root14 : St := ⟨40927,[37,733,1951,8191,40927],0,⟨14560133796401208130355457756758016000,7292108271870037590046167895849173579⟩⟩
-private def st14 : List Step := FivePack.expand cfg 25 [51731458,81853,131071,68101636,131071,216967,249727,262111,102759427,216967,249727,262111,100672514,249727,262111,119868929,262111,142588162,524221,524287,142587905,524287,150994432,150994432,117425664,115873281,262111,142588162,524221,524287,142587905,524287,142605824,142605824,113231872,55543552,71921153,262111,71293952,71293952,77593859,216967,249727,262111,62486272,75916801,262111,79681536,75487744] [root14]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done14 : ¬Viable cfg root14 :=
-  close_chunk cfg root14 st14 [] (by decide +kernel)
-    (closed_nil _)
-private def root15 : St := ⟨8191,[37,733,1279,1951,8191],0,⟨355749946159138197086480105472000,178173535120337126836713365158677⟩⟩
-private def st15 : List Step := FivePack.expand cfg 80 [36952836,15607,16381,40927,131071,0,153338629,131071,216967,249727,378583,524287,348124421,216967,249727,378583,524287,867871,524192002,249727,524287,2463585794,2619391,4194271,3897653505,4194271,5771316736,3086983169,10477567,3185180160,1015019522,1048573,2619391,1442836227,2619391,3995647,4194271,1676410114,3995647,4194271,1917910529,4194271,2281683200,1946141696,1534328321,4194271,1677708288,1476383232,1089666562,3995647,4194271,1086815745,4194271,1073733376,1073733376,543405827,378583,524287,867871,914656257,524287,2754953986,1048573,4194271,16984811009,33548287,21470903553,67108351,21474672128,3489633280,956299268,867871,1048573,2619391,3471487,1194190339,1048573,2619391,4194271,1912596995,2619391,4194271,6942967,2430794754,4194271,6942967,3086983169,6942967,3443711488,2555011584,2147466753,6942967,2332836608,1888486912,1424948481,4194271,1476383232,1207949824,1325395971,2619391,3471487,4194271,1550679298,3471487,4194271,1388594689,4194271,1476383232,1610599936,1166419457,4194271,1207949824,1342166528,1047756289,3471487,888700672,888700672,597094912,369496833,524287,603978497,1048573,771749632,461372418,867871,1048573,472121601,1048573,570423552,536869376,277718528,170101762,249727,524287,243733505,524287,385874945,1048573,419428864,234880512,195785730,378583,524287,193834497,524287,310377729,1048573,301988864,285211906,867871,1048573,222174976,285211648,139318273,524287,192937472,192937472,0,44039680] [root15]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done15 : ¬Viable cfg root15 :=
-  close_chunk cfg root15 st15 [root13,root14] (by decide +kernel)
-    (closed_cons done13 (closed_cons done14 (closed_nil _)))
-private def root16 : St := ⟨1951,[37,733,1279,1951],0,⟨43426507099504174449033216000,21752354428071923676805440747⟩⟩
-private def st16 : List Step := FivePack.expand cfg 6 [12050947,8191,15607,40927,0,17979137,40927,22264065,81853,23573504,11786752] [root16]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done16 : ¬Viable cfg root16 :=
-  close_chunk cfg root16 st16 [root15] (by decide +kernel)
-    (closed_cons done15 (closed_nil _))
-private def root17 : St := ⟨524287,[37,61,733,5113,8191,524287],0,⟨1249960275679194705897133089037605666816000,625981556287345624524222206066474725438809⟩⟩
-private def st17 : List Step := FivePack.expand cfg 90 [1392506116,867871,1048447,1048573,3471487,2305065220,1048447,1048573,6942967,7995391,12606058501,6942967,7995391,10471423,16777183,31981567,39842982402,16777183,31981567,444387033600,77267465728,31020693506,15990781,16777183,125453636608,102093001217,255852511,118715565056,22785816323,16777183,31981567,83771383,47778765314,31981567,83771383,119071437825,83771383,242601924864,61655737600,31214009345,83771383,34848895232,22785816064,17179835393,31981567,22003317760,14327741952,12599203332,6942967,7995391,10471423,31981567,39774598657,31981567,77267465728,30979225345,15990781,124833852160,22785816322,31981567,83771383,31214009345,83771383,34848895232,22785816064,14327741952,2443924225,7995391,2558524928,2302672384,2281420548,1048573,2096893,3471487,7995391,7662605827,3471487,7995391,10471423,21914355714,10471423,31981567,112680116482,83771383,111087583,202391661058,111087583,511703623,557758631940,511703623,2046820351,2147477503,2147483647,761414990849,2147483647,1099511627264,556735135234,2147477503,2147483647,584113880577,2147483647,824633720320,721554505216,584113880577,2147483647,721554505216,687194766848,180119675136,165298323201,511703623,130996127488,29678894081,111087583,30215822336,11001657858,10471423,15990781,16754276609,15990781,25585249538,77585077,83771383,21103140864,25466500096,14071887104,10220108801,31981567,10234101248,3589880579,3471487,7995391,10471423,4387959299,7995391,10471423,16777183,5500828675,10471423,15990781,16777183,7204338690,15990781,16777183,8187279873,16777183,10737396992,8053047808,6140459777,16777183,6979308032,5905568256,5193825793,16777183,5368698368,4294958848,4093640194,10471423,15990781,4523654658,15990781,16777183,4861197313,16777183,4831828480,4563393536,4093639936,3853483520,2388382721,7995391,2558524928,2302672384,2281694722,3471487,7995391,2388382721,7995391,2558524928,2302672384,1221963264] [root17]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done17 : ¬Viable cfg root17 :=
-  close_chunk cfg root17 st17 [] (by decide +kernel)
-    (closed_nil _)
-private def root18 : St := ⟨8191,[37,61,733,5113,8191],0,⟨2384110022886647617143884828639232000,1193967342862488721872223049716042407⟩⟩
-private def st18 : List Step := FivePack.expand cfg 89 [628773383,262111,357703,378361,499711,524287,867871,1048447,6495346180,3471487,7995391,10471423,19396213,18006227970,10471423,31981567,85841463554,83771383,111087583,171563792385,111087583,602281550594,2046820351,2147483647,556735135233,2147483647,618475290112,618475290112,140414704640,23538433024,9210690307,10471423,15990781,19396213,14408677890,15990781,19396213,22003314434,19396213,83771383,28861564673,83771383,32168210944,21445474048,15206630912,11769214721,19396213,12413576192,8689503232,8209595394,19396213,31981567,7448145664,8698985984,5275769856,1523308802,1048447,2861623,4584181250,2861623,10471423,17376909314,10471423,22892983,73202798594,77585077,83771383,98067537153,83771383,395157532928,124651817728,26372716290,77585077,96860671,19861779712,24796331776,5696453888,1968796416,1376252417,1048447,3468765955,2096893,7995391,12107551,14466535427,7995391,12107551,31981567,85858449409,255852511,94153723904,32083505409,31981567,58334377984,17397972224,4093640194,12107551,15990781,4649299457,15990781,4861197312,4093639936,3486974464,1207301636,524287,867871,1048447,3471487,9937469699,3471487,10471423,16777183,96538994434,63963007,111087583,243808777986,111087583,127926013,923422988546,2046816223,2147483647,1113468025089,2147483647,1683627179008,1374389533952,654003108098,1777401343,2147483647,710960537089,2147483647,1030792150528,824633720320,152856514048,14408677889,16777183,19327314689,63963007,20468162048,12348006400,2032351234,1048447,6942967,18616095490,10471423,63963007,101729351170,63963007,83771383,461427272961,1777399807,455014350592,255584581120,18421345792,1999574272,2029793282,2096893,3471487,3355028738,3471487,10471423,4387959297,10471423,5026283008,3518397952,2221751552,944244224,0,680410625,1048447,972958721,2096893,1342011392,821982209,2096893,905857537,3471487,888700672] [root18]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done18 : ¬Viable cfg root18 :=
-  close_chunk cfg root18 st18 [root17] (by decide +kernel)
-    (closed_cons done17 (closed_nil _))
-private def root19 : St := ⟨5113,[37,61,733,5113],0,⟨291029055528155226702134378496000,145765760329933917943135520658777⟩⟩
-private def st19 : List Step := FivePack.expand cfg 8 [19127300,8191,31231,40903,72223,0,27483137,40903,34031105,131071,41942528,26177793,72223,18489088,18489088] [root19]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done19 : ¬Viable cfg root19 :=
-  close_chunk cfg root19 st19 [root18] (by decide +kernel)
-    (closed_cons done18 (closed_nil _))
-private def root20 : St := ⟨2557,[37,61,733,2557],0,⟨56908301824042867951140864000,28508852010548389975187858529⟩⟩
-private def st20 : List Step := FivePack.expand cfg 8 [7503875,4513,5113,8191,19299840,0,14940162,16381,31231,22540034,31231,72223,30481408,18489088,18488576] [root20]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done20 : ¬Viable cfg root20 :=
-  close_chunk cfg root20 st20 [root19] (by decide +kernel)
-    (closed_cons done19 (closed_nil _))
-private def root21 : St := ⟨1279,[37,61,733,1279],0,⟨22247186014090253303808000,11149335944680637456076597⟩⟩
-private def st21 : List Step := FivePack.expand cfg 8 [3050756,1951,2557,4513,8191,0,0,3321345,8191,6028289,16381,6814208,4848897,16381,4717568] [root21]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done21 : ¬Viable cfg root21 :=
-  close_chunk cfg root21 st21 [root16,root20] (by decide +kernel)
-    (closed_cons done16 (closed_cons done20 (closed_nil _)))
-private def root22 : St := ⟨733,[37,61,733],1,⟨17380614073508010393600,8717229041970787690443⟩⟩
-private def st22 : List Step := FivePack.expand cfg 72 [1770757,739,1279,1951,4513,5119,12828162,8191,31231,132255236,131071,262111,357703,499711,209713412,262111,357703,499711,524287,301951748,357703,499711,524221,524287,366287874,524221,524287,536802305,524287,1266677251,1048573,2861623,4194271,2533352194,2861623,4194271,3617091329,4194271,5301558272,3086983168,1556722689,4194271,1744816640,1342166528,662698497,1048573,872412673,2861623,915719168,391773186,524221,524287,545189633,524287,1140848386,1048573,4194271,1677716737,4194271,1879033344,1140841472,662698497,1048573,822081024,385826562,524287,1442527,662698498,1048573,1442527,822081025,1442527,853975808,600091136,369286912,461372418,1048573,1442527,536869377,1442527,461608448,392367104,228929793,524287,335543554,1048447,1048573,352278017,1048573,402651904,352320256,247856641,524287,360709122,1048447,1048573,385828353,1048573,436206080,385874688,310377730,1048447,1048573,301952513,1048573,318766080,301988864,142588164,357703,499711,524221,524287,137357826,524221,524287,142587905,524287,176160256,150994432,135921154,524221,524287,142587905,524287,226491904,184548864,142587905,524287,184548864,167771648,97295104,127926016,16989440,0,2247426,5119,8191,2784513,8191,3931648,2883072,1299712,1883648] [root22]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done22 : ¬Viable cfg root22 :=
-  close_chunk cfg root22 st22 [root21] (by decide +kernel)
-    (closed_cons done21 (closed_nil _))
-private def root23 : St := ⟨367,[37,61,367],1,⟨23679310726850150400,11892536210055644871⟩⟩
-private def st23 : List Step := FivePack.expand cfg 48 [798469,487,733,739,1279,1951,2695940,1279,5119,8191,9739,106606340,40927,108631,131071,378583,4533628416,137309442,131071,524287,253753345,524287,436206593,1048573,486537728,134217472,150993666,378583,524287,139318273,524287,192937472,192937472,96917248,3521538,8191,11743,5635075,11743,15583,16381,6951682,15583,16381,8476929,16381,10483712,7862784,6233089,16381,7076352,6028032,3757568,3800579,9739,11743,11839,3116289,11743,3193856,4133378,11839,15583,3030784,4238337,16381,4193536,3030784,2493184,0,1264897,1951,2247425,8191,2227712,1186819,1951,2557,4513,1623041,2557,2127362,5113,8191,2126849,8191,2883072,2358784,1513474,4513,5113,1155328,1554176,1155328,998912] [root23]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done23 : ¬Viable cfg root23 :=
-  close_chunk cfg root23 st23 [root22] (by decide +kernel)
-    (closed_cons done22 (closed_nil _))
-private def root24 : St := ⟨61,[23,37,61],1,⟨64345953062092800,32404730817590313⟩⟩
-private def st24 : List Step := FivePack.expand cfg 34 [387335,229,367,487,739,919,1279,1471,1675267,1831,1951,4513,2519299,1951,4513,8191,11181058,8191,15607,58877697,131071,90176514,249727,262111,95895041,262111,113231872,96456704,19727104,2454785,8191,5242113,16381,5503744,3800576,2247425,8191,3538432,1155328,0,669956,739,919,1279,1471,851201,1471,1294336,720128,879618,1471,2557,1153025,2557,1513473,5113,1554176,940800,800000,401921,1471,399872,337920,429569,1471,446976,399872] [root24]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done24 : ¬Viable cfg root24 :=
-  close_chunk cfg root24 st24 [root23] (by decide +kernel)
-    (closed_cons done23 (closed_nil _))
-private def root25 : St := ⟨1074559,[127,131071,524287,1015423,1074559],0,⟨23205612468287946688527735549650771981887340544000,11621382172699756645186356459357142252850599830897⟩⟩
-private def st25 : List Step := FivePack.expand cfg 31 [2854028547,2149117,4194271,8123383,5192266500,4194271,4298233,8123383,16777183,10133358596,4298233,8123383,16777183,33554167,54482227713,33554167,152845139969,257917441,152687124736,16636688386,16777183,33554167,26843492610,33554167,68771743,38654400257,68771743,50616002560,30809740800,21474666753,68771743,20906609664,12348006401,33554167,12884800000,9663599872,9352954883,8123383,16777183,33292033,15726869250,16777183,33292033,24964448002,33292033,67108351,29296988928,27917073920,14914830592,11542701569,33292033,9588105472,8522760448,6758654465,16777183,7516177920,5368698368,3489633281,8123383,4159172096,2859430656] [root25]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done25 : ¬Viable cfg root25 :=
-  close_chunk cfg root25 st25 [] (by decide +kernel)
-    (closed_nil _)
-private def root26 : St := ⟨1310719,[23,73,127,131071,524287,1015423,1310719],0,⟨28305595196577554983981418943230959510962044928000,14175458415981674649993174829908952543800838632177⟩⟩
-private def st26 : List Step := FivePack.expand cfg 43 [3166696965,2991103,4194271,8123383,10485751,12058531,3780753923,4194271,8123383,10485751,5771316739,8123383,10485751,16777183,6758654467,10485751,16777183,23928823,8724144643,16777183,23928823,33554167,10737396995,23928823,33554167,38273023,11868696066,33554167,38273023,12884800001,38273023,14084472320,12859735552,10737333249,38273023,11022630400,10410262016,9571528961,33554167,9663599872,8589866752,7784612865,23928823,8422945536,6891500800,6710880514,16777183,23928823,7247742977,23928823,7657223168,6508639744,5637133312,4809042434,10485751,16777183,5200932353,16777183,5368698368,4563393536,4194300160,4093608450,8123383,10485751,4809042434,10485751,16777183,5200932353,16777183,5368698368,4831828480,4362072321,16777183,4294958848,3509301250,10485751,12058531,3690984193,12058531,3086983936,3086983936,3355440129,12058531,3086983936,3086983936] [root26]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done26 : ¬Viable cfg root26 :=
-  close_chunk cfg root26 st26 [] (by decide +kernel)
-    (closed_nil _)
-private def root27 : St := ⟨1015423,[23,73,127,131071,524287,1015423],1,⟨21595455319654506671128401903710143669862400,10815024742894300494608817625981581516557583⟩⟩
-private def st27 : List Step := FivePack.expand cfg 91 [1965858821,1048573,1074559,1310719,2991103,4194271,3791639815,1074559,1310719,2991103,4194271,8123383,10403839,12058531,84438985989,33292033,34385887,67108351,137543551,257917441,1535153516546,2147477503,2147483647,2199016963073,2147483647,5703716566272,2714419329536,1119274521604,2147477503,2147483647,4126679071,4261412863,1374385601795,2147483647,4126679071,4261412863,2199023254531,4126679071,4261412863,8522760703,2244913414400,2727304232192,2181826739968,1122456707072,1431834721792,1683627179010,4126679071,4261412863,1452591032832,1840930356736,1056429842176,1090921692928,178239780099,137543551,257917441,536866807,332305219074,257917441,536866807,470441412353,536866807,618470561538,2147477503,2147483647,618473520641,2147483647,927712935424,790273981952,395133969664,177447199233,536866807,197566984704,180387246848,114436234241,257917441,103166976256,70153543936,18159096326,8123383,10485751,12058531,33292033,38273023,67108351,50718554115,33292033,38273023,67108351,68182083585,38273023,169971792384,74096572417,67108351,107373361408,62276549632,35399895044,12058531,33292033,38273023,67108351,162054738436,257917441,303792127,593007031,612366631,165067162113,612366631,156765857536,155541569024,151809799936,156765857536,45809837313,38273023,69809993728,48377100801,67108351,59055348736,42949344512,29133410561,38273023,35517365248,19708883201,38273023,22657629440,22657629441,67108351,22548405760,18253471232,5120768002,4194271,8123383,8120108546,8123383,23928823,12087593731,23928823,33554167,38273023,14165862914,33554167,38273023,16106000129,38273023,18371051008,15309209088,12884800001,38273023,13472103936,12247367168,8422945536,6368731905,23928823,6125778688,5301558274,8123383,10403839,5978809601,10403839,6159072512,4827381248,4419120130,10403839,12058531,3995074049,12058531,3086983936,3858729728,3495689729,12058531,3086983936,3279920384,0,0,2057878529,4194271,2483008257,8123383,2339534080,2147466753,8123383,2209560064] [root27]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done27 : ¬Viable cfg root27 :=
-  close_chunk cfg root27 st27 [root25,root26] (by decide +kernel)
-    (closed_cons done25 (closed_cons done26 (closed_nil _)))
-private def root28 : St := ⟨1048573,[23,73,127,7933,131071,1048573],1,⟨22300470509217237999271036431856013043302400,11168097373932740692827966004835802296738733⟩⟩
-private def st28 : List Step := FivePack.expand cfg 79 [1912596998,1074559,1158217,1310719,2991103,4194271,4632871,2596134402,2149117,4194271,4676478466,4194271,4298233,8589867010,4298233,33554167,33248198146,33554167,128958847,53686667009,128958847,47456855552,33013464832,8589866752,8321379072,3489633280,3076224260,1310719,2991103,4194271,10403839,9783369732,4194271,10485751,12058531,33292033,38186403842,33554167,106555963,61202800385,106555963,63081129984,34097907968,14428393218,12058531,33292033,19293649408,12784140544,11190316544,8522760448,3445750529,4194271,5301558272,3690958337,10403839,3162766848,2663382784,3166696965,2991103,4194271,4632871,10485751,12058531,3780753923,4194271,4632871,10485751,5301558274,4632871,10485751,6893711875,9265741,10485751,23928823,9043363075,10485751,23928823,33554167,14428393218,23928823,33554167,17611613441,33554167,21474666753,74125927,22534281472,16106000128,10337251329,33554167,10737333248,9126733312,8724144642,23928823,33554167,9571528962,33554167,37062967,10200466433,37062967,10081126912,10081126912,8589866752,6891500800,6207564289,23928823,6125778688,4076926210,9265741,10485751,5040562945,10485751,6207564289,23928823,6125778688,4697616384,4026528256,3892283394,4632871,10485751,4299304194,9265741,10485751,5040562945,10485751,6207564288,4865388288,4194300160,3187415043,9265741,10485751,12058531,3409792514,10485751,12058531,3690984193,12058531,3086983936,3086983936,3355440129,12058531,3086983936,3086983936,3187667969,12058531,3086983936,3086983936,1914305794,4194271,4632871,2281683201,4632871,2223778048,1779022336,2147466753,4632871,2001400064,1704896256] [root28]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done28 : ¬Viable cfg root28 :=
-  close_chunk cfg root28 st28 [] (by decide +kernel)
-    (closed_nil _)
-private def root29 : St := ⟨524287,[23,73,127,7933,131071,524287],1,⟨21267426532812408088767255751006617600,10650758100707094968903420176597911921⟩⟩
-private def st29 : List Step := FivePack.expand cfg 87 [1266677258,741679,942079,1015423,1048573,1074559,1158217,1310719,2991103,4194271,4632871,1791896324,1015423,1048573,1483357,4194271,4680554500,4194271,8123383,12058531,16777183,8120108546,8123383,16777183,12997412610,16777183,33554167,19327314689,33554167,23085266688,14495399936,9932092161,33554167,10200466432,5978809602,12058531,16777183,5595158273,16777183,6442438144,6442438144,3858729728,4831828480,4437105410,4194271,12058531,7180591616,3665793280,3037915138,2966713,4194271,4746740739,4194271,12058531,16777183,8589867010,16777183,33554167,10737396993,33554167,11274199808,8589866752,4244602624,5100263424,4093608448,1946141696,1718351877,1015423,1048573,1158217,4194271,4632871,3670995202,4194271,8123383,5301558274,8123383,16777183,6368731905,16777183,6979308032,5368698368,4419120129,16777183,4294958848,3541907971,1158217,4194271,4632871,131623828225,67108351,441639160577,536866807,558341479170,2147477503,2147483647,584113880577,2147483647,618475290112,618475290112,4831800065,4632871,6374830337,9265741,8153851904,3854548481,9265741,4595807488,2798252033,4194271,3489633280,1946141697,4632871,1704896256,1482518528,0,0,1358242306,2149117,4194271,1788065282,4194271,4298233,2013250049,4298233,2544553728,1994379776,1409274880,1593706499,1310719,2991103,4194271,2537551874,2991103,4194271,2775743490,4194271,10485751,3690958337,10485751,4026528256,2852124160,3086983169,10485751,3187667968,1531444737,4194271,1677708288,1677708288,1803549187,2991103,4194271,4632871,1770732802,4194271,4632871,1946141697,4632871,1779022336,1482518528,1879033345,4632871,1704896256,1556644352,1148583425,4194271,1207949825,4632871,1186014976,1275058177,4632871,1186014976,1186014976] [root29]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done29 : ¬Viable cfg root29 :=
-  close_chunk cfg root29 st29 [root27,root28] (by decide +kernel)
-    (closed_cons done27 (closed_cons done28 (closed_nil _)))
-private def root30 : St := ⟨741679,[23,7933,131071,741679],0,⟨30085801908218969023278995981991936000,15067021721641653310956250628298933057⟩⟩
-private def st30 : List Step := FivePack.expand cfg 7 [617076738,1015423,1483357,844831745,1483357,1162951682,2966713,4194271,1376554497,4194271,1610599936,1207949824,735745024] [root30]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done30 : ¬Viable cfg root30 :=
-  close_chunk cfg root30 st30 [] (by decide +kernel)
-    (closed_nil _)
-private def root31 : St := ⟨942079,[73,127,7933,131071,942079],0,⟨38214907051147295784503662677590016000,19138097150522594153983534164587686257⟩⟩
-private def st31 : List Step := FivePack.expand cfg 3 [693369858,1015423,1158217,942312448,741258752] [root31]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done31 : ¬Viable cfg root31 :=
-  close_chunk cfg root31 st31 [] (by decide +kernel)
-    (closed_nil _)
-private def root32 : St := ⟨1015423,[23,73,127,131071,1015423],1,⟨41190062178906453459030917937679564800,20628062002098660646952561528288097009⟩⟩
-private def st32 : List Step := FivePack.expand cfg 6 [844831747,1074559,1310719,2991103,739296257,2149117,790874880,1027603457,2991103,861437440,765722368] [root32]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done32 : ¬Viable cfg root32 :=
-  close_chunk cfg root32 st32 [] (by decide +kernel)
-    (closed_nil _)
-private def root33 : St := ⟨1158217,[23,127,131071,1158217],1,⟨46982414672815173476707140772665753600,23528886077905172956030595087573607111⟩⟩
-private def st33 : List Step := FivePack.expand cfg 3 [685664257,1310719,838860033,2991103,765722368] [root33]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done33 : ¬Viable cfg root33 :=
-  close_chunk cfg root33 st33 [] (by decide +kernel)
-    (closed_nil _)
-private def root34 : St := ⟨1310719,[23,73,127,7933,131071,1310719],0,⟨53168566332031020221918139377516544000,26626925723889211081995399448108075377⟩⟩
-private def st34 : List Step := FivePack.expand cfg 2 [775945473,2991103,765722368] [root34]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done34 : ¬Viable cfg root34 :=
-  close_chunk cfg root34 st34 [] (by decide +kernel)
-    (closed_nil _)
-private def root35 : St := ⟨131071,[23,73,127,7933,131071],1,⟨40564396920800033738646041395200,20314747649106491232671075530383⟩⟩
-private def st35 : List Step := FivePack.expand cfg 102 [652256521,235519,429823,524287,741679,942079,1015423,1074559,1158217,1310719,4726200322,4194271,4632871,8120108545,4632871,20203487490,33554167,37062967,27917066753,37062967,42696537856,27278343424,6374830337,9265741,9043363073,33292033,8522760448,1038452228,524287,1015423,1310719,3438583,5463225605,3438583,4194271,8596459,10403839,16777183,11073360133,4194271,10403839,16777183,33292033,40616959,75387919876,33554167,40616959,128958847,167771839,225379913220,128958847,167771839,665845759,671083339,434064046083,167771839,671083339,1073733343,1721159023619,1073733343,2147483647,4126683103,6535821647105,4126683103,24015260140544,3435973835009,4126683103,4753938934528,1980807889408,429493336832,463852804096,324806280193,1073733343,343594669568,191763578368,193272001536,143640447232,76343637249,167771839,64424386048,64424386048,14315682305,16777183,21206359041,67108351,21474672129,83230711,21307062016,13958616066,33292033,40616959,12784140545,40616959,10397941504,12347555328,9588105472,10397941504,10133358596,8596459,10403839,16777183,33554167,11828727298,16777183,33554167,16374530561,33554167,19864066560,13421666560,10819992322,16777183,33554167,14763920897,33554167,17179733504,11811066624,11542701570,33554167,40616959,12347933185,40616959,10397941504,10397941504,9663599872,5914363649,16777183,6174003200,5659688193,16777183,5905568256,5905568256,1738403843,1310719,3438583,4194271,3620401412,3438583,4194271,8123383,10485751,5886853891,4194271,8123383,10485751,12995292675,8123383,10485751,33554167,32677070593,33554167,53686667008,25333574145,33554167,32748866816,14495399936,8318344193,10485751,12079585025,33292033,9588105472,7717512448,5301558274,8123383,10485751,7148576769,10485751,9730776833,33554167,9663599872,6710880512,4419120129,10485751,5033160448,3858756096,2200692994,4194271,8123383,2684333314,8123383,10403839,2859430657,10403839,2663382784,2663382784,2209560064,2013250048,1509948162,3438583,4194271,1870588929,4194271,2281683200,1677708288,1100346369,4194271,1140841472,0,0,0,0,532981248,0,0] [root35]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done35 : ¬Viable cfg root35 :=
-  close_chunk cfg root35 st35 [root29,root30,root31,root32,root33,root34] (by decide +kernel)
-    (closed_cons done29 (closed_cons done30 (closed_cons done31 (closed_cons done32 (closed_cons done33 (closed_cons done34 (closed_nil _)))))))
-private def root36 : St := ⟨524287,[23,73,127,7933,524287],1,⟨162257587683200134954584165580800,81259455567647267274251513886351⟩⟩
-private def st36 : List Step := FivePack.expand cfg 12 [310377734,741679,942079,1015423,1048573,1074559,1158217,189869824,241172224,308688386,1048573,1074559,318766081,1074559,275087104,275087104,301988866,1074559,1158217,275087104,296503552,275087104,296503552] [root36]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done36 : ¬Viable cfg root36 :=
-  close_chunk cfg root36 st36 [] (by decide +kernel)
-    (closed_nil _)
-private def root37 : St := ⟨7933,[23,73,127,7933],1,⟨309481788031006116780441600,154990407100781189070588273⟩⟩
-private def st37 : List Step := FivePack.expand cfg 92 [213547528,81919,94207,131071,149503,235519,429823,524287,741679,11536574980,4632871,11960173,30146191,38273023,168064934914,167770111,482339071,287222429696,123478802176,15117658368,9646780928,11634998784,1457365509,741679,1015423,1158217,1310719,4632871,3374297600,3170761731,1310719,8123383,10403839,35549189379,23928577,38273023,55016887,66094942466,38273023,47857153,355593644800,200884384001,593007031,151809799936,56950257920,37851618048,3509301249,10403839,2663382784,2663382784,2242308097,1310719,11094766850,10485751,23928577,21474818049,23928577,27565720577,47857153,42114294528,9188573440,2537551873,4632871,2520281601,9265741,2520281344,1186014976,0,462029573,235519,524287,942079,1015423,1310719,1448162817,1015423,4202556673,8123383,5588887296,838859014,942079,1015423,1048573,1310719,2990059,2991103,964688898,1015423,1048573,1510949121,1048573,3157375489,8123383,3509301248,1442836224,1169767172,1048573,1310719,2990059,2991103,1677716739,1310719,2990059,2991103,2852124419,2991103,8123383,10485751,3445750530,8123383,10485751,3769249537,10485751,4194300160,3355440128,2989404673,10485751,3019896064,2852124160,1770114817,2991103,1770732800,1770732800,1509948161,2991103,1483587072,956818689,2991103,765722368,957152768,1073738755,1310719,2990059,2991103,1509948161,2991103,1435729408,956818689,2991103,765722368,957152768,1027603457,2991103,861437440,765455104,765722368,437124609,1015423,601130240,552389889,1310719,650116608,503315968,271317762,524287,1015423,411040771,1015423,1048573,1158217,487403009,1048573,620754944,469760513,1158217,389160704,352097792,259948288,199437825,524287,335543554,1015423,1048573,341181954,1048573,1310719,369097473,1310719,377486848,335544064,335543296,0,189869824] [root37]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done37 : ¬Viable cfg root37 :=
-  close_chunk cfg root37 st37 [root35,root36] (by decide +kernel)
-    (closed_cons done35 (closed_cons done36 (closed_nil _)))
-private def root38 : St := ⟨1048447,[23,3967,74167,1048447],1,⟨24848278641817149006269549391328051200,12444042465440801271012826929374821779⟩⟩
-private def st38 : List Step := FivePack.expand cfg 15 [1325236740,1310719,2031103,2096893,5077759,2243950594,2031103,2096893,3704731650,2096893,10485751,11142156290,10485751,16248823,19126009601,16248823,33277589504,15078907648,4026528256,3589880577,10485751,3858756096,1787370497,2096893,2650472448,1744614913,5077759,1462394368,1299906304] [root38]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done38 : ¬Viable cfg root38 :=
-  close_chunk cfg root38 st38 [] (by decide +kernel)
-    (closed_nil _)
-private def root39 : St := ⟨1310719,[23,3967,8191,74167,1310719],0,⟨31064140311586815507776850905530368000,15556955092875559376049205634660824083⟩⟩
-private def st39 : List Step := FivePack.expand cfg 2 [1216347137,2031103,1592384512] [root39]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done39 : ¬Viable cfg root39 :=
-  close_chunk cfg root39 st39 [] (by decide +kernel)
-    (closed_nil _)
-private def root40 : St := ⟨2031103,[23,8191,74167,2031103],1,⟨48137283053150350437246393571187097600,24107209981700751477144734845666007571⟩⟩
-private def st40 : List Step := FivePack.expand cfg 2 [1104919809,2621119,880695808] [root40]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done40 : ¬Viable cfg root40 :=
-  close_chunk cfg root40 st40 [] (by decide +kernel)
-    (closed_nil _)
-private def root41 : St := ⟨2621119,[23,3967,74167,2621119],0,⟨62120696604542872515673873478320128000,31110123967137802470392752240500476883⟩⟩
-private def st41 : List Step := FivePack.expand cfg 1 [712944128] [root41]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done41 : ¬Viable cfg root41 :=
-  close_chunk cfg root41 st41 [] (by decide +kernel)
-    (closed_nil _)
-private def root42 : St := ⟨74167,[23,3967,8191,74167],1,⟨23700058221120312124463539814400,11869023866195240456611375614957⟩⟩
-private def st42 : List Step := FivePack.expand cfg 100 [908235015,524287,912409,942079,1048447,1310719,2031103,2621119,3083594246,1048447,1048573,1310719,2031103,2621119,5077759,49618394116,16777183,60293119,120586009,167771839,871691064838,379735039,519962623,607576063,934307839,1342012159,2147483647,2754644644611,2147483647,3037880311,8588877823,6219112641538,3037880311,8588877823,18517696037377,8588877823,59257158537728,8382744755200,4180123307777,8588877823,5084615671040,2885862948352,1872921245445,607576063,1342012159,2147483647,3858284959,4159700983,110014946761475,137422045183,191346245263,246960619519,158310196050690,191346245263,246960619519,168384695831296,158054796492032,113276977195520,102735617719808,2920218457858,2147483647,4159700983,6764763543553,4159700983,14051642179329,27948498943,13862455475712,3860202512128,3195455666436,3858284959,4159700983,8588877823,10399252459,2839697729537,4159700983,3660536864768,3860202512129,8588877823,4260083400192,3160707038721,10399252459,2662208629504,2662208629504,1358116305409,4159700983,1530769961472,2262877334529,8588877823,2198752722688,1613722023173,934307839,1342012159,2147483647,3858284959,4860608503,2468773495043,2147483647,4860608503,8588877823,6388484637698,4860608503,8588877823,12909776183809,8588877823,28381270981376,8795010890752,3110789441793,8588877823,3572973174272,2473596812800,2147219454210,2147483647,4860608503,4157528340481,4860608503,6143809147648,2644171025408,2473901161219,3858284959,4860608503,8588877823,2098907017473,4860608503,2644171025408,2877480233473,8588877823,3023284993536,2473596812800,1111186067968,1710934192896,822190898177,2147483647,1271310318848,923304365057,2147483647,1374389533952,1168231103745,3858284959,987720949504,58846084096,34728770560,42949590784,49528579076,41937919,60293119,83885839,167751679,67100670208,55952014336,53686936833,167771677,53686936576,42944429824,12343838466,10485751,16777183,20300413697,16777183,32480626176,16374530560,5882074115,2621119,16248823,16777183,18556037634,16248823,16777183,33277589505,16777183,131718292992,32480626176,6499528961,16777183,7516177920,6442438144,4193790208,3249765633,10155517,3412253440,846715393,1048447,1829502209,2096893,4023558400,1190787586,1048447,2031103,2393649922,2031103,2096893,5221627393,16248823,5459604224,5034991872,1592384512,0,0,0,0] [root42]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done42 : ¬Viable cfg root42 :=
-  close_chunk cfg root42 st42 [root38,root39,root40,root41] (by decide +kernel)
-    (closed_cons done38 (closed_cons done39 (closed_cons done40 (closed_cons done41 (closed_nil _)))))
-private def root43 : St := ⟨2031103,[23,73,127,81919,524287,1048447,2031103],0,⟨29226160375036777117583739135762610532495917056000,14636473509217554262477016413271429463621023621883⟩⟩
-private def st43 : List Step := FivePack.expand cfg 44 [4419680005,2096893,2991103,11960173,16248823,16777183,9776879109,2991103,11960173,16248823,16777183,30146191,95025605378,38273023,167770111,384713526017,167770111,911982013185,2147483647,1271310318848,107372870912,11099040514,16248823,16777183,14298963969,16777183,19327314688,13958616064,11959133443,16777183,30146191,38273023,14763920898,30146191,38273023,14470171649,38273023,15921577473,60292381,16399527424,15921577472,11093798145,38273023,11022630400,12247367168,12348006402,30146191,38273023,10611459073,38273023,11022630400,12247367168,8682102784,6125778948,11960173,16248823,16777183,23928823,6123608578,16248823,16777183,6759510274,16777183,23928823,8321482753,23928823,9188667904,7274361856,6710873089,23928823,6891500800,6759510274,16777183,23928823,7784612865,23928823,8422945536,6891500800,6710873089,23928823,6891500800,6125778688,3827255296,4419679745,16777183,4294958848,4294958848] [root43]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done43 : ¬Viable cfg root43 :=
-  close_chunk cfg root43 st43 [] (by decide +kernel)
-    (closed_nil _)
-private def root44 : St := ⟨1048447,[23,73,127,3967,81919,524287,1048447],0,⟨14389297827701967559309488404218893041664000,7206170001825389585105736347822552309568261⟩⟩
-private def st44 : List Step := FivePack.expand cfg 86 [2784675076,1048573,2031103,2096893,2991103,9382102532,2991103,11960173,16121887,30146191,61382091268,23928823,37067647,38273023,167770111,388850071043,167770111,519962623,612366631,939294337284,519962623,612366631,2147477503,2147483647,2215531967493,2147477503,2147483647,4159700983,5368643551,8588877823,3435964004612,2147483647,4159700983,5368643551,8588877823,7765300867331,4159700983,5368643551,8588877823,15041478754307,5368643551,8588877823,39186755071,62921081025282,39186755071,137422045183,104080021468416,74757592579328,28996051530240,13793737784832,12970642819074,8588877823,39186755071,20750728820224,10658797379072,9894387251968,4791975532290,5368643551,8588877823,6184677370625,8588877823,7558212484096,5496881806592,4209016543745,8588877823,5084615671040,3572973174272,3917010171907,4159700983,5368643551,8588877823,5257862042370,5368643551,8588877823,7387253526017,8588877823,8932432935680,6321414077440,4724406324737,8588877823,5909147941888,4397505445376,2662208628994,5368643551,8588877823,3178236982017,8588877823,3435551129088,2748440903168,2491050607617,8588877823,2611018857984,2198752722688,1626445771778,2147483647,5368643551,2714419329538,5368643551,8588877823,2920542091521,8588877823,3160707038720,2611018857984,1546169342464,1065148841473,2147483647,1580547963905,5368643551,1546169342464,1271310318848,482525314049,612366631,538882635008,391914643712,120105596418,74135293,167770111,272609268993,167770111,569623892226,2147477503,2147483647,584113880577,2147483647,755914243584,687194766848,155690662912,135246897922,167770111,519962623,171796593665,519962623,183026843136,133110431488,67108044288,10524952065,16121887,11091857921,32243773,11865708288,9544156930,30146191,32243773,8199763712,10318007297,38273023,10410262016,8199763712,0,4294436867,2991103,11960173,16121887,6125778947,11960173,16777183,23928823,5740882945,16777183,6442438145,23928823,6508639744,6442438145,23928823,6508639744,6125778688,3827255296,4127203072,3062889473,11960173,3061804288] [root44]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done44 : ¬Viable cfg root44 :=
-  close_chunk cfg root44 st44 [root43] (by decide +kernel)
-    (closed_cons done43 (closed_nil _))
-private def root45 : St := ⟨524287,[23,73,127,3967,8191,81919,524287],0,⟨13724379108646272928470928843603968000,6873184816996366611860910802188906363⟩⟩
-private def st45 : List Step := FivePack.expand cfg 79 [1644163845,655351,1048447,1048573,2031103,2991103,4714569733,2031103,2991103,5242807,16121887,16777183,13166300676,5242807,16248823,16777183,38273023,45957836035,16248823,16777183,38273023,172450291457,303792127,179844939008,158694728705,303792127,155541569024,65523415040,16898775810,16777183,38273023,24964448001,38273023,30006049792,19595787776,17179835393,38273023,18983419392,14084472320,7226504707,5242807,16777183,23928823,13924895237,10485613,16777183,23928823,37067647,38273023,21474535428,16777183,23928823,37067647,38273023,36507150083,23928823,37067647,38273023,75040788738,37067647,38273023,159299614465,74135293,566223511041,2147483647,687194766848,177411379201,519962623,183026843136,46853505537,74135293,58122069504,52663679488,30246032130,37067647,38273023,34398776321,74135293,43888093184,39803943680,21944046849,74135293,22537128960,26331839488,17179835395,23928823,37067647,38273023,22205947650,37067647,38273023,23723293953,74135293,24909458176,28168944640,16606305792,20820524288,16463030018,37067647,38273023,14233976320,17758682624,11268564480,14084472320,8321482753,23928823,9188667904,7657223168,6626907907,10485613,16121887,16777183,7717411074,16121887,16777183,7222605313,16777183,8589917697,32243773,8770306048,8589917696,5674904065,16777183,6174003200,6979308032,4127203072,4831828480,0,2785009666,2031103,2991103,4419680003,2991103,11960173,16248823,6125778947,11960173,16248823,23928823,6123608577,16248823,6759510273,23928823,7274361856,6759510273,23928823,6891500800,6125778688,3827255296,4419679744,3062889473,11960173,3061804288,2079849473,2991103,2201451520,1627159808] [root45]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done45 : ¬Viable cfg root45 :=
-  close_chunk cfg root45 st45 [root44] (by decide +kernel)
-    (closed_cons done44 (closed_nil _))
-private def root46 : St := ⟨655351,[23,73,127,3967,8191,655351],0,⟨17155264468402008545340118712451072000,8591379421964278830964070738212662099⟩⟩
-private def st46 : List Step := FivePack.expand cfg 49 [1195360003,1048447,2031103,2991103,1794940932,2031103,2096893,2991103,5242807,2567313923,2096893,2991103,5242807,4294436867,2991103,5242807,16248823,6508640003,5242807,16248823,23928823,11408347908,10485613,16248823,23928823,38273023,20300146691,16248823,23928823,38273023,39257156098,23928823,38273023,96444220417,38273023,1882126796289,2147483647,3435973835008,61236836608,30246032129,38273023,44090522368,26331839488,15858851074,23928823,38273023,21057363969,38273023,28168944640,18371051008,14165862913,38273023,15921577472,12247367168,7019491329,23928823,7657223168,6508639744,6039713538,10485613,16248823,6710792193,16248823,7539453696,5979566592,4159698688,2919316481,5242807,3858705665,10485613,4026475264,3103741441,10485613,3187626240,2650472450,2991103,5242807,2919316481,5242807,3607051009,10485613,4026475264,3103741441,10485613,3019856384,1914305793,5242807,2097122560,1929352704,1494891522,2991103,5242807,1387871745,5242807,1426043392,1426043392,1052868096] [root46]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done46 : ¬Viable cfg root46 :=
-  close_chunk cfg root46 st46 [] (by decide +kernel)
-    (closed_nil _)
-private def root47 : St := ⟨81919,[23,73,127,3967,8191,81919],0,⟨26177175729076906067792756736000,13109584668314046718421228834949⟩⟩
-private def st47 : List Step := FivePack.expand cfg 74 [746621958,262111,429823,524287,655351,1048447,2031103,8144129284,2991103,11960173,16121887,30146191,52347557892,23928823,37067647,38273023,167770111,323676855298,167770111,519962623,889288349955,519962623,2147483647,2449165183,2497548890884,2147483647,2449165183,4159700983,5368643551,5188320491011,2449165183,4159700983,5368643551,14017387022337,5368643551,826853767554049,1064883451903,1226745736592128,9051509338881,5368643551,18327105562112,7988541603584,3370051291650,4159700983,5368643551,5257862042369,5368643551,9191117758976,4466711434240,3261205570305,5368643551,4209016543744,2920542091520,1271310318849,2449165183,1214785930752,744546215424,432608902144,91582119170,74135293,167770111,235219795457,167770111,560464909569,2147483647,618475290112,123478801408,117677002241,167770111,147637697537,519962623,149749235200,56370757120,8802687233,16121887,8770306305,32243773,8770306048,7996455937,30146191,7717424896,7717424896,1417515012,655351,1048447,2031103,3438583,7636618755,3438583,5242807,16121887,46612552704,16910701314,10485613,16121887,43052920576,22183716353,32243773,33017623552,6964655104,2887249667,2031103,2096893,3438583,6211961602,3438583,16248823,19423059457,16248823,35357438720,6759510272,5995356930,3438583,16121887,17451648769,16121887,23989367553,32243773,37144826368,4901053440,4346368769,16121887,4127203072,1884863489,3438583,2365744896,1595502336,0,0,972958723,2031103,2096893,2991103,1202412802,2096893,2991103,1442662145,2991103,1292156416,1005010432,1140709633,2991103,957152768,813579776,812441089,2991103,765722368] [root47]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done47 : ¬Viable cfg root47 :=
-  close_chunk cfg root47 st47 [root45,root46] (by decide +kernel)
-    (closed_cons done45 (closed_cons done46 (closed_nil _)))
-private def root48 : St := ⟨23928577,[73,3967,262111,524287,23928577],1,⟨98990687687676663805216931833378601976070353715200,49574537790043299165254311481816434743237741341733⟩⟩
-private def st48 : List Step := FivePack.expand cfg 40 [119883279109,37067647,38273023,47857153,167771839,382730239,2245101549058,2147483647,7657144639,4398046509057,7657144639,4533029626112,1960229027584,1542806294787,519962623,765460459,2147483647,28653813599490,10399252459,21474836479,199944871388419,196022902783,274842779713,549686607871,313636644452610,274842779713,549686607871,470530838868480,404569343392768,215476739294720,219874643148288,51883204933121,196022902783,50181863112448,3657110770689,2147483647,12033995245825,24494734687,14500882934528,2473901161217,7657144639,2082743341568,497714744837,167771839,382730239,519962623,1224734431,1530728239,2035670557442,2147483647,2449165183,3676492003329,2449165183,6504982725888,2390385218560,569502595330,519962623,2147483647,948411824129,2147483647,1374389533953,4159700983,1464214745856,721554505216,598996941571,1224734431,1530728239,2147483647,568276775937,2147483647,721554505216,514324688128,721554505217,2449165183,626986286848,450702270464,391866429184,123480073216,97978941184] [root48]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done48 : ¬Viable cfg root48 :=
-  close_chunk cfg root48 st48 [] (by decide +kernel)
-    (closed_nil _)
-private def root49 : St := ⟨524287,[73,127,3967,94207,262111,524287],1,⟨4136923125464315673301477916212931749478400,2071771246156564143586737793969797482869029⟩⟩
-private def st49 : List Step := FivePack.expand cfg 69 [55123698441,16121887,16777183,20968879,23928577,37067647,38273023,55016887,73556113,167771839,456319000837,167771839,382730239,482339839,1224734431,1530728239,1352476391683,2147483647,2449165183,3521080831,2095944039426,2449165183,3521080831,2390385218561,8254406143,2509339467264,2253491731713,8254406143,2113127972608,1332345859328,1126745865728,569502595329,2147483647,618475290112,555655494402,1224734431,2147483647,470298021376,549755813632,391915017728,391866429184,395863633927,303792127,382730239,482339839,519962623,665845759,1530728239,1531428991,520092121090,482339839,519962623,555655494402,519962623,2147483647,890176010241,2147483647,1271310318849,4159700983,1264549098496,652835028480,598996941569,2147483647,755914243584,483771021826,519962623,1531428991,598996941570,1531428991,2147483647,563565868545,2147483647,584115551744,652835028480,392045821696,424459058177,519962623,598996941569,2147483647,584115551744,482525314051,665845759,1530728239,1531428991,522023074816,391866429184,416548685312,394180689152,391866429184,392045821696,151648292612,55016887,73556113,303792127,519962623,650056300034,519962623,2147483647,1256229697027,2147483647,4159700983,4261412863,1889785609218,4159700983,4261412863,2129766903297,4261412863,2522756414720,2113660780032,1264549098497,4261412863,1295469510144,1227286904320,824633720320,278759338496,140959546881,519962623,141429833216,149749235200,0,75914541058,74135293,167771839,110313315841,167771839,115427024896,69793084928,92467623425,167771839,83214832128,63379453697,167771839,53686988288,47075912193,167771839,42949590784,45633939968] [root49]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done49 : ¬Viable cfg root49 :=
-  close_chunk cfg root49 st49 [root48] (by decide +kernel)
-    (closed_cons done48 (closed_nil _))
-private def root50 : St := ⟨262111,[73,127,3967,94207,262111],1,⟨7890554667404776903727489311624396800,3951597590931234502451401224844021467⟩⟩
-private def st50 : List Step := FivePack.expand cfg 43 [1585997318,524221,524287,741679,1310719,2031103,5077759,44985324038,16121887,23928577,37067647,38273023,55016887,73556113,408113137922,382730239,482339839,526636808704,447611370496,95126939907,37067647,38273023,47857153,2307816243970,2147483647,7657144639,5703716566274,7657144639,21474836479,6003201396736,5497558138624,1960229027584,1481710998530,765460459,2147483647,4476269453825,2147483647,129828264557826,196022902783,274842779647,172500154448897,274842779647,228669192666112,162706925550848,2473901161217,7657144639,1960229027584,446401346050,382730239,519962623,569502595330,519962623,2147483647,831940196609,2147483647,1271310318849,4159700983,1331104314368,618475290112,598996941569,2147483647,618475290112,63459811329,74135293,93707010048,74096572416,51055671040,37660729856,0,3459396097,2031103,15921824513,16248823,27817984768,2537551873,2031103,4419680002,10485751,16248823,4865388289,16248823,5199623168,4419679744,2079849472,1299906304] [root50]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done50 : ¬Viable cfg root50 :=
-  close_chunk cfg root50 st50 [root49] (by decide +kernel)
-    (closed_cons done49 (closed_nil _))
-private def root51 : St := ⟨1048573,[73,127,3967,8191,94207,1048573],1,⟨16549681164390105538153247102441165212876800,8288104623217365672303628649069640175362447⟩⟩
-private def st51 : List Step := FivePack.expand cfg 7 [1325395972,1310719,2031103,2621119,5077759,1656748545,2031103,2339830528,1494891521,2621119,1551702272,1216199168,1299906304] [root51]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done51 : ¬Viable cfg root51 :=
-  close_chunk cfg root51 st51 [] (by decide +kernel)
-    (closed_nil _)
-private def root52 : St := ⟨1310719,[73,127,3967,8191,94207,524287,1310719],0,⟨20687140913077569280726228231971881877504000,10360152515503300501382488238091110205022341⟩⟩
-private def st52 : List Step := FivePack.expand cfg 2 [1153432577,2031103,1397398528] [root52]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done52 : ¬Viable cfg root52 :=
-  close_chunk cfg root52 st52 [] (by decide +kernel)
-    (closed_nil _)
-private def root53 : St := ⟨2031103,[73,127,8191,94207,524287,2031103],1,⟨32056987500851061459625370076653302893772800,16054193808662497574430122709636137273322117⟩⟩
-private def st53 : List Step := FivePack.expand cfg 2 [1104919809,2621119,964571648] [root53]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done53 : ¬Viable cfg root53 :=
-  close_chunk cfg root53 st53 [] (by decide +kernel)
-    (closed_nil _)
-private def root54 : St := ⟨2621119,[73,127,3967,94207,524287,2621119],0,⟨41369231254643156733014779162129317494784000,20717783599141765326422494972711262055007941⟩⟩
-private def st54 : List Step := FivePack.expand cfg 1 [838757888] [root54]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done54 : ¬Viable cfg root54 :=
-  close_chunk cfg root54 st54 [] (by decide +kernel)
-    (closed_nil _)
-private def root55 : St := ⟨524287,[73,127,3967,8191,94207,524287],1,⟨15783035974943213867741568170144563200,7904175124876728346337001476358479739⟩⟩
-private def st55 : List Step := FivePack.expand cfg 100 [956299270,741679,1048447,1048573,1310719,2031103,2621119,1020550148,1048447,1048573,1483357,2031103,1677515012,1048573,1483357,2031103,2096893,4220136706,2031103,2096893,19384064257,16248823,35357438720,17420159232,2871779075,2031103,2096893,2966713,6376182019,2966713,16248823,16777183,33418601986,16248823,16777183,161483036160,145733207040,7019491329,16777183,9126787328,6979308032,6148183042,2966713,16777183,27980290561,16777183,75199912192,6710873088,4746740737,16777183,4563393536,2567313921,2096893,4294436865,16248823,4419679745,16777183,4294958848,2415620608,1677716738,1483357,2031103,2871779074,2031103,2966713,6374428930,2966713,16248823,33370477825,16248823,160457585920,7019491328,4746740736,2567313920,1376555266,2031103,2966713,1884863489,2966713,2610707200,1756293888,1299905792,1325236741,1048573,1310719,2031103,2096893,5077759,1912596996,1310719,2031103,2096893,5077759,3166696963,2031103,2096893,10485751,5394609411,2096893,10485751,16248823,14730600453,10485751,16248823,23928577,38273023,55016887,25333574148,16248823,23928577,38273023,55016887,43156873731,23928577,38273023,55016887,69297158914,38273023,47857153,163519804160,127108598272,61236836608,45774049792,30245721090,38273023,47857153,39191575553,47857153,55131440128,37520007680,30006049792,22887024896,20538512131,23928577,38273023,55016887,22205719298,38273023,47857153,28168944641,47857153,32925721088,26034290944,24494734592,17605403648,15314289154,38273023,47857153,17146314241,47857153,19142861056,16080003328,16533945856,14084323072,6207564290,16248823,23928577,6239547905,23928577,6125715712,6125715712,5199623168,5066093314,10485751,16121887,5704248321,16121887,4901053440,4385153024,3019896064,2567313921,2096893,3589880577,10403839,3162766848,2415620609,5077759,2356080128,1624882688,1656748546,2031103,2096893,2339830529,2096893,3120176641,10485751,3187667968,2147218432,1494891521,2096893,1845265664,1543313153,5077759,1299906304,1299906304,0,0,0,0] [root55]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done55 : ¬Viable cfg root55 :=
-  close_chunk cfg root55 st55 [root51,root52,root53,root54] (by decide +kernel)
-    (closed_cons done51 (closed_cons done52 (closed_cons done53 (closed_cons done54 (closed_nil _)))))
-private def root56 : St := ⟨94207,[73,127,3967,8191,94207],1,⟨30103752088438441977961670246400,15076046373220637449215794929797⟩⟩
-private def st56 : List Step := FivePack.expand cfg 27 [541389574,262111,524287,741679,1048447,1310719,2031103,0,0,474674434,1048447,1483357,620680451,1483357,2031103,2096893,735745026,2031103,2096893,844938754,2096893,2966713,1140709633,2966713,1329087232,901880576,838756865,2966713,901880576,617455105,2096893,671005696,637455360,498407680,671005955,1310719,2031103,2096893,775945474,2031103,2096893,844938753,2096893,972958208,838756864,682450433,2096893,738106112,671005696,608173569,2031103,649952768,552459776] [root56]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done56 : ¬Viable cfg root56 :=
-  close_chunk cfg root56 st56 [root50,root55] (by decide +kernel)
-    (closed_cons done50 (closed_cons done55 (closed_nil _)))
-private def root57 : St := ⟨2991103,[73,8191,126943,131071,2991103],1,⟨15903271143000331270986023436464724482457600,7964362696799031171410868078260408016157989⟩⟩
-private def st57 : List Step := FivePack.expand cfg 32 [5455771650,4194271,16248703,10133358596,16248703,23928823,33554167,38273023,11959045124,23928823,33554167,38273023,41937919,14165862915,33554167,38273023,41937919,16106000130,38273023,41937919,18371051009,41937919,16104160768,13420133888,15309209089,41937919,12749127168,12078120448,12884800002,38273023,41937919,13472103937,41937919,10736107264,10736107264,12247367169,41937919,10736107264,10736107264,10720112643,33554167,38273023,40621759,11274199811,38273023,40621759,41937919,12247367170,40621759,41937919,10399170304,10736107264,10399170304,10736107264,11022630402,40621759,41937919,10399170304,10736107264,10399170304,9663599872,9797893888,5979522560] [root57]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done57 : ¬Viable cfg root57 :=
-  close_chunk cfg root57 st57 [] (by decide +kernel)
-    (closed_nil _)
-private def root58 : St := ⟨131071,[23,73,127,8191,126943,131071],1,⟨5316856633203102022191813937751654400,2662684199373619421133564467108089563⟩⟩
-private def st58 : List Step := FivePack.expand cfg 82 [4016012550,1310719,2621119,2991103,4194271,10403839,12058531,26306808582,10485751,12058531,16248703,33292033,38273023,67108351,91618891525,33292033,38273023,67108351,259979263,303792127,280161961218,259979263,747440383,445084497920,251139968512,241614229763,67108351,259979263,747440383,3417609009668,2147483647,4159668223,4261412863,8254341631,7249904792068,4159668223,4261412863,8254341631,23731232191,12046399173633,4261412863,36003903585283,61740101887,85899272191,98783492671,36550140316928,38482873941505,98783492671,34771789420032,33191253537280,12341051651072,7660029033472,6075195440896,4791937792769,4261412863,6340982339840,4363686771712,3169667186176,328613788160,215262830080,137437902851,259979263,303792127,536866807,166386728194,303792127,536866807,165262916865,536866807,171797378048,171797378048,131238198784,137437902592,95672368641,303792127,77770784512,77770784512,57513778945,38273023,120024199937,259979263,133109382656,50955932419,33292033,38273023,67108351,72443463681,38273023,170969204736,74096572417,67108351,107373361408,62276549632,29296988929,38273023,39191575552,33680260097,67108351,39728143616,28990807552,6332623364,2991103,4194271,12058531,16248703,14391488003,16248703,23928823,38273023,22358215171,23928823,38273023,67108351,32926060290,38273023,67108351,48377100801,67108351,65497750528,39728143616,28168944641,67108351,31138274816,22548405760,18760196866,38273023,67108351,22657629441,67108351,24695873024,19327204864,15921577472,11139983619,16248703,33554167,38273023,14298858498,33554167,38273023,16642866689,38273023,18983419392,15921577472,11811066625,38273023,12247367168,11634998784,5981031169,16248703,6759460352,6499481088,0,5771316738,10403839,16248703,5659688193,16248703,5979522560,5719543296,3662151169,12058531,3086983936,3665793280] [root58]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done58 : ¬Viable cfg root58 :=
-  close_chunk cfg root58 st58 [root57] (by decide +kernel)
-    (closed_cons done57 (closed_nil _))
-private def root59 : St := ⟨524221,[23,73,127,126943,524221],1,⟨5573745963964949396225704875988502760652800,2791339814193803789050027135531465465868943⟩⟩
-private def st59 : List Step := FivePack.expand cfg 46 [1140704774,524287,741679,942079,1074559,1310719,2991103,4019082755,1310719,2991103,10403839,26439078149,10485751,16248703,16777183,38273023,48228331,93140719620,38273023,48228331,259979263,303792127,252493872130,259979263,747440383,357731465728,227221876224,163367843586,259979263,303792127,203823741953,303792127,209008983040,165262916864,95672368641,303792127,82631458304,77770784512,50955932419,16777183,38273023,48228331,246877245697,303792127,281919093760,78383151105,48228331,116519647488,60960610048,48586721794,38273023,48228331,74096572418,48228331,259979263,104944848129,259979263,120630377984,74874027520,55559037184,33680260097,48228331,35496051456,28551171840,5455771650,16248703,16777183,5979522561,16777183,6442438145,23928823,6508639744,5905568256,3662151168,1435890433,1483357,2705643009,2966713,4746740737,16248703,4939605504,1507326208,1100348417,2149117,1478592257,4298233,1650521344,1509948161,2991103,1531444736,1005010432] [root59]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done59 : ¬Viable cfg root59 :=
-  close_chunk cfg root59 st59 [] (by decide +kernel)
-    (closed_nil _)
-private def root60 : St := ⟨262111,[23,73,127,126943,262111],1,⟨10632415205704738443303991202178662400,5324738639226211443360771765212506683⟩⟩
-private def st60 : List Step := FivePack.expand cfg 90 [696166663,429823,524221,524287,741679,942079,1074559,1310719,1141609732,524221,524287,1310719,3438583,5527329796,3438583,8596459,10403839,16248703,14000782339,10403839,16248703,40621759,23251517442,16248703,83230711,67911053825,83230711,114525458176,22638753280,20538360320,11049118208,5914363649,16248703,6499481088,5659688193,16248703,5979522560,5979522560,6522986502,3438583,8596459,10403839,16248703,16777183,20968879,16510146053,10403839,16248703,16777183,20968879,40621759,28307889411,16248703,16777183,83230711,82274827009,83230711,133169137408,77613929474,83230711,259979263,123847297793,259979263,153907723520,83193363968,30628901376,24178069762,16777183,20968879,48586721793,20968879,137212630528,33550206208,24964448002,20968879,40621759,33550206208,25997925632,18452613376,14948807168,7152253698,16248703,16777183,8839294209,16777183,10737396992,8589917696,7157840898,16248703,16777183,8059356673,16777183,9932092160,7784612864,7279418882,16777183,20968879,8589917697,20968879,7381045248,6039036928,7247742977,20968879,6039036928,5368033024,1656748545,3438583,2035640832,1155363584,0,1392506118,741679,942079,1048573,1074559,1310719,2991103,1791896322,1048573,1483357,5255971585,16248703,5459564032,3583790337,2966713,5743556354,16248703,16777183,6499481089,16777183,7516177920,6442438144,1823864833,1048573,3958895616,2030037251,1074559,1310719,2991103,2877547521,2149117,5802926850,4298233,16248703,11802023425,16248703,15858734080,6239501824,3481269506,2991103,10485751,4115757569,10485751,4697616385,16248703,4679626240,3523212032,2057878528,1478593025,2149117,1891222785,4298233,2200695296,1803549185,2991103,1914305792,1244298752,617076737,1483357,806946049,2966713,806945792,738589696,550174209,2149117,550173952,838860033,2991103,765722368] [root60]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done60 : ¬Viable cfg root60 :=
-  close_chunk cfg root60 st60 [root59] (by decide +kernel)
-    (closed_cons done59 (closed_nil _))
-private def root61 : St := ⟨429823,[127,8191,126943,429823],1,⟨17435551342085953701679796096650444800,8731778277630957423456692021467757019⟩⟩
-private def st61 : List Step := FivePack.expand cfg 32 [419507203,524287,1048447,1310719,721418756,1048447,1048573,1310719,2621119,922633220,1048573,1310719,2096893,3438583,1325395971,1310719,2096893,3438583,1950349570,2096893,3438583,2885324546,3438583,10485751,3961247489,10485751,3858756096,2684352256,2365744896,1643963905,3438583,2035640832,1430450432,1216347138,2096893,3438583,1543313153,3438583,1705537024,1320415744,1073609217,3438583,1155363584,935294464,922744067,1310719,2621119,3438583,1216347137,3438583,1320415744,796819968,935294464,901774337,3438583,880277248,671006464,486479361,1310719,566230529,2096893,570354688,440401408] [root61]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done61 : ¬Viable cfg root61 :=
-  close_chunk cfg root61 st61 [] (by decide +kernel)
-    (closed_nil _)
-private def root62 : St := ⟨524287,[23,73,127,8191,126943,524287],1,⟨21267426532812408088767255751006617600,10650797741964254529589711788013358811⟩⟩
-private def st62 : List Step := FivePack.expand cfg 52 [545258246,741679,942079,1048447,1048573,1074559,1310719,510274819,1048447,1048573,1483357,620680451,1048573,1483357,2096893,771749634,1483357,2096893,1020549378,2096893,2966713,1241360385,2966713,1376554496,1044282880,872307200,712011265,2096893,771656449,2966713,806945792,637455360,620754945,1483357,712011264,522141440,557710594,1048447,1048573,671005954,1048573,2096893,872412673,2096893,972958208,704555776,671086592,671005956,1048573,1074559,1310719,2096893,771749636,1074559,1310719,2096893,2991103,687717634,2096893,2149117,738106113,2149117,825260800,722103040,964688898,2096893,2991103,1040058881,2991103,909295104,813579776,838756865,2991103,765722368,765722368,550174210,2096893,2149117,570354689,2149117,550173952,550173952,775945474,2096893,2991103,805206785,2991103,765722368,765722368,671005696,671086595,1074559,1310719,2621119,550174209,2149117,550173952,775945473,2991103,765722368,671006464,447016448,608173568] [root62]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done62 : ¬Viable cfg root62 :=
-  close_chunk cfg root62 st62 [] (by decide +kernel)
-    (closed_nil _)
-private def root63 : St := ⟨1048447,[23,73,127,126943,1048447],1,⟨42529660822818953773215964808714649600,21299015501374622618498540980431027291⟩⟩
-private def st63 : List Step := FivePack.expand cfg 3 [402603522,1074559,1310719,275087104,419429888] [root63]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done63 : ¬Viable cfg root63 :=
-  close_chunk cfg root63 st63 [] (by decide +kernel)
-    (closed_nil _)
-private def root64 : St := ⟨1074559,[127,8191,126943,1074559],0,⟨43588878355214884254199490241626112000,21829476166312281981169457013459892827⟩⟩
-private def st64 : List Step := FivePack.expand cfg 1 [275087104] [root64]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done64 : ¬Viable cfg root64 :=
-  close_chunk cfg root64 st64 [] (by decide +kernel)
-    (closed_nil _)
-private def root65 : St := ⟨1310719,[23,73,127,8191,126943,1310719],0,⟨53168566332031020221918139377516544000,26627024827145524746502006429823897307⟩⟩
-private def st65 : List Step := FivePack.expand cfg 1 [377486848] [root65]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done65 : ¬Viable cfg root65 :=
-  close_chunk cfg root65 st65 [] (by decide +kernel)
-    (closed_nil _)
-private def root66 : St := ⟨126943,[23,73,127,8191,126943],1,⟨40564396920800033738646041395200,20314823258948351817973193666853⟩⟩
-private def st66 : List Step := FivePack.expand cfg 103 [367626764,131071,149503,163819,235519,262111,429823,524287,741679,942079,1048447,1074559,1310719,0,1703409158,942079,1048447,1310719,2621119,2990059,2991103,3407177728,3534632454,1310719,2096893,2990059,2991103,10403839,11960239,25233196802,10485751,16248703,116763247362,151895047,259979263,126376678913,259979263,153907723520,128949714432,50955932417,151895047,43745773312,7642726661,2990059,2991103,10403839,11960239,16248703,35001243138,16248703,23920471,201957636610,275085427,532610821,215666974465,532610821,170435462656,161913689344,77939262721,259979263,83193363968,34947483139,16248703,23928823,40621759,200326875650,239288239,324974059,222059485696,207983397632,77640067074,40621759,259979263,251882034432,83193363968,41596681216,8655993857,16248703,10399169792,8228644097,16248703,10399169792,8839294209,29911039,7657225984,4784094210,2991103,16248703,9960896771,16248703,23920471,23928823,13518920706,23920471,23928823,18753648897,23928823,30246032128,18760196864,11481826049,23928823,15314446592,11485835008,4939605504,4785764610,11960239,16248703,4018640128,4939605504,2996305408,3061821184,2852124418,2991103,10485751,3780753921,10485751,3858756096,3019896064,1803329537,2991103,1914305792,1770114817,2991103,1770732800,1770732800,1095012867,429823,524287,2991103,21979238401,16248703,58089956352,6051849475,2991103,16248703,16777183,14445484548,16248703,16777183,23928823,38273023,22358215171,16777183,23928823,38273023,44560197890,23928823,38273023,138399636993,382681183,104089281536,74096572416,32926060289,38273023,48377100800,28168944640,21206359042,23928823,38273023,32926060289,38273023,48377100800,28168944640,18760196865,38273023,22657629440,15921577472,6499481089,16777183,7516177920,6442438144,909295104,625538307,262111,524287,1048447,5666551809,16248703,5979522560,1392506114,1048447,1048573,2281420546,1048573,2096893,6685606913,16248703,7539398144,3355028736,2281694720,771656705,2096893,872307200,0,0,0,272937729,1048447,268402432,331611649,1048447,352278016,0,0,0] [root66]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done66 : ¬Viable cfg root66 :=
-  close_chunk cfg root66 st66 [root58,root60,root61,root62,root63,root64,root65] (by decide +kernel)
-    (closed_cons done58 (closed_cons done60 (closed_cons done61 (closed_cons done62 (closed_cons done63 (closed_cons done64 (closed_cons done65 (closed_nil _))))))))
-private def root67 : St := ⟨14598559,[127,8191,131071,149503,524287,14598559],0,⟨47926478593272370924598313279399753958306086912000,24001583197881435179249515051334185986018421698459⟩⟩
-private def st67 : List Step := FivePack.expand cfg 8 [28262810115,16777183,33292033,67108351,58449426435,33292033,67108351,151895047,122628713216,84824955393,151895047,82630905344,53467056384,32493024000,31138274816] [root67]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done67 : ¬Viable cfg root67 :=
-  close_chunk cfg root67 st67 [] (by decide +kernel)
-    (closed_nil _)
-private def root68 : St := ⟨16121887,[23,8191,131071,149503,524287,16121887],1,⟨52927502446483400934121615534641467414824982937600,26506096398784505878812109226835946322070046402587⟩⟩
-private def st68 : List Step := FivePack.expand cfg 61 [31211973127,16777183,30146329,32243773,41937919,60293119,67108351,120586009,60666293510,30146329,32243773,41937919,60293119,67108351,167751679,98537822976,132454374917,41937919,60293119,67108351,167751679,241172479,595389322242,880273663,2147483647,647881415681,2147483647,824633720320,721554505216,269513581312,271346052869,167751679,241172479,536866807,671006719,880273663,445548459266,536866807,880273663,558341479170,880273663,2147483647,563375144193,2147483647,618475290112,584115551744,408446979584,358864648450,482344957,536866807,447616120065,536866807,558341479169,2147483647,618475290112,446673183232,317825149442,671006719,880273663,311347117569,880273663,239434436096,281687571968,257666579969,880273663,225350057728,239434436096,139569396736,131197828353,482344957,131197828096,91256911617,67108351,162133775873,536866807,154617640192,76210502145,67108351,114889496576,84824955394,167751679,241172479,80520805888,73316433408,56364563968,30869840897,32243773,47978734080,44367431430,41937919,60293119,67108351,120586009,167751679,167771839,48312482561,67108351,65497750528,44375735297,67108351,55834147840,49391746051,120586009,167751679,167771839,36658146560,42944429824,42949590784,30870018304,42944429824,42949590784,32879328257,67108351,39728143616,29905387009,67108351,36506942720,36506942721,120586009,30870018304,30870018304] [root68]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done68 : ¬Viable cfg root68 :=
-  close_chunk cfg root68 st68 [] (by decide +kernel)
-    (closed_nil _)
-private def root69 : St := ⟨16777183,[23,127,3967,8191,131071,149503,16777183],1,⟨55078812556265256923849751480840102154817293516800,27583472697584881515011647154865629713416680523483⟩⟩
-private def st69 : List Step := FivePack.expand cfg 19 [34359670791,29911039,30146329,33292033,41937919,46350427,60293119,67108351,37807553025,67108351,42949344512,38104959744,42081129474,41937919,60293119,48312482560,41481665536,36905368578,46350427,67108351,34113914113,67108351,42949344512,46170545153,151895047,38885132032,31889093633,67108351,36506942720,35693526273,67108351,42949344513,151895047,38885132032,39728143617,151895047,38885132032] [root69]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done69 : ¬Viable cfg root69 :=
-  close_chunk cfg root69 st69 [] (by decide +kernel)
-    (closed_nil _)
-private def root70 : St := ⟨33292033,[23,3967,8191,149503,524287,33292033],1,⟨109296393262588635049096519248503147459171372236800,54735642050432119367050937720840420885010831123333⟩⟩
-private def st70 : List Step := FivePack.expand cfg 3 [24502936066,41937919,60293119,24827247872,22187867648] [root70]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done70 : ¬Viable cfg root70 :=
-  close_chunk cfg root70 st70 [] (by decide +kernel)
-    (closed_nil _)
-private def root71 : St := ⟨41937919,[23,127,3967,131071,149503,524287,41937919],0,⟨137680485275696317311168368280597848659259817984000,68950397914240206869124318572273738374628324733819⟩⟩
-private def st71 : List Step := FivePack.expand cfg 4 [24827247874,46350427,67108351,17798563841,67108351,17179737856,24695873024] [root71]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done71 : ¬Viable cfg root71 :=
-  close_chunk cfg root71 st71 [] (by decide +kernel)
-    (closed_nil _)
-private def root72 : St := ⟨60293119,[127,3967,8191,131071,149503,524287,60293119],0,⟨197939860164399930735724417637934350605718913024000,99128298343573904736301530971815998032623701809019⟩⟩
-private def st72 : List Step := FivePack.expand cfg 2 [21223177729,67108351,22548405760] [root72]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done72 : ¬Viable cfg root72 :=
-  close_chunk cfg root72 st72 [] (by decide +kernel)
-    (closed_nil _)
-private def root73 : St := ⟨67108351,[23,127,3967,8191,149503,524287,67108351],1,⟨220313989568682602933611881319817368106676151910400,110333264385829437576189839876984952518190688259451⟩⟩
-private def st73 : List Step := FivePack.expand cfg 1 [24695873024] [root73]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done73 : ¬Viable cfg root73 :=
-  close_chunk cfg root73 st73 [] (by decide +kernel)
-    (closed_nil _)
-private def root74 : St := ⟨524287,[23,127,3967,8191,131071,149503,524287],1,⟨3282959318814483820636988393334668210995200,1644106325691558679130557683901142981716101⟩⟩
-private def st74 : List Step := FivePack.expand cfg 103 [23239704590,10076179,10403839,11960239,12058531,14598559,16121887,16777183,29911039,30146329,33292033,41937919,46350427,60293119,67108351,38005704450,16777183,67108351,147364614657,67108351,451554779906,536866807,880273663,558341479170,880273663,2147483647,563375144193,2147483647,652835028480,618475290112,436615736832,46170545152,45025933572,12058531,16777183,67108351,83230711,1156901490178,519962623,2147483647,3982355160835,2147483647,4159700983,9796632583,11236359231490,4159700983,9796632583,44416859361536,14577389283328,5723748552449,9796632583,5799606488832,3605160790272,1683627179008,148109642499,67108351,83230711,519962623,367898972163,519962623,536866807,880273663,457567108098,536866807,880273663,558341479170,880273663,2147483647,563375144193,2147483647,584115551744,584115551744,436615736832,446673183233,880273663,422531358208,323940707840,280986880003,519962623,880273663,1039917313,332776078593,880273663,295771950592,239434436096,266218832128,149749235200,52612946945,83230711,65252877056,53267654912,37507309318,12058531,16121887,16777183,33292033,46350427,67108351,221832581121,519962623,249582059008,93466102786,32243773,67108351,614142690050,2147205121,2147483647,584039792897,2147483647,652835028480,755914243584,162133775873,536866807,154617640192,100044721923,33292033,46350427,67108351,425134407169,519962623,598996941569,2147483647,549755813632,170674334977,67108351,1285132940802,536866807,2147483647,13016235064834,6123642367,24494569471,65175742061056,16852263795713,48989138941,17244176907008,1992864824321,6123642367,2057543835136,162133775874,519962623,536866807,166388039169,536866807,171797378048,163207508992,45809837312,34113914113,67108351,42949344512,46170545152,37815553027,16121887,16777183,41937919,91735203844,32243773,41937919,167751679,167771839,583292528642,671006719,2147483647,622694235138,1342013437,2147483647,730055309569,2147483647,996432412160,790273981952,652835028480,223511901440,85888859648,85899181568,98306429443,41937919,151895047,167751679,219512691970,151895047,519962623,330523622145,519962623,432608902144,249582059008,97212829953,167751679,107361074432,99308993792,42944429057,151895047,38885132032,0,0,0,22014524417,67108351,22548405760,22187697920,0,0,19281777409,67108351,19327204864,0,0] [root74]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done74 : ¬Viable cfg root74 :=
-  close_chunk cfg root74 st74 [root67,root68,root69,root70,root71,root72,root73] (by decide +kernel)
-    (closed_cons done67 (closed_cons done68 (closed_cons done69 (closed_cons done70 (closed_cons done71 (closed_cons done72 (closed_cons done73 (closed_nil _))))))))
-private def root75 : St := ⟨4194271,[23,127,149503,1048447,2031103,4194271],1,⟨55928250171140103038250746775047700426529676228925849600,28008879016794995021202497002983410335709926845864646053⟩⟩
-private def st75 : List Step := FivePack.expand cfg 14 [9126733573,10403839,11960239,16248823,29911039,33554167,10154146818,16248823,33554167,12739076865,33554167,13958533376,10737333248,9950918658,16248823,33554167,11959133441,33554167,12884800000,10200466432,11179190018,29911039,33554167,7657225984,11274199808,7657225984,9126733312] [root75]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done75 : ¬Viable cfg root75 :=
-  close_chunk cfg root75 st75 [] (by decide +kernel)
-    (closed_nil _)
-private def root76 : St := ⟨2031103,[23,127,131071,149503,1048447,2031103],1,⟨13334435671110529559897580980691691055451262156800,6677889677799788096954750182566508061999314504443⟩⟩
-private def st76 : List Step := FivePack.expand cfg 96 [5882074120,2096893,2990059,2991103,4194271,10403839,11960239,12058531,16248823,21772897801,10403839,11960239,12058531,16248823,29911039,30146329,33292033,60293119,67108351,44825846019,16248823,67108351,83230711,429621187073,880273663,394362600960,59055348737,83230711,73243025408,57262728960,38027038723,16248823,33292033,67108351,161340329474,67108351,532610821,560477331459,532610821,536866807,2147483647,673220077570,536866807,2147483647,1168222171905,2147483647,1786706394114,5979566863,6123642367,1530769116928,1763609001472,824633720320,738728726273,2147483647,962072673792,618475290112,136348370176,53267252736,46170545152,37815553025,16248823,156251151362,151895047,532610821,191995339264,136348370176,35357438725,29911039,30146329,33292033,60293119,67108351,37807553025,67108351,49391746048,38104959744,42081129473,60293119,47269805056,35693526273,67108351,42949344513,151895047,38885132032,42949344513,151895047,38885132032,20578794497,67108351,20400938496,20740674048,22904918529,60293119,20258487808,20258487809,67108351,20400938496,23622139392,10164243205,4194271,12058531,16248823,23920471,33292033,44728429315,16248823,23920471,33554167,421981906178,275085427,1530910207,563374954497,2147483647,652835028480,416407576064,119264586496,81066867201,275085427,70421869312,11769126146,16248823,23920471,15858851073,23920471,22198196992,14160918528,12739076866,23920471,33292033,15309101313,33292033,14382158080,11186123008,11481826049,33292033,9588105472,8522760448,10160401668,4194271,11960239,16248823,23928823,44654081027,16248823,23928823,33554167,416310741507,239288239,1299905839,1342012159,578120385281,2147483647,721554505216,332775894784,343555112704,118713839360,81066867201,239288239,68915012608,11673193218,16248823,23928823,15858851073,23928823,22205947649,67108351,22548405760,14165862912,12739076865,23928823,15314446592,11485835008,0,5659688194,12058531,16248823,5402221825,16248823,5979566592,6239547904,5549550850,12058531,16248823,5016348673,16248823,5719585536,5979566592,5402221825,16248823,5979566592,5979566592] [root76]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done76 : ¬Viable cfg root76 :=
-  close_chunk cfg root76 st76 [root75] (by decide +kernel)
-    (closed_cons done75 (closed_nil _))
-private def root77 : St := ⟨2096893,[23,127,3967,131071,149503,2096893],1,⟨13766354727349088363260511609906003249478814924800,6894194986739043299127487367490685006939543976433⟩⟩
-private def st77 : List Step := FivePack.expand cfg 95 [5569347594,2990059,2991103,4194271,5077759,10076179,10403839,11960239,12058531,14598559,16121887,9679615237,4194271,12058531,16121887,23920471,33292033,36652953348,16121887,23920471,33554167,46350427,123067567105,275085427,101231436800,75014596866,33554167,46350427,241980944131,519962623,532610821,741606847,282859666690,532610821,1073733343,289740286465,1073733343,292055469056,292055469056,221566101248,189851352832,100858529024,57444733697,46350427,63778187264,34113914112,11190316546,16121887,23920471,11865708546,23920471,32243773,15309101313,32243773,20636014592,13413409280,13012736000,10318007554,23920471,32243773,11864553473,32243773,13413409280,10318007296,10716370945,33292033,9055432960,8522760448,9676128004,4194271,5077759,11960239,23928823,36603015683,11960239,23928823,33554167,1285805636610,519962623,2147483647,18649609901313,24494569471,25474352249601,48989138941,33704527591168,1992864824322,6123642367,6125778943,2057543835137,6125778943,2254286650880,2058261724672,75040788737,33554167,239724456194,519962623,671083339,282859666690,671083339,1073733343,246958668544,274875735808,204009334784,57444733696,20887203587,10155517,23928823,67108351,92574093825,67108351,210018571521,536866807,231926460416,32926060289,67108351,39728143616,21474672128,11099101697,23928823,13017279488,10720112640,8589867016,5077759,10076179,10403839,11960239,14598559,16121887,29911039,33554167,14705189890,10155517,33554167,26973052929,33554167,32748866816,16106000128,8383380736,9654762497,33554167,10200466432,9376827138,16121887,33554167,9544156930,32243773,33554167,9802106881,33554167,10200466432,9663599872,9663599872,7474462208,8770306306,32243773,33554167,8770306049,33554167,9126733312,9126733312,7657225984,8589866752,6986996226,10155517,12058531,8936854786,12058531,33292033,9453888000,8522760448,7138650112,4514128129,12058531,3665793280,5659688193,12058531,5209285120,5358187010,12058531,16121887,4823412225,16121887,4127203072,4385153024,5209285121,16121887,4385153024,3970807808,4901053440] [root77]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done77 : ¬Viable cfg root77 :=
-  close_chunk cfg root77 st77 [] (by decide +kernel)
-    (closed_nil _)
-private def root78 : St := ⟨4194271,[23,127,3967,149503,1048447,4194271],1,⟨27535886971390979013507307737588868136013555302400,13789984563458866941362647292128173871886323266651⟩⟩
-private def st78 : List Step := FivePack.expand cfg 7 [4093608453,5077759,10076179,10403839,11960239,14598559,4468427777,10155517,5199624704,3063158272,3662151168,3635912448,3737231104] [root78]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done78 : ¬Viable cfg root78 :=
-  close_chunk cfg root78 st78 [] (by decide +kernel)
-    (closed_nil _)
-private def root79 : St := ⟨10076179,[23,131071,149503,1048447,10076179],0,⟨66151301962149892738554405646400186095402745856000,33128606346287209967680328245206084889662508904799⟩⟩
-private def st79 : List Step := FivePack.expand cfg 1 [2579501824] [root79]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done79 : ¬Viable cfg root79 :=
-  close_chunk cfg root79 st79 [] (by decide +kernel)
-    (closed_nil _)
-private def root80 : St := ⟨10403839,[23,3967,131071,149503,1048447,10403839],0,⟨68302428242239969916087432701702838983304675328000,34205891610416049602030823244632377909560906667259⟩⟩
-private def st80 : List Step := FivePack.expand cfg 1 [2829843968] [root80]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done80 : ¬Viable cfg root80 :=
-  close_chunk cfg root80 st80 [] (by decide +kernel)
-    (closed_nil _)
-private def root81 : St := ⟨11960239,[23,127,3967,131071,1048447,11960239],0,⟨78520376549424844844709795238701706573888094208000,39323045932243938288178386014293253378552746615659⟩⟩
-private def st81 : List Step := FivePack.expand cfg 1 [3061821184] [root81]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done81 : ¬Viable cfg root81 :=
-  close_chunk cfg root81 st81 [] (by decide +kernel)
-    (closed_nil _)
-private def root82 : St := ⟨12058531,[127,3967,149503,1048447,12058531],1,⟨79165675042749064663833509745567995891038971494400,39646211784596230009290449905166747834732485713711⟩⟩
-private def st82 : List Step := FivePack.expand cfg 1 [3086983936] [root82]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done82 : ¬Viable cfg root82 :=
-  close_chunk cfg root82 st82 [] (by decide +kernel)
-    (closed_nil _)
-private def root83 : St := ⟨1048447,[23,127,3967,131071,149503,1048447],1,⟨6565117133889022698934954084424869950259200,3287814393361532180768159065574964963371781⟩⟩
-private def st83 : List Step := FivePack.expand cfg 103 [3287929611,1310719,2031103,2096893,2990059,2991103,4194271,5077759,10076179,10403839,11960239,12058531,9710576134,2991103,4194271,10485751,12058531,16121887,33292033,88719247361,67108351,146027771650,519962623,536866807,141429833217,536866807,146027771392,146027771392,26993740036,10485751,16121887,33554167,46350427,99923659011,33554167,46350427,151895047,466148392965,151895047,519962623,741606847,880273663,1073733343,1423249612548,519962623,1073733343,2147483647,3086983363,11192280242178,4159700983,8588877823,78811332599555,61740101887,85899272191,137422045183,112613945841665,137422045183,158310196050688,118197398534657,137422045183,158310196050688,94546367085568,20750728820225,61740101887,15805466083072,2594139756546,2147483647,8588877823,4672924415745,8588877823,5496881806592,2473596812800,2095944039425,3086983363,2272019755009,8588877823,2198752722688,1333576812544,598996941571,880273663,1073733343,2147483647,563375144194,1073733343,2147483647,687189339393,2147483647,824633720320,652835028480,635650138881,2147483647,721554505216,618475290112,403434124545,1073733343,446673070592,478868872449,1073733343,532571738112,515392004608,170205912832,104503792128,46688984578,32243773,33554167,77900955393,33554167,303783049986,880273663,1073733343,267603193344,309235202560,81066867200,34896333569,46350427,31889093632,22989811712,13253989124,12058531,16121887,33292033,46350427,16592538369,16121887,20378064897,32243773,26826819072,14961111041,32243773,17540612353,67108351,17179737856,12251468032,11865709312,11190316545,16121887,11865708545,32243773,12897508864,10318007553,32243773,10833907456,8522760448,0,0,4114320899,2991103,4194271,12058531,5790775297,4194271,11642459139,23920471,23928823,33554167,14160918530,23928823,33554167,18760196865,33554167,23085266688,16642866688,14165862913,33554167,16642866688,12347933184,5771316737,16121887,4901053440,3279920384,4115757571,4194271,5077759,11960239,5771316738,5077759,11960239,7555705090,10155517,23928823,9911784450,23928823,33554167,11485835009,33554167,12884800000,10200466432,7657223168,5358187008,4468427777,10155517,5199624704,3253184768,0,3493497858,10155517,12058531,3574741761,12058531,3086983936,3086983936,0,0,0,0] [root83]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done83 : ¬Viable cfg root83 :=
-  close_chunk cfg root83 st83 [root76,root77,root78,root79,root80,root81,root82] (by decide +kernel)
-    (closed_cons done76 (closed_cons done77 (closed_cons done78 (closed_cons done79 (closed_cons done80 (closed_cons done81 (closed_cons done82 (closed_nil _))))))))
-private def root84 : St := ⟨4194271,[23,127,3967,8191,149503,4194271],1,⟨26263474174580884329511151471116229070028800,13152772208284125894167895269983293263165733⟩⟩
-private def st84 : List Step := FivePack.expand cfg 2 [1946141697,5077759,1706126848] [root84]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done84 : ¬Viable cfg root84 :=
-  close_chunk cfg root84 st84 [] (by decide +kernel)
-    (closed_nil _)
-private def root85 : St := ⟨149503,[23,127,3967,8191,131071,149503],1,⟨6261747968319862023614861284894310400,3135889933741555062648049034023622523⟩⟩
-private def st85 : List Step := FivePack.expand cfg 99 [1730877963,524287,912409,942079,1048447,1310719,2031103,2621119,2990059,2991103,4194271,5077759,0,2674427138,1048447,4194271,67551705348,29197087,33292033,67108351,151895047,571424422146,934306783,2147483647,642803066369,2147483647,858993458688,652835028480,260322038016,114889496577,151895047,126376678912,63188339456,3489633280,3051688451,1048447,2031103,4194271,42472735748,16121887,33292033,67108351,151895047,245254956288,60724668160,55834147841,151895047,46176093952,38885132032,5882074114,4194271,16248823,11139983618,16248823,33554167,13519020545,33554167,15032266752,11274199808,6239547904,4093608448,0,2852124420,2031103,2991103,4194271,10485751,4419680005,2991103,4194271,10485751,12058531,16248823,6508640004,4194271,10485751,16248823,23928823,12146608644,10485751,16248823,23928823,33554167,19126009603,16248823,23928823,33554167,31457721090,23928823,33554167,52069118721,33554167,97172867328,42412466944,27566003969,33554167,34359467008,23085266688,15858851074,23928823,33554167,19908780545,33554167,24695866624,18253466624,14165862913,33554167,16642866688,12884800000,7717512450,16248823,23928823,9619302913,23928823,9954390272,8040084224,7019491329,23928823,7274361856,6508639744,6241074946,10485751,16248823,7214196481,16248823,8319397376,6759510272,4865388290,12058531,16248823,4437539073,16248823,4419679744,4939641856,3858729728,4419679744,3110746882,4194271,10485751,4093608449,10485751,4697616384,3355440128,3489633281,10485751,3523212032,2852124160,2339830532,2621119,2990059,2991103,4194271,2558212098,2991103,4194271,2919316481,4194271,4093608448,3288308224,2487728898,2991103,4194271,2775743489,4194271,3892283392,3086983168,2488597505,4194271,3086983169,11960239,3061821184,2684333313,10403839,2663382784,1803329538,2991103,4194271,1914305793,4194271,2281683200,2147466752,1770114818,2991103,4194271,1914305793,4194271,2281683200,2013250048,1770732802,4194271,5077759,2013250049,5077759,1787371008,1543638528,0,1543638528] [root85]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done85 : ¬Viable cfg root85 :=
-  close_chunk cfg root85 st85 [root74,root83,root84] (by decide +kernel)
-    (closed_cons done74 (closed_cons done83 (closed_cons done84 (closed_nil _))))
-private def root86 : St := ⟨2991103,[73,3967,131071,163819,524287,2991103],0,⟨10759971572407666493630212000953186963123339264000,5388596091120977616834695668604928138060056586519⟩⟩
-private def st86 : List Step := FivePack.expand cfg 35 [7226504707,4194271,16777183,23928823,16203373317,16777183,23928823,33554167,37067647,38273023,24964448004,23928823,33554167,37067647,38273023,35606088451,33554167,37067647,38273023,53686667010,37067647,38273023,75914541057,74135293,126919621376,92467623424,42701929217,74135293,51005081344,48377100800,31138266882,37067647,38273023,34398776321,74135293,43888093184,44090522368,25502540801,74135293,26095622912,30006049792,21057363971,33554167,37067647,38273023,26306466562,37067647,38273023,27281787905,74135293,30840281600,33680260096,21944046849,74135293,21350964224,26331839488,19864066562,37067647,38273023,18978635265,74135293,18978635008,22657629440,14827058688,18371051008,8321482753,23928823,9188667904,7657223168] [root86]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done86 : ¬Viable cfg root86 :=
-  close_chunk cfg root86 st86 [] (by decide +kernel)
-    (closed_nil _)
-private def root87 : St := ⟨4194271,[23,73,127,3967,163819,524287,4194271],0,⟨15088157244597796719730031637034996238911537152000,7556153136719823392888468179348976129056502433783⟩⟩
-private def st87 : List Step := FivePack.expand cfg 4 [7180591618,16121887,16777183,6448754689,16777183,7247742976,7784612864] [root87]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done87 : ¬Viable cfg root87 :=
-  close_chunk cfg root87 st87 [] (by decide +kernel)
-    (closed_nil _)
-private def root88 : St := ⟨16121887,[23,73,131071,163819,524287,16121887],0,⟨57995661994213604592705232347528930275421585408000,29044247981327993207902991387671403855007544541751⟩⟩
-private def st88 : List Step := FivePack.expand cfg 1 [4127203072] [root88]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done88 : ¬Viable cfg root88 :=
-  close_chunk cfg root88 st88 [] (by decide +kernel)
-    (closed_nil _)
-private def root89 : St := ⟨16777183,[23,73,127,3967,131071,163819,16777183],0,⟨60352974321539051726141549975861686209079148544000,30224790899484677263383965708132496297881695930359⟩⟩
-private def st89 : List Step := FivePack.expand cfg 1 [4831828480] [root89]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done89 : ¬Viable cfg root89 :=
-  close_chunk cfg root89 st89 [] (by decide +kernel)
-    (closed_nil _)
-private def root90 : St := ⟨524287,[23,73,127,3967,131071,163819,524287],0,⟨3597324456925491889827372101054723260416000,1801541468522139697908997339310925815012073⟩⟩
-private def st90 : List Step := FivePack.expand cfg 100 [4718865414,2031103,2991103,4194271,12058531,16121887,16777183,13199875334,4194271,12058531,16248823,16777183,33292033,38273023,108554061829,33554167,38273023,241141567,303792127,382681183,632287941639,241141567,303792127,382681183,1073733343,1224734431,1760559103,2147483647,1994946743558,1073733343,1224734431,2147483647,4261412863,4898908381,4898937727,4895090723587,2147483647,4261412863,4898937727,20665151913216,7772817061889,4898937727,13158154600192,6192257286656,3515700387843,2147483647,4261412863,8522758417,10820996284930,4261412863,8522758417,56870318352384,15545511352576,5386425858560,3000010962688,3435973835012,4261412863,4898908381,4898937727,8522758417,4159138954242,4898908381,4898937727,4781334579712,4781363221504,3605596568320,3605618166785,8522758417,3136375097344,3000010962688,2318208597250,4898908381,4898937727,2273093488640,2273107105280,1802798284032,1802809083392,1292029660419,1073733343,2147483647,3086983363,2078747751937,2147483647,3676492003328,1889785609217,3086983363,1975669352192,1185401611264,1016401221891,1073733343,2147483647,3086983363,1477457079810,2147483647,4261412863,2199023254529,4261412863,2522756414720,1568199933440,1374389533954,3086983363,4261412863,1333576812545,4261412863,1363652115968,1431834721792,839659474688,790267740163,1224734431,1760559103,2147483647,783830035713,2147483647,1030792150528,704223641089,2147483647,962072673792,962072673792,627064028673,2147483647,790273981953,3086983363,790267740928,563378912769,2147483647,721554505216,755914243584,436050518017,241141567,640472001793,2147483647,721554505216,100314891777,303792127,82631458304,92352806400,97966382848,16592538371,16248823,16777183,38273023,24178248450,16777183,38273023,48586721793,38273023,74096572416,30006049792,24964448001,38273023,30006049792,18983419392,18718643972,16777183,33292033,38273023,67108351,24964448003,33292033,38273023,67108351,26100953601,38273023,33680260096,30006049793,67108351,32212008448,25769606656,17045520897,38273023,20820524288,19595787777,67108351,20400938496,17179737856,17179835395,33292033,38273023,67108351,17045520897,38273023,19595787776,19595787777,67108351,20400938496,17179737856,12251468033,38273023,12859735552,14084472320,0,0,4437539074,16121887,16777183,4127203072,4294958848,0,0] [root90]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done90 : ¬Viable cfg root90 :=
-  close_chunk cfg root90 st90 [root86,root87,root88,root89] (by decide +kernel)
-    (closed_cons done86 (closed_cons done87 (closed_cons done88 (closed_cons done89 (closed_nil _)))))
-private def root91 : St := ⟨163819,[23,73,127,3967,131071,163819],0,⟨6861351884699806003241295053586432000,3436174210922909967077187378880128279⟩⟩
-private def st91 : List Step := FivePack.expand cfg 18 [1172932869,429823,524287,2031103,2991103,4194271,7651988995,3438583,4194271,16121887,47191122690,33292033,67108351,82912443392,65497750528,24438992642,16121887,33554167,46643937282,32243773,33554167,154499899648,129149175040,34359467008,6964655104,0,1494891522,2991103,4194271,1387871745,4194271,1543491584,1543491584,1052868096,1207949824] [root91]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done91 : ¬Viable cfg root91 :=
-  close_chunk cfg root91 st91 [root90] (by decide +kernel)
-    (closed_cons done90 (closed_nil _))
-private def root92 : St := ⟨1048573,[73,127,3967,8191,131071,235519,1048573],0,⟨5422999523947349782742056010527921016955469824000,2715842699639943638790233253688709810076877436529⟩⟩
-private def st92 : List Step := FivePack.expand cfg 4 [2147477506,2031103,4194271,3249764609,4194271,3892283392,2684333312] [root92]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done92 : ¬Viable cfg root92 :=
-  close_chunk cfg root92 st92 [] (by decide +kernel)
-    (closed_nil _)
-private def root93 : St := ⟨4194271,[73,127,3967,8191,235519,524287,4194271],0,⟨21691873972943920665552539684742292236530614272000,10863316407786130336955415044238406466522554750683⟩⟩
-private def st93 : List Step := FivePack.expand cfg 1 [1476383232] [root93]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done93 : ¬Viable cfg root93 :=
-  close_chunk cfg root93 st93 [] (by decide +kernel)
-    (closed_nil _)
-private def root94 : St := ⟨524287,[73,127,3967,8191,131071,235519,524287],0,⟨5171785228269392320181557057992970469376000,2590036840200866929427167449179704045475973⟩⟩
-private def st94 : List Step := FivePack.expand cfg 98 [1392506116,1048447,1048573,2031103,4194271,2147219460,1048573,2031103,2096893,4194271,5042081540,2031103,2096893,4194271,16121887,16083931651,16248823,33292033,38273023,22358380291,33292033,38273023,67108351,24502936065,38273023,30006049792,26331839489,67108351,28990807552,23622139392,15980175617,38273023,18371051008,18371051009,67108351,18253471232,15049867781,4194271,16121887,33292033,37067647,38273023,1957326466053,612366631,2147477503,2147483647,4261412863,4898342047,14626232499202,7717486591,16636749061,36966564950275,16636749061,61739892727,137437872127,107419381432322,61739892727,137437872127,311425068720641,137437872127,2120522602662401,4225734261493,2028352445516544,158328428690176,45440561046785,137437872127,48378130988544,37383101218304,17036031038464,2714411563524,2147483647,4261412863,4898342047,7717486591,4672924415748,4261412863,4898342047,7717486591,16636749061,6340982339843,4898342047,7717486591,16636749061,7837347275009,7717486591,10619261549056,7532266912769,16636749061,7187075593984,5589947684352,5094275728641,7717486591,6420948843520,5309630774273,16636749061,4791383729408,4259007759616,3136399866882,4898342047,7717486591,3370059328001,7717486591,3827873349120,3580913778176,2664698073345,7717486591,2840035065344,2840035065344,3195455666435,4261412863,4898342047,7717486591,3750043319298,4898342047,7717486591,3840300164609,7717486591,4568752061696,4198312705280,3134938909953,7717486591,3457433992704,3210474421760,2318208597250,4898342047,7717486591,2116083764225,7717486591,2222636137984,2346115923456,1802589873152,18572413699,32243773,38273023,67108351,22183715586,38273023,67108351,26331839489,67108351,28990807552,22548405760,20820524289,67108351,21474672128,18253471232,14382158082,37067647,38273023,12454729216,16533945856,14233976320,16533945856,7650350081,16121887,7480555520,4385153024,3249764610,2096893,4194271,5569347587,4194271,16248823,16777183,8120108546,16248823,16777183,9619302914,16777183,33554167,10737396994,33554167,38273023,11274199809,38273023,11634998784,11022630400,9126733312,9126787329,33554167,9126733312,5459604225,16777183,5637133312,5368698368,3892283392,3120176641,4194271,3892283392,2684333312,0,1689877505,4194271,1879033344,0] [root94]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done94 : ¬Viable cfg root94 :=
-  close_chunk cfg root94 st94 [root92,root93] (by decide +kernel)
-    (closed_cons done92 (closed_cons done93 (closed_nil _)))
-private def root95 : St := ⟨235519,[73,127,3967,8191,131071,235519],0,⟨9864397484339508667338480106340352000,4940112648608237338379871042348377979⟩⟩
-private def st95 : List Step := FivePack.expand cfg 22 [682062852,262111,524287,1048447,2031103,4374923779,2031103,4194271,16121887,13970773251,16248823,33292033,38273023,20538512131,33292033,38273023,67108351,19708883201,38273023,24494734592,22657629441,67108351,24695873024,20400938496,12784140545,38273023,14084472320,15309209088,6710833409,16121887,5932854272,4127203072,0,872307714,2031103,2096893,1007427073,2096893,1241360385,4194271,1207949824,1006508544,747445760] [root95]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done95 : ¬Viable cfg root95 :=
-  close_chunk cfg root95 st95 [root94] (by decide +kernel)
-    (closed_cons done94 (closed_nil _))
-private def root96 : St := ⟨3438583,[127,3967,131071,262111,524287,3438583],1,⟨8506871888256745115623008724174015058738673457142169600,4260243307797506658517867890457818390084810365178662733⟩⟩
-private def st96 : List Step := FivePack.expand cfg 80 [8307616263,4194271,5077759,10076179,10403839,16121887,16777183,20968879,18114409735,5077759,10076179,10403839,16121887,16777183,20968879,33554167,1168935946754,2147483647,4261412863,1683627179009,4261412863,1772747750912,1159104298496,26762331138,16777183,33554167,65143847169,33554167,264022756608,38654400256,30129517571,16777183,33554167,83230711,76907457282,33554167,83230711,239528519682,83230711,519962623,1508012001540,519962623,1073733343,2147483647,2663382751,20058347749888,2851835758850,2147483647,2663382751,5703716566273,2663382751,11774457030400,4261412401408,2233382992641,2663382751,3068216929024,1832407332352,282859666689,1073733343,274875735808,105203618560,42412466945,83230711,53267654912,33292284160,23989367556,16777183,20968879,32243773,33554167,40533673987,20968879,32243773,33554167,87662328833,33554167,5360039595010,2147483647,8254406143,105032447896577,132070498303,152145214044928,6867665910784,70162449921,33554167,196604844033,671083339,171797334784,68718934016,28853177346,32243773,33554167,44367431425,33554167,91313712640,46170533632,29922221313,33554167,42412466944,29527666688,26843492610,20968879,33554167,35898720513,33554167,49928600320,34359467008,20465625857,33554167,26306466560,21474666752,13486527747,10155517,16777183,33292033,22098404867,16777183,33292033,67108351,40533673986,33292033,67108351,49538544896,46170545152,24502936064,23622139392,17179835394,33292033,67108351,17045520896,17179737856,11718795520,7899724033,16777183,9932092160,9155378177,16777183,11542701568,8254406147,16777183,20968879,32243773,9932092162,20968879,32243773,9394057729,32243773,9802106880,10318007296,7381045248,8254405888,9932092162,20968879,33292033,9394057729,33292033,8522760448,8522760448,7716547328] [root96]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done96 : ¬Viable cfg root96 :=
-  close_chunk cfg root96 st96 [] (by decide +kernel)
-    (closed_nil _)
-private def root97 : St := ⟨16121887,[131071,262111,429823,524287,16121887],1,⟨39884683873601389408727894061670839882724492042253107200,19974263003341091731789709194423786295537793656235471237⟩⟩
-private def st97 : List Step := FivePack.expand cfg 2 [4385153025,16777183,4294958848] [root97]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done97 : ¬Viable cfg root97 :=
-  close_chunk cfg root97 st97 [] (by decide +kernel)
-    (closed_nil _)
-private def root98 : St := ⟨16777183,[127,3967,131071,262111,429823,16777183],1,⟨41505850935649922190619304922919637461009977510042009600,20786144059760691003728215479467784523804790815547931333⟩⟩
-private def st98 : List Step := FivePack.expand cfg 1 [5100263424] [root98]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done98 : ¬Viable cfg root98 :=
-  close_chunk cfg root98 st98 [] (by decide +kernel)
-    (closed_nil _)
-private def root99 : St := ⟨524287,[127,3967,131071,262111,429823,524287],1,⟨2473946219797668201685056617541992593096074854400,1238953169895130249442246381854914768695363865051⟩⟩
-private def st99 : List Step := FivePack.expand cfg 99 [4961184521,2031103,3438583,4194271,5077759,8596459,10076179,10403839,16121887,16777183,15288686598,8596459,10403839,16248823,16777183,20968879,33292033,26958495236,16248823,16777183,33292033,67108351,53474466562,33292033,67108351,92842490369,275086687,101231900672,77308820225,275086687,74823578624,52613245698,33292033,67108351,88423639553,275086687,92429126656,68718951424,29296988928,28990807552,22638753540,16248823,16777183,67108351,83230711,43156873731,16777183,67108351,83230711,175388966146,67108351,83230711,721355659010,536866807,2147483647,1297070205441,2147483647,1786706394112,927712935424,499872173312,49391746049,83230711,61257803008,49272580608,40533673986,67108351,83230711,49391746049,83230711,61257803008,49272580608,23622139393,83230711,23970444544,22638753280,22358380292,16777183,20968879,33292033,67108351,32480626179,20968879,33292033,67108351,50660811522,33292033,67108351,72443463680,62276549632,38352421888,36506942720,26504662786,33292033,67108351,27698971392,26843340288,22904918528,21474672128,21206359043,20968879,33292033,67108351,24156148482,33292033,67108351,26100953600,26843340288,21306900992,21474672128,16439600897,33292033,16512848128,14914830592,0,7650350087,5077759,8596459,10076179,10403839,16121887,16777183,20968879,11049203459,10155517,16777183,33554167,16248827138,16777183,33554167,23085403649,33554167,29527666688,19864066560,13958616065,33554167,15032266752,11274199808,8390143746,16121887,16777183,8254406146,16777183,32243773,10737396994,32243773,33554167,10833907457,33554167,12347933184,10737333248,8254405888,9932092161,33554167,10200466432,6932410881,16777183,7784612864,8156609537,16777183,9932092161,33554167,9663599872,7222605314,16777183,20968879,8321482754,20968879,32243773,7045543168,8770306049,33554167,8589866752,5703534848,8321482753,20968879,7716547328,6710041088,5849578242,10155517,16777183,7474460417,16777183,8321482752,6442438144,5089103618,16121887,16777183,4385153025,16777183,4294958848,5368698368,3869252608,4827381249,16777183,5100263424,0,0] [root99]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done99 : ¬Viable cfg root99 :=
-  close_chunk cfg root99 st99 [root96,root97,root98] (by decide +kernel)
-    (closed_cons done96 (closed_cons done97 (closed_cons done98 (closed_nil _))))
-private def root100 : St := ⟨429823,[127,3967,131071,262111,429823],1,⟨4718677939982735064859498248180375276748800,2363120142012161753852844685935212524238373⟩⟩
-private def st100 : List Step := FivePack.expand cfg 83 [1244767238,524221,524287,1310719,2031103,3438583,4194271,4304037640,2031103,3438583,4194271,5077759,8596459,10076179,10403839,16121887,13272690180,8596459,10403839,16248823,33292033,22832194819,16248823,33292033,67108351,45475814146,33292033,67108351,76707625217,275086687,79224965632,62276549632,24502936064,23622139392,18976602114,16248823,67108351,33277589506,67108351,83230711,42949344513,83230711,53267654912,38619049728,19327204864,18718643970,33292033,67108351,18110865664,18253471232,11718795520,7042217989,4194271,5077759,10076179,10403839,16121887,15728764677,5077759,10076179,10403839,16121887,33554167,1087346139906,2130434143,2147483647,1022608388609,2147483647,1786706394112,1580547963905,4261412863,1704565145088,21925765377,33554167,29527666688,25135674882,33554167,83230711,38654400257,83230711,42614124032,26633827328,20378064898,32243773,33554167,25279117825,33554167,34359467008,24695866624,18253466624,11049203458,10155517,33292033,18523662850,33292033,67108351,19708883200,19327204864,9055432960,6448754432,7657225216,6706704896,6710833413,5077759,8596459,10076179,10403839,16121887,9261832194,10155517,33554167,13973991169,33554167,15569133312,9126733312,7152253697,16121887,6190804480,5481441280,6658456832,5674904064,4955892737,10155517,6012065792,4263843585,16121887,4127203072,3063158272,3828612608,4127203072,0,1656748547,2031103,3438583,4194271,2339830530,3438583,4194271,2860900866,4194271,10485751,3690958337,10485751,4026528256,2852124160,2885658113,10485751,2852124160,2035640833,4194271,2483008256,1879033344,1494891522,3438583,4194271,1650519809,4194271,1879033344,1543491584,1265398273,4194271,1342166529,5077759,1299906304,1207949824] [root100]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done100 : ¬Viable cfg root100 :=
-  close_chunk cfg root100 st100 [root99] (by decide +kernel)
-    (closed_cons done99 (closed_nil _))
-private def root101 : St := ⟨942079,[73,127,3967,131071,524221,524287,942079],0,⟨2842514049829639934298616438709256857288790251667456000,1423531159036894098694492091010278500381039555526724783⟩⟩
-private def st101 : List Step := FivePack.expand cfg 45 [44669893639,16121887,16777183,33292033,37067647,38273023,67108351,73556113,138960717313,67108351,384952768002,536866807,1224734431,472442789889,1224734431,431106519552,313532014336,144325680133,38273023,67108351,73556113,303792127,519962623,6136222160132,2130434143,2147483647,4261412863,8522760703,26155180768513,68718952447,28587084217856,34167466996482,8522760703,68718952447,574561116151554,274842779647,2129762718751,1361930069078785,2129762718751,1465276750500352,545219256000256,40681619848448,10295573476864,6681844390912,346646364163,303792127,519962623,536866807,418017966594,519962623,536866807,598996941570,536866807,2147483647,678599643905,2147483647,824633720320,549755813632,549751610368,407650696193,536866807,523982003456,420903576320,220693209856,136098872833,519962623,141429833216,141429833216,56995960322,37067647,38273023,98451670273,74135293,179110867712,110838674432,55156658434,67108351,74135293,77308820225,74135293,110313315840,68797551872,61236836609,67108351,84824955392,52612946945,73556113,47075912192,35306934016] [root101]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done101 : ¬Viable cfg root101 :=
-  close_chunk cfg root101 st101 [] (by decide +kernel)
-    (closed_nil _)
-private def root102 : St := ⟨12058531,[73,127,3967,524221,1048573,12058531],1,⟨38151213916378106235408718521464314533679835509522418997657600,19106130053889798028831744827949842544676087308469917792718151⟩⟩
-private def st102 : List Step := FivePack.expand cfg 27 [34921505541,16121887,37067647,38273023,73556113,83885839,63777750787,32243773,38273023,83885839,185933702915,83885839,382730239,612366631,502882744321,167771677,9638396880130,4127202943,24494664841,79832513870337,274842779647,79154720538112,8230207386368,171463147008,156765857536,146510699009,83885839,260391326209,167771677,561105418241,2147483647,618475290112,73819538177,167771677,85899098624,37957270530,74135293,83885839,47446587393,83885839,45633896193,167771677,45633895936,34896508928,44090522369,83885839,42949549569,167771677,42949549312,24714853889,83885839,21474774784,30869988608] [root102]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done102 : ¬Viable cfg root102 :=
-  close_chunk cfg root102 st102 [] (by decide +kernel)
-    (closed_nil _)
-private def root103 : St := ⟨16121887,[23,73,131071,524221,1048573,16121887],1,⟨51007004652298405343151305169366658802975232469669058602598400,25544311304263780909436492067652502877262606132478836564212627⟩⟩
-private def st103 : List Step := FivePack.expand cfg 52 [27600670215,30146329,32243773,38273023,48228331,60293119,67108351,83885839,26528769282,32243773,38273023,40756128769,38273023,65523415040,37354470400,37144826373,38273023,48228331,60293119,67108351,83885839,52663679492,48228331,60293119,67108351,83885839,60960610050,67108351,83885839,84824955393,83885839,106031700225,167771677,131532994560,65766497537,167771677,69793017344,55952014337,67108351,77308820224,62276549634,83885839,241172479,65766497537,167771677,75161711104,61740154624,49660416513,167771677,53686936576,40125971202,67108351,83885839,49391746049,83885839,49660416513,167771677,51002589696,37580855808,38587596033,67108351,46170545152,42949344513,83885839,42949549569,167771677,42949549312,33554335488,35517365252,48228331,60293119,67108351,83885839,37811011330,67108351,83885839,46170545153,83885839,45633896193,167771677,45633895936,34896508928,35693526273,67108351,42949344512,42949344513,83885839,38923029248,32212162048,28551171842,67108351,83885839,32212008449,83885839,28185641728,24159121408,27011317249,67108351,30064541184,31138274817,83885839,26843468288,24159121408] [root103]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done103 : ¬Viable cfg root103 :=
-  close_chunk cfg root103 st103 [] (by decide +kernel)
-    (closed_nil _)
-private def root104 : St := ⟨30146329,[73,127,3967,524221,1048573,30146329],0,⟨95378034790945265588521796303660786334199588773806047494144000,47765327511398327136258410350931166395807459999386212829923909⟩⟩
-private def st104 : List Step := FivePack.expand cfg 5 [19293650435,37067647,38273023,73556113,20164799745,74135293,20164799488,24494734592,18830364928] [root104]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done104 : ¬Viable cfg root104 :=
-  close_chunk cfg root104 st104 [] (by decide +kernel)
-    (closed_nil _)
-private def root105 : St := ⟨33292033,[23,73,3967,524221,1048573,33292033],1,⟨105330525377826510693411027222303650995159545863246678537011200,52749535764878071328854352181014874891656394380415133705959693⟩⟩
-private def st105 : List Step := FivePack.expand cfg 20 [22904918533,37067647,38273023,48228331,60293119,83885839,23723293956,48228331,60293119,74135293,83885839,22377945346,74135293,83885839,23723293697,83885839,21474774784,21474774784,20258487809,74135293,21350964224,23723293697,83885839,21474774784,21474774784,26331839491,48228331,60293119,83885839,28551171841,83885839,21474774784,25081937408,22816947968,21606292225,83885839,21474774784,20258487808,21474774784] [root105]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done105 : ¬Viable cfg root105 :=
-  close_chunk cfg root105 st105 [] (by decide +kernel)
-    (closed_nil _)
-private def root106 : St := ⟨37067647,[23,127,131071,524221,1048573,37067647],1,⟨117275947704497120946458118972087121027313132922388701668966400,58731804427394846870985440902919310581996673864465167677513587⟩⟩
-private def st106 : List Step := FivePack.expand cfg 18 [21944046853,48228331,60293119,67108351,74135293,83885839,20834638850,67108351,74135293,22548405762,74135293,83885839,23723293697,83885839,21474774784,21474774784,21350964224,19293797890,67108351,74135293,20400938497,74135293,20164799488,20164799488,22548405762,74135293,83885839,23723293697,83885839,21474774784,21474774784,22537128961,83885839,21474774784,21474774784] [root106]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done106 : ¬Viable cfg root106 :=
-  close_chunk cfg root106 st106 [] (by decide +kernel)
-    (closed_nil _)
-private def root107 : St := ⟨38273023,[23,127,3967,131071,524221,1048573,38273023],1,⟨121089559313743435189486376432989374269693620481498392245043200,60641661492060308127319325457657766651573596908867030195370483⟩⟩
-private def st107 : List Step := FivePack.expand cfg 13 [26331839493,46350427,48228331,60293119,67108351,83885839,20764991233,67108351,22548405761,83885839,21474774784,24692905474,67108351,83885839,26843340289,83885839,21474774784,21474774784,23152557569,67108351,24695873024,26843340289,83885839,22816947968,21474774784] [root107]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done107 : ¬Viable cfg root107 :=
-  close_chunk cfg root107 st107 [] (by decide +kernel)
-    (closed_nil _)
-private def root108 : St := ⟨48228331,[73,127,3967,131071,1048573,48228331],1,⟨152586518073850411066003874480552863937561909580588780198297600,76415341501219760255842517871364518417916794881382010698483951⟩⟩
-private def st108 : List Step := FivePack.expand cfg 4 [20834638850,67108351,73556113,21474672129,73556113,18830364928,18830364928] [root108]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done108 : ¬Viable cfg root108 :=
-  close_chunk cfg root108 st108 [] (by decide +kernel)
-    (closed_nil _)
-private def root109 : St := ⟨60293119,[73,127,3967,131071,524221,1048573,60293119],0,⟨190757524946308151325903195750599699191983100758524864495616000,95531385453887708663544325746578449943647211135748331318016499⟩⟩
-private def st109 : List Step := FivePack.expand cfg 4 [19293797890,67108351,73556113,20400938497,73556113,18830364928,18830364928] [root109]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done109 : ¬Viable cfg root109 :=
-  close_chunk cfg root109 st109 [] (by decide +kernel)
-    (closed_nil _)
-private def root110 : St := ⟨67108351,[23,73,127,3967,524221,1048573,67108351],1,⟨212319799186799895570970259597714446100479084574733462247833600,106329774489785321399260726854414741222032438976476033123344371⟩⟩
-private def st110 : List Step := FivePack.expand cfg 3 [22548405762,73556113,83885839,18830364928,21474774784] [root110]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done110 : ¬Viable cfg root110 :=
-  close_chunk cfg root110 st110 [] (by decide +kernel)
-    (closed_nil _)
-private def root111 : St := ⟨1048573,[23,73,127,3967,131071,524221,1048573],1,⟨3163835690478584477398137561144616486789588940803276800,1584449221376119365520704373356078161152140945565419021⟩⟩
-private def st111 : List Step := FivePack.expand cfg 105 [21758939152,10076179,10403839,12058531,14598559,16121887,29911039,30146329,33292033,37067647,38273023,46350427,48228331,60293119,67108351,73556113,83885839,33051194628,12058531,38273023,48228331,67108351,242256707329,612366631,205755187712,48377100802,48228331,67108351,55559037185,67108351,84824955392,59055348736,35496051457,67108351,46170545152,39728143616,37620281607,12058531,37067647,38273023,48228331,67108351,83230711,106569487,223874682883,83230711,519962623,612366631,1023141744901,519962623,612366631,2147477503,2147483647,2663382751,2746411182596,2147477503,2147483647,2663382751,4159700983,4672911046403,2147483647,2663382751,4159700983,17175709616896,10428000501505,4159700983,51983445896192,7121408082688,5703716566274,2663382751,4159700983,12024069760001,4159700983,59938772079872,8519067613184,4261412401409,4159700983,6189635062528,3460871217664,1854670500098,2147483647,2663382751,3195455666433,2663382751,5454607874048,2471619192832,1271306681602,2147483647,2663382751,1683627179009,2663382751,2088092076544,1448880216320,1477468748801,2663382751,1704564960512,1107967224320,249582059009,612366631,225350919936,195957321728,46853505540,48228331,67108351,74135293,83230711,55559037187,67108351,74135293,83230711,77308820226,74135293,83230711,126919621377,83230711,292780297217,536866807,369364363008,114525458176,72356045825,83230711,114525458176,69247951360,55834147842,74135293,83230711,75914540033,83230711,105203618560,73243025408,54563575553,83230711,69247951360,53267654912,52663679491,48228331,67108351,83230711,66362183170,67108351,83230711,92341090817,83230711,133169137409,519962623,133110431488,81233173760,65497750529,83230711,85228248064,61257803008,42440931074,67108351,83230711,52612946945,83230711,65252877056,49272580608,46170545154,83230711,106569487,53267654913,106569487,39217571072,32397123840,42614124033,106569487,28986900224,27281788672,0,24992732675,33292033,38273023,67108351,27698971393,38273023,39191575552,31843154945,67108351,39728143616,27917073920,0,20578794499,37067647,38273023,67108351,20164799746,67108351,74135293,20400938497,74135293,21350964224,20164799488,24494734593,67108351,24695873024,20400938496,0,0,0,0,17798563841,67108351,17179737856,0,0,0,18830364928,21474774784] [root111]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done111 : ¬Viable cfg root111 :=
-  close_chunk cfg root111 st111 [root102,root103,root104,root105,root106,root107,root108,root109,root110] (by decide +kernel)
-    (closed_cons done102 (closed_cons done103 (closed_cons done104 (closed_cons done105 (closed_cons done106 (closed_cons done107 (closed_cons done108 (closed_cons done109 (closed_cons done110 (closed_nil _))))))))))
-private def root112 : St := ⟨16121887,[23,73,524221,524287,1310719,4194271,16121887],0,⟨267422074338384044668835478461441463363256811708467586677440774144000,133924986134074688578444216101436351630686571267196382909913111064751⟩⟩
-private def st112 : List Step := FivePack.expand cfg 75 [46688984581,16777183,32243773,33554167,38273023,48228331,155413392129,48228331,769278794242,2147483647,2684352511,996432412161,2684352511,1073741004288,773093522944,70162449923,33554167,38273023,48228331,163391841793,48228331,1094586570501,1073733343,1224734431,2147483647,2684352511,4127202943,1597715214085,1224734431,2147483647,2684352511,4127202943,4898937727,2371085858307,2147483647,2684352511,4127202943,5188320491010,2684352511,4127202943,11240764768513,4127202943,85473507632386,85899280351,98771621887,127818129161986,98771621887,171798560701,214927049225985,171798560701,351843452315648,167675395244032,124847330064896,7528018167808,3693669054977,4127202943,5216784519680,3037621365760,2473901161219,2684352511,4127202943,4898937727,3393021573634,4127202943,4898937727,4226255813633,4898937727,4781363221504,3605618166784,3037621365761,4898937727,3135320145152,2429873112576,1975683447810,4127202943,4898937727,2443304142081,4898937727,2273107105280,1802809083392,1782951671297,4898937727,1489277068800,1410894065152,1254128057347,2147483647,2684352511,4127202943,1992864824322,2684352511,4127202943,2619928050689,4127202943,3235727107072,2443304142080,1589136686337,4127202943,1782951671296,1320704941568,1580547963908,2684352511,4127202943,4898908381,4898937727,1846834527235,4127202943,4898908381,4898937727,2047092659714,4898908381,4898937727,1881180818176,1881192087040,1646033215744,1646043076096,1650881177090,4898908381,4898937727,1410885613568,1410894065152,1332503079424,1332511061504,1245539565057,4127202943,1254669694466,4898908381,4898937727,1254120545536,1254128058112,1122599200256,138395250945,48228331,552947286017,2147483647,549755813632,98771621888,68718934018,38273023,48228331,138395250945,48228331,466539429633,1073733343,532571738112,93370048768,65523415041,48228331,87968475648,49385810944] [root112]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done112 : ¬Viable cfg root112 :=
-  close_chunk cfg root112 st112 [] (by decide +kernel)
-    (closed_nil _)
-private def root113 : St := ⟨33554167,[23,73,127,3967,524221,524287,1310719,33554167],0,⟨556580296877054789323533943955918089981555763643209060001496694784000,278735445187987391986689264553937407109154129225500033212934099101191⟩⟩
-private def st113 : List Step := FivePack.expand cfg 13 [38654400262,37067647,38273023,46350427,48228331,73556113,106569487,42701929218,48228331,74135293,47070850817,74135293,58122069504,51005081344,48377100802,46350427,48228331,45238016512,55559037184,34113914112,37811011329,73556113,30599342848,29422445056,27281788672] [root113]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done113 : ¬Viable cfg root113 :=
-  close_chunk cfg root113 st113 [] (by decide +kernel)
-    (closed_nil _)
-private def root114 : St := ⟨38273023,[23,127,3967,524221,524287,1310719,4194271,38273023],0,⟨634854396041130955805387825495762791671611207861117813752816730112000,317935119789893183079662621817610048935174564112783218777548275073679⟩⟩
-private def st114 : List Step := FivePack.expand cfg 3 [35517365250,46350427,48228331,31889093632,37811011328] [root114]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done114 : ¬Viable cfg root114 :=
-  close_chunk cfg root114 st114 [] (by decide +kernel)
-    (closed_nil _)
-private def root115 : St := ⟨46350427,[73,524221,524287,1310719,4194271,46350427],0,⟨768838463722854128422902000576644207169363333661844311697642225664000,385034350711144487335937313788506904396766264482593349074458543888171⟩⟩
-private def st115 : List Step := FivePack.expand cfg 1 [25214632192] [root115]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done115 : ¬Viable cfg root115 :=
-  close_chunk cfg root115 st115 [] (by decide +kernel)
-    (closed_nil _)
-private def root116 : St := ⟨48228331,[73,127,3967,524287,1310719,4194271,48228331],0,⟨799988226274755540405157727718816065069363223236475900435382665216000,400634154081626081331740330345672435359281560299327032684327380639163⟩⟩
-private def st116 : List Step := FivePack.expand cfg 2 [30866131713,73556113,20007262720] [root116]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done116 : ¬Viable cfg root116 :=
-  close_chunk cfg root116 st116 [] (by decide +kernel)
-    (closed_nil _)
-private def root117 : St := ⟨73556113,[23,524221,524287,1310719,4194271,73556113],0,⟨1220113214168877203801561870480326676594859203419883364215823532032000,611032778830507306217681101706870401886237988376450618622549433429249⟩⟩
-private def st117 : List Step := FivePack.expand cfg 1 [22361058304] [root117]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done117 : ¬Viable cfg root117 :=
-  close_chunk cfg root117 st117 [] (by decide +kernel)
-    (closed_nil _)
-private def root118 : St := ⟨106569487,[127,524221,524287,1310719,4194271,106569487],0,⟨1767723081945459885822735308412441799161055853773689283588279762944000,885275840774126054939447185558812808726043133643974706866820705339551⟩⟩
-private def st118 : List Step := FivePack.expand cfg 1 [27281788672] [root118]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done118 : ¬Viable cfg root118 :=
-  close_chunk cfg root118 st118 [] (by decide +kernel)
-    (closed_nil _)
-private def root119 : St := ⟨4194271,[23,73,127,3967,524221,524287,1310719,4194271],0,⟨16587515949644610151666819572338020420639121901136367321088000,8307029204092218769331667943177889265114348665711177786441073⟩⟩
-private def st119 : List Step := FivePack.expand cfg 103 [28843888138,10485751,16121887,16777183,33554167,37067647,38273023,46350427,48228331,73556113,106569487,82700327432,33554167,37067647,38273023,46350427,48228331,73556113,106569487,303792127,221873148422,48228331,73556113,106569487,303792127,519962623,741606847,6712255592197,2147483647,4261412863,4898908381,4898937727,8522758417,57819617944579,85899272191,97978857343,98771621887,67345029397505,98771621887,82177989409793,313532612461,80264348790016,58003483546881,98771621887,72695913708544,67954875857920,12341051651074,4898908381,4898937727,31383533622786,85899272191,98771621887,34359708876289,98771621887,36347956854272,33187264953856,31383149588226,85899272191,98771621887,34359708876289,98771621887,36347956854272,33187264953856,9484286625536,9484343439361,8522758417,12681864524288,7500027406848,470934301697,1073733343,532571738112,283048557313,1073733343,292055469056,223591005185,519962623,232943255040,224623853056,189851352832,160011479554,48228331,74135293,932342718977,2147483647,1271310318849,4261412863,1295469510144,386072055808,189194200067,46350427,48228331,519962623,929698691585,2147483647,1271310318848,858253050882,519962623,2147483647,1630602785539,2147483647,4159700983,4261412863,2473901161218,4159700983,4261412863,2662208628993,4261412863,3136399866880,2727304232192,1730435608833,4261412863,1977295568384,1704565145088,1099511627265,4261412863,1159104298496,183026843136,111982631424,128094446850,73556113,303792127,177711568896,116656176640,84736642048,78435142144,77770784512,0,48586721799,33554167,37067647,38273023,46350427,48228331,73556113,106569487,73013867270,37067647,38273023,46350427,48228331,73556113,106569487,125140376066,48228331,74135293,387826309121,1073733343,395133870080,232488278784,138395250947,46350427,48228331,519962623,387428820225,1073733343,395133870080,402618552322,519962623,1073733343,507483520001,1073733343,584110938369,2147483647,584115551744,429493337088,141429833216,89734426624,104944848130,73556113,303792127,117689780736,92352806400,75321459712,68204471552,63459811330,48228331,74135293,82566902529,74135293,126919621376,85403857408,69809993730,46350427,48228331,84543178752,93370048768,48204443904,55559037185,73556113,50606605568,43545218560,39217571072,0,30840282114,48228331,74135293,33181091585,74135293,36771105280,34398775808,0,0,0,0,0] [root119]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done119 : ¬Viable cfg root119 :=
-  close_chunk cfg root119 st119 [root112,root113,root114,root115,root116,root117,root118] (by decide +kernel)
-    (closed_cons done112 (closed_cons done113 (closed_cons done114 (closed_cons done115 (closed_cons done116 (closed_cons done117 (closed_cons done118 (closed_nil _))))))))
-private def root120 : St := ⟨10485751,[23,73,127,3967,131071,524221,524287,10485751],0,⟨41469074619866777878750032583552650448458639247307867947008000,20767718581808182411851381674394786493186073726716668566564313⟩⟩
-private def st120 : List Step := FivePack.expand cfg 76 [14428393224,12058531,16121887,16777183,33292033,37067647,38273023,46350427,48228331,17943093764,16121887,16777183,37067647,38273023,22183716355,16777183,32243773,38273023,40533673986,32243773,38273023,58812641793,38273023,120024199936,56950257920,28374520065,38273023,37354470400,26331839488,24964448003,37067647,38273023,73556113,27281787905,74135293,28467952384,30006049792,18830364928,17199388160,20820524288,16508812292,16777183,32243773,38273023,48228331,23085403652,32243773,38273023,48228331,67108351,26826819075,38273023,48228331,67108351,33680260098,48228331,67108351,35496051457,67108351,42949344512,39728143616,28551171841,67108351,30064541184,28990807552,26331839490,48228331,67108351,26236211969,67108351,28990807552,27917073920,20834638849,67108351,21474672128,22548405760,19088313347,38273023,48228331,67108351,22657629442,48228331,67108351,20062985473,67108351,21474672128,22548405760,16976372224,19327204864,17758682626,48228331,67108351,15433065728,18253471232,13889759232,19327314695,33292033,37067647,38273023,46350427,48228331,67108351,73556113,18110865667,37067647,38273023,48228331,17792470529,48228331,14661412352,20820524289,48228331,20062985472,16204718848,17792470530,48228331,67108351,15433065728,18253471232,20820524291,46350427,48228331,67108351,15573743104,19291332097,67108351,20400938496,21474672128,14090529536,16976372224,18253471232,18830364928,13849485571,37067647,38273023,48228331,11861646848,14696840705,48228331,12346452736,12346452736,13640893953,48228331,12346452736,15309209090,46350427,48228331,11865709312,13889759232,11865709312,13118105856] [root120]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done120 : ¬Viable cfg root120 :=
-  close_chunk cfg root120 st120 [] (by decide +kernel)
-    (closed_nil _)
-private def root121 : St := ⟨1310719,[23,73,127,3967,131071,524221,524287,1310719],0,⟨3954802156284716430328509827769400844923534263189504000,1980565682115490098119951701541910206830781479239462063⟩⟩
-private def st121 : List Step := FivePack.expand cfg 67 [10975303689,2991103,4194271,10485751,12058531,16121887,16777183,33292033,37067647,38273023,76297303044,23928823,37067647,38273023,67108351,468192874499,519962623,1039917313,1224734431,598996941570,1224734431,2147483647,568276775937,2147483647,618475290112,618475290112,449244279041,1224734431,372319266816,431106519552,143285002242,67108351,74135293,417544372481,536866807,523982003456,358994400768,157961105410,67108351,519962623,430713716738,519962623,536866807,540761127681,536866807,678599643905,2147483647,755914243585,2684352511,773093522944,549751610368,158068637184,107373361408,0,0,12347935748,16121887,16777183,37067647,38273023,13413409795,16777183,32243773,38273023,17179835394,32243773,38273023,22183715585,38273023,26331839488,20820524288,14961110529,38273023,16533945856,14084472320,15569225730,37067647,38273023,14233976320,16533945856,10675482112,12859735552,11865708547,16777183,32243773,38273023,13958616067,32243773,38273023,48228331,15477010946,38273023,48228331,17758682626,48228331,67108351,14661412352,17179737856,13118105856,14696840705,48228331,12346452736,12346452736,11865708289,38273023,12859735553,48228331,12346452736,11634998784,13153311237,33292033,37067647,38273023,46350427,48228331,11718795522,37067647,38273023,10082399744,12247367168,11861646848,13472103938,46350427,48228331,11865709312,12346452736,11865709312,12346452736,9588105473,37067647,9489317632,9489317632,11022630400] [root121]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done121 : ¬Viable cfg root121 :=
-  close_chunk cfg root121 st121 [root119,root120] (by decide +kernel)
-    (closed_cons done119 (closed_cons done120 (closed_nil _)))
-private def root122 : St := ⟨4194271,[23,73,127,524221,524287,2031103,4194271],1,⟨25704170223531315809243075485728487112763826789768737954201600,12872653816355235423493409918062102113451890846147778689081201⟩⟩
-private def st122 : List Step := FivePack.expand cfg 67 [10133358598,10403839,16248823,16777183,29911039,33554167,38273023,11985222404,16248823,16777183,33554167,38273023,14298963972,16777183,33554167,38273023,48228331,19327314691,33554167,38273023,48228331,21474666755,38273023,48228331,83230711,26331839490,48228331,83230711,26236211969,83230711,26633827328,26633827328,20834638848,21307062016,20820524289,48228331,20062985472,16976372224,15569133314,38273023,48228331,17758682625,48228331,14661412352,13118105856,15309209089,48228331,13118105856,12346452736,13958616067,33554167,38273023,48228331,15569133314,38273023,48228331,17758682625,48228331,14661412352,13118105856,15309209089,48228331,12346452736,12346452736,11811066625,38273023,12859735553,48228331,12346452736,11634998784,11959133444,16777183,29911039,33554167,38273023,13958616068,29911039,33554167,38273023,48228331,11485838850,33554167,38273023,12347933185,38273023,13472103936,12247367168,15569133315,38273023,48228331,60293119,17146314242,48228331,60293119,14661412352,15435038464,13889759232,15435038464,15309209089,48228331,13118105856,12346452736,9092955649,33554167,9126733312,12347933186,38273023,48228331,12859735553,48228331,12346452736,12346452736,12247367168,11542701571,29911039,33554167,38273023,9092955649,33554167,9126733312,12347933186,38273023,48228331,12859735553,48228331,12346452736,12346452736,12247367168,7657225984,10200466433,38273023,10410262016,10410262016] [root122]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done122 : ¬Viable cfg root122 :=
-  close_chunk cfg root122 st122 [] (by decide +kernel)
-    (closed_nil _)
-private def root123 : St := ⟨2031103,[23,73,127,131071,524221,524287,2031103],1,⟨6128398497649011749653593158891098887426429852372172800,3069103979298246446997204023789140499851318821828102831⟩⟩
-private def st123 : List Step := FivePack.expand cfg 78 [6369538822,2991103,4194271,10403839,12058531,16248823,16777183,11260035845,4194271,16248823,16777183,23928823,38273023,46617759750,16248823,16777183,23928823,33554167,38273023,167771839,182124455684,167771839,239288239,382730239,436701037,230854050305,436701037,216603714304,199087814656,171463147008,167693198080,166850623747,239288239,382730239,436701037,176116143616,153092095488,146731548160,94221946115,33554167,38273023,167771839,368276107269,167771839,382730239,671083339,1073733343,1224734431,607561891330,1073733343,2147483647,738728539649,2147483647,962072673792,755914243584,440905235201,1073733343,463852804096,365069336321,1224734431,313532014336,377954136577,1224734431,313532014336,313532014336,260600695810,167771839,765460459,405336762880,232699979264,91267880192,73013867267,38273023,167771839,239288239,147580776450,167771839,239288239,155692266496,153144472832,64424386048,61257789184,65523415042,167771839,239288239,59055687168,61257789184,42949590784,14298963971,16777183,23928823,38273023,19327314691,23928823,38273023,67108351,23354531074,38273023,67108351,28168944641,67108351,31138274816,24695873024,20820524289,67108351,21474672128,18253471232,17611613442,38273023,67108351,18983419393,67108351,19327204864,17179737856,15309209088,13958616066,23928823,38273023,16463030017,38273023,18983419393,67108351,19327204864,15309209088,13017279489,38273023,14084472320,11634998784,0,6658456835,12058531,16248823,16777183,6559840770,16248823,16777183,7279472641,16777183,9126787328,7247742976,7279472641,16777183,8321482752,7247742976,6559840770,16248823,16777183,7019491329,16777183,7784612864,6979308032,6759510273,16777183,7516177920,6710873088] [root123]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done123 : ¬Viable cfg root123 :=
-  close_chunk cfg root123 st123 [root122] (by decide +kernel)
-    (closed_cons done122 (closed_nil _))
-private def root124 : St := ⟨2991103,[73,3967,131071,524221,524287,2991103],1,⟨9024982108209106791398107192901890521891909049044172800,4519714716482090195501005092881931402064188414830022831⟩⟩
-private def st124 : List Step := FivePack.expand cfg 39 [4450760963,4194271,5077759,16777183,6710833411,5077759,16777183,23928823,8693123076,10155517,16777183,23928823,33554167,11699155460,16777183,23928823,33554167,38273023,14763920899,23928823,33554167,38273023,17611613442,33554167,38273023,21474666753,38273023,26331839488,20820524288,16106000129,38273023,18983419392,15921577472,13017279490,33554167,38273023,14495399937,38273023,16533945856,14084472320,11811066625,38273023,12859735552,11634998784,9932092163,23928823,33554167,38273023,11102973698,33554167,38273023,11811066625,38273023,12859735552,11634998784,10200466433,38273023,10410262016,9797893888,8805806593,33554167,9126733312,8589866752,6979308033,23928823,7274361856,6508639744,5199625218,10155517,16777183,6012065793,16777183,6442438145,23928823,6891500800,5368698368,4563393536] [root124]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done124 : ¬Viable cfg root124 :=
-  close_chunk cfg root124 st124 [] (by decide +kernel)
-    (closed_nil _)
-private def root125 : St := ⟨5077759,[23,73,127,131071,524221,524287,5077759],0,⟨15320996244122529374133982897227747218566074630930432000,7672762214824892967248867096662021707114081762178996143⟩⟩
-private def st125 : List Step := FivePack.expand cfg 4 [3980962818,10155517,12058531,4224694785,12058531,3665793280,3279920384] [root125]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done125 : ¬Viable cfg root125 :=
-  close_chunk cfg root125 st125 [] (by decide +kernel)
-    (closed_nil _)
-private def root126 : St := ⟨10076179,[23,73,131071,524221,524287,10076179],0,⟨30402601921930644226797122311686310886842054345752576000,15225639007485797414536751825594092437779552211192180483⟩⟩
-private def st126 : List Step := FivePack.expand cfg 1 [2740720640] [root126]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done126 : ¬Viable cfg root126 :=
-  close_chunk cfg root126 st126 [] (by decide +kernel)
-    (closed_nil _)
-private def root127 : St := ⟨10403839,[23,73,3967,131071,524221,524287,10403839],0,⟨31391242115509936665732546757919619206580553214066688000,15720750584720858083947955427988825632591082264153648303⟩⟩
-private def st127 : List Step := FivePack.expand cfg 2 [3329228289,12058531,3086983936] [root127]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done127 : ¬Viable cfg root127 :=
-  close_chunk cfg root127 st127 [] (by decide +kernel)
-    (closed_nil _)
-private def root128 : St := ⟨12058531,[73,127,3967,524221,524287,12058531],1,⟨36383902248556712483247456566216895072431545612920422400,18221077649233575563009675843217251011304017277261495187⟩⟩
-private def st128 : List Step := FivePack.expand cfg 1 [3279920384] [root128]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done128 : ¬Viable cfg root128 :=
-  close_chunk cfg root128 st128 [] (by decide +kernel)
-    (closed_nil _)
-private def root129 : St := ⟨524287,[23,73,127,3967,131071,524221,524287],1,⟨3017274594333432335150535452094574619234874163200,1511052851233170571358126113638323856471739159377⟩⟩
-private def st129 : List Step := FivePack.expand cfg 105 [3680067084,912409,942079,1048573,1074559,1310719,2031103,2991103,4194271,5077759,10076179,10403839,12058531,60535227141,29197087,33292033,38273023,67108351,133211713,192314791938,67108351,303792127,1181934751238,536866807,934306783,1224734431,2130434143,2147483647,4261412863,3966520540420,2130434143,2147483647,4261412863,4898937727,8268232832257,4898937727,18581840321024,11127657878019,4261412863,4898937727,29664240391,40047793099776,25953779212289,29664240391,30376182160384,9967184771072,5863704099329,4898937727,7289619337472,4546214210560,2033051559685,1224734431,2130434143,2147483647,4261412863,4898937727,3465277630211,2130434143,2147483647,4261412863,7324797524480,10425543473665,4261412863,47417650338048,4909147618048,2454260132610,2147483647,4898937727,5188320491009,4898937727,6192257286656,2194724101632,3435973835010,4261412863,4898937727,4159138954241,4898937727,4546214210560,3370469155840,2318208597249,4898937727,2194724101632,1802809083392,1410894064387,2130434143,2147483647,4261412863,1567999528961,2147483647,2954937498112,2473901161217,4261412863,2727304232192,1500017327616,1261217012482,2147483647,4898937727,1889785609217,4898937727,1567660072448,1254128058112,1683627179010,4261412863,4898937727,1840930356737,4898937727,1567660072448,1489277068800,1227286904320,194426961152,133043432961,133211713,168379604992,131482195457,67108351,313311914753,536866807,395133969664,92341090818,133211713,303792127,91649658368,77770784512,57547459840,0,0,14438984452,16121887,16777183,33292033,34385887,16766762243,16777183,32243773,34385887,28722536963,32243773,34385887,67108351,40756128771,34385887,67108351,137543551,74823689985,67108351,137437902849,536866807,137437902592,52612946945,137543551,61619510784,41813239296,39612541697,67108351,52612946944,32212008448,22183715586,34385887,67108351,28609057793,67108351,32212008448,22548405760,22006967553,67108351,22548405760,21206359043,33292033,34385887,67108351,21306900993,34385887,26958535168,25308012545,67108351,26843340288,20400938496,13316813057,34385887,15955051520,16505225728,0,0,0,4831800070,5077759,10076179,10403839,14598559,16121887,16777183,5199625218,10155517,16777183,6012065793,16777183,6442438144,5368698368,3708033536,4327996929,16777183,4294958848,3737231104,4127203072,4563393536,0,0,0,0] [root129]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done129 : ¬Viable cfg root129 :=
-  close_chunk cfg root129 st129 [root101,root111,root121,root123,root124,root125,root126,root127,root128] (by decide +kernel)
-    (closed_cons done101 (closed_cons done111 (closed_cons done121 (closed_cons done123 (closed_cons done124 (closed_cons done125 (closed_cons done126 (closed_cons done127 (closed_cons done128 (closed_nil _))))))))))
-private def root130 : St := ⟨524221,[23,73,127,3967,131071,524221],1,⟨5754994572321762724209853080929898489446400,2882110087095752081127562029267030951505071⟩⟩
-private def st130 : List Step := FivePack.expand cfg 59 [1266517769,524287,741679,912409,942079,1074559,1310719,2031103,2991103,4194271,0,1518958595,1483357,2031103,4194271,2539506947,2031103,2966713,4194271,4907144708,2966713,4194271,12058531,16248823,13064436227,12058531,16248823,48228331,17943093761,16248823,36989047040,18718643970,48228331,67108351,16204718848,19327204864,12346452736,8589867010,16248823,33554167,11179190017,33554167,11811066624,8589866752,4244602625,16248823,4159698688,4939641856,3749925122,4194271,12058531,5771316736,3086983936,3288308224,2112346881,4194271,2684333312,1677708288,1357664513,4194271,1409274880,1612838914,2031103,4194271,2079849473,4194271,2483008256,1744816640,1237891843,2031103,2149117,4194271,1592384514,2149117,4194271,2200695810,4194271,4298233,2885658113,4298233,3782444800,2750868992,1811924992,1581750018,4194271,4298233,1744816641,4298233,2200695296,1719292928,1275058176,1656748547,2031103,2991103,4194271,2079849474,2991103,4194271,2201451521,4194271,2684333312,2483008256,1627159809,4194271,1744816640,1744816640,1494891522,2991103,4194271,1387871745,4194271,1476383232,1476383232,1100725761,4194271,1073733376,1207949824] [root130]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done130 : ¬Viable cfg root130 :=
-  close_chunk cfg root130 st130 [root129] (by decide +kernel)
-    (closed_cons done129 (closed_nil _))
-private def root131 : St := ⟨2031103,[23,73,127,131071,262111,1048573,2031103],1,⟨12258316755637525411717300672217257430600549492431257600,6138974911124697735625240528015189054522037329600987503⟩⟩
-private def st131 : List Step := FivePack.expand cfg 5 [2567313922,2991103,4194271,2919316481,4194271,3489633280,3086983169,10403839,2663382784] [root131]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done131 : ¬Viable cfg root131 :=
-  close_chunk cfg root131 st131 [] (by decide +kernel)
-    (closed_nil _)
-private def root132 : St := ⟨4194271,[23,73,127,3967,262111,1048573,4194271],1,⟨25313679031355024156150717110035734633952681852193996800,12677114080112085451254128035199984939660470213703029071⟩⟩
-private def st132 : List Step := FivePack.expand cfg 2 [2281683201,5077759,2112347648] [root132]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done132 : ¬Viable cfg root132 :=
-  close_chunk cfg root132 st132 [] (by decide +kernel)
-    (closed_nil _)
-private def root133 : St := ⟨5077759,[23,73,127,131071,262111,1048573,5077759],0,⟨30645791889093813529293251680543143576501373731078144000,15347441811536703972841695235689119832081763331902606959⟩⟩
-private def st133 : List Step := FivePack.expand cfg 1 [1868615168] [root133]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done133 : ¬Viable cfg root133 :=
-  close_chunk cfg root133 st133 [] (by decide +kernel)
-    (closed_nil _)
-private def root134 : St := ⟨1048573,[23,73,127,3967,131071,262111,1048573],1,⟨6035297432153905172614154997586168620907914854400,3022483306422519062610434098130517780005266758801⟩⟩
-private def st134 : List Step := FivePack.expand cfg 99 [2030037254,1074559,1310719,2031103,2991103,4194271,5077759,2854028547,2031103,2149117,4194271,4907144707,2149117,4194271,16248823,14691736578,16248823,33292033,20538512131,33292033,67108351,68771743,21306900993,68771743,23107305472,21474672129,68771743,23107305472,22006957568,13849485568,7180591617,16248823,8319397376,4679660800,4401391619,4194271,4298233,16121887,6710833410,4298233,16121887,13479258626,16121887,33554167,14961111042,32243773,33554167,19088313345,33554167,23085266688,18253466624,15032266752,6190804480,6877172737,16121887,5932854272,4127203072,3489633280,3166696965,2031103,2991103,4194271,10485751,12058531,4907144709,2991103,4194271,10485751,12058531,16248823,7226504708,4194271,10485751,16248823,23928823,13153233669,10485751,16248823,23928823,33554167,38273023,20300413700,16248823,23928823,33554167,38273023,31457721091,23928823,33554167,38273023,49006229506,33554167,38273023,81066867201,38273023,202331268352,78383151104,42412466945,38273023,61236836608,44090522368,27566003970,33554167,38273023,34359467009,38273023,48377100800,33680260096,24695866625,38273023,30006049792,24494734592,18718643971,23928823,33554167,38273023,22205947650,33554167,38273023,26306466561,38273023,31843154944,26331839488,19864066561,38273023,24494734592,19595787776,16463030018,33554167,38273023,18253466625,38273023,20820524288,17758682624,14495399937,38273023,15921577472,14084472320,8724144642,16248823,23928823,10399246594,23928823,38273023,11485835009,38273023,12247367168,10410262016,9571528960,8059416065,23928823,8422945536,7274361856,7180591618,10485751,16248823,8220828417,16248823,9619302913,33554167,9663599872,7539453696,5704248322,12058531,16248823,5402221825,16248823,5719585536,5719585536,4630475777,16248823,4679660800,5199623168,3780753922,4194271,10485751,4831800065,10485751,5368704512,3858756096,3892283393,10485751,4026528256,3187667969,12058531,3086983936,3086983936,0,2057878530,4194271,5077759,2483008257,5077759,2274835968,1868615168,0,0] [root134]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done134 : ¬Viable cfg root134 :=
-  close_chunk cfg root134 st134 [root131,root132,root133] (by decide +kernel)
-    (closed_cons done131 (closed_cons done132 (closed_cons done133 (closed_nil _))))
-private def root135 : St := ⟨2031103,[23,73,127,131071,262111,524287,2031103],1,⟨11690464150014710847033495654305044212998366822400,5854599451945355960553285777924082590837297288411⟩⟩
-private def st135 : List Step := FivePack.expand cfg 4 [1689877506,2991103,4194271,1627159809,4194271,1811924992,1744816640] [root135]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done135 : ¬Viable cfg root135 :=
-  close_chunk cfg root135 st135 [] (by decide +kernel)
-    (closed_nil _)
-private def root136 : St := ⟨2991103,[73,3967,131071,262111,524287,2991103],1,⟨17215954515852266389808339201525099140997342822400,8621773481951486482802110355903199990202964808411⟩⟩
-private def st136 : List Step := FivePack.expand cfg 3 [1292156417,4194271,1342166529,5077759,1299906304] [root136]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done136 : ¬Viable cfg root136 :=
-  close_chunk cfg root136 st136 [] (by decide +kernel)
-    (closed_nil _)
-private def root137 : St := ⟨4194271,[23,73,127,3967,262111,524287,4194271],1,⟨24141051591356474751568050619255993982258459443200,12089872693758169866336562199484427826827955911227⟩⟩
-private def st137 : List Step := FivePack.expand cfg 2 [1409274881,5077759,1299906304] [root137]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done137 : ¬Viable cfg root137 :=
-  close_chunk cfg root137 st137 [] (by decide +kernel)
-    (closed_nil _)
-private def root138 : St := ⟨524287,[23,73,127,3967,131071,262111,524287],1,⟨5755719131080787023723795361687557216665600,2882472947923052627342525602061580624339237⟩⟩
-private def st138 : List Step := FivePack.expand cfg 100 [1392506122,741679,912409,942079,1048573,1074559,1310719,2031103,2991103,4194271,5077759,1969899268,1048573,1483357,2031103,4194271,4162315524,1483357,2031103,4194271,12058531,39555973633,67108351,49391746048,12011494659,4194271,12058531,16248823,148966931713,272937871,148478201601,545875741,148478201344,15241982977,16248823,22358380288,15858851072,6241074944,3665793280,3037915139,2031103,2966713,4194271,5882074117,2966713,4194271,12058531,16248823,16777183,15407277571,12058531,16248823,16777183,21994760450,16248823,16777183,44964850176,44560197888,22358380290,16777183,67108351,40533673985,67108351,46170545152,23622139392,23085403649,67108351,23622139392,11139983619,16248823,16777183,33554167,13519020546,16777183,33554167,17179835393,33554167,21474666752,14495399936,13153311233,33554167,14495399936,10737333248,5595158274,16248823,16777183,6239547905,16777183,7247742976,6174003200,6239547905,16777183,6979308032,6174003200,4746740739,4194271,12058531,16777183,7180591617,16777183,7784612864,4051666176,4563393536,3892283392,2567313921,4194271,3288308224,2147466752,1664233986,1048573,4194271,3288324865,4194271,4093608448,1744816640,1823864835,1048573,2031103,4194271,3539982338,2031103,4194271,6857003522,4194271,16248823,12146608643,16248823,33554167,38273023,15078907650,33554167,38273023,16642866689,38273023,18983419392,15921577472,12347933185,38273023,13472103936,12247367168,7279472640,4831800065,16121887,4127203072,2567313921,4194271,2885658112,2080358400,0,1478593027,2031103,2149117,4194271,1884863490,2149117,4194271,2716483586,4194271,4298233,3489633281,4298233,4470162178,16248823,16777183,4679660801,16777183,4563393536,4563393536,3369814528,2281683200,1891222786,4194271,4298233,2281683201,4298233,2750868992,2200695296,1610599936,1803549187,2031103,2991103,4194271,2339830530,2991103,4194271,2488597505,4194271,3086983169,10485751,3019896064,2684333312,1914305793,4194271,2080358400,2013250048,0,0,0,1299906304] [root138]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done138 : ¬Viable cfg root138 :=
-  close_chunk cfg root138 st138 [root134,root135,root136,root137] (by decide +kernel)
-    (closed_cons done134 (closed_cons done135 (closed_cons done136 (closed_cons done137 (closed_nil _)))))
-private def root139 : St := ⟨262111,[23,73,127,3967,131071,262111],1,⟨10978163015519689605186072085738291200,5497891322735548711569284765904133851⟩⟩
-private def st139 : List Step := FivePack.expand cfg 25 [759073289,429823,524221,524287,741679,912409,942079,1074559,1310719,2031103,0,0,0,723878658,1483357,2031103,878147074,2031103,2966713,1104919810,2966713,4194271,1186684929,4194271,1207949824,1073733376,949348096,779943424,671532800,829029377,2031103,909934080,636138754,2031103,2149117,682450433,2149117,756488960,687717376,901774338,2031103,2991103,974929409,2991103,813579776,765722368,779943425,2991103,765722368] [root139]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done139 : ¬Viable cfg root139 :=
-  close_chunk cfg root139 st139 [root100,root130,root138] (by decide +kernel)
-    (closed_cons done100 (closed_cons done130 (closed_cons done138 (closed_nil _))))
-private def root140 : St := ⟨2096893,[127,3967,131071,429823,524287,2096893],1,⟨20750411938465646664416740443936396066030403142968934400,10391838652070617294290969066061767081516713119772810511⟩⟩
-private def st140 : List Step := FivePack.expand cfg 4 [1241360386,3438583,4194271,1265398273,4194271,1275058176,1207949824] [root140]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done140 : ¬Viable cfg root140 :=
-  close_chunk cfg root140 st140 [] (by decide +kernel)
-    (closed_nil _)
-private def root141 : St := ⟨3438583,[127,3967,131071,524287,1048447,3438583],1,⟨34027487553026980462492034896696060234954693828568678400,17041021991943766051798982248539085798113200792566788141⟩⟩
-private def st141 : List Step := FivePack.expand cfg 1 [1045328896] [root141]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done141 : ¬Viable cfg root141 :=
-  close_chunk cfg root141 st141 [] (by decide +kernel)
-    (closed_nil _)
-private def root142 : St := ⟨1048447,[127,3967,131071,429823,524287,1048447],1,⟨9895784879190672806740226470167970372384299417600,4955826860059439033985505729697112385570800760827⟩⟩
-private def st142 : List Step := FivePack.expand cfg 98 [1023284229,1048573,1310719,2031103,2096893,3438583,1442836230,1310719,2031103,2096893,3438583,4194271,5077759,1950349572,2031103,2096893,3438583,4194271,2794797572,2096893,3438583,4194271,10485751,4059584771,3438583,4194271,10485751,5886853891,4194271,10485751,16248823,10133358595,10485751,16248823,33554167,13253989122,16248823,33554167,16638794753,33554167,19864066560,14495399936,11959133441,33554167,12347933184,10200466432,7214196481,16248823,7799435008,6499528960,5771316738,10485751,16248823,6710880513,16248823,7019491328,5719585536,4362072321,16248823,4419679744,3356056834,4194271,10485751,4294933506,10485751,16248823,4697616385,16248823,4939641856,4419679744,3523212032,3288308225,10485751,3355440128,2684352256,2650472450,3438583,4194271,3356056834,4194271,10485751,4294933506,10485751,16121887,4697616385,16121887,4127203072,4127203072,3523212032,3288308225,10485751,3187667968,2365744897,4194271,2684333312,2281683200,1689877507,2096893,3438583,4194271,2180768514,3438583,4194271,2695848706,4194271,10403839,3288308225,10403839,2829843968,2663382784,2684333314,8596459,10403839,2200693504,2663382784,2035640833,4194271,2281683200,1879033344,1744614915,3438583,4194271,5077759,2035640834,4194271,5077759,2281683201,5077759,2112347648,1787371008,1879033345,5077759,1624882688,1462394368,1540485122,4194271,5077759,1677708289,5077759,1299906304,1299906304,1476383233,5077759,1299906304,1299906304,1279261700,2031103,2096893,3438583,4194271,1592384515,2096893,3438583,4194271,1945916674,3438583,4194271,2365744897,4194271,2885658113,10485751,2852124160,2281683200,1760554497,4194271,2013250048,1677708288,1543313154,3438583,4194271,1760554497,4194271,1946141696,1677708288,1375432961,4194271,1476383232,1342166528,1202412803,2096893,3438583,4194271,1442662146,3438583,4194271,1540485121,4194271,1677708288,1476383232,1265398273,4194271,1275058176,1207949824,0,0] [root142]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done142 : ¬Viable cfg root142 :=
-  close_chunk cfg root142 st142 [root140,root141] (by decide +kernel)
-    (closed_cons done140 (closed_cons done141 (closed_nil _)))
-private def root143 : St := ⟨524287,[127,3967,8191,131071,429823,524287],1,⟨9438508041591640984331341630837171106611200,4726826306012072173400759151103596448433541⟩⟩
-private def st143 : List Step := FivePack.expand cfg 31 [838859013,1048447,1048573,1310719,2031103,2621119,0,1023407108,1310719,2031103,2621119,3438583,1279261699,2031103,3438583,4194271,1592384514,3438583,4194271,1760554497,4194271,2013250048,1677708288,1375432961,4194271,1476383232,1342166528,1202412803,2621119,3438583,4194271,1132323330,3438583,4194271,1210381057,4194271,1207949824,1140841472,1265398273,4194271,1275058176,1207949824,922633729,3438583,935294464,1045328896,964688898,2031103,3438583,1104919810,3438583,4194271,1155363585,4194271,1207949824,1140841472,990311680,877436417,2621119,754882048,712944128] [root143]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done143 : ¬Viable cfg root143 :=
-  close_chunk cfg root143 st143 [root142] (by decide +kernel)
-    (closed_cons done142 (closed_nil _))
-private def root144 : St := ⟨429823,[127,3967,8191,131071,429823],1,⟨18002525408919603317892726194071142400,9015722888441010693381218971867691643⟩⟩
-private def st144 : List Step := FivePack.expand cfg 12 [495155971,524287,1048447,1310719,0,570354947,1310719,2031103,2096893,650116610,2031103,2096893,714948097,2096893,738106112,704555776,584957441,2096893,603905024,570354688,524287489,2031103,519962368] [root144]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done144 : ¬Viable cfg root144 :=
-  close_chunk cfg root144 st144 [root143] (by decide +kernel)
-    (closed_cons done143 (closed_nil _))
-private def root145 : St := ⟨1048447,[23,73,127,3967,131071,524287,1048447],1,⟨23022876524323148094895181446750228866662400,11529924783130356062810751704066819098956549⟩⟩
-private def st145 : List Step := FivePack.expand cfg 52 [721331205,1048573,1074559,1310719,2031103,2096893,872412677,1074559,1310719,2031103,2096893,2991103,790875139,2031103,2096893,2149117,844938754,2096893,2149117,1006508545,2149117,1272276994,4194271,4298233,1207949825,4298233,1237891072,1237891072,997190144,838756865,2149117,962804224,859646464,1027603459,2031103,2096893,2991103,1202412803,2096893,2991103,4194271,1342011394,2991103,4194271,1244298753,4194271,1275058176,1342166528,1052868096,1140841472,1140709634,2991103,4194271,1005010432,1140841472,909295104,909934082,2096893,2991103,1040058881,2991103,909295104,813579776,905857537,2991103,813579776,765722368,636138755,2031103,2096893,2149117,649952770,2096893,2149117,704555777,2149117,756488960,687717376,637455361,2149117,687717376,653331456,838860035,2031103,2096893,2991103,877436418,2096893,2991103,972958209,2991103,813579776,765722368,872307201,2991103,765722368,765722368,747445761,2096893,805206785,2991103,765722368,738106112] [root145]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done145 : ¬Viable cfg root145 :=
-  close_chunk cfg root145 st145 [] (by decide +kernel)
-    (closed_nil _)
-private def root146 : St := ⟨524287,[23,73,127,3967,8191,131071,524287],1,⟨21959006573834036685553486149766348800,10997146048517813549765273498867199867⟩⟩
-private def st146 : List Step := FivePack.expand cfg 82 [603978504,741679,912409,942079,1048447,1048573,1074559,1310719,2031103,581476100,1048447,1048573,1483357,2031103,721331204,1048573,1483357,2031103,2096893,872412675,1483357,2031103,2096893,1091750660,2031103,2096893,2966713,4194271,1299905795,2096893,2966713,4194271,1643963906,2966713,4194271,1898696193,4194271,2281683200,1744816640,1471489537,4194271,1610599936,1342166528,1342011394,2966713,4194271,1471489537,4194271,1610599936,1342166528,1139217665,4194271,1207949824,1073733376,974929409,2096893,1241360385,4194271,1207949824,972958208,806946051,2031103,2096893,2966713,909934082,2096893,2966713,1073609217,2966713,1139217665,4194271,1207949824,949348096,872307201,2966713,949348096,806945792,714948097,2096893,805206784,738106112,721417986,1483357,2031103,806946050,2031103,2966713,909934081,2966713,949348096,806945792,714948096,617076225,2031103,649952768,584957440,540145922,1048447,1048573,671005954,1048573,2096893,822081025,2096893,905857536,671005696,671086592,648150019,1048447,1048573,2031103,771656707,1048573,2031103,2096893,922744066,2031103,2096893,1104919810,2096893,4194271,1241360385,4194271,1275058176,1073733376,1073609216,812441089,2096893,905857536,805206784,771749633,2031103,812441088,649952768,0,721417988,1074559,1310719,2031103,2621119,636138754,2031103,2149117,649952769,2149117,687717376,653331456,838860034,2031103,2991103,877436417,2991103,765722368,765722368,747445761,2621119,671006464,671006464,515788288,671088129,2031103,714948096,617455104] [root146]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done146 : ¬Viable cfg root146 :=
-  close_chunk cfg root146 st146 [root145] (by decide +kernel)
-    (closed_cons done145 (closed_nil _))
-private def root147 : St := ⟨131071,[23,73,127,3967,8191,131071],1,⟨41883481166523049708468410777600,20975431487940409641599493214341⟩⟩
-private def st147 : List Step := FivePack.expand cfg 18 [411038476,149503,163819,235519,262111,429823,524287,741679,912409,942079,1048447,1074559,1310719,0,0,0,0,0,0,344139009,1048447,369053184,321167873,1048447,335502848,391904769,1048447,436153856,452929026,1074559,1310719,309472768,482344448,309472768,440401408] [root147]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done147 : ¬Viable cfg root147 :=
-  close_chunk cfg root147 st147 [root85,root91,root95,root139,root144,root146] (by decide +kernel)
-    (closed_cons done85 (closed_cons done91 (closed_cons done95 (closed_cons done139 (closed_cons done144 (closed_cons done146 (closed_nil _)))))))
-private def root148 : St := ⟨1310719,[23,127,3967,149503,524221,524287,1310719],0,⟨4510946209512254678343456522299472838740906268950528000,2259084856095643705619299000050508515627578362038416559⟩⟩
-private def st148 : List Step := FivePack.expand cfg 28 [2852124419,2031103,2991103,10485751,4419680004,2991103,10485751,16248823,16777183,6508640004,10485751,16248823,16777183,23928823,7717512451,16248823,16777183,23928823,9619302914,16777183,23928823,11542701569,23928823,13017279488,9954390272,9126787329,23928823,9954390272,8040084224,7019491330,16777183,23928823,8053047809,23928823,8805806592,7274361856,6979308033,23928823,7274361856,6508639744,4865388290,16248823,16777183,4939641857,16777183,5368698368,5100263424,4419679745,16777183,4563393536,4563393536,3110746881,10485751,3355440128,2852124160] [root148]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done148 : ¬Viable cfg root148 :=
-  close_chunk cfg root148 st148 [] (by decide +kernel)
-    (closed_nil _)
-private def root149 : St := ⟨524287,[23,127,3967,149503,524221,524287],1,⟨3441578834161571257281079500045374175064778342400,1723546279634035751079597533911165181574066113361⟩⟩
-private def st149 : List Step := FivePack.expand cfg 82 [1769992712,912409,942079,1048573,1310719,2031103,2990059,2991103,5077759,2676278273,1048573,68550828802,29197087,151895047,590881350404,934306783,2130434143,2147477503,2147483647,777343243267,2130434143,2147477503,2147483647,647651979266,2147477503,2147483647,687192800769,2147483647,1271310318848,996432412160,824631361025,2147483647,1271310318849,4261412863,1295469510144,1030792150528,579478086658,2147477503,2147483647,584113880577,2147483647,618475290112,618475290112,584113880577,2147483647,790273981952,721554505216,63188339456,3053733122,1048573,2031103,42804954114,16121887,151895047,257764448512,38885132032,5882074114,16248823,16777183,6239547905,16777183,7247742976,6442438144,3288324872,1310719,2031103,2990059,2991103,5077759,10076179,10403839,11960239,9725542915,2991103,10485751,16121887,90075751168,13253989123,16121887,46350427,48228331,14961111042,32243773,48228331,17540612353,48228331,14661412352,12346452736,11865709312,12346452736,10318007553,32243773,10833907456,5882074117,2990059,2991103,10403839,11960239,16248823,10183159554,16248823,23920471,12739076866,23920471,48228331,15309101313,48228331,13118105856,12346452736,11481826048,10179299075,11960239,16248823,23928823,11673193218,16248823,23928823,15858851073,23928823,22205947648,14165862912,12739076865,23928823,15314446592,11485835008,5659688193,16248823,6239547904,5549550849,16248823,5979566592,5979566592,4114320897,2991103,5790775296,4115757570,5077759,11960239,4468427777,10155517,5199624704,3253184768,3493497857,10155517,3574741760,2579501824,2829843968,3061821184,0,2339830530,2990059,2991103,2487728897,2991103,2775743488,2488597504,1770114817,2991103,1914305792,1770732801,5077759,1543638528,1543638528] [root149]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done149 : ¬Viable cfg root149 :=
-  close_chunk cfg root149 st149 [root148] (by decide +kernel)
-    (closed_cons done148 (closed_nil _))
-private def root150 : St := ⟨524221,[23,127,3967,149503,524221],1,⟨6564290684054510607301863670435665464524800,3287409910285846780636555043156067538531503⟩⟩
-private def st150 : List Step := FivePack.expand cfg 14 [780040711,524287,912409,942079,1310719,2031103,2990059,2991103,0,715328512,874249217,2031103,1104919808,964688898,2031103,2991103,1202412801,2991103,1005010432,813579776,877436418,2990059,2991103,765455104,765722368,765455104,765722368] [root150]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done150 : ¬Viable cfg root150 :=
-  close_chunk cfg root150 st150 [root149] (by decide +kernel)
-    (closed_cons done149 (closed_nil _))
-private def root151 : St := ⟨262111,[23,127,3967,149503,262111],1,⟨12521967189577145955915363472795238400,6271038188637705816128226536434190043⟩⟩
-private def st151 : List Step := FivePack.expand cfg 38 [536803334,524221,524287,912409,942079,1310719,2031103,0,897579015,912409,942079,1048573,1310719,2031103,2990059,2991103,890511105,1048573,1325395968,1085274882,1048573,2031103,1560276481,2031103,2079849472,1299905792,1207955972,1310719,2031103,2990059,2991103,1656748546,2031103,2991103,2079849473,2991103,2201451520,1627159808,1494891522,2990059,2991103,1387387137,2991103,1292156416,1387871744,1100341505,2991103,909295104,1100725760,1153432578,2031103,2991103,1397398529,2991103,1244298752,1005010432,1039924738,2990059,2991103,908977665,2991103,765722368,909295104,813295873,2991103,765722368,813579776,423357440,557710593,2031103,552459776,587202049,2031103,617455104,552459776] [root151]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done151 : ¬Viable cfg root151 :=
-  close_chunk cfg root151 st151 [root150] (by decide +kernel)
-    (closed_cons done150 (closed_nil _))
-private def root152 : St := ⟨149503,[23,127,3967,8191,149503],1,⟨47773345705565353573721781043200,23925124045300295737791342356613⟩⟩
-private def st152 : List Step := FivePack.expand cfg 78 [325318407,163819,235519,262111,524287,912409,942079,1048447,734864642,524287,2031103,1837244419,1048573,2031103,2991103,4163425539,2031103,2991103,16121887,12020742657,16248823,15858851072,6125778945,23928823,6125778688,4127203072,2567313921,2991103,2919316480,1914305792,779943425,2991103,765722368,482342915,262111,524287,1048447,1602478849,2031103,2339830528,897579011,1048447,1048573,2031103,1207810819,1048573,2031103,2096893,1912596994,2031103,2096893,2794797569,2096893,4562839041,16248823,4679660800,2650472448,1494891521,2096893,1945916672,1442662144,1207955969,2031103,1494891520,1007427072,570354946,2031103,2096893,584957441,2096893,603905024,603905024,0,461372421,912409,942079,1048447,1048573,1310719,364963330,1048447,1048573,419378689,1048573,536869377,2096893,536804608,419428864,452197890,1048447,1048573,536804867,1048573,2031103,2096893,671086594,2031103,2096893,682450433,2096893,738106112,671005696,552459777,2096893,536804608,536804608,536869377,2031103,552459776,536804868,1048573,1310719,2031103,2096893,620754947,1310719,2031103,2096893,713030914,2031103,2096893,747445761,2096893,805206785,2991103,765722368,738106112,649952769,2096893,671005696,637455360,587202050,2031103,2096893,617455105,2096893,603905024,603905024,552459777,2096893,536804608,536804608,536869378,1310719,2031103,587202049,2031103,617455104,552459776,503315968,233576704,271318529,1048447,285177344,335502848] [root152]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done152 : ¬Viable cfg root152 :=
-  close_chunk cfg root152 st152 [root151] (by decide +kernel)
-    (closed_cons done151 (closed_nil _))
-private def root153 : St := ⟨8191,[23,73,127,3967,8191],1,⟨319545602161583326022860800,160031063224820209211797371⟩⟩
-private def st153 : List Step := FivePack.expand cfg 77 [191129612,74167,81919,94207,126943,131071,149503,163819,235519,262111,429823,524287,741679,0,0,0,0,0,0,262110210,429823,524287,275086593,524287,436206593,1048573,503314944,385874945,1048573,402651904,218561538,262111,524287,331308034,524221,524287,410989057,524287,721418754,1048573,2031103,872412673,2031103,1007427072,747445760,486538241,1048573,570423553,2031103,584957440,310377730,1048447,1048573,318727681,1048573,318766080,318766080,255820294,429823,524221,524287,741679,912409,942079,254455042,524221,524287,310338561,524287,486538242,1048573,1310719,570423554,1310719,2031103,650116609,2031103,714948096,584957440,524287489,2031103,519962368,385874946,1048573,1310719,402651905,1310719,419429888,377486848,310338565,524287,741679,912409,942079,1074559,411040774,741679,912409,942079,1048573,1074559,1310719,344139009,1048573,369097472,321167873,1048573,335543296,391904769,1048573,436206080,452983298,1074559,1310719,309472768,482344448,309472768,440401408,189869824,233576704,241172224,275087104,335543557,741679,912409,942079,1048573,1074559,261070848,233576704,301465089,1048573,318766080,352320258,1074559,1310719,275087104,356515328,275087104,189869824,233576704,241172224,178806273,524287,251657728,251657731,741679,912409,942079,189869824,233576704,241172224,189869824] [root153]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done153 : ¬Viable cfg root153 :=
-  close_chunk cfg root153 st153 [root42,root47,root56,root66,root147,root152] (by decide +kernel)
-    (closed_cons done42 (closed_cons done47 (closed_cons done56 (closed_cons done66 (closed_cons done147 (closed_cons done152 (closed_nil _)))))))
-private def root154 : St := ⟨5242807,[23,127,9343,126943,131071,524287,5242807],0,⟨894944863732887532790937347521281762872481800276712357888000,448188441894498488751766727899507910143630673222251148848779⟩⟩
-private def st154 : List Step := FivePack.expand cfg 69 [29936032263,10485613,12058531,16248703,16777183,33292033,67108351,109163611,151679014404,67108351,109163611,259979263,306151423,389322866694,109163611,259979263,306151423,536866807,747440383,880185343,1952555090434,2147483647,4159668223,3435973835009,4159668223,4791937792768,2462523587840,565714876164,306151423,536866807,880185343,2147483647,1107043545347,536866807,2147483647,4261412863,2339918282498,2147483647,4261412863,3917010171905,4261412863,4909147618048,2931852049408,1477468748801,4261412863,1500017327616,1090921692928,798857808642,880185343,2147483647,859060894721,2147483647,1168231103745,4261412863,1159104298496,927712935424,563318619393,2147483647,687194766848,652835028480,558420195331,536866807,747440383,2147483647,678599643906,747440383,2147483647,765378952193,2147483647,996432412160,824633720320,550116121601,2147483647,618475290112,584115551744,472442789890,747440383,880185343,514238983168,478820826368,370730429952,352074137088,174661777409,259979263,228781751296,178865732609,306151423,210632178688,181241642240,89165838338,259979263,306151423,91512700417,306151423,93070032384,88171609600,65082913539,33292033,67108351,109163611,115575739393,306151423,122460569088,84824955394,109163611,306151423,75104564224,88171609600,52398533120,60666293507,33292033,67108351,109163611,104403815426,259979263,306151423,116470709761,306151423,132257414656,112663723520,84824955395,109163611,259979263,306151423,75104564225,259979263,74874027520,83193363969,306151423,83273186816,83273186816,48905297664,34623714048,34359475713,109163611,27945884416,27945884416] [root154]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done154 : ¬Viable cfg root154 :=
-  close_chunk cfg root154 st154 [] (by decide +kernel)
-    (closed_nil _)
-private def root155 : St := ⟨16777183,[23,127,9343,126943,131071,655351,16777183],0,⟨2863857430732077350332033790258290605255045712124810625024000,1434220162624500165467054569676367987306656165115921146095251⟩⟩
-private def st155 : List Step := FivePack.expand cfg 2 [14763920897,33292033,13849485568] [root155]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done155 : ¬Viable cfg root155 :=
-  close_chunk cfg root155 st155 [] (by decide +kernel)
-    (closed_nil _)
-private def root156 : St := ⟨655351,[23,127,9343,126943,131071,524287,655351],0,⟨170699530429664319729224748936310801935238101467136000,85486351470595520443870378577641311256285168083099597⟩⟩
-private def st156 : List Step := FivePack.expand cfg 98 [11607287559,3438223,4194271,5242807,12058531,16248703,16777183,33292033,163245605378,67108351,259979263,584161855492,259979263,536866807,1342158847,2147483647,1622550497284,536866807,1342158847,2147483647,4261412863,44735980166402,33277345663,85898166271,80398067121665,85898166271,108575282166272,54974826413312,2598419527683,2147483647,4261412863,7041480703,5188320491010,4261412863,7041480703,7772817061889,7041480703,10477723285761,33277345663,11181188142593,42949083103,10994965274368,6196503018496,3340947684353,7041480703,3830565502208,2929255972352,2473901161218,4261412863,7041480703,2931852049409,7041480703,3267247046144,2703928589824,1772747750912,798857808642,1342158847,2147483647,987828911105,2147483647,1374389533954,4159668223,4261412863,1397648522753,4261412863,1500017327616,1431834721792,1030792150528,601287163393,2147483647,755914243584,652835028480,203823741952,52743921924,16248703,16777183,33554167,109163611,354185166852,109163611,306151423,880185343,1342158847,1104820439299,1342158847,2079833983,2147483647,1546166991618,2079833983,2147483647,2395968748289,2147483647,4398046509056,2714419329536,1430925779969,2147483647,2199023254528,1683627179008,489842276609,1342158847,536863538689,2079833983,532437499648,309825240576,343592664832,285562280453,109163611,259979263,306151423,747440383,880185343,611612051971,259979263,1342158847,2147483647,5353096351745,2147483647,102819155158532,33277345663,55891768831,85898166271,137437872127,6973853151367424,248722458546179,85898166271,111783537661,137437872127,3243894806636289,10994965282687,3342469445936640,856229349266688,588101118849024,166298849900545,137437872127,266079720437760,134139363195904,730134412545,2147483647,962072673792,755914243584,415966820611,306151423,880185343,1342158847,592709154818,1342158847,2147483647,644236246529,2147483647,790273981952,687194766848,408405999105,1342158847,429490830848,429490830848,386975398402,747440383,1342158847,406607568129,1342158847,408016289280,408016289280,263099014656,253493378560,89119867395,109163611,259979263,306151423,80344417537,259979263,83193363968,91512700417,306151423,93070032384,88171609600,38425590784,0,13891427586,16248703,16777183,18718505729,16777183,30601581568,19327314688,15078796290,16777183,33292033,19327314690,33292033,67108351,19708883200,19327204864,13849485568,0,10653450496] [root156]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done156 : ¬Viable cfg root156 :=
-  close_chunk cfg root156 st156 [root154,root155] (by decide +kernel)
-    (closed_cons done154 (closed_cons done155 (closed_nil _)))
-private def root157 : St := ⟨524287,[23,127,9343,81919,126943,131071,524287],0,⟨260469992354741146329338659127172575860359168000,130443611851657387329645302406864888061947213147⟩⟩
-private def st157 : List Step := FivePack.expand cfg 28 [1967964421,655351,1048573,2991103,3438223,4194271,0,4091648516,2991103,3438223,4194271,12058531,5790775298,4194271,16248703,10133358595,16248703,23928823,33554167,12738982914,23928823,33554167,15314446593,33554167,18253466624,13958533376,11485835009,33554167,12347933184,10737333248,6239501825,23928823,6125778688,5501156610,4194271,16248703,9126733570,16248703,33554167,11179107329,33554167,11274199808,9126733312,5719543296,5771316737,16248703,5979522560,3665793280,2057878529,4194271,2483008256,2035427841,4194271,2483008256,2281683200] [root157]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done157 : ¬Viable cfg root157 :=
-  close_chunk cfg root157 st157 [root156] (by decide +kernel)
-    (closed_cons done156 (closed_nil _))
-private def root158 : St := ⟨131071,[23,127,9343,81919,126943,131071],0,⟨496807083806497852953603094343514587136000,248801919276383712221827553242527257135781⟩⟩
-private def st158 : List Step := FivePack.expand cfg 13 [837431043,524287,655351,2991103,0,1426043652,2991103,3438223,4194271,5242807,1340014081,4194271,1476383233,5242807,1509928192,1265265921,4194271,1342166529,5242807,1342158592,1476383233,5242807,1509928192,1426043392,765722368] [root158]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done158 : ¬Viable cfg root158 :=
-  close_chunk cfg root158 st158 [root157] (by decide +kernel)
-    (closed_cons done157 (closed_nil _))
-private def root159 : St := ⟨126943,[23,127,9343,81919,126943],0,⟨3790337248279555152539086107967488000,1898222484579988801655801460601714011⟩⟩
-private def st159 : List Step := FivePack.expand cfg 7 [231543811,131071,524287,655351,0,335543554,655351,1048573,387967489,1048573,436206080,352320256,251654656] [root159]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done159 : ¬Viable cfg root159 :=
-  close_chunk cfg root159 st159 [root158] (by decide +kernel)
-    (closed_cons done158 (closed_nil _))
-private def root160 : St := ⟨81919,[23,127,3967,9343,81919],0,⟨29858341065978345983576113152000,14953345080705425282652855695877⟩⟩
-private def st160 : List Step := FivePack.expand cfg 36 [140244996,94207,126943,131071,524287,307516932,126943,131071,524287,655351,3497795072,3112862466,2031103,4194271,6369538819,4194271,16248823,23928577,12146608643,16248823,23928577,33554167,15078907650,23928577,33554167,15314289154,33554167,47857153,18253466625,47857153,20674289920,16080003328,16642866688,10720002305,33554167,11811066624,12347933184,6759510273,23928577,6125715712,6125715712,4093608448,461372418,655351,1048573,608165634,1048573,2031103,771749633,2031103,812441088,617455104,536869377,2031103,552459776,387967488,0,268433410,524287,655351,385874946,655351,1048573,450881281,1048573,503314944,402651904,304082688,167771649,655351,167769856] [root160]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done160 : ¬Viable cfg root160 :=
-  close_chunk cfg root160 st160 [root159] (by decide +kernel)
-    (closed_cons done159 (closed_nil _))
-private def root161 : St := ⟨9343,[23,127,3967,9343],1,⟨364481702465555981244825600,182538178941459554958591483⟩⟩
-private def st161 : List Step := FivePack.expand cfg 80 [99683847,40639,81919,94207,126943,131071,186859,235519,317558785,524287,536869890,1048573,2031103,671086593,2031103,682450432,519962368,0,140179716,126943,131071,186859,524287,203108611,131071,186859,524287,587592194,524287,1310719,1073739780,1048573,1310719,2989759,4194271,1560276483,1310719,2989759,4194271,2097150209,4194271,2483008256,1435084289,4194271,1543491584,1543491584,1363147521,4194271,1409274880,956722688,1073733376,713030912,278045954,373717,524287,430521857,524287,897579009,1048573,1325395968,461372417,1048573,570423552,285211905,1048573,285211648,239073282,186859,524287,340830722,373717,524287,514234369,524287,956299266,1048573,2031103,1325395970,2031103,4194271,1689877505,4194271,1946141696,1409274880,1104919809,4194271,1140841472,536869890,1048573,2031103,620754945,2031103,649952768,519962368,335543553,1048573,335543296,137528066,373717,524287,155465985,524287,234880512,176160256,150994432,129989635,131071,186859,235519,195033347,186859,235519,524287,257117698,373717,524287,328870913,524287,511704065,1048573,620754944,360709121,1048573,385874688,229866497,524287,335543553,1048573,335543296,260046337,942079,241172224,137528066,373717,524287,137527553,524287,176160256,142605824,139427073,524287,134217472,136313603,186859,235519,524287,146497282,373717,524287,161445377,524287,218103296,176160256,139427073,524287,167771648,159383040,92681984,82902528] [root161]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done161 : ¬Viable cfg root161 :=
-  close_chunk cfg root161 st161 [root160] (by decide +kernel)
-    (closed_cons done160 (closed_nil _))
-private def root162 : St := ⟨3967,[23,73,127,3967],1,⟨39007031513865152102400,19537426837360543182981⟩⟩
-private def st162 : List Step := FivePack.expand cfg 91 [22641931,7933,8191,9343,10159,18541,20479,26863,29209,40639,74167,81919,0,0,0,60315141,26863,94207,126943,131071,149503,565403138,524287,2031103,2358857985,2031103,5058858242,16248823,16777183,5199623169,16777183,5637133312,5100263424,584957440,82902019,126943,131071,149503,117803010,131071,149503,195033346,149503,524287,361199105,524287,603978497,1048573,721417984,260046336,138738689,524287,192937472,136313602,149503,524287,172227329,524287,226491904,142605824,110033920,75150082,131071,149503,127925250,149503,429823,145914881,524287,184548864,110034688,95681792,90176513,149503,117210112,69369344,31741955,20479,81919,94207,67628547,94207,126943,131071,96467970,126943,131071,146238210,131071,524287,268433409,524287,411040769,1048573,452983296,159383040,150993665,524287,192937472,87336449,131071,136313601,524287,159383040,109050880,34078211,94207,126943,131071,34668034,126943,131071,34528257,131071,58719744,48233984,34528257,131071,41942528,37748224,34668034,126943,131071,34528257,131071,37748224,35651072,35059717,26863,74167,94207,126943,131071,42980610,126943,131071,48745985,131071,77593856,62914048,34413315,94207,126943,131071,34668034,126943,131071,34528257,131071,50331136,44039680,34528257,131071,37748224,35651072,34668034,126943,131071,34528257,131071,46136833,149503,50232832,41942529,149503,43056640,34528257,131071,37748224,37748224,24928770,40639,81919,27959296,27524608,18693633,58417,20562688,22107392,18986752,22281728] [root162]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done162 : ¬Viable cfg root162 :=
-  close_chunk cfg root162 st162 [root37,root153,root161] (by decide +kernel)
-    (closed_cons done37 (closed_cons done153 (closed_cons done161 (closed_nil _))))
-private def root163 : St := ⟨12058531,[73,127,16381,253951,2620927,12058531],0,⟨7105737478028843169563418939398357408722910598660096000,3558553498119146893870174520623211635569709800149844339⟩⟩
-private def st163 : List Step := FivePack.expand cfg 13 [65985519877,32505727,33548287,38273023,66572383,153064063,201410742019,66572383,153064063,303792127,1525977727233,2147483647,2473901161217,6122485471,2253074653184,279188850688,209008983040,190542888193,303792127,194426961152,157775344385,66572383,491823674880,84147491840,61225625088] [root163]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done163 : ¬Viable cfg root163 :=
-  close_chunk cfg root163 st163 [] (by decide +kernel)
-    (closed_nil _)
-private def root164 : St := ⟨32505727,[23,73,127,16381,131071,2620927,32505727],0,⟨19154667392366794915374970584655867693906004419805184000,9592658386395158946395864173648845559135891115832882063⟩⟩
-private def st164 : List Step := FivePack.expand cfg 18 [37446597381,33292033,33548287,38273023,66572383,67108351,45809837315,33548287,38273023,153064063,81052661249,38273023,246108188672,74096572416,39184400128,53677259010,38273023,67108351,92467623425,67108351,129921767424,68718951424,52663679490,66572383,67108351,55388222465,67108351,77308820224,62276549632,39410850561,67108351,46170545152,42949344513,153064063,39184400128] [root164]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done164 : ¬Viable cfg root164 :=
-  close_chunk cfg root164 st164 [] (by decide +kernel)
-    (closed_nil _)
-private def root165 : St := ⟨33548287,[23,73,127,131071,253951,2620927,33548287],0,⟨19769017270535526460380617876503594390657993606692864000,9900324845518504715932243783090570718094271423454450703⟩⟩
-private def st165 : List Step := FivePack.expand cfg 4 [38647626498,38273023,67108351,52663679489,67108351,62276549632,42949344512] [root165]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done165 : ¬Viable cfg root165 :=
-  close_chunk cfg root165 st165 [] (by decide +kernel)
-    (closed_nil _)
-private def root166 : St := ⟨38273023,[23,127,16381,131071,253951,2620927,38273023],0,⟨22553164932041262346107868071308172393176032264323072000,11294626176293328416991402057334027939392212972248476687⟩⟩
-private def st166 : List Step := FivePack.expand cfg 4 [35517365250,66572383,67108351,36215376129,67108351,42949344512,42949344512] [root166]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done166 : ¬Viable cfg root166 :=
-  close_chunk cfg root166 st166 [] (by decide +kernel)
-    (closed_nil _)
-private def root167 : St := ⟨67108351,[23,73,127,16381,253951,2620927,67108351],0,⟨39544973790769214161048592358390858622457937244717056000,19804125162845917929339769509340667216188785370008635919⟩⟩
-private def st167 : List Step := FivePack.expand cfg 1 [31138274816] [root167]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done167 : ¬Viable cfg root167 :=
-  close_chunk cfg root167 st167 [] (by decide +kernel)
-    (closed_nil _)
-private def root168 : St := ⟨2620927,[23,73,127,16381,131071,253951,2620927],0,⟨589270524640050975488842169129572107842224128000,295106717237708879619762516729708754372295414769⟩⟩
-private def st168 : List Step := FivePack.expand cfg 101 [27718491400,8126431,12058531,32505727,33292033,33548287,38273023,66572383,67108351,553575497735,153064063,260045791,303792127,1543221247,1760559103,2064113473,2147483647,3621417720582,1224512503,2064113473,2147483647,3086984191,4261412863,8522760703,63600641259012,24502937023,47848425727,68718952447,94949219803,256113146941698,196023496183,266286891007,640977384387329,1065147564031,835075690200064,455883157403648,92634552207361,68718952447,191681436814080,94557278566914,94949219803,266286891007,88112875976960,97993575890432,56209938123264,6962179883266,3086984191,19592200063,37811286895873,19592200063,334345712257024,7523404824064,9033272157189,3086984191,4261412863,8522760703,19592200063,24502937023,41070152260865,19592200063,123872099737345,266286891007,144860068707584,21831272068355,19592200063,47848425727,68718952447,31347520100610,47848425727,68718952447,32919716899841,68718952447,40681619848448,37383110130944,21436094725633,68718952447,21990064782848,23089568022016,11727318727169,19592200063,13479433643009,47848425727,12249196986112,10658156834049,24502937023,7448892854784,6664798870016,4939174705409,4261412863,8727373543425,19592200063,10031206432256,4909147618048,3272740109824,1017532513797,303792127,1543221247,1760559103,2147483647,3086984191,11970825267459,4294148101,8321465311,23924212771,91286592145410,133143444991,137412739231,123557116951553,137412739231,189079929181697,274825478461,241846421045504,120923210523137,274825478461,149505060282625,532573779967,144860068150784,22101811865859,16642930621,66571722487,68718952447,40209320380161,68718952447,47278639283200,23433246315265,68718952447,25288574500352,23089568022016,11483622129920,1061736217602,2147483647,3086442493,1477468748802,3086442493,4261412863,1827173955586,4261412863,6122485471,1909112962561,6122485471,1567356280576,1567356280576,1568199933441,6122485471,1567356280576,1135810837249,4261412863,1159104298496,1042250988801,2147483647,1477468748802,4261412863,4294148101,1500017327617,4294148101,1305421022464,1305421022464,1374389533955,3086984191,4261412863,4294148101,1284185423361,4261412863,1363652115968,1431834721793,4294148101,1236714652928,1236714652928,889051446784,806871889155,1543221247,2147483647,3086984191,740746198529,2147483647,1030792150529,3086442493,1135810837248,996432412161,3086984191,839659699712,790267952896,518522338816,507041021440,528413049088,584115551744,0,0,30895006466,33548287,38273023,46162442753,38273023,74096572416,44090522368,0,0,26628953089,67108351,30064541184,0] [root168]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done168 : ¬Viable cfg root168 :=
-  close_chunk cfg root168 st168 [root163,root164,root165,root166,root167] (by decide +kernel)
-    (closed_cons done163 (closed_cons done164 (closed_cons done165 (closed_cons done166 (closed_cons done167 (closed_nil _))))))
-private def root169 : St := ⟨32505727,[73,5119,16381,131071,2991103,32505727],0,⟨21860044326275994509791087742832502259777081035456512000,10947511806899512695333181167347882218187702795324357007⟩⟩
-private def st169 : List Step := FivePack.expand cfg 8 [22363939843,33548287,38273023,67108351,27912174594,38273023,67108351,35517365249,67108351,42949344512,30064541184,26331839489,67108351,28990807552,22548405760] [root169]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done169 : ¬Viable cfg root169 :=
-  close_chunk cfg root169 st169 [] (by decide +kernel)
-    (closed_nil _)
-private def root170 : St := ⟨38273023,[5119,16381,131071,253951,2991103,38273023],0,⟨25738540639379772343419059439848084219756667413200896000,12889863105607101421767273055639467627904121861437321743⟩⟩
-private def st170 : List Step := FivePack.expand cfg 2 [20820524289,67108351,21474672128] [root170]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done170 : ¬Viable cfg root170 :=
-  close_chunk cfg root170 st170 [] (by decide +kernel)
-    (closed_nil _)
-private def root171 : St := ⟨2991103,[73,5119,16381,131071,253951,2991103],0,⟨672498223275479155851888250059574185195208704000,336787170054664911673354703537253057536221318641⟩⟩
-private def st171 : List Step := FivePack.expand cfg 98 [17650304774,8126431,23928823,32505727,33548287,38273023,67108351,57416211718,23928823,33548287,38273023,65011447,67108351,153064063,263171981314,153064063,260045791,498180989699,260045791,1224512503,1341904897,1084336405763,1224512503,1341904897,2147483647,1684929203970,1341904897,2147483647,2447634532098,2147483647,8321465311,6295297159425,8321465311,8521180478465,16642930621,10651475597312,2396582009344,2714419329537,8321465311,2796012344320,1245287744257,2147483647,2095944039424,1580547963904,568173801218,1341904897,2147483647,472350523648,549755813632,407939088640,386948136705,1341904897,343527653632,136069021444,65011447,67108351,260045791,436701037,383496478210,436701037,1341904897,426220211970,873402073,1341904897,517054027009,1341904897,429409566976,343527653632,343527653632,364896403459,260045791,436701037,536866807,565859641091,436701037,536866807,2147483647,698721659139,536866807,873402073,2147483647,1425918239234,873402073,2147483647,3464279818754,2147483647,8321465311,10417897582849,8321465311,17042360956930,16642930621,66571722487,26628688993536,17042360956672,3994303349248,2199023254529,8321465311,2130295119616,1006159187969,2147483647,1477468748800,927712935424,738728726273,2147483647,962072673792,618475290112,384296912386,536866807,873402073,549751610369,873402073,558977326593,2147483647,721554505216,475130727424,446673183232,153947108097,436701037,132757115136,111795465472,120024199939,65011447,67108351,260045791,257537950464,248429306882,260045791,536866807,357823008257,536866807,446673183232,292055542784,128982712320,82174468866,67108351,153064063,137437902851,153064063,436701037,536866807,156737600513,536866807,163207508992,111795465472,137437902592,83266850048,84824955394,153064063,260045791,83266850049,260045791,87375385600,83214652928,51429524992,23354531076,32505727,33548287,38273023,67108351,30165314563,33548287,38273023,67108351,42405034498,38273023,67108351,65523415041,67108351,92341090816,52612946944,39803943681,67108351,49391746048,36506942720,29522492418,38273023,67108351,39191575553,67108351,49391746048,34359475712,30006049793,67108351,33285742080,24695873024,0,21470903554,38273023,67108351,26331839489,67108351,28990807552,22548405760,0,18253471232] [root171]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done171 : ¬Viable cfg root171 :=
-  close_chunk cfg root171 st171 [root169,root170] (by decide +kernel)
-    (closed_cons done169 (closed_cons done170 (closed_nil _)))
-private def root172 : St := ⟨8126431,[23,73,127,5119,16381,4194271,8126431],0,⟨7663305240845710149544322528513348659735647542575104000,3837783842290473147791921229443958634947258397197815247⟩⟩
-private def st172 : List Step := FivePack.expand cfg 85 [25484487431,16252861,33548287,33554167,34379203,38273023,65011447,66572383,43167598598,33548287,33554167,34379203,38273023,66572383,153064063,64949483523,33554167,34379203,38273023,131222965251,34379203,38273023,303792127,8920317575426,4261412863,8522758417,42103066560512,11727315581696,1110211985925,1073733343,1929003007,2147483647,3086983363,4261412863,1597715214083,1929003007,2147483647,4261412863,1790114790403,2147483647,3858006013,4261412863,2714419329538,3858006013,4261412863,3395045291265,4261412863,4363686771712,3340947684352,2098755270913,4261412863,2522756414720,1977295568384,2233382992641,4261412863,2522756414720,1704565145088,1141969779971,2147483647,3858006013,4261412863,1580547963906,3858006013,4261412863,1790114789889,4261412863,2045478174208,1704565145088,1172833827841,4261412863,1227286904320,1159104298496,1477468748802,3086983363,4261412863,1481752014081,4261412863,1568199933440,1568199933440,987834675968,1159104298496,121516850688,91311162880,120024199936,64960867076,34379203,38273023,66572383,153064063,91311162881,66572383,144861505280,120024199937,66572383,192793620992,76691385088,58776600064,43455312385,66572383,48997273600,61236836609,66572383,68170120192,42606324992,39184400128,31132810244,33554167,34379203,38273023,65011447,42412466947,34379203,38273023,65011447,43455312385,65011447,57210073088,56950257921,65011447,74893186816,50968974080,28603496705,65011447,35366226944,39191575553,65011447,47848424704,35366226944,31138266884,34379203,38273023,65011447,66572383,28603496706,65011447,66572383,35366226945,66572383,34085060096,25563794944,39191575554,65011447,66572383,47848424705,66572383,48997273600,39410850560,35366226945,66572383,36215376128,28759269376,22002689794,65011447,66572383,22884029185,66572383,17042530048,17042530048,30006049794,65011447,66572383,33285860865,66572383,33019901952,27694111232,26004578561,66572383,23433478656,22368320512] [root172]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done172 : ¬Viable cfg root172 :=
-  close_chunk cfg root172 st172 [] (by decide +kernel)
-    (closed_nil _)
-private def root173 : St := ⟨32505727,[23,73,127,5119,16381,4194271,32505727],0,⟨30653220963382840598177290114053394638942590170300416000,15351136785940245458671198252936582023140077219356165999⟩⟩
-private def st173 : List Step := FivePack.expand cfg 14 [14562565636,33548287,33554167,34379203,38273023,17176722947,33554167,34379203,38273023,19864066562,34379203,38273023,15401882880,24494734592,11001344768,19595787776,17179733507,34379203,38273023,66572383,11001344768,19595787777,66572383,17042530048,17042530048,10451277568,16533945856] [root173]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done173 : ¬Viable cfg root173 :=
-  close_chunk cfg root173 st173 [] (by decide +kernel)
-    (closed_nil _)
-private def root174 : St := ⟨33554167,[23,73,127,5119,16381,253951,33554167],0,⟨31641910187228222722729399762149205354987865921028096000,15846272484700380586511570230967063545868087042359410279⟩⟩
-private def st174 : List Step := FivePack.expand cfg 3 [14495399938,34379203,38273023,10451277568,16533945856] [root174]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done174 : ¬Viable cfg root174 :=
-  close_chunk cfg root174 st174 [] (by decide +kernel)
-    (closed_nil _)
-private def root175 : St := ⟨38273023,[23,127,5119,16381,253951,4194271,38273023],0,⟨36091837771141584012584298397812481243235687205961728000,18074796828400025972819137999042495536648871370826272751⟩⟩
-private def st175 : List Step := FivePack.expand cfg 1 [14084472320] [root175]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done175 : ¬Viable cfg root175 :=
-  close_chunk cfg root175 st175 [] (by decide +kernel)
-    (closed_nil _)
-private def root176 : St := ⟨4194271,[23,73,127,5119,16381,253951,4194271],0,⟨943009827787362294983126977314687264931971072000,472259450955834504445053582494450347876854968337⟩⟩
-private def st176 : List Step := FivePack.expand cfg 100 [13153233672,5200903,7535167,8126431,32505727,33548287,33554167,34379203,38273023,38571272708,32505727,33548287,33554167,38273023,62931087364,33548287,33554167,38273023,153064063,162836653568,162795638785,153064063,193472975360,138291793408,56327575040,61192075266,33554167,38273023,155621324800,133080110336,61202800386,38273023,153064063,133052713984,56327575040,56950257920,23630283527,8126431,15070333,32505727,33548287,33554167,38273023,66572383,189535000325,65011447,66572383,153064063,260045791,303792127,1290478190339,2080366303,2147483647,4261412863,1631007181314,2147483647,4261412863,2473901161217,4261412863,2931852049408,1772747750912,1889785609217,4261412863,2113660780032,1363652115968,951708812033,2147483647,1374389533952,262045675521,260045791,416073265409,1224512503,431028400896,241322493953,303792127,267337071616,194426961152,43643684102,32505727,33548287,33554167,38273023,66572383,153064063,78533836294,33548287,33554167,38273023,66572383,153064063,303792127,242178446849,303792127,267337071616,242087737090,153064063,303792127,406538151170,1073733343,1224512503,446673070593,1224512503,528989401088,431028400896,267337071616,191602074369,66572383,1022086081793,2147483647,1477468748800,99059705600,71021725184,77770784512,73001072386,33554167,38273023,226556108289,303792127,252755049472,181741058560,73013867267,38273023,66572383,153064063,181689966081,66572383,746096988930,1073733343,2147483647,996424542209,2147483647,1477468748800,996432412160,91603598848,68572700160,65523415041,66572383,84147491840,45801799168,39184400128,28605039620,33548287,33554167,38273023,66572383,42405034498,33554167,38273023,64960867073,38273023,138559149056,61236836608,42412466947,38273023,66572383,153064063,61236836609,66572383,68170120192,42606324992,39184400128,37354470401,66572383,39410850560,26628953088,27912174594,33554167,38273023,38654400257,38273023,56950257920,37354470400,27917066754,38273023,66572383,37354470401,66572383,39410850560,26628953088,28168944641,66572383,24498636800,19172846080,0,0,14492859907,33554167,34379203,38273023,17179733506,34379203,38273023,11001344768,19595787776,10451277568,16533945856,0,9901210368,0] [root176]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done176 : ¬Viable cfg root176 :=
-  close_chunk cfg root176 st176 [root172,root173,root174,root175] (by decide +kernel)
-    (closed_cons done172 (closed_cons done173 (closed_cons done174 (closed_cons done175 (closed_nil _)))))
-private def root177 : St := ⟨7535167,[73,127,16381,131071,253951,7535167],0,⟨1694152758340146554530421236247519810046394368000,848432023176500186887237631532144666966010928049⟩⟩
-private def st177 : List Step := FivePack.expand cfg 75 [8680512261,8126431,15070333,32505727,33292033,33548287,12092129029,15070333,16252861,33292033,33548287,38273023,17361023495,16252861,33292033,33548287,38273023,65011447,66572383,67108351,24184257029,33292033,33548287,38273023,66572383,67108351,27698971394,33548287,38273023,38647626497,38273023,65523415040,37354470400,32743128066,38273023,67108351,44090522369,67108351,55834147840,39728143616,31843154946,66572383,67108351,28759269377,67108351,36506942720,36506942720,21303162369,67108351,23622139392,26843340288,15980175618,33548287,38273023,19860585730,38273023,65011447,26331839489,65011447,29125128192,21843845888,19595787777,65011447,20803662848,19860585731,38273023,65011447,67108351,24494734594,65011447,67108351,26004578561,67108351,28990807552,25769606656,20803662849,67108351,21474672128,20400938496,18983419395,65011447,66572383,67108351,19763479554,66572383,67108351,17042530048,20400938496,17042530048,19327204864,16642930432,17042530048,17179737856,15862792195,33292033,33548287,38273023,15447503106,33548287,38273023,19860585729,38273023,24494734592,18371051008,19860585730,38273023,67108351,22657629441,67108351,24695873024,19327204864,18371051010,66572383,67108351,17042530048,19327204864,10653450498,33548287,38273023,11808996865,38273023,12859735552,11022630400,13419314689,38273023,14696840704,12859735552,10368388868,32505727,33292033,33548287,38273023,10401832451,33292033,33548287,38273023,8522760448,10735451649,38273023,11634998784,10410262016,8522760448,10198679041,38273023,10410262016,10410262016,8321466112,8522760448,8588361472] [root177]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done177 : ¬Viable cfg root177 :=
-  close_chunk cfg root177 st177 [] (by decide +kernel)
-    (closed_nil _)
-private def root178 : St := ⟨253951,[23,73,127,5119,16381,131071,253951],0,⟨224832778557843243114210756315920203776000,112596313150922890877831590399011019525647⟩⟩
-private def st178 : List Step := FivePack.expand cfg 80 [7062514439,2620927,2991103,4194271,5200903,7535167,8126431,12058531,0,0,0,10068947973,8126431,12058531,32505727,33548287,38273023,15732770308,12058531,16252861,33548287,38273023,23345315844,16252861,33548287,38273023,65011447,50868806147,33548287,38273023,153064063,129257083648,101822224640,41633424896,31132810242,38273023,65011447,48377100801,65011447,63451172096,38486776320,30006049793,65011447,38486776320,24964395520,24184257027,33548287,38273023,67108351,29522492418,38273023,67108351,39803943681,67108351,49391746048,34359475712,30006049793,67108351,33285742080,24695873024,19860585731,38273023,65011447,67108351,22657629442,65011447,67108351,23924212225,67108351,26843340288,23622139392,19763479553,67108351,20400938496,19327204864,18371051010,65011447,67108351,18723296513,67108351,19327204864,18253471232,11190316547,32505727,33548287,38273023,11962107394,33548287,38273023,13419314689,38273023,16533945856,12859735552,11808996865,38273023,12859735552,11634998784,10401832450,33548287,38273023,10735451649,38273023,11022630400,10410262016,10198679041,38273023,10410262016,9797893888,0,9361648389,12058531,16252861,33292033,33548287,34379203,10611506947,16252861,33548287,38273023,12742242818,33548287,38273023,13956087297,38273023,15921577472,13472103936,10735451649,38273023,11022630400,10410262016,11181968132,33292033,33548287,34379203,38273023,10120777987,33548287,34379203,38273023,10198679042,34379203,38273023,8801075968,10410262016,8801075968,9797893888,11808996866,34379203,38273023,8801075968,12247367168,8801075968,11634998784,8522760448,9661906433,34379203,8801075968,8801075968,7717459712] [root178]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done178 : ¬Viable cfg root178 :=
-  close_chunk cfg root178 st178 [root168,root171,root176,root177] (by decide +kernel)
-    (closed_cons done168 (closed_cons done171 (closed_cons done176 (closed_cons done177 (closed_nil _)))))
-private def root179 : St := ⟨32505793,[73,127,16381,470947,4194271,32505793],0,⟨29803566281146464790727169803842772885976869032317646012416000,14925628230127920149912030569538549075086520247433020614862099⟩⟩
-private def st179 : List Step := FivePack.expand cfg 12 [20803707396,33548287,33554167,38273023,66572383,26301856770,33554167,38273023,34896333569,38273023,52663679488,33680260096,26306466562,38273023,66572383,33680260097,66572383,33019901952,23433478656,26331839489,66572383,22368320512,18107687936] [root179]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done179 : ¬Viable cfg root179 :=
-  close_chunk cfg root179 st179 [] (by decide +kernel)
-    (closed_nil _)
-private def root180 : St := ⟨33548287,[31,73,127,470947,524287,4194271,33548287],0,⟨30759397079394232639915666173366534332228376382206621253632000,15404308380344190092588475731069003667579718208757251018743341⟩⟩
-private def st180 : List Step := FivePack.expand cfg 4 [24691538946,33554167,38273023,31138266881,38273023,39191575552,30006049792] [root180]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done180 : ¬Viable cfg root180 :=
-  close_chunk cfg root180 st180 [] (by decide +kernel)
-    (closed_nil _)
-private def root181 : St := ⟨33554167,[31,73,127,16381,470947,524287,33554167],0,⟨30764788271184014523507541386703781085978478409860830461952000,15407008289680139908379202102203800676487069238127766796076181⟩⟩
-private def st181 : List Step := FivePack.expand cfg 4 [24695866626,38273023,66572383,30006049793,66572383,27694111232,22368320512] [root181]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done181 : ¬Viable cfg root181 :=
-  close_chunk cfg root181 st181 [] (by decide +kernel)
-    (closed_nil _)
-private def root182 : St := ⟨38273023,[31,127,16381,470947,524287,4194271,38273023],0,⟨35091362714102888686572490656728758537371582799015770587136000,17573757162027555544937685229357486775892995947521406075282989⟩⟩
-private def st182 : List Step := FivePack.expand cfg 2 [24494734593,66572383,21303162368] [root182]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done182 : ¬Viable cfg root182 :=
-  close_chunk cfg root182 st182 [] (by decide +kernel)
-    (closed_nil _)
-private def root183 : St := ⟨4194271,[31,73,127,16381,470947,524287,4194271],0,⟨916869352003721699298505669599788052738440077246464000,459168254413233978014688968502892671318202273897241043⟩⟩
-private def st183 : List Step := FivePack.expand cfg 100 [20021180681,16249951,16777183,29198713,32251903,32505793,33548287,33554167,38273023,66572383,27819915779,16777183,33554167,38273023,52736647426,33554167,38273023,113812856323,38273023,275033047,303792127,887212787715,1073733343,1913928607,2147483647,1236940811011,1913928607,2147483647,4261412863,1316782881281,2147483647,1992864824320,1683627179009,4261412863,1909112962560,1227286904320,826817158145,2147483647,1271310318848,1168231103745,4261412863,1227286904320,96811632384,97213480448,101653148928,34896333569,38273023,52663679488,33680260096,30601581574,29198713,32251903,33548287,33554167,38273023,66572383,36907173124,33548287,33554167,38273023,66572383,57434667010,33554167,38273023,124366792706,38273023,303792127,3082229996549,1073733343,2147483647,3737435263,4261412863,8522758417,36416321919745,118663569631,30377873825536,6734508716803,3737435263,4261412863,8522758417,12617581447682,4261412863,8522758417,72966842374400,18545522315264,11318312563968,7090935002880,4305525422850,4261412863,8522758417,6340982339840,4090924039936,3954591136768,2727282693376,106934828544,110838674432,57444733699,38273023,66572383,153064063,110838674433,66572383,176816249088,64974645760,48980499968,52663679489,66572383,58583696896,36215376128,37154192131,33548287,33554167,38273023,53677259010,33554167,38273023,105225867522,38273023,275033047,736218056706,1073733343,2147483647,944885341697,2147483647,1271310318848,927712935424,92411103488,101653148928,53686667010,38273023,153064063,101653148928,46531474944,52663679488,42405034498,33554167,38273023,61202800385,38273023,110838674433,260046847,116500987392,56950257920,42412466947,38273023,66572383,153064063,56950257921,66572383,64974645760,42606324992,39184400128,39191575553,66572383,39410850560,28759269376,21490252548,33548287,33554167,38273023,66572383,27912174594,33554167,38273023,38654400257,38273023,52663679488,35517365248,27917066754,38273023,66572383,35517365249,66572383,36215376128,24498636800,26331839489,66572383,23433478656,18107687936,22189308931,33548287,33554167,38273023,26301856770,33554167,38273023,34896333569,38273023,52663679488,33680260096,26306466561,38273023,33680260096,26331839488,0,0,0,0,18107687936] [root183]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done183 : ¬Viable cfg root183 :=
-  close_chunk cfg root183 st183 [root179,root180,root181,root182] (by decide +kernel)
-    (closed_cons done179 (closed_cons done180 (closed_cons done181 (closed_cons done182 (closed_nil _)))))
-private def root184 : St := ⟨524287,[31,73,127,16381,131071,470947,524287],0,⟨218600355914857619939409191773873523876954112000,109475104115407415976385161689097502597758293133⟩⟩
-private def st184 : List Step := FivePack.expand cfg 41 [8629468169,4194271,8126401,16249951,16777183,29198713,32251903,32505793,33292033,33548287,0,11181927684,16252801,16777183,33548287,38273023,13522330371,16777183,33548287,38273023,19327314691,33548287,38273023,66572383,21470903553,38273023,26331839488,20820524289,66572383,17042530048,17042530048,15029632513,38273023,17146314240,14696840704,13153311234,33548287,38273023,15029632513,38273023,17146314240,14084472320,11272224257,38273023,11634998784,11022630400,8839973122,16777183,33292033,10737396994,33292033,38273023,9055432960,11022630400,8522760448,10737396997,29198713,32251903,33292033,33548287,38273023,8876408578,33292033,33548287,8522760448,9125133824,8772517377,33548287,9125133824,9055432961,33548287,8588361472,10735451649,38273023,10410262016,10410262016,7474870528,8256487168,8321483008,8522760448,8588361472] [root184]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done184 : ¬Viable cfg root184 :=
-  close_chunk cfg root184 st184 [root183] (by decide +kernel)
-    (closed_cons done183 (closed_nil _))
-private def root185 : St := ⟨470947,[31,73,127,16381,131071,470947],0,⟨416947089986529579047029861018893287424000,208807588430396740671397844480403867724659⟩⟩
-private def st185 : List Step := FivePack.expand cfg 5 [1363862275,524287,574801,4194271,0,3709202945,4194271,6241074944,1409274880] [root185]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done185 : ¬Viable cfg root185 :=
-  close_chunk cfg root185 st185 [root184] (by decide +kernel)
-    (closed_cons done184 (closed_nil _))
-private def root186 : St := ⟨730111,[73,127,5119,16381,131071,524287,730111],0,⟨338896742438036739956857070896163368917270528000,169719687652335026841522606123382602966261394929⟩⟩
-private def st186 : List Step := FivePack.expand cfg 88 [3083337732,1048573,2620927,4194271,5200903,16505560837,5200903,23363551,33292033,33548287,38273023,125954339845,38273023,67108351,153064063,373816831,426384823,4643867218691,2147477503,2147483647,4294148101,14959218526720,17248785212672,5908747786752,283647704837,153064063,373816831,426384823,536866807,612366631,584107371013,373816831,536866807,1224512503,2147477503,2147483647,992857502980,536866807,1224512503,2147477503,2147483647,3195727855363,1224512503,2147477503,2147483647,183703943730944,7267812775425,19592200063,7836880025088,8581241634049,19592200063,10031206432256,1410638403330,2147477503,2147483647,1889780202497,2147483647,3435973835008,2199023254528,1168227761409,2147483647,1786706394112,1477468748800,738728726275,1224512503,2147477503,2147483647,960017801986,2147477503,2147483647,1168227761409,2147483647,1786706394112,1477468748800,824631361025,2147483647,1271310318848,996432412160,568173801218,2147477503,2147483647,584113880577,2147483647,790273981952,721554505216,584113880577,2147483647,584115551744,584115551744,382788434946,536866807,612366631,498212396801,612366631,538882635008,391914643712,313819229441,536866807,395133969664,343594756353,612366631,362521045248,274340250624,134696375297,373816831,149526732288,125602455040,109154514688,20559924741,33292033,33548287,38273023,66572383,67108351,21306900994,33548287,38273023,27912174593,38273023,35517365248,26331839488,24691538946,38273023,67108351,31843154945,67108351,34359475712,26843340288,24494734594,66572383,67108351,22368320513,67108351,23622139392,25769606656,18107687937,67108351,18253471232,21474672128,16512848130,33548287,38273023,19860585729,38273023,24494734592,18983419392,19860585730,38273023,67108351,22657629441,67108351,23622139392,20400938496,18983419394,66572383,67108351,17042530048,19327204864,4780570626,4194271,16777183,6710833410,16777183,23363551,7247742977,23363551,7476336128,6728702464,4831828480,3892283393,5200903,4327151105,16777183,4294958848,3328577792] [root186]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done186 : ¬Viable cfg root186 :=
-  close_chunk cfg root186 st186 [] (by decide +kernel)
-    (closed_nil _)
-private def root187 : St := ⟨524287,[23,31,73,127,5119,16381,131071,524287],0,⟨464170897667805405139015754974803001344000,232457376552791324663677997076311140314639⟩⟩
-private def st187 : List Step := FivePack.expand cfg 67 [1644163848,574801,730111,1048573,2620927,2991103,4194271,5200903,5795263,3906922756,2620927,4194271,7535167,12058531,7590204419,4194271,12058531,16777183,17163594499,16777183,33548287,33554167,26843492610,33548287,33554167,34353445889,33554167,49928600320,34359467008,21470903553,33554167,26306466560,21474666752,7717459713,16777183,9932092161,33548287,9661906432,8589917697,33548287,8588361472,5771316738,7535167,16777183,6269258754,15070333,16777183,6992634369,16777183,8589917698,33548287,33554167,8588361472,8589866752,6710873088,5905568256,3858005505,15070333,3858005248,3279920384,0,2785009671,2620927,2991103,4194271,5200903,5795263,7535167,8126401,3606395397,2991103,4194271,5795263,8126401,12058531,4115757570,4194271,8126401,5771316737,16249951,5199984128,4160717313,16252801,4160717056,4294933506,5795263,16249951,3987140608,4159987456,3152622848,3250560256,3086983936,2919316482,4194271,8126401,3690958336,2600448256,3086983171,5200903,5795263,7535167,3328577792,2596277760,2893504000,2579647745,8126401,2210381056,2132656640,2411253249,8126401,2080358656,2340403456,1929001987,2991103,4194271,5795263,2057878529,4194271,2281683200,2147466753,5795263,1576311296,1483587328,1627159809,4194271,1811924992,1744816642,5200903,5795263,1581074176,1483587328,1497859840,1483587328] [root187]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done187 : ¬Viable cfg root187 :=
-  close_chunk cfg root187 st187 [root186] (by decide +kernel)
-    (closed_cons done186 (closed_nil _))
-private def root188 : St := ⟨574801,[23,5119,16381,131071,574801],0,⟨508892746584415211648400371534398488576000,254854178150366128109235545412075294188097⟩⟩
-private def st188 : List Step := FivePack.expand cfg 7 [984059138,1149601,2620927,1453095426,2620927,4194271,1803197441,4194271,2147466752,1543491584,1090305537,4194271,1073733376] [root188]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done188 : ¬Viable cfg root188 :=
-  close_chunk cfg root188 st188 [] (by decide +kernel)
-    (closed_nil _)
-private def root189 : St := ⟨730111,[73,127,5119,16381,131071,730111],0,⟨646394238353799323953355924408270585856000,323715231642850245841538329432891914097167⟩⟩
-private def st189 : List Step := FivePack.expand cfg 3 [1004632577,2620927,1132240385,4194271,1140841472] [root189]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done189 : ¬Viable cfg root189 :=
-  close_chunk cfg root189 st189 [] (by decide +kernel)
-    (closed_nil _)
-private def root190 : St := ⟨2620927,[23,31,73,127,16381,131071,2620927],0,⟨2320401196446773309479122704800797425664000,1162061646686600484423225412499689918024719⟩⟩
-private def st190 : List Step := FivePack.expand cfg 2 [838696449,2991103,765722368] [root190]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done190 : ¬Viable cfg root190 :=
-  close_chunk cfg root190 st190 [] (by decide +kernel)
-    (closed_nil _)
-private def root191 : St := ⟨131071,[23,31,73,127,5119,16381,131071],0,⟨885335727058039484289199361753088000,443378105031769478670419058790912497⟩⟩
-private def st191 : List Step := FivePack.expand cfg 102 [812623625,253951,362203,429823,470947,524287,574801,730111,2620927,2991103,0,1572638722,2620927,4194271,2054806529,4194271,2483008256,1744816640,1476996357,524287,2620927,3438583,4194271,5200903,16750685961,5200903,8126401,16249951,16777183,20312191,32251903,32505793,33292033,33548287,143066551298,67108351,260046847,415816955139,260046847,536866807,1289823943,690684425474,536866807,2147483647,1039374138113,2147483647,1477468748800,790273981952,523982003457,1289823943,474655210752,330194929408,166429981952,33787276548,16252801,16777183,33548287,66572383,107900298754,33548287,66572383,2118401087747,2147483647,4261412863,6987202687,3676492003330,4261412863,6987202687,4909147618048,3577447775744,2522756414720,1788723887872,176816249088,101652338946,33548287,66572383,921416434178,2064105853,2147483647,858668034561,2147483647,1271310318848,1271310318849,4261412863,1295469510144,160838877184,49919850752,34085060096,20539937795,16777183,33292033,67108351,34359670786,33292033,67108351,42081129472,39728143616,21306900992,21474672128,23085403654,20312191,32251903,33292033,33548287,66572383,67108351,30224539908,33292033,33548287,66572383,67108351,34091041793,33548287,57434667008,42405034497,67108351,52612946944,27694111233,67108351,33285742080,34359475712,25285491714,33548287,67108351,32743128065,67108351,39728143616,27917073920,26100953601,33548287,32743128064,29522492417,67108351,32212008448,21303162369,67108351,21474672128,24695873024,18849713156,33292033,33548287,66572383,67108351,19708883201,33548287,24691538944,23081221121,67108351,24695873024,17042530048,19327204864,17545035010,33548287,67108351,21470903553,67108351,21474672128,17179737856,17683151108,33292033,33548287,66572383,67108351,16512848129,33548287,21470903552,21470903553,67108351,21474672128,17042530048,17179737856,17045520897,33548287,19860585728,19860585729,67108351,20400938496,1803197442,3438583,4194271,2200692994,4194271,8126401,2684333312,2080358656,2080358400,1705537026,4194271,5200903,1946141697,5200903,1581074176,1331431168,1610599937,5200903,1331431168,1331431168,0,0,0,0,0,765722368] [root191]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done191 : ¬Viable cfg root191 :=
-  close_chunk cfg root191 st191 [root178,root185,root187,root188,root189,root190] (by decide +kernel)
-    (closed_cons done178 (closed_cons done185 (closed_cons done187 (closed_cons done188 (closed_cons done189 (closed_cons done190 (closed_nil _)))))))
-private def root192 : St := ⟨470947,[31,73,127,16381,470947],0,⟨3181053848163830406547774208212992000,1593087627548403084369523727448511629⟩⟩
-private def st192 : List Step := FivePack.expand cfg 8 [278800386,524287,574801,385874946,574801,1048573,340281858,1048573,1149601,352320257,1149601,386265856,349478656,419428864,147149056] [root192]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done192 : ¬Viable cfg root192 :=
-  close_chunk cfg root192 st192 [] (by decide +kernel)
-    (closed_nil _)
-private def root193 : St := ⟨524287,[23,31,73,127,5119,16381,524287],0,⟨3541342908232157937156797447012352000,1773522568323971928677419086421185009⟩⟩
-private def st193 : List Step := FivePack.expand cfg 8 [360709123,574801,730111,1048573,312691458,1048573,1149601,318766081,1149601,331085056,312691456,350453249,1048573,385874688,385874688] [root193]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done193 : ¬Viable cfg root193 :=
-  close_chunk cfg root193 st193 [] (by decide +kernel)
-    (closed_nil _)
-private def root194 : St := ⟨16381,[23,31,73,127,5119,16381],0,⟨6754575554336849092782587904000,3382732298004665247617085845007⟩⟩
-private def st194 : List Step := FivePack.expand cfg 96 [259616778,94207,131071,149503,253951,362203,429823,470947,524287,574801,730111,2141612034,2620927,5200903,3019307776,1913932032,0,581774853,253951,362203,470947,524287,730111,2158860037,2620927,2991103,5200903,7535167,8126431,3019307778,2991103,8126431,3780753921,8126431,4420778241,16252861,4420777984,3120549376,2345024513,8126431,2470434816,1997146624,1929002752,2210388992,827532802,524287,2620927,3677922561,2620927,7797957377,16777183,9932092161,33548287,9661906432,838696448,806260993,524287,2306477825,1048573,7724714242,16249951,29198713,7279977984,7474870528,1073739780,730111,1048573,2620927,2991103,1495267331,1048573,2620927,5200903,2785009666,2620927,5200903,4193483008,2662862336,1803197440,1331431168,1442836227,2620927,2991103,5200903,1677393154,2991103,5795263,1770732800,1483587328,1387871744,1331431168,1132240385,2991103,1005010432,957152768,642497536,377878788,429823,470947,507901,524287,447015682,507901,524287,698871554,524287,2620927,1644163844,1048573,2620927,3438583,5200903,3288324867,2620927,3438583,5200903,5367658497,3438583,9958136065,33548287,10198679040,4731490049,5200903,5325724672,3328577792,2054806529,3438583,2530796800,1870588929,5200903,1581074176,1331431168,670957312,838859010,1048573,2620927,1073738754,2620927,3438583,1174175233,3438583,1320415744,1100346368,838696448,437038594,507901,524287,641986561,524287,1518334977,1048573,2785009664,780138753,1048573,1023407104,520090625,524287,897579011,1048573,2620927,2991103,1090515714,2620927,2991103,1216110081,2991103,1100725760,1005010432,880631297,2991103,765722368,765722368,603978497,1048573,721417985,2620927,712891904,231809793,524287,360709121,1048573,385874688,275086593,524287,411040769,1048573,436206080,0,0,183936256,221953536] [root194]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done194 : ¬Viable cfg root194 :=
-  close_chunk cfg root194 st194 [root191,root192,root193] (by decide +kernel)
-    (closed_cons done191 (closed_cons done192 (closed_cons done193 (closed_nil _))))
-private def root195 : St := ⟨1048573,[5119,8191,18541,94207,253951,1048573],0,⟨100553257173031759671603202547208711496388321476608000,50357160673377119889886488298043234751571698750348189⟩⟩
-private def st195 : List Step := FivePack.expand cfg 12 [1795156738,2373247,2620927,2316289027,2620927,4746493,8126431,3312851458,4746493,8126431,4176913665,8126431,4810846977,16252861,5200915456,3640641024,2809923585,8126431,2860503552,2340411904,2306415617,8126431,2340411904] [root195]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done195 : ¬Viable cfg root195 :=
-  close_chunk cfg root195 st195 [] (by decide +kernel)
-    (closed_nil _)
-private def root196 : St := ⟨524287,[5119,8191,18541,94207,253951,524287],0,⟨95895241702571072400806430969305658443169792000,48024468180448209032548509543964258808467983393⟩⟩
-private def st196 : List Step := FivePack.expand cfg 94 [1140848388,1048447,1048573,2373247,2620927,1794940932,1048573,2096893,2373247,2620927,3809797637,2096893,2373247,2620927,8126431,9492991,9057194499,8126431,9492991,32505727,13912449538,9492991,16252861,27491701762,16252861,65011447,55681652480,30165311232,20543616000,13062355457,32505727,14562565632,9361649152,7805334531,2620927,4746493,8126431,166864579584,16410728706,8126431,32505727,46091068162,16252861,65011447,555318264835,607551103,2147477503,2147483647,631853146882,2147477503,2147483647,652833160705,2147483647,858993458688,790273981952,584113880577,2147483647,584115551744,584115551744,60330622720,20803665152,11181968897,16252861,14302517504,7590204418,8126431,9492991,10271808514,9492991,16252861,15188785409,16252861,20543616000,12742242816,9265159169,32505727,9361649152,4420778242,9492991,16252861,5619850497,16252861,5460961024,4680823808,4252859904,2415620611,2373247,2620927,8126431,3531391235,2620927,4746493,8126431,6332159491,4746493,8126431,16777183,11467526915,8126431,16777183,32505727,19633457155,16252861,16777183,65011447,31465538817,16777183,80107915520,30601581569,65011447,35366226944,19763479552,13958616065,32505727,15602748928,11442015744,8321465346,16252861,16777183,10401830913,16777183,12348006400,9932092160,6979308032,4632577026,8126431,16777183,5981052930,16252861,16777183,6241098497,16777183,6979308032,6174003200,4831828480,4160732673,16252861,4160732416,3606395394,8126431,9492991,3900686849,9492991,4404747778,16252861,16777183,4680823809,16777183,4563393536,4563393536,3645308416,2470434817,9492991,2582093312,2316289027,2620927,4746493,8126431,3312851458,4746493,8126431,4176913665,8126431,4810846978,16252861,16777183,5200915457,16777183,5368698368,5100263424,3640641024,2809923585,8126431,2860503552,2340411904,2306415617,8126431,2340411904,0,1404962050,2620927,4746493,1677393153,4746493,1746709248,1366989824,1341914624] [root196]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done196 : ¬Viable cfg root196 :=
-  close_chunk cfg root196 st196 [root195] (by decide +kernel)
-    (closed_cons done195 (closed_nil _))
-private def root197 : St := ⟨253951,[5119,8191,18541,94207,253951],0,⟨182905658154623169709790098131762806784000,91599578437856000687693018411603298972639⟩⟩
-private def st197 : List Step := FivePack.expand cfg 61 [552597252,262111,507901,524287,1048447,3228046340,2373247,2620927,8126431,9492991,6616438531,2620927,4746493,8126431,145674365952,13924534018,8126431,32505727,39239326722,16252861,65011447,509127069185,607551103,592969876481,2147483647,721554505216,50968974080,16122840576,9361648385,16252861,11962105600,6332159490,8126431,9492991,8321465346,9492991,16252861,13062355457,16252861,18723295744,10401830912,7898168320,3640641025,9492991,4252859905,16252861,4420777984,3493420544,983296260,524287,1048447,2373247,2620927,4116984579,2373247,2620927,9492991,9213815554,4746493,16777183,24183245057,16777183,44560197888,11542701568,8248771330,9492991,16777183,11999140353,16777183,14763920896,9932092160,4708523521,16777183,4831828480,1560088835,2096893,2373247,2620927,2147218434,2373247,2620927,3265587714,2620927,4746493,6332159489,4746493,11467526912,4404745472,3019307777,9492991,3189644800,2088457218,2620927,4746493,3019307777,4746493,3721250304,2354260480,1929001984,1139158529,2620927,1425784065,4746493,1442933760,1090305536,0,721331203,2096893,2373247,2620927,771656450,2373247,2620927,835382785,2620927,922566144,796761600,721466881,2620927,754826752,712891904] [root197]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done197 : ¬Viable cfg root197 :=
-  close_chunk cfg root197 st197 [root196] (by decide +kernel)
-    (closed_cons done196 (closed_nil _))
-private def root198 : St := ⟨94207,[31,5119,8191,18541,94207],0,⟨720237124159774956329503599624192000,360697845008903295075400445013421089⟩⟩
-private def st198 : List Step := FivePack.expand cfg 86 [309708037,131071,253951,262111,524287,1048447,3313977349,2373247,2620927,4194271,8126401,9492991,6303343877,2620927,4194271,4746493,8126401,20312191,21870978306,8126401,67108351,142444995840,23622139392,11139983619,4746493,20312191,33554167,41356532994,20312191,33554167,99861318400,68718934017,260046847,70732742144,11049831681,33554167,11811066624,11811066624,10328368642,8126401,20312191,13912398337,16252801,20543540224,9749851648,6761165569,16252801,7541299456,5199920896,5703137027,4194271,8126401,9492991,10133358594,9492991,33554167,14125570305,33554167,16106000128,9663599872,5981030914,9492991,16252801,7898168321,16252801,9621657856,6501120256,6986841088,4362041601,9492991,5164186880,2990515457,9492991,3189644800,3493420544,0,570353410,524221,524287,956178947,524287,2373247,2620927,3316385795,2373247,2620927,9492991,6303343876,2620927,4746493,16777183,20312191,21976372994,16777183,32505793,40533673984,23924263424,10328368643,16777183,20312191,32505793,12348006401,20312191,12999802112,9749851648,8321483008,6442438145,20312191,5199920896,5199920896,5703137026,9492991,16777183,6986841089,16777183,7784612864,5905568256,3493420544,1025242625,2620927,1258044929,4746493,1291045888,1006435840,1140848387,1048573,2373247,2620927,1677716738,2373247,2620927,2088457218,2620927,4746493,3019307777,4746493,3493418752,2430204416,2054806528,1291046146,2620927,4746493,1551588609,4746493,1594821376,1291045888,1258044928,461372418,1048447,1048573,570354946,1048573,2096893,671086595,2096893,2373247,2620927,704555778,2373247,2620927,721466881,2620927,712891904,712891904,683494913,2620927,670957312,670957312,570354688,570423552,318727680] [root198]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done198 : ¬Viable cfg root198 :=
-  close_chunk cfg root198 st198 [root197] (by decide +kernel)
-    (closed_cons done197 (closed_nil _))
-private def root199 : St := ⟨4746493,[23,5119,131071,253951,262111,1048573,4746493],0,⟨413067712284120693147752574349119249083096144492710126435417265799168000,206864375506814367719595247675645072188956280309124366707516504151781577⟩⟩
-private def st199 : List Step := FivePack.expand cfg 26 [11467526916,7535167,8126431,12058531,32505727,18204963332,8126431,15070333,32505727,67108351,52802092546,65011447,67108351,74893186817,67108351,114889496576,77308820225,260045791,74893187584,27488287234,32505727,67108351,37446597377,67108351,46170545152,30064541184,20803665153,67108351,21474672128,17179737856,19633457156,12058531,16252861,65011447,67108351,29133410562,16252861,65011447,65818512128,33285860864,27824897793,67108351,31138274816,19763479553,67108351,20400938496,19327204864,13891427585,32505727,15082657280,12482199040] [root199]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done199 : ¬Viable cfg root199 :=
-  close_chunk cfg root199 st199 [] (by decide +kernel)
-    (closed_nil _)
-private def root200 : St := ⟨2373247,[23,5119,131071,253951,262111,1048573,2373247],0,⟨87025857882496152559710930709934374526354851495168881796841472000,43582572544995719517461681219301297229123961693217364211327500989⟩⟩
-private def st200 : List Step := FivePack.expand cfg 92 [6872923142,2620927,4194271,4746493,7535167,8126431,12058531,25059700740,8126431,12058531,32505727,67108351,181542920707,65011447,67108351,260045791,617249218307,2080366303,2147477503,2147483647,632431355906,2147477503,2147483647,652833160705,2147483647,858993458689,3086984191,790267952896,790273981953,3086984191,790267952896,652833160705,2147483647,790273981953,3086984191,790267952896,755914243584,570447681028,260045791,536866807,2147477503,2147483647,1450226024451,536866807,2147477503,2147483647,5732902806019,2147477503,2147483647,8321465311,21904210281474,8321465311,23924212771,80514303244801,66571722487,121426821816064,27560693112064,25587012595458,8321465311,23924212771,94049316518657,66571722487,144860068131585,549686607871,140719771614976,30240204942336,7322889473537,16642930621,7988606697984,1786701282305,2147483647,2714419329537,8321465311,2796012344320,2095944039424,858986891010,2147477503,2147483647,893350641153,2147483647,1168231103744,1030792150528,584113880577,2147483647,687194766848,687194766848,228840295936,51102747393,32505727,110316873216,33285864449,67108351,39728143616,27917073920,13153233669,4746493,7535167,8126431,32505727,33554167,50249255682,32505727,33554167,86335210753,33554167,238450335489,607551103,262462076416,81066867200,20013403396,8126431,15070333,32505727,33554167,106656559875,33554167,65011447,260045791,1694731461123,1073733343,2147477503,2147483647,3411993699330,2147477503,2147483647,6915896157952,7974428264192,2233376602881,2147483647,3917010171904,2714419329536,203875897600,112339781632,36409924354,32505727,33554167,55649804289,33554167,121498536192,53686667008,25484489729,33554167,34359467008,26306466560,23534144003,16252861,33554167,65011447,35366225409,33554167,49928600320,27917066753,65011447,30165311232,23924212224,14042473985,33554167,15569133312,13958533376,0,7836573442,8126431,15070333,12092129026,15070333,16252861,15432020993,16252861,22363936513,67108351,23622139392,15082654976,9645012993,32505727,9881740800,9361648386,12058531,16252861,10032697601,16252861,11962105600,11181968128,7138650112] [root200]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done200 : ¬Viable cfg root200 :=
-  close_chunk cfg root200 st200 [root199] (by decide +kernel)
-    (closed_cons done199 (closed_nil _))
-private def root201 : St := ⟨1048573,[23,5119,18541,131071,253951,262111,1048573],0,⟨36669517000539409517973229392770740574248814913219723264000,18364111508408403978794319014961905452371355233238413115587⟩⟩
-private def st201 : List Step := FivePack.expand cfg 84 [3817552135,2373247,2620927,4194271,7535167,8126431,9492991,12058531,0,6961181956,4194271,8126431,9492991,12058531,11139983620,8126431,9492991,32505727,33554167,17683113732,9492991,16252861,33554167,65011447,39011591427,16252861,33554167,65011447,103337051905,33554167,545244438529,1073733343,584110938370,2147477503,2147483647,584113880577,2147483647,652835028480,652835028480,53686667009,65011447,74893186816,44727875328,26004577537,33554167,32748866816,21474666753,65011447,21843845888,18723296512,16252000258,32505727,33554167,19243390209,33554167,23085266688,19864066560,11962107393,33554167,12884800000,11811066624,8321465347,9492991,12058531,16252861,10935925506,12058531,16252861,12347935745,16252861,16642929664,13522380288,8875078657,16252861,10401830912,9621693440,7898168321,12058531,8296269056,6559840768,5301558275,7535167,8126431,9492991,5545882627,8126431,9492991,15070333,7151259139,9492991,15070333,16252861,9265159171,15070333,16252861,33554167,11091764994,16252861,33554167,14302517505,33554167,16106000128,11811066624,11181968129,33554167,11811066624,9126733312,8198260993,16252861,9621693441,33554167,10200466432,7801373184,6986841089,15070333,7716010496,5787007744,6371121666,9492991,16252861,7898168321,16252861,8841556225,33554167,8589866752,6761189888,6075514112,3858005507,8126431,9492991,15070333,4810846979,9492991,15070333,16252861,5619850498,15070333,16252861,5787007745,16252861,6241098496,5721006848,4822506497,16252861,4940869632,4680823808,4252859905,15070333,4581381120,3858005248,4420778243,9492991,12058531,16252861,5164186882,12058531,16252861,4630475777,16252861,4940869632,5200915456,3858729728,4420777984,4252859905,12058531,3665793280,3472856832] [root201]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done201 : ¬Viable cfg root201 :=
-  close_chunk cfg root201 st201 [root200] (by decide +kernel)
-    (closed_cons done200 (closed_nil _))
-private def root202 : St := ⟨524287,[23,5119,18541,131071,253951,262111,524287],0,⟨34970843260026864597036765543271853559451993767936000,17513431595519247566735285969562353267127186407849919⟩⟩
-private def st202 : List Step := FivePack.expand cfg 57 [1902272516,1048573,2373247,2620927,4194271,0,2430204933,2620927,4194271,4746493,7535167,8126431,3312851460,4194271,4746493,8126431,12058531,4294933506,4746493,8126431,5999566850,8126431,16777183,7151259138,16252861,16777183,7801373185,16777183,9126787329,33554167,9126733312,7784612864,5905568256,5200915714,16252861,16777183,5200915457,16777183,5368698368,5100263424,4176913666,8126431,12058531,4810846979,12058531,16252861,16777183,4437539074,16252861,16777183,4420777985,16777183,4563393536,4294958848,4940869633,16777183,5100263424,4831828480,3665793280,3640641025,12058531,3086983936,3086983936,3086983171,4746493,7535167,8126431,3493418754,7535167,8126431,3375754753,8126431,4030709761,15070333,4099130368,4030709760,2652378625,8126431,2860503552,3120549376,3037755394,7535167,8126431,2652378625,8126431,2730480640,3120549377,12058531,3086983936,2170127873,8126431,2210388992,2600457728,2432220163,4194271,8126431,9492991,2885658114,8126431,9492991,2990526465,9492991,3189644800,2885869056,2470434817,9492991,2430205696,2430205696,2281683202,7535167,8126431,1929002752,2210388992] [root202]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done202 : ¬Viable cfg root202 :=
-  close_chunk cfg root202 st202 [root201] (by decide +kernel)
-    (closed_cons done201 (closed_nil _))
-private def root203 : St := ⟨262111,[23,5119,18541,131071,253951,262111],0,⟨66701590080312470621179133497756678694633472000,33404283523183385372392002795343682500476239937⟩⟩
-private def st203 : List Step := FivePack.expand cfg 68 [823475974,470947,507901,524221,524287,2373247,2620927,1576396802,2373247,4194271,2088457219,4194271,4746493,8126431,2684333314,4746493,8126431,3265586945,8126431,3640641024,2730480640,2582092033,8126431,2600457728,2080366336,1744816640,1704952067,2373247,2620927,4194271,2202373124,2620927,4194271,4746493,7535167,3019307778,4194271,4746493,3892283393,4746493,5467959808,3949082113,12058531,3279920384,2684333314,4746493,7535167,3265586945,7535167,3014066688,2290690560,2582092033,7535167,2170127872,1929002752,2180611073,4194271,2684333313,9492991,2582093312,1946141697,7535167,1929002752,1649968643,2373247,2620927,4194271,2088457221,2620927,4194271,4746493,7535167,8126431,3019307779,4194271,4746493,8126431,3690958338,4746493,8126431,4860408833,8126431,5981052929,16252861,6501144064,4420778241,16252861,4420777984,3493418754,8126431,12058531,4030709761,12058531,3279920384,3086983936,3120549377,12058531,3086983936,2483008259,4746493,7535167,8126431,3037755394,7535167,8126431,2772941313,8126431,2990526464,3380595200,2170127873,8126431,2210388992,2600457728,2430204418,7535167,8126431,2049565184,2600457728,1929002752,2080366336,2054806529,4194271,2483008258,8126431,9492991,2600457729,9492991,2582093312,2430205696,1811924992,0,873354753,2620927,964500992,880631296] [root203]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done203 : ¬Viable cfg root203 :=
-  close_chunk cfg root203 st203 [root202] (by decide +kernel)
-    (closed_cons done202 (closed_nil _))
-private def root204 : St := ⟨524287,[8191,18541,131071,253951,470947,524287],0,⟨62833631011259048911325199376880085193035029151744000,31467195461522038692810613524451402589337139827087363⟩⟩
-private def st204 : List Step := FivePack.expand cfg 59 [897579011,1048447,1048573,2373247,1207810820,1048573,2096893,2373247,4194271,1912596995,2096893,2373247,4194271,2650472452,2373247,4194271,8126431,9492991,4062998531,4194271,4746493,8126431,5771316738,4746493,8126431,9189210371,8126431,32505727,33554167,14822609922,16252861,33554167,20543616001,33554167,26306466560,16642866688,9361649153,33554167,9663599872,9663599872,7541327873,16252861,8841556225,33554167,8589866752,5467959809,8126431,7151259137,16252861,7801373184,4810846977,16252861,4940869632,3288308226,8126431,9492991,3640641025,9492991,4100972032,3493420544,2730480641,9492991,2733981184,2582093312,2468176643,4194271,4746493,8126431,3086983170,4746493,8126431,3949082113,8126431,4810846977,16252861,4680823808,3380595200,3037755393,8126431,3250572288,2600457728,2147466753,8126431,2210388992,1442662146,2373247,4194271,1860625410,4194271,4746493,2080358401,4746493,2430204417,8126431,2470434816,1974540800,1543491584,1404962050,4194271,4746493,1476383233,4746493,1594821376,1442933760,1207949824,1207955970,2373247,4194271,1404962050,4194271,4746493,1476383233,4746493,1594821376,1442933760,1207949824,949298688] [root204]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done204 : ¬Viable cfg root204 :=
-  close_chunk cfg root204 st204 [] (by decide +kernel)
-    (closed_nil _)
-private def root205 : St := ⟨470947,[8191,18541,131071,253951,470947],0,⟨119845640203970048735285185579071207414693888000,60019026719186321028006823599386218978035197949⟩⟩
-private def st205 : List Step := FivePack.expand cfg 57 [482249731,507901,524287,1048447,755756547,524287,1048447,2373247,1931286788,1048447,1048573,2373247,4194271,4680633605,2096893,2373247,4194271,9492991,16777183,16240424962,9492991,16777183,35734842114,16777183,67108351,119917373185,67108351,254764721921,536866807,317825149440,42949344512,24964448001,67108351,25769606656,12613079811,4194271,4746493,16777183,354151813632,88961745665,67108351,146027771649,536866807,146027771392,16374530560,7180591618,9492991,16777183,9720822786,16777183,33554167,12348006401,33554167,12884800000,9663599872,8321482752,5619850497,16777183,5905568256,4831828480,4679833859,2373247,4194271,9492991,12607268610,4194271,4746493,350220588800,88693880321,67108351,146027771649,536866807,146027771392,7180591617,9492991,9720822785,33554167,9663599872,5619850496,2733980418,4194271,4746493,3288308225,4746493,4176913664,3265586944,2281683200,1023284226,2096893,2373247,1241360386,2373247,4194271,1632793602,4194271,4746493,1744816641,4746493,1974540800,1670765312,1275058176,1215102466,4194271,4746493,1275058177,4746493,1291045888,1215102208,797410816,0,570354945,2096893,570354688] [root205]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done205 : ¬Viable cfg root205 :=
-  close_chunk cfg root205 st205 [root204] (by decide +kernel)
-    (closed_cons done204 (closed_nil _))
-private def root206 : St := ⟨1048573,[23,5119,8191,18541,131071,507901,1048573],0,⟨71055583199578680766228326650618989894175473049895174144000,35584735471735779075405509200369945332950023823178055327017⟩⟩
-private def st206 : List Step := FivePack.expand cfg 12 [1325395971,2373247,2620927,4194271,1518877955,2620927,4194271,4746493,1803197442,4194271,4746493,2080358401,4746493,2354260480,1974540800,1677708289,4746493,1746709248,1594821376,1551588609,4194271,1610599936,1342166528] [root206]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done206 : ¬Viable cfg root206 :=
-  close_chunk cfg root206 st206 [] (by decide +kernel)
-    (closed_nil _)
-private def root207 : St := ⟨524287,[23,5119,8191,18541,131071,507901,524287],0,⟨67764013984305047394106974472587523526403928621056000,33936345368167766169265763280544077840026420500220829⟩⟩
-private def st207 : List Step := FivePack.expand cfg 95 [1015019524,1048447,1048573,2373247,2620927,1325236741,1048573,2096893,2373247,2620927,4194271,2030037253,2096893,2373247,2620927,4194271,7535167,2650472453,2373247,2620927,4194271,7535167,9492991,4062998533,2620927,4194271,4746493,7535167,12058531,6961181955,4194271,4746493,12058531,12146608642,4746493,33554167,32638160641,33554167,46170533632,11811066624,10328368641,12058531,11769126144,6559840768,5301558274,4746493,7535167,7594388737,7535167,8680512258,15070333,33554167,11091764993,33554167,11274199808,8589866752,5545882625,15070333,6028132864,4936352514,7535167,12058531,5184194561,15070333,5545882368,4630475776,3858005505,15070333,3858005248,3472856832,3899939075,4194271,9492991,12058531,4831800065,9492991,6075514112,4100972033,12058531,3472856832,3279920384,3288308226,7535167,9492991,3014066689,9492991,3189644800,3493420544,2411253248,2733981184,2733980420,2620927,4194271,4746493,7535167,3606395395,4194271,4746493,12058531,4831800065,4746493,6531174144,4404745473,12058531,4051666176,3086983936,3086983170,4746493,7535167,3721250305,7535167,3737442816,2893504000,3037755393,7535167,2772941312,2290690560,2558024706,4194271,9492991,3086983169,9492991,3189644800,2582093312,2281683201,7535167,1929002752,1929002752,1643963907,2373247,2620927,4194271,1974541316,2620927,4194271,4746493,7535167,2432220162,4194271,4746493,2885658113,4746493,3493418752,2809923584,2281683202,4746493,7535167,2582092033,7535167,2170127872,1929002752,2126428673,7535167,1929002752,1929002752,1929001985,4194271,2147466752,1677708288,1518877955,2620927,4194271,4746493,1803197442,4194271,4746493,2080358401,4746493,2354260480,1974540800,1677708289,4746493,1746709248,1594821376,1551588609,4194271,1610599936,1342166528,0,1063214593,2620927,1216110082,4194271,4746493,1275058177,4746493,1291045888,1215102208,1048370688] [root207]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done207 : ¬Viable cfg root207 :=
-  close_chunk cfg root207 st207 [root206] (by decide +kernel)
-    (closed_cons done206 (closed_nil _))
-private def root208 : St := ⟨507901,[23,5119,8191,18541,131071,507901],0,⟨129249599426851362980092953629660651257331712000,64728565400568326449570108128837979656231072867⟩⟩
-private def st208 : List Step := FivePack.expand cfg 10 [585101826,524287,1048447,0,671005955,2096893,2373247,2620927,704555778,2373247,2620927,721466881,2620927,754826752,712891904,683494913,2620927,670957312,670957312] [root208]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done208 : ¬Viable cfg root208 :=
-  close_chunk cfg root208 st208 [root207] (by decide +kernel)
-    (closed_cons done207 (closed_nil _))
-private def root209 : St := ⟨253951,[23,5119,8191,18541,131071,253951],0,⟨254477437432519192639707962618104774656000,127443272213617075866300928977966138393567⟩⟩
-private def st209 : List Step := FivePack.expand cfg 36 [406321413,262111,470947,507901,524287,1048447,0,0,0,662698499,1048447,1048573,2373247,771656708,1048573,2096893,2373247,2620927,973075715,2096893,2373247,2620927,1140709635,2373247,2620927,4194271,1291046147,2620927,4194271,4746493,1425784066,4194271,4746493,1543491585,4746493,1594821376,1518877696,1275058177,4746493,1291045888,1291045888,1216110081,4194271,1275058176,1140841472,1063214593,2620927,1174175233,4194271,1207949824,1048370688,838756866,2373247,2620927,873354753,2620927,964500992,880631296,797410817,2620927,838696448,796761600,771749634,2373247,2620927,797410817,2620927,838696448,796761600,645522944,452929024] [root209]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done209 : ¬Viable cfg root209 :=
-  close_chunk cfg root209 st209 [root203,root205,root208] (by decide +kernel)
-    (closed_cons done203 (closed_cons done205 (closed_cons done208 (closed_nil _))))
-private def root210 : St := ⟨524287,[23,31,5119,18541,131071,262111,524287],0,⟨137706508552903165153402082059884756014727168000,68963822137023471326103405655273471130758242369⟩⟩
-private def st210 : List Step := FivePack.expand cfg 15 [662698499,730111,1048573,2373247,712588291,1048573,2373247,2620927,922744066,2373247,2620927,987270657,2620927,1090305537,4194271,1073733376,964500992,721466881,2620927,754826752,712891904,771749634,2373247,2620927,797410817,2620927,796761600,754826752,645522944] [root210]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done210 : ¬Viable cfg root210 :=
-  close_chunk cfg root210 st210 [] (by decide +kernel)
-    (closed_nil _)
-private def root211 : St := ⟨262111,[23,31,5119,18541,131071,262111],0,⟨262654320817762689883045353050012123136000,131538302755978064163527620664394637156287⟩⟩
-private def st211 : List Step := FivePack.expand cfg 87 [419377412,470947,524221,524287,730111,459644162,524221,524287,721327874,524287,2373247,1734825731,1048573,2373247,4194271,3672155652,2373247,4194271,8126401,9492991,7442502403,4194271,4746493,8126401,16147505410,29198713,33554167,17285637889,33554167,19864066560,19864066560,14885001986,8126401,29198713,26857463809,16252801,71083377920,13548202496,8321434625,16252801,10401792512,5301558273,9492991,6075514112,3380582657,9492991,3949084160,4100972032,2316289027,4194271,4746493,8126401,2684333313,4746493,3493418752,2809923585,8126401,2210381056,2080358656,1946141696,721466880,838859010,1048573,2373247,1207955970,2373247,4194271,1404962050,4194271,4746493,1409274881,4746493,1442933760,1366989824,1140841472,911326720,536802306,524287,730111,956299268,730111,1048573,2373247,2620927,1249949700,1048573,2373247,2620927,4194271,1912596995,2373247,2620927,4194271,2733980419,2620927,4194271,4746493,3899939074,4194271,4746493,5771316737,4746493,9189210370,23363551,33554167,9719237121,33554167,10200466432,9126733312,5467959808,3288308225,4746493,4176913664,3265586944,2558024706,4194271,9492991,3288308225,9492991,3341532672,2582093312,2281683200,1518877955,2620927,4194271,4746493,1803197442,4194271,4746493,2013250049,4746493,2354260480,1974540800,1543491585,4746493,1670765312,1518877696,1425784065,4194271,1543491584,1275058176,1207955971,2373247,2620927,4194271,1404962051,2620927,4194271,4746493,1677393154,4194271,4746493,1811924993,4746493,2050484736,1822653184,1543491585,4746493,1594821376,1442933760,1425784065,4194271,1476383232,1275058176,1025242625,2620927,1132240385,4194271,1140841472,1006435840,607452160,0,432225536] [root211]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done211 : ¬Viable cfg root211 :=
-  close_chunk cfg root211 st211 [root210] (by decide +kernel)
-    (closed_cons done210 (closed_nil _))
-private def root212 : St := ⟨131071,[23,31,5119,8191,18541,131071],0,⟨1002069042309252113154091964694528000,501841978230513271718957314513296417⟩⟩
-private def st212 : List Step := FivePack.expand cfg 20 [268433414,253951,262111,470947,524287,730111,1048447,0,0,278800386,524287,1048447,411040770,1048447,1048573,469704193,1048573,570423553,2096893,570354688,469760512,285177344,385874947,730111,1048447,1048573,373816834,1048447,1048573,402603521,1048573,469760512,402651904,402603521,1048573,452983296,402651904,233635328,268402432] [root212]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done212 : ¬Viable cfg root212 :=
-  close_chunk cfg root212 st212 [root209,root211] (by decide +kernel)
-    (closed_cons done209 (closed_cons done211 (closed_nil _)))
-private def root213 : St := ⟨253951,[23,5119,8191,18541,253951],0,⟨1941508769474175969236053181595648000,972322422302546527197480212846214177⟩⟩
-private def st213 : List Step := FivePack.expand cfg 45 [174717956,262111,470947,507901,524287,230657540,470947,507901,524221,524287,218519299,507901,524221,524287,300677122,524221,524287,385826561,524287,780138754,1048573,2373247,1023407105,2373247,1215102465,4746493,1215102208,797410816,486538241,1048573,620754945,2373247,607551232,285176065,524287,486538241,1048573,570423552,360709121,1048573,385874688,276297986,524221,524287,360663809,524287,545258241,1048573,671086594,2373247,2620927,683494913,2620927,670957312,670957312,411040769,1048573,452983296,285176065,524287,411040769,1048573,452983296,335543553,1048573,352320256,143167746,507901,524287,146275329,524287,285211906,1048447,1048573,285177345,1048573,285211648,285211648,218103296,186907393,524287,285211906,1048447,1048573,285177345,1048573,285211648,285211648,226491904] [root213]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done213 : ¬Viable cfg root213 :=
-  close_chunk cfg root213 st213 [] (by decide +kernel)
-    (closed_nil _)
-private def root214 : St := ⟨18541,[23,31,5119,8191,18541],0,⟨7645180071329132943375335424000,3828779655534124800443708482527⟩⟩
-private def st214 : List Step := FivePack.expand cfg 85 [138398727,63487,94207,131071,253951,262111,470947,524287,772213253,470947,524287,1048447,2373247,2620927,1653400834,1048447,2373247,6006373633,9492991,8353831936,2316289025,4746493,3037755392,2046857733,1048447,1048573,2373247,2620927,7535167,5422692614,2096893,2373247,2620927,7535167,9492991,16777183,30922665985,16777183,80747171329,151887871,89917619457,303775741,97208237056,19981306114,7535167,16777183,119493587712,32480626176,15937719554,9492991,16777183,34301329665,16777183,106095914496,23085403648,5907570691,9492991,15070333,16777183,7898168322,15070333,16777183,9645012993,16777183,12348006400,9932092160,6751508993,16777183,8053047808,6442438144,6531177473,16777183,7516177920,5637133312,5421617156,2373247,2620927,7535167,9492991,19966726913,7535167,118931161344,15928440065,9492991,34258382080,5907570690,9492991,15070333,7898168321,15070333,9645012992,6751508992,6531177472,2999783939,2620927,4746493,7535167,4487026690,4746493,16777183,5999566849,16777183,6442438144,4294958848,3493418753,7535167,3255192064,2531815936,2683829249,9492991,2733981184,1929002752,1073609731,2096893,2373247,2620927,1342011394,2373247,2620927,1632793602,2620927,4746493,2180611073,4746493,2582092032,1822653184,1677393152,1291046146,2620927,4746493,1551588609,4746493,1670765312,1291045888,1216110080,797410817,2620927,838696448,796761600,0,0,0,167750915,470947,524221,524287,143167746,524221,524287,142587905,524287,285211905,1048573,285211648,218103296,184525569,524287,268434946,730111,1048573,210271744,268434688,226491905,730111,186908416,135632641,524287,142605824,167771648] [root214]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done214 : ¬Viable cfg root214 :=
-  close_chunk cfg root214 st214 [root198,root212,root213] (by decide +kernel)
-    (closed_cons done198 (closed_cons done212 (closed_cons done213 (closed_nil _))))
-private def root215 : St := ⟨131071,[23,31,73,127,5119,8191,131071],0,⟨54043201505191031881894723584000,27066607962381385670619562834437⟩⟩
-private def st215 : List Step := FivePack.expand cfg 2 [58719745,149503,64585216] [root215]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done215 : ¬Viable cfg root215 :=
-  close_chunk cfg root215 st215 [] (by decide +kernel)
-    (closed_nil _)
-private def root216 : St := ⟨8191,[23,31,73,127,5119,8191],0,⟨412316906014946227126272000,206503406263638681864177147⟩⟩
-private def st216 : List Step := FivePack.expand cfg 99 [46163209,16381,18541,26863,45631,63487,74167,94207,131071,149503,0,0,80667908,63487,131071,253951,262111,138147587,131071,262111,524287,253753346,262111,524287,360664578,524221,524287,461314305,524287,780138754,1048573,2620927,922744065,2620927,1006435840,754826752,536869889,1048573,620754944,360709122,1048447,1048573,369053185,1048573,385874688,369097472,167750914,524221,524287,167750657,524287,243269120,209714688,159383040,127925250,253951,262111,138149123,262111,507901,524287,155169539,507901,524221,524287,162528258,524221,524287,167750657,524287,234880512,201326080,159363073,524287,201326080,184548864,138148865,524287,159383040,150994432,142588162,524221,524287,142587905,524287,159383040,150994432,85327361,262111,96456704,83875328,57677315,74167,131071,149503,61706753,131071,102759425,262111,113231872,77593858,149503,262111,95681793,262111,100650496,79681536,62193152,58915844,74167,94207,131071,149503,65266690,94207,131071,87424002,131071,262111,136313602,262111,524287,142588162,524221,524287,142587905,524287,184548864,176160256,142605824,96456704,96467969,262111,104844288,73858051,131071,149503,262111,102759426,149503,262111,131562497,262111,142588162,524221,524287,142587905,524287,150994432,150994432,113231872,88505601,262111,92262912,75487744,83885314,149503,262111,95681793,262111,100650496,83875328,64585216,47466754,94207,131071,60292353,131071,83885314,253951,262111,89390593,262111,96456704,88069120,65011200,55770370,131071,149503,71302403,149503,253951,262111,81329410,253951,262111,85327361,262111,92262912,83875328,73137665,262111,75487744,71293952,57409024,0,47840768] [root216]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done216 : ¬Viable cfg root216 :=
-  close_chunk cfg root216 st216 [root194,root214,root215] (by decide +kernel)
-    (closed_cons done194 (closed_cons done214 (closed_cons done215 (closed_nil _))))
-private def root217 : St := ⟨5119,[23,31,73,127,5119],0,⟨50331653566277615616000,25211012851134010726917⟩⟩
-private def st217 : List Step := FivePack.expand cfg 38 [14833158,7873,8191,9343,18541,26863,45631,35425540,26863,62983,94207,131071,58898690,62983,131071,135710722,131071,524287,291636225,524287,461372417,1048573,570423552,142605824,109050880,43332099,94207,131071,149503,55770370,131071,149503,90176513,149503,110033920,64585216,62914049,149503,76545536,45448704,36175361,131071,54525441,149503,62193152,41942529,149503,43056640,0,35562244,45631,63487,94207,131071,33584129,131071,44039680,37584130,94207,131071,43712001,131071,60816896,48233984,34668033,131071,44039680,37748224,17206018,45631,63487,13141504,17268224,15902720,11681536] [root217]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done217 : ¬Viable cfg root217 :=
-  close_chunk cfg root217 st217 [root216] (by decide +kernel)
-    (closed_cons done216 (closed_nil _))
-private def root218 : St := ⟨2096893,[23,31,127,11677,131071,524287,2096893],0,⟨829747047772813697580161313963779643599554068086784000,415537573116464710791977840500195436810071990327847613⟩⟩
-private def st218 : List Step := FivePack.expand cfg 93 [6072601862,2991103,4194271,5795263,8126401,12058531,16777183,11566126085,4194271,8126401,16777183,23928823,32505793,103190805764,32505793,33554167,95657983,260046847,1360415319042,1530527743,2147483647,2106006174210,2147483647,6125778943,3917010171906,6125778943,12244221943,4802610691073,12244221943,5093596328192,3918151021568,2156274187776,2095944039425,6125778943,2254286650880,1076355908101,520029463,1073733343,1530527743,2147483647,2965397503,2681294091780,1073733343,1530527743,2147483647,6125778943,44837197360896,7876699837698,6125778943,12244221943,14799881926145,12244221943,29582040214016,10187192656384,6219112641537,6125778943,9115159066880,3136398818816,1597715214084,1530527743,2147483647,2965397503,6125778943,2448844388610,2147483647,6125778943,4157528340483,6125778943,11868696703,12244221943,5390685469697,12244221943,5877226532608,3797982944769,12244221943,3918151021568,4505873674752,2646336503296,2473901161218,2965397503,6125778943,2609549802497,6125778943,3038386355712,2646336503296,1613176241409,6125778943,1568199409408,1568199409408,1420329745409,2147483647,2095944039425,6125778943,2156274187776,1477468748801,2965397503,1470837161472,948927200768,153052772610,260046847,520029463,178912230400,133127542528,108179488256,17683048451,16252801,16777183,23928823,31465422595,16777183,23928823,95657983,98559429377,95657983,174480160768,63554953729,95657983,79587441664,32141082112,30601581570,23928823,95657983,57812036097,95657983,74995858432,32141082112,24503114753,95657983,24488443648,14763920897,23928823,18760196865,67108351,19327204864,14165862913,32505793,12482224384,9881761024,10133358598,5795263,16777183,32251903,32505793,33302803,33554167,14001355266,16777183,33554167,19327314689,33554167,24695866625,95657983,26018971136,15569133312,12348006403,32251903,33302803,33554167,10836639233,33554167,11274199808,8525517568,12884800000,8772517377,33554167,8589866752,8841575681,33554167,8589866752,8525517568,10200466432,5934349313,16777183,6710873088,6761165570,16252801,16777183,7281254657,16777183,8589917696,7247742976,5981031169,16777183,6442438144,6442438144] [root218]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done218 : ¬Viable cfg root218 :=
-  close_chunk cfg root218 st218 [] (by decide +kernel)
-    (closed_nil _)
-private def root219 : St := ⟨1048447,[23,31,127,11677,131071,524287,1048447],0,⟨395702905236418101048580097021489709827751936000,198168229431098635358112140438351139905599375041⟩⟩
-private def st219 : List Step := FivePack.expand cfg 67 [3539556871,1048573,2096893,2991103,4194271,5795263,8126401,12058531,28100572424,8126401,12058531,32251903,33292033,33302803,65003713,67108351,95657983,557516439813,545736271,1530527743,2064105853,2147477503,2147483647,558833941506,2147477503,2147483647,584113880577,2147483647,824633720320,721554505216,612211097091,2064105853,2147477503,2147483647,561436791810,2147477503,2147483647,584113880577,2147483647,721554505216,652835028480,618473520641,2147483647,824633720320,755914243584,561436791810,2147477503,2147483647,584113880577,2147483647,584115551744,584115551744,584113880578,2147483647,2182945087,687194766849,2182945087,558833942272,558833942272,687194766849,2182945087,558833942272,68543740164,32251903,65003713,95657983,260046847,196393789185,95657983,618829588482,2147477503,2147483647,618473520641,2147483647,858993458688,790273981952,89445108993,95657983,142339078400,93362191361,260046847,99857989120,70732742144,33025948674,67108351,95657983,39728143617,95657983,42854776320,35202137600,32493024003,33302803,65003713,95657983,30905000960,31201782017,95657983,33671609856,33671609856,27707931905,67108351,31138274816,27041544450,67108351,95657983,31138274817,95657983,33671609856,27549498880,32212008449,95657983,33671609856,29080026624,0,4115757570,4194271,8126401,6241074946,16777183,23928823,6710873089,23928823,6891500800,6125778688,4160717313,16252801,4160717056,4294933505,5795263,3987140608,2781726208,3120537856,3086983936] [root219]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done219 : ¬Viable cfg root219 :=
-  close_chunk cfg root219 st219 [root218] (by decide +kernel)
-    (closed_cons done218 (closed_nil _))
-private def root220 : St := ⟨524287,[23,31,127,8191,11677,131071,524287],0,⟨377417769156332122383351484309655519232000,189011203647965643812335902948218784455103⟩⟩
-private def st220 : List Step := FivePack.expand cfg 40 [1769992711,723973,730111,1048447,1048573,2991103,4194271,5795263,4788643588,2991103,4194271,12058531,16777183,8285559043,4194271,16777183,23928823,32336133123,16777183,23928823,33554167,128525762560,65829578753,33554167,274657392896,49928600320,9932092161,23928823,11868696064,8805806592,7650350081,16777183,9126787329,33554167,9126733312,4244602624,4831828480,4705210370,4194271,16777183,7650350082,16777183,23363551,8321482753,23363551,9345420289,33554167,9663599872,7850152960,4831828480,0,3539982341,2991103,4194271,5795263,8126401,12058531,4115757570,4194271,8126401,6241074945,23928823,6125778688,4160717313,16252801,4160717056,4294933505,5795263,3987140608,2781726208,3120537856,3086983936,1914305793,4194271,2147466752,2013250049,5795263,1483587328,1483587328] [root220]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done220 : ¬Viable cfg root220 :=
-  close_chunk cfg root220 st220 [root219] (by decide +kernel)
-    (closed_cons done219 (closed_nil _))
-private def root221 : St := ⟨131071,[23,31,127,8191,11677,131071],0,⟨719867265999473805205061882609664000,360510948484256988657616730813883969⟩⟩
-private def st221 : List Step := FivePack.expand cfg 74 [795229960,253951,262111,362203,524287,723973,730111,1048447,2991103,588243820806,545736271,1495263487,1530527743,2147205121,2147483647,2182945087,558833941506,2147205121,2147483647,549684510976,721554505216,550256963075,1530527743,2147205121,2147483647,563234209282,2147205121,2147483647,549684510976,721554505216,549684510976,618475290112,587722653186,2147205121,2147483647,584039792897,2147483647,618475290112,755914243584,549684510976,652835028481,2182945087,558833942272,558833942272,24437257990,8126401,12058531,32251903,33292033,33302803,67108351,594736040197,545736271,1530527743,2064105853,2147483647,2182945087,558833941505,2147483647,618475290112,563234209282,2064105853,2147483647,528411098368,687194766848,528411098368,618475290113,2182945087,558833942272,558833942272,58502474242,32251903,95657983,167849287681,95657983,552290653441,2147483647,687194766848,79587441665,260046847,79054241280,26833583106,67108351,95657983,31138274817,95657983,33671609856,27549498880,27698971394,33302803,95657983,22912328192,27549498880,21313793793,67108351,23622139392,26843340289,95657983,27549498880,1839979778,1048447,4194271,9509291776,2281683200,0,1077271555,1048447,2991103,4194271,1677515011,2096893,2991103,4194271,2415620610,2991103,4194271,2632170497,4194271,3690958336,2885658112,1627159809,4194271,1946141696,1811924992,813579776,1073733376,1004632577,1048447,1677515010,2096893,4194271,2415620609,4194271,2885658112,1811924992,1073609730,2096893,2991103,1241360386,2991103,4194271,1148583425,4194271,1140841472,1275058176,909295104,765722368] [root221]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done221 : ¬Viable cfg root221 :=
-  close_chunk cfg root221 st221 [root220] (by decide +kernel)
-    (closed_cons done220 (closed_nil _))
-private def root222 : St := ⟨262111,[23,31,127,11677,262111],0,⟨1439558783154709457625649873158144000,720936631429966076050663983111122529⟩⟩
-private def st222 : List Step := FivePack.expand cfg 29 [331308037,362203,524221,524287,723973,730111,318738434,524221,524287,511639553,524287,1841050369,1048573,9533164800,721418753,1048573,973075712,461314307,524287,723973,730111,780138756,723973,730111,1048573,2991103,1077271554,1048573,2991103,1677716737,2991103,1627159808,813579776,1004632577,1048573,1677716736,1073738753,2991103,909295104,765722368,463342592,467270912,536869891,723973,730111,1048573,602345473,1048573,771749633,2991103,765722368,572406785,1048573,771749632,671086592,312755968,315407872] [root222]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done222 : ¬Viable cfg root222 :=
-  close_chunk cfg root222 st222 [] (by decide +kernel)
-    (closed_nil _)
-private def root223 : St := ⟨524287,[23,31,127,8191,11677,524287],0,⟨2879469063997895220820247530438656000,1442052045440758396688328485692630593⟩⟩
-private def st223 : List Step := FivePack.expand cfg 12 [335543556,723973,730111,1048447,1048573,301172482,1048447,1048573,318727681,1048573,335543296,318766080,303726082,1048447,1048573,318727681,1048573,335543296,318766080,335502849,1048573,352320256,335543296] [root223]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done223 : ¬Viable cfg root223 :=
-  close_chunk cfg root223 st223 [] (by decide +kernel)
-    (closed_nil _)
-private def root224 : St := ⟨11677,[23,31,127,8191,11677],0,⟨5492151382442274514809126912000,2750501243480685953854145698239⟩⟩
-private def st224 : List Step := FivePack.expand cfg 95 [229499656,94207,131071,253951,262111,362203,524287,723973,730111,2772276737,1048447,622714028293,260046847,741785917,1530527743,1531428991,2147483647,6327738273539,4260888607,4261412863,8588877823,11759212656384,14350917446657,8588877823,38691465136384,8795010890752,581560158723,1483571833,1530527743,2147483647,664640180994,1530527743,2147483647,979537755393,2147483647,1889785609216,1168231103744,636699540993,2147483647,1168231103744,790273981952,710164872706,1531428991,2147483647,637074460161,2147483647,1030792150529,3062857981,1127131736832,962072673792,563565868545,2147483647,790273981954,2965397503,3062857981,759141760768,784091643136,790273981953,2965397503,759141760768,0,349436420,262111,507901,524287,1048447,696166659,507901,524221,524287,1434813697,2991103,1340014080,1392330754,524287,2991103,620811892742,545736271,1495263487,1530527743,2130434143,2147483647,2182945087,689810646273,2147483647,927712935424,574181178883,1530527743,2130434143,2147483647,661187984898,2130434143,2147483647,579478086657,2147483647,858993458688,927712935424,579478086657,2147483647,584115551744,755914243584,685676428802,2130434143,2147483647,579478086657,2147483647,824633720320,893353197057,2967163483,759593851648,579478086657,2147483647,652835028480,755914243585,2182945087,558833942272,558833942272,1244298752,1644163842,1048573,2991103,3288324866,2991103,8126431,4115757569,8126431,5200915713,16252861,5460961024,3640641024,1627159808,471332098,524287,1048447,838859011,1048447,1048573,2991103,1207810819,1048573,2096893,2991103,1677716738,2096893,2991103,2415620609,2991103,2488597504,1770732800,1342011393,2991103,1244298752,1005010432,1207955969,2991103,1005010432,765722368,570354945,2096893,570354688,536869890,1048447,1048573,671005954,1048573,2096893,822081026,2096893,2991103,905857537,2991103,765722368,765722368,671005696,671086592,369053184,0,173857281,524287,310377730,1048447,1048573,318727681,1048573,335543296,318766080,0,185337088,186908416] [root224]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done224 : ¬Viable cfg root224 :=
-  close_chunk cfg root224 st224 [root221,root222,root223] (by decide +kernel)
-    (closed_cons done221 (closed_cons done222 (closed_cons done223 (closed_nil _))))
-private def root225 : St := ⟨63487,[23,127,5839,16381,63487],0,⟨489139343342857263902943885656064000,244965983362098480964669966727095329⟩⟩
-private def st225 : List Step := FivePack.expand cfg 95 [138147587,94207,131071,524287,271095043,131071,524287,747391,1446627331,524287,747391,4194271,13883816197,4194271,16777183,23928577,33292033,33548287,175060849668,64502791,66572383,94918783,191297317,554310337282,191297317,2147483647,2049451239937,2147483647,3917010171904,549755813632,516174504192,297665303296,195888452608,19327314694,23928577,33292033,33548287,64502791,66572383,67108351,19908576003,33548287,47857153,67108351,24691538946,47857153,67108351,30628577793,67108351,33285742080,26843340288,22205718785,67108351,24695873024,20400938496,18110865665,33548287,23081221120,21470903554,64502791,67108351,18576803585,67108351,19327204864,22548405760,16512714496,17042530048,18253471232,14165717250,33548287,47857153,16639950337,47857153,17611432193,67108351,18253471232,15314288896,13316813057,33548287,15029632512,15566405120,3779171586,1494781,4194271,19500475911,23928577,33292033,33548287,47832991,64502791,66572383,67108351,22205719300,33548287,47832991,47857153,67108351,29522492419,47832991,47857153,67108351,39797048322,47857153,67108351,55131440129,67108351,84824955392,49391746048,39817151233,67108351,49391746048,36506942720,28317130498,47857153,67108351,35222864385,67108351,42949344512,31138274816,28331434241,67108351,31138274816,23622139392,21306900994,33548287,47832991,26301856769,47832991,32909097472,23725163520,24691538947,47832991,64502791,67108351,28317130498,64502791,67108351,26833160961,67108351,32212008448,33285742080,21672937473,67108351,22548405760,25769606656,22194507779,64502791,66572383,67108351,18576803585,67108351,18253471232,18107687937,67108351,18253471232,23622139392,16512714496,17042530048,20400938496,5301558272,1543491584,411040770,747391,1048573,478330114,1048573,1494781,570423553,1494781,621828608,502246144,436206080,298956288,253753346,524287,747391,335543554,747391,1048573,382664194,1048573,1494781,419428865,1494781,430496768,382663936,352320256,263081472,159383040] [root225]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done225 : ¬Viable cfg root225 :=
-  close_chunk cfg root225 st225 [] (by decide +kernel)
-    (closed_nil _)
-private def root226 : St := ⟨16381,[23,31,127,5839,16381],0,⟨7704437741665468496455139328000,3858521955078968622941231539167⟩⟩
-private def st226 : List Step := FivePack.expand cfg 48 [80077061,45631,63487,94207,131071,253951,152716034,131071,524287,401260290,524287,747391,662698498,747391,1048573,944701954,1048573,1494781,1325395970,1494781,4194271,1889402882,4194271,5840767,2013250049,5840767,2242854400,1869045248,1342166528,1171908097,4194271,1207949824,822081024,514204673,1494781,526162688,201326081,747391,203290112,0,119077378,131071,253951,180353538,253951,524287,223476739,507901,524287,747391,260045314,524287,747391,360709122,747391,1048573,442455298,1048573,1494781,452983297,1494781,478329856,430496768,385874688,275039744,310377730,747391,1048573,334831105,1048573,352320256,318766080,227206656,218103297,747391,227206656,138149122,507901,524287,138148865,524287,150994432,150994432,127925250,253951,362203,138149122,507901,524287,138148865,524287,159383040,150994432,92723968,85327360] [root226]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done226 : ¬Viable cfg root226 :=
-  close_chunk cfg root226 st226 [root225] (by decide +kernel)
-    (closed_cons done225 (closed_nil _))
-private def root227 : St := ⟨8191,[23,31,127,5839,8191],0,⟨470298970923298040315904000,235548620662900227271914507⟩⟩
-private def st227 : List Step := FivePack.expand cfg 12 [34725382,11677,16381,45631,63487,94207,131071,0,0,33584129,131071,37748224,34536706,94207,131071,37682689,131071,50331136,41942528,34668033,131071,37748224,33554176] [root227]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done227 : ¬Viable cfg root227 :=
-  close_chunk cfg root227 st227 [root224,root226] (by decide +kernel)
-    (closed_cons done224 (closed_cons done226 (closed_nil _)))
-private def root228 : St := ⟨5839,[23,31,127,5839],0,⟨57409542349035405312000,28757004109742427941877⟩⟩
-private def st228 : List Step := FivePack.expand cfg 11 [10650115,7873,8191,11677,22192130,11677,62983,240876801,524287,436206593,1048573,570423552,25192961,94207,25624064,0,18683138,45631,63487,14601728,19299840] [root228]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done228 : ¬Viable cfg root228 :=
-  close_chunk cfg root228 st228 [root227] (by decide +kernel)
-    (closed_cons done227 (closed_nil _))
-private def root229 : St := ⟨7129,[73,127,7129],0,⟨70090759751476445184000,35110238448082508785347⟩⟩
-private def st229 : List Step := FivePack.expand cfg 89 [6957827,8191,9343,18541,19789316,9343,16381,18541,74167,125477123,131071,228127,262111,195033347,228127,262111,524287,288352259,262111,524287,1048447,507446786,524221,524287,780040705,524287,2058260226,1048573,4194271,5502347009,4194271,10133358593,33554167,9663599872,2483008256,897579009,1048573,1325395969,4194271,1342166528,436206594,1048447,1048573,486479361,1048573,620754945,2096893,603905024,486537728,285177344,268401667,524221,524287,912511,335501314,524287,912511,536869890,912511,1048573,671607809,1048573,822081024,620754944,365004288,411040770,912511,1048573,467205633,1048573,536869376,436206080,277403136,268434947,912511,1048447,1048573,277403138,1048447,1048573,285177345,1048573,285211648,285211648,268402432,268434688,135051010,262111,524287,167750914,524221,524287,176137985,524287,285211905,1048573,285211648,226491904,159383040,142588162,524221,524287,142587905,524287,159383040,159383040,35644931,18541,74167,131071,138018307,131071,228127,524287,389545219,228127,524287,912511,1809620226,2373247,4194271,2733980418,4194271,4746493,3892283393,4746493,6531174144,3721250304,2147466752,721418755,912511,1048573,2373247,1051212546,1048573,2373247,1677716738,2373247,4194271,2202373122,4194271,4746493,2684333313,4746493,3493418752,2582092032,1811924992,1215102466,4194271,4746493,1275058177,4746493,1291045888,1215102208,973075713,2373247,1101186561,4194271,1140841472,759438848,467205632,178851329,524287,310377729,1048573,318766080,167771648,34413313,131071,46136832,44039681,149503,45448704,29665536,18986752,12855808,4746496] [root229]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done229 : ¬Viable cfg root229 :=
-  close_chunk cfg root229 st229 [] (by decide +kernel)
-    (closed_nil _)
-private def root230 : St := ⟨94207,[8191,9343,62983,94207],1,⟨35156646646761431033329527407015834419200,17606588235642584386238392889813646845667⟩⟩
-private def st230 : List Step := FivePack.expand cfg 66 [334987783,131071,163819,186859,262111,524287,1048447,1259659,10482302466,4194271,11959039,51621062403,33554167,41937919,167751679,105225867523,41937919,167751679,306151423,441499423490,306151423,1073733343,739661837826,1073733343,2147483647,893346141185,2147483647,1271310318848,893353197056,481032537601,1760352001,450650112256,107361074433,306151423,117562146304,112663723520,71797716992,42944429824,12246055936,1192774400,844396802,524287,1048447,3966369280,1325236737,2096893,1845265664,633260036,524221,524287,1259659,1310719,1266517764,524287,1259659,1310719,2989759,10506452994,11959039,16777183,12246055937,16777183,17179835392,13153311232,1592208640,1803549184,1004558848,1518334980,1048573,1259659,1310719,2989759,2533352195,1259659,1310719,2989759,5792398592,6407092481,10485751,8220828416,2918004736,1874372352,2243950592,1339411968,624790784,775945472,511704068,1048447,1048573,1259659,1310719,620680452,1048573,1259659,1310719,2096893,771749636,1259659,1310719,2096893,2989759,806181633,2096893,872307200,964688897,2096893,1073609216,838756865,2989759,765378304,765378304,604636161,2096893,637455360,775945473,2096893,771656448,637455360,620754946,1259659,1310719,604636160,775945472,463554304,587202048,352278018,1259659,1310719,322472704,356515328,322472704] [root230]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done230 : ¬Viable cfg root230 :=
-  close_chunk cfg root230 st230 [] (by decide +kernel)
-    (closed_nil _)
-private def root231 : St := ⟨262111,[23,9343,62983,131071,262111],1,⟨12820840300349123076185139600289021761788313600,6420722402105369755729348856926825451991248061⟩⟩
-private def st231 : List Step := FivePack.expand cfg 52 [448733701,524221,524287,942079,1259659,1310719,603902468,524287,942079,1259659,1310719,1140848391,942079,1048573,1259659,1310719,2989759,3438223,4194271,1401813250,1048573,4194271,2533352193,4194271,3086983168,1476383232,1560276485,1259659,1310719,2989759,3438223,4194271,2015454210,3438223,4194271,2200462593,4194271,2684333312,2483008256,2390751234,3438223,4194271,2530531841,4194271,3086983169,10485751,3187667968,2885658113,10485751,2852124160,1626428673,4194271,1744816640,1485312257,4194271,1677708288,1677708288,1289890818,3438223,4194271,1100231169,4194271,1073733376,1275058176,1509948162,3438223,4194271,1375289089,4194271,1409274880,1543491584,1004558848,990208000,1140841472,648150016,584481536,713030912,721418756,942079,1048573,1259659,1310719,783809537,1048573,973075712,872412675,1259659,1310719,2989759,927108865,3438223,880185088,1090518018,3438223,4194271,935196416,1073733376,765378304,745718016,838860032,422051328,382936064,461372928] [root231]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done231 : ¬Viable cfg root231 :=
-  close_chunk cfg root231 st231 [] (by decide +kernel)
-    (closed_nil _)
-private def root232 : St := ⟨131071,[23,8191,9343,62983,131071],1,⟨48913595334624599698545429435848117452800,24496195894507936544934584420061826676451⟩⟩
-private def st232 : List Step := FivePack.expand cfg 79 [285210375,163819,186859,235519,262111,524287,942079,1048447,552208897,524287,1073739779,1048573,3438223,4194271,1677716738,3438223,4194271,1540323841,4194271,1744816640,1744816640,935196416,1073733376,496297220,262111,373717,524287,1048447,1520097793,4194271,1677708288,902899970,524287,1048447,3202433029,1048447,1048573,4194271,11958943,12058531,132585181953,67108351,319648538625,536866807,420903576320,131991080193,67108351,316217067521,536866807,395133969664,4294933505,11958943,4592233985,16777183,4563393536,3252832257,12058531,3086983936,3086983936,1325236738,2096893,4194271,1845265665,4194271,2147466752,1409274880,897579010,1048447,1048573,1207810819,1048573,2096893,4194271,1795156738,2096893,4194271,2650472449,4194271,3086983168,2080358400,1442662145,4194271,1476383232,1207949824,1207955969,4194271,1207949824,570354945,2096893,570354688,403208195,262111,524287,1048447,930967554,524221,524287,2809559297,4194271,3690958336,3316467201,4194271,4362041601,16777183,4563393536,662698498,1048447,1048573,821982210,1048573,2096893,1090515714,2096893,4194271,1342011393,4194271,1409274880,1140841472,905857536,822081024,436153856,0,411040773,942079,1048447,1048573,1259659,1310719,376831490,1048447,1048573,419378689,1048573,503314944,419428864,436153859,1048573,1259659,1310719,503314946,1259659,1310719,443399680,566230529,2096893,570354688,382936064,461372928,436206082,1259659,1310719,382936064,461372928,362781696,419429888,241172224,285177344] [root232]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done232 : ¬Viable cfg root232 :=
-  close_chunk cfg root232 st232 [root231] (by decide +kernel)
-    (closed_cons done231 (closed_nil _))
-private def root233 : St := ⟨62983,[23,8191,9343,62983],1,⟨373181116749760434711802897917542400,186892568871130429652131931701610781⟩⟩
-private def st233 : List Step := FivePack.expand cfg 94 [152166664,81919,94207,131071,163819,186859,235519,262111,524287,419164420,262111,524287,655351,1048447,1053470468,524221,524287,655351,3438223,4328591873,3438223,6656399616,5108870146,3438223,16777183,8306746625,16777183,9932092160,5368698368,2668576002,3438223,5242807,3025636097,5242807,4110360321,10485613,4865324288,3355396353,10485613,3355396096,880185088,721418755,655351,1048447,1048573,1121960707,1048447,1048573,3438223,1677515012,1048573,2096893,3438223,5242807,3288324867,2096893,3438223,5242807,6072601858,3438223,5242807,11654535681,5242807,71481315584,9562879745,10485613,14428203264,3960832769,5242807,5116979457,10485613,6207482624,3858705665,10485613,4194244864,2147218434,3438223,5242807,2200462593,5242807,2600432128,2348777472,1540323841,5242807,1593812992,1677698048,1677716738,3438223,5242807,1540323841,5242807,1593812992,1677698048,935196416,922633219,1048573,2096893,3438223,1325395970,2096893,3438223,1543313153,3438223,1430300672,1100231168,1040058881,3438223,880185088,880185088,922744065,3438223,880185088,545251841,1048447,671005953,2096893,738106112,469704192,0,0,167750657,524287,243269120,155466499,262111,373717,524287,230657539,373717,524221,524287,310932482,524221,524287,436151809,524287,897579009,1048573,1442836224,536869889,1048573,671086592,285176065,524287,461372417,1048573,570423552,360709121,1048573,369097472,203301889,524287,310377730,1048447,1048573,318727681,1048573,335543296,318766080,226491904,150732034,262111,524287,205494786,524221,524287,234850817,524287,385874945,1048573,436206080,310377729,1048573,318766080,201326080,180332034,524221,524287,192913153,524287,285211906,942079,1048573,241172224,285211648,234880512,176160256] [root233]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done233 : ¬Viable cfg root233 :=
-  close_chunk cfg root233 st233 [root230,root232] (by decide +kernel)
-    (closed_cons done230 (closed_cons done232 (closed_nil _)))
-private def root234 : St := ⟨262111,[7873,9343,81919,94207,262111],0,⟨11985441967556147064743125550378153202941952000,6002356056464354955602435686670075657209747941⟩⟩
-private def st234 : List Step := FivePack.expand cfg 13 [331308035,524221,524287,655351,436151810,524287,655351,780138754,655351,1048573,1268759297,1048573,2147477505,5242807,2348777472,1023407104,608165632,536869890,655351,1048573,754964225,1048573,922744064,671086592,419424512] [root234]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done234 : ¬Viable cfg root234 :=
-  close_chunk cfg root234 st234 [] (by decide +kernel)
-    (closed_nil _)
-private def root235 : St := ⟨524287,[7873,8191,9343,81919,94207,524287],0,⟨23973810425642768100201607742326414610792448000,12006200616439322525983015588270595114632835397⟩⟩
-private def st235 : List Step := FivePack.expand cfg 8 [335543555,655351,1048447,1048573,387967490,1048447,1048573,419378689,1048573,486537728,419428864,335502849,1048573,352320256,335543296] [root235]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done235 : ¬Viable cfg root235 :=
-  close_chunk cfg root235 st235 [] (by decide +kernel)
-    (closed_nil _)
-private def root236 : St := ⟨94207,[7873,8191,9343,81919,94207],0,⟨45726414538655792427447524532940701696000,22900054009424842740680229699135387897531⟩⟩
-private def st236 : List Step := FivePack.expand cfg 95 [227603972,131071,262111,524287,655351,790071300,262111,524287,655351,1048447,20354515202,16123903,67108351,35085612801,67108351,42949344513,167770111,42949148416,21474672128,1769992708,655351,1048447,1048573,4194271,6746389252,4194271,5242807,16123903,16777183,12146608644,5242807,16123903,16777183,33554167,33847481092,10485613,16123903,16777183,33554167,357310971906,306151423,612228103,524131235840,362439036672,86047518978,33554167,306151423,256897293058,306151423,612228103,352686439169,1073733343,343594669568,244891240960,83273186816,81647499266,33554167,306151423,221293144578,306151423,612228103,284108520449,1073733343,274875735808,195912992768,78374764288,49928600320,15736929282,16777183,33554167,21206359041,33554167,24695866624,18253466624,15569225729,33554167,18253466624,13421666560,10737268739,10485613,16123903,16777183,14428203266,16123903,16777183,20380613122,16777183,67108351,28722536961,67108351,32212008448,20400938496,19327314689,67108351,19327204864,13415087105,16777183,16374530560,13153311232,7481490945,16777183,9126787328,7516177920,3287929603,1048573,2096893,4194271,23416499970,16123903,67108351,42825086209,67108351,49391746049,167770111,48317791744,25769606656,6072601859,4194271,16123903,16777183,10133358595,16123903,16777183,33554167,11093244930,16777183,33554167,13958616065,33554167,15032266752,11811066624,11542701569,33554167,11274199808,9663599872,6191578625,16777183,6710873088,6174003200,4294933505,16123903,4127719168,3288324865,4194271,4294933505,16123903,4127719168,1946141696,1268759298,1048447,4194271,2147219459,2096893,4194271,5242807,3120176642,4194271,5242807,4093608449,5242807,5368634370,10485613,16123903,6710792193,16123903,7223508480,5675613696,3858705665,10485613,4194244865,16123903,4127719168,2483008257,5242807,3103741441,10485613,3019856384,2348777472,1342166529,5242807,1342158592,1023284225,2096893,1241360385,4194271,1275058176,0,0,241168896] [root236]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done236 : ¬Viable cfg root236 :=
-  close_chunk cfg root236 st236 [root234,root235] (by decide +kernel)
-    (closed_cons done234 (closed_cons done235 (closed_nil _)))
-private def root237 : St := ⟨81919,[23,7873,8191,9343,81919],0,⟨485377192368543992309013295398912000,243082297593860782539304188639224133⟩⟩
-private def st237 : List Step := FivePack.expand cfg 32 [140244996,94207,131071,262111,524287,0,224393219,262111,524287,655351,301951747,524221,524287,655351,360663810,524287,655351,536869890,655351,1048573,671079425,1048573,822081025,2897263,741699328,620754944,419424512,411040770,655351,1048573,513794817,1048573,570423552,452983296,335539712,285211907,655351,1048447,1048573,325053954,1048447,1048573,335502849,1048573,352320256,335543296,301952513,1048573,301988864,301988864,230683392,142588162,524221,524287,142587905,524287,192937473,655351,199226368,176160257,655351,178255360,142605824] [root237]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done237 : ¬Viable cfg root237 :=
-  close_chunk cfg root237 st237 [root236] (by decide +kernel)
-    (closed_cons done236 (closed_nil _))
-private def root238 : St := ⟨131071,[23,7873,8191,9343,131071],1,⟨776603507789670387694421272638259200,388933456559832598398529514631913797⟩⟩
-private def st238 : List Step := FivePack.expand cfg 26 [134216708,163819,186859,235519,262111,136297217,524287,159383040,137528067,262111,373717,524287,155169539,373717,524221,524287,167425026,524221,524287,184525569,524287,285211905,1048573,285211648,234880512,150975489,524287,209714688,192937472,137527553,524287,167771648,150994432,139427074,262111,524287,142588162,524221,524287,142587905,524287,184548864,176160256,142605824,142588162,524221,524287,142587905,524287,167771648,167771648] [root238]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done238 : ¬Viable cfg root238 :=
-  close_chunk cfg root238 st238 [] (by decide +kernel)
-    (closed_nil _)
-private def root239 : St := ⟨9343,[23,7873,8191,9343],1,⟨5925014555280078031115884953600,2967349425577226071354681925307⟩⟩
-private def st239 : List Step := FivePack.expand cfg 95 [84131336,62983,81919,94207,131071,163819,186859,235519,262111,0,0,129628676,131071,163819,186859,262111,195033348,163819,186859,262111,524287,262110209,524287,385874945,1048573,419428864,257117699,262111,373717,524287,390020867,373717,524221,524287,597947138,524221,524287,1073604609,524287,6044699396,4194271,11958943,16123903,16777183,11139983620,11958943,16123903,16777183,33554167,16455505411,16123903,16777183,33554167,23992367362,16777183,33554167,44560197889,33554167,73013867264,31138266880,23085403649,33554167,29527666688,19864066560,14189034498,16777183,33554167,21206359041,33554167,24695866624,16642866688,14763920897,33554167,16106000128,11811066624,7079694082,16123903,16777183,8255438337,16777183,9932092160,8321482752,6707543553,16777183,7516177920,6442438144,1266677250,1048573,4194271,2147477505,4194271,2684333312,1342166528,511639553,524287,1015019521,1048573,1442836225,4194271,1476383232,603978497,1048573,771749632,328870914,524287,1048447,511704066,1048447,1048573,620680450,1048573,2096893,721417985,2096893,771656448,603905024,620754944,335502848,360709122,1048447,1048573,369053185,1048573,402651904,369097472,255820290,524221,524287,310338561,524287,436206594,1048573,1310719,469760513,1310719,503315968,440401408,360709122,1048573,1310719,369097473,1310719,377486848,356515328,251657728,136297217,524287,150994432,137528067,262111,373717,524287,142588163,373717,524221,524287,167425026,524221,524287,192913153,524287,335543553,1048573,335543296,251657728,142587905,524287,226491904,192937472,137527553,524287,167771648,142605824,142588162,524221,524287,142587905,524287,167771648,159383040,0,83875328,77733121,262111,83875328,71597569,262111,71293952,92262912] [root239]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done239 : ¬Viable cfg root239 :=
-  close_chunk cfg root239 st239 [root233,root237,root238] (by decide +kernel)
-    (closed_cons done233 (closed_cons done237 (closed_cons done238 (closed_nil _))))
-private def root240 : St := ⟨20479,[23,73,7873,8191,20479],0,⟨12986333271846746369569062912000,6504158074108531811545813030971⟩⟩
-private def st240 : List Step := FivePack.expand cfg 17 [35059716,26863,62983,94207,131071,39971842,62983,131071,58448129,131071,96467969,262111,100650496,56622592,37285634,94207,131071,40697346,131071,149503,54525441,149503,62193152,40664576,46136833,149503,47840768,34668033,131071,39845377,149503,40664576,35651072] [root240]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done240 : ¬Viable cfg root240 :=
-  close_chunk cfg root240 st240 [] (by decide +kernel)
-    (closed_nil _)
-private def root241 : St := ⟨26863,[7873,8191,26863],1,⟨17034416846430224339458169241600,8531725101068288981569176983787⟩⟩
-private def st241 : List Step := FivePack.expand cfg 5 [24928770,62983,81919,29223937,81919,34078209,131071,35651072,26213888] [root241]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done241 : ¬Viable cfg root241 :=
-  close_chunk cfg root241 st241 [] (by decide +kernel)
-    (closed_nil _)
-private def root242 : St := ⟨81919,[23,73,7873,8191,81919],0,⟨51945333087386985478276251648000,26017585100488149688462398441531⟩⟩
-private def st242 : List Step := FivePack.expand cfg 1 [20971264] [root242]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done242 : ¬Viable cfg root242 :=
-  close_chunk cfg root242 st242 [] (by decide +kernel)
-    (closed_nil _)
-private def root243 : St := ⟨8191,[23,73,7873,8191],1,⟨634098304289391912576614400,317601351340814093048772549⟩⟩
-private def st243 : List Step := FivePack.expand cfg 100 [21755142,9343,16381,20479,26863,62983,81919,0,35644934,20479,26863,62983,81919,94207,131071,99323396,62983,94207,131071,149503,169213701,94207,131071,149503,429823,524287,522719233,524287,1015019521,1048573,1442836224,411038467,149503,429823,524287,2276224769,4194271,2885658112,447015681,524287,838859009,1048573,1073738754,3438583,4194271,1155363585,4194271,1140841472,1073733376,603978497,1048573,721417984,289437697,524287,436206593,1048573,503314944,144420353,524287,218103296,218103296,140179715,131071,149503,524287,239073282,149503,524287,472284673,524287,780138753,1048573,973075712,335543554,1048573,1149457,335543297,1149457,294260992,294260992,188971521,524287,251657728,150994432,136313603,149503,429823,524287,188971521,524287,234880512,137543169,524287,134217472,159383040,124386304,55015427,62983,81919,131071,93718531,81919,131071,327619,140244994,131071,524287,355861506,524287,655351,603978498,655351,1048573,828363521,1048573,1023407104,671086592,450881280,184548865,655351,188740864,136313602,327619,524287,136289281,524287,159383040,167771648,83870464,76020737,131071,134216704,83885313,327619,83870464,43332100,81919,94207,131071,149503,56359939,94207,131071,149503,69336066,131071,149503,102759425,149503,131562496,88505600,77593857,149503,95681792,59801088,51248386,131071,149503,77593857,149503,88505601,327619,83870464,57409024,56622593,149503,64585217,235519,60292864,45448704,39321091,94207,131071,149503,48233986,131071,149503,67108353,149503,81329408,52624896,52428289,149503,57409024,40664576,37682689,131071,52428289,149503,55016960,41942529,149503,43056640,0,0,23177473,81919,23592448,0] [root243]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done243 : ¬Viable cfg root243 :=
-  close_chunk cfg root243 st243 [root239,root240,root241,root242] (by decide +kernel)
-    (closed_cons done239 (closed_cons done240 (closed_cons done241 (closed_cons done242 (closed_nil _)))))
-private def root244 : St := ⟨7873,[23,73,7873],1,⟨77404578160326161203200,38774429415311206574139⟩⟩
-private def st244 : List Step := FivePack.expand cfg 9 [9069572,8191,9343,20479,26863,0,14948609,20479,23591681,62983,27208449,94207,30146048,10485249,26863,7306496,6876928] [root244]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done244 : ¬Viable cfg root244 :=
-  close_chunk cfg root244 st244 [root243] (by decide +kernel)
-    (closed_cons done243 (closed_nil _))
-private def root245 : St := ⟨16381,[23,31,127,9343,16381],1,⟨12327100386664749594328222924800,6174031619507245049518740584079⟩⟩
-private def st245 : List Step := FivePack.expand cfg 77 [35644937,20479,29209,39679,40639,45631,63487,81919,94207,131071,69136901,45631,63487,94207,131071,253951,99292929,131071,150993665,524287,176160256,101579010,94207,131071,140179714,131071,524287,209713409,524287,268434945,1048573,268434688,150994432,136313601,524287,150994432,82902018,131071,253951,121633793,253951,138149122,507901,524287,138148865,524287,142605824,142605824,89390592,90176513,253951,97517056,65011456,33648643,58417,63487,131071,45798659,63487,116833,131071,73136898,116833,131071,102812929,131071,150993665,524287,192937472,121633792,56079617,131071,90176513,253951,97517056,71302401,253951,69074432,46726145,131071,67108352,44039680,36822019,79357,94207,131071,46979074,94207,131071,55770369,131071,77593856,60816896,42204673,131071,56622592,46136832,35762180,45631,63487,94207,131071,42345473,131071,60816896,46726146,94207,131071,60292353,131071,83885312,62914048,40697345,131071,56622592,46136832,35774466,81919,131071,41942529,131071,54525440,44039680,40631555,81919,94207,131071,48495874,94207,131071,55770369,131071,71302400,58719744,43712001,131071,56622593,186859,47835904,48233985,186859,47835904,36699650,94207,131071,40697345,131071,54525440,46136832,34668033,131071,44039680,39845376] [root245]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done245 : ¬Viable cfg root245 :=
-  close_chunk cfg root245 st245 [] (by decide +kernel)
-    (closed_nil _)
-private def root246 : St := ⟨9343,[23,31,127,8191,9343],1,⟨752478353477276864505446400,376901997405973081589569659⟩⟩
-private def st246 : List Step := FivePack.expand cfg 77 [22572553,10159,16381,20479,29209,39679,40639,45631,63487,81919,45965317,16381,45631,63487,94207,131071,1358952964,524287,629857,730111,3438223,66593505543,32505793,33548287,106584943,115893871,161243647,186908671,260046847,177364804609,306151423,225327447040,195326339335,106584943,115893871,161243647,186908671,260046847,306151423,644974591,305756722688,279999592193,306151423,489842276608,257989835010,306151423,880185343,386975398400,225327447808,236252559873,306151423,352686439168,253805722626,306151423,880185343,352686439168,225327447808,240022715393,644974591,206391868928,165113495296,57982208768,53774756096,61917560320,59810774528,66571992832,5932685569,3438223,21071052801,33548287,34353445888,3721001216,1155242752,57677313,131071,90176513,262111,96456704,61963266,94207,131071,78380034,131071,262111,127925249,262111,142588162,524221,524287,142587905,524287,150994432,150994432,83875328,90176513,262111,92262912,55770369,131071,77593858,253951,262111,81264129,262111,83875328,79681536,58719744,0,35059716,45631,63487,94207,131071,33584129,131071,37748224,34536706,94207,131071,36175361,131071,46136832,39845376,34668033,131071,35651072,33554176,20095490,58417,63487,21497345,63487,24378880,20315648,23489793,79357,22854656,22107394,45631,63487,21172736,24378881,94207,24116992,21172737,81919,20971264,23363073,81919,24903169,94207,24116992,22281728] [root246]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done246 : ¬Viable cfg root246 :=
-  close_chunk cfg root246 st246 [root245] (by decide +kernel)
-    (closed_cons done245 (closed_nil _))
-private def root247 : St := ⟨8191,[23,31,73,127,8191],1,⟨80530645706044184985600,40340575554529924177413⟩⟩
-private def st247 : List Step := FivePack.expand cfg 69 [13105419,9343,10159,16381,18541,20479,26863,29209,39679,40639,45259,45631,0,17391876,16381,26863,45631,63487,29878788,26863,45631,63487,94207,33954562,63487,131071,40631553,131071,56622592,39845376,31393792,34536706,94207,131071,34668033,131071,39845377,149503,40664576,35651072,30146048,18481409,63487,19299840,14601728,17268224,16774153,18541,20479,26863,29209,39679,40639,45259,45631,63487,19282436,20479,39679,45631,63487,30472451,45631,63487,94207,33584129,131071,33554176,34536706,94207,131071,34668033,131071,44039680,37748224,33160704,18411008,17522176,20315648,23591684,26863,45631,63487,74167,26218241,63487,29457920,21902849,74167,18986752,24378882,74167,94207,18986752,24116992,18986752,17192195,39679,40639,63487,15871488,15605248,17268224,13085440,15236608,14955009,45631,11681536,11586304,14601728,17268224,13646083,20479,39679,45631,18021378,45631,63487,15331840,18284032,10792448,11681536,16055298,26863,45631,15902720,13141504,12034562,39679,40639,10157824,10403584,8879360,10792448,10403584,11586304,11681536] [root247]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done247 : ¬Viable cfg root247 :=
-  close_chunk cfg root247 st247 [root246] (by decide +kernel)
-    (closed_cons done246 (closed_nil _))
-private def root248 : St := ⟨127,[23,31,73,127],1,⟨9830401087163596800,4924987859178357243⟩⟩
-private def st248 : List Step := FivePack.expand cfg 61 [7413772,2851,3967,5119,5839,7129,7873,8191,9343,10159,18541,20479,26863,60638981,40639,74167,81919,131071,149503,134436867,131071,149503,524287,286150402,149503,524287,2376740353,4194271,3086983168,461372417,1048573,570423552,188971521,524287,310377729,1048573,335543296,142605824,68826882,81919,131071,140244994,131071,524287,333696002,524287,655351,603978498,655351,1048573,901762817,1048573,1207955969,4194271,1275058176,721417984,419424512,150994432,136313601,524287,142605824,94370562,131071,149503,136313602,149503,524287,205715971,524287,655351,724153,285211907,655351,724153,1048573,314568450,724153,1048573,278074625,1048573,285211648,318766080,231728896,285211648,209712129,724153,185383168,185383168,159383040,124386304,90176513,149503,124386304,69369344,0,0,0,0,0,0,9716483,10159,20479,29209,12840705,45631,11681536,12123393,45631,11681536,7477504,7964417,26863,6876928,5933057,20479,6225408,7536129,26863,6876928,6876928] [root248]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done248 : ¬Viable cfg root248 :=
-  close_chunk cfg root248 st248 [root162,root217,root228,root229,root244,root247] (by decide +kernel)
-    (closed_cons done162 (closed_cons done217 (closed_cons done228 (closed_cons done229 (closed_cons done244 (closed_cons done247 (closed_nil _)))))))
-private def root249 : St := ⟨73,[23,31,73],1,⟨76800008493465600,38779431962034309⟩⟩
-private def st249 : List Step := FivePack.expand cfg 39 [261126,127,229,367,619,919,991,0,439810,457,991,1077762,991,3967,2343938,7927,8191,2536450,8191,9343,5242114,9343,16381,6876161,16381,8387072,5503744,2690560,3669505,9343,4783617,16381,4979712,1142272,634113,1831,702976,422661,619,733,991,1279,1459,425730,733,1237,680193,1237,1088513,2473,1463808,514304,539395,991,1279,1459,729090,1279,1459,1002497,2557,1186304,700160,695553,2557,695296,420096,475650,1279,1459,593408,373504,429568,373504,217600,235264,269312] [root249]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done249 : ¬Viable cfg root249 :=
-  close_chunk cfg root249 st249 [root248] (by decide +kernel)
-    (closed_cons done248 (closed_nil _))
-private def root250 : St := ⟨37,[23,31,37],1,⟨1037837952614400,531225095370333⟩⟩
-private def st250 : List Step := FivePack.expand cfg 17 [97797,61,73,127,229,367,0,0,188675,229,367,619,223489,457,292353,991,301056,234755,619,733,739,197889,733,210944,257794,739,991,189184,253696,189184,158464,80384,99584] [root250]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done250 : ¬Viable cfg root250 :=
-  close_chunk cfg root250 st250 [root24,root249] (by decide +kernel)
-    (closed_cons done24 (closed_cons done249 (closed_nil _)))
-private def root251 : St := ⟨31,[23,19,31],1,⟨27311525068800,14357435010009⟩⟩
-private def st251 : List Step := FivePack.expand cfg 25 [42500,37,61,127,151,0,70147,127,151,229,111620,151,229,367,379,147203,229,367,487,157442,457,487,175361,487,218112,171264,170241,487,194561,733,199168,155648,102400,111361,379,97024,97024,81921,229,58624,58624,62978,151,229,77313,229,58624,58624,45568] [root251]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done251 : ¬Viable cfg root251 :=
-  close_chunk cfg root251 st251 [root250] (by decide +kernel)
-    (closed_cons done250 (closed_nil _))
-private def root252 : St := ⟨19,[23,19],1,⟨853485158400,463143064839⟩⟩
-private def st252 : List Step := FivePack.expand cfg 7 [23810,31,37,0,32514,73,127,39425,127,65025,229,58624,42496] [root252]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done252 : ¬Viable cfg root252 :=
-  close_chunk cfg root252 st252 [root251] (by decide +kernel)
-    (closed_cons done251 (closed_nil _))
-private def root253 : St := ⟨3,[23],2,⟨42674257920,24375950781⟩⟩
-private def st253 : List Step := FivePack.expand cfg 4 [13314,19,31,0,25601,61,30208] [root253]
-set_option maxHeartbeats 0 in
-set_option maxRecDepth 100000 in
-private theorem done253 : ¬Viable cfg root253 :=
-  close_chunk cfg root253 st253 [root252] (by decide +kernel)
-    (closed_cons done252 (closed_nil _))
+abbrev N := Step.node
+abbrev R := Step.ref
+abbrev Aa : Nat := 131071
+abbrev Ab : Nat := 524287
+abbrev Ac : Nat := 4194271
+abbrev Ad : Nat := 67108351
+abbrev Ae : Nat := 1048573
+abbrev Af : Nat := 33554167
+abbrev Ag : Nat := 38273023
+abbrev Ah : Nat := 16777183
+abbrev Ai : Nat := 2147483647
+abbrev Aj : Nat := 3967
+abbrev Ak : Nat := 2991103
+abbrev Al : Nat := 1048447
+abbrev Am : Nat := 8191
+abbrev An : Nat := 2031103
+abbrev Ao : Nat := 2096893
+abbrev Ap : Nat := 1310719
+abbrev Aq : Nat := 262111
+abbrev Ar : Nat := 8126431
+abbrev As : Nat := 16381
+abbrev At : Nat := 5119
+abbrev Au : Nat := 524221
+abbrev Av : Nat := 12058531
+abbrev Aw : Nat := 2373247
+abbrev Ax : Nat := 16248823
+abbrev Ay : Nat := 2620927
+abbrev Az : Nat := 23928823
+abbrev AA : Nat := 33292033
+abbrev AB : Nat := 4746493
+abbrev AC : Nat := 149503
+abbrev AD : Nat := 16121887
+abbrev AE : Nat := 48228331
+abbrev AF : Nat := 253951
+abbrev AG : Nat := 10485751
+abbrev AH : Nat := 33548287
+abbrev AI : Nat := 18541
+abbrev AJ : Nat := 4261412863
+abbrev AK : Nat := 66572383
+abbrev AL : Nat := 94207
+abbrev AM : Nat := 1279
+abbrev AN : Nat := 10403839
+abbrev AO : Nat := 9343
+abbrev AP : Nat := 126943
+abbrev AQ : Nat := 37067647
+abbrev AR : Nat := 9492991
+abbrev AS : Nat := 536866807
+abbrev AT : Nat := 81919
+abbrev AU : Nat := 5077759
+abbrev AV : Nat := 519962623
+abbrev AW : Nat := 7535167
+abbrev AX : Nat := 655351
+abbrev AY : Nat := 3438583
+abbrev AZ : Nat := 16252861
+abbrev Aab : Nat := 1074559
+abbrev Abb : Nat := 429823
+abbrev Acb : Nat := 2619391
+abbrev Adb : Nat := 83885839
+abbrev Aeb : Nat := 32243773
+abbrev Afb : Nat := 3471487
+abbrev Agb : Nat := 10477567
+abbrev Ahb : Nat := 83230711
+abbrev Aib : Nat := 1073733343
+abbrev Ajb : Nat := 5242807
+abbrev Akb : Nat := 16248703
+abbrev Alb : Nat := 2147477503
+abbrev Amb : Nat := 2149117
+abbrev Anb : Nat := 65011447
+abbrev Aob : Nat := 867871
+abbrev Apb : Nat := 63926143
+abbrev Aqb : Nat := 74135293
+abbrev Arb : Nat := 8588877823
+abbrev Asb : Nat := 942079
+abbrev Atb : Nat := 11677
+abbrev Aub : Nat := 1015423
+abbrev Avb : Nat := 303792127
+abbrev Awb : Nat := 1483357
+abbrev Axb : Nat := 741679
+abbrev Ayb : Nat := 153064063
+abbrev Azb : Nat := 499423
+abbrev AAb : Nat := 7933
+abbrev ABb : Nat := 32505727
+abbrev ACb : Nat := 3438223
+abbrev ADb : Nat := 8126401
+abbrev AEb : Nat := 23928577
+abbrev AFb : Nat := 46350427
+abbrev AGb : Nat := 4898937727
+abbrev AHb : Nat := 63487
+abbrev AIb : Nat := 2990059
+abbrev AJb : Nat := 2966713
+abbrev AKb : Nat := 306151423
+abbrev ALb : Nat := 4632871
+abbrev AMb : Nat := 73556113
+abbrev ANb : Nat := 730111
+abbrev AOb : Nat := 45631
+abbrev APb : Nat := 8123383
+abbrev AQb : Nat := 20955133
+abbrev ARb : Nat := 259979263
+abbrev ASb : Nat := 6942967
+abbrev ATb : Nat := 60293119
+abbrev AUb : Nat := 83820511
+abbrev AVb : Nat := 41937919
+abbrev AWb : Nat := 15070333
+abbrev AXb : Nat := 4159700983
+abbrev AYb : Nat := 11960239
+abbrev AZb : Nat := 235519
+abbrev Aac : Nat := 167771839
+abbrev Abc : Nat := 5200903
+abbrev Acc : Nat := 2621119
+abbrev Adc : Nat := 151895047
+abbrev Aec : Nat := 34379203
+abbrev Afc : Nat := 7873
+abbrev Agc : Nat := 95657983
+abbrev Ahc : Nat := 20968879
+abbrev Aic : Nat := 186859
+abbrev Ajc : Nat := 470947
+abbrev Akc : Nat := 62983
+abbrev Alc : Nat := 10471423
+abbrev Amc : Nat := 912409
+abbrev Anc : Nat := 167770111
+abbrev Aoc : Nat := 26863
+abbrev Apc : Nat := 260045791
+abbrev Aqc : Nat := 1259659
+abbrev Arc : Nat := 19396213
+abbrev Asc : Nat := 1224734431
+abbrev Atc : Nat := 5795263
+abbrev Auc : Nat := 507901
+abbrev Avc : Nat := 7995391
+abbrev Awc : Nat := 4298233
+abbrev Axc : Nat := 47857153
+abbrev Ayc : Nat := 10155517
+abbrev Azc : Nat := 880273663
+abbrev AAc : Nat := 74167
+abbrev ABc : Nat := 10076179
+abbrev ACc : Nat := 16123903
+abbrev ADc : Nat := 10485613
+abbrev AEc : Nat := 747391
+abbrev AFc : Nat := 373717
+abbrev AGc : Nat := 6057343
+abbrev AHc : Nat := 5113
+abbrev AIc : Nat := 5368643551
+abbrev AJc : Nat := 6125778943
+abbrev AKc : Nat := 4127202943
+abbrev ALc : Nat := 1530527743
+abbrev AMc : Nat := 137437872127
+abbrev ANc : Nat := 1951
+abbrev AOc : Nat := 612366631
+abbrev APc : Nat := 29911039
+abbrev AQc : Nat := 7717486591
+abbrev ARc : Nat := 163819
+abbrev ASc : Nat := 23920471
+abbrev ATc : Nat := 20479
+abbrev AUc : Nat := 8321465311
+abbrev AVc : Nat := 10729025407
+abbrev AWc : Nat := 4718554
+abbrev AXc : Nat := 167751679
+abbrev AYc : Nat := 111087583
+abbrev AZc : Nat := 31981567
+abbrev Aad : Nat := 83771383
+abbrev Abd : Nat := 1158217
+abbrev Acd : Nat := 8596459
+abbrev Add : Nat := 167771677
+abbrev Aed : Nat := 16252801
+abbrev Afd : Nat := 2182945087
+abbrev Agd : Nat := 11960173
+abbrev Ahd : Nat := 1342158847
+abbrev Aid : Nat := 5839
+abbrev Ajd : Nat := 1494781
+abbrev Akd : Nat := 106569487
+abbrev Ald : Nat := 436701037
+abbrev Amd : Nat := 15990781
+abbrev And : Nat := 2415919102
+abbrev Aod : Nat := 109163611
+abbrev Apd : Nat := 260046847
+abbrev Aqd : Nat := 2663382751
+abbrev Ard : Nat := 2130434143
+abbrev Asd : Nat := 2989759
+abbrev Atd : Nat := 32251903
+abbrev Aud : Nat := 8182546303
+abbrev Avd : Nat := 8912825
+abbrev Awd : Nat := 4898908381
+abbrev Axd : Nat := 8522758417
+abbrev Ayd : Nat := 2684352511
+abbrev Azd : Nat := 3086984191
+abbrev AAd : Nat := 32505793
+abbrev ABd : Nat := 20312191
+abbrev ACd : Nat := 15607
+abbrev ADd : Nat := 4980696
+abbrev AEd : Nat := 75496894
+abbrev AFd : Nat := 5767122
+abbrev AGd : Nat := 167770877
+abbrev AHd : Nat := 83885438
+abbrev AId : Nat := 30146191
+abbrev AJd : Nat := 102858748
+abbrev AKd : Nat := 382730239
+abbrev ALd : Nat := 40621759
+abbrev AMd : Nat := 68718952447
+abbrev ANd : Nat := 378583
+abbrev AOd : Nat := 12058528
+abbrev APd : Nat := 5242838
+abbrev AQd : Nat := 2147205121
+abbrev ARd : Nat := 79691166
+abbrev ASd : Nat := 880185343
+abbrev ATd : Nat := 40639
+abbrev AUd : Nat := 574801
+abbrev AVd : Nat := 35651302
+abbrev AWd : Nat := 25165774
+abbrev AXd : Nat := 9699251
+abbrev AYd : Nat := 4456412
+abbrev AZd : Nat := 137422045183
+abbrev Aae : Nat := 88079710
+abbrev Abe : Nat := 589822
+abbrev Ace : Nat := 3086983363
+abbrev Ade : Nat := 1341904897
+abbrev Aee : Nat := 29198713
+abbrev Afe : Nat := 39679
+abbrev Age : Nat := 39845572
+abbrev Ahe : Nat := 37748437
+abbrev Aie : Nat := 6815690
+abbrev Aje : Nat := 71302622
+abbrev Ake : Nat := 6553548
+abbrev Ale : Nat := 2818572286
+abbrev Ame : Nat := 2449165183
+abbrev Ane : Nat := 747440383
+abbrev Aoe : Nat := 239288239
+abbrev Ape : Nat := 98771621887
+abbrev Aqe : Nat := 1224512503
+abbrev Are : Nat := 4966055933
+abbrev Ase : Nat := 3087007742
+abbrev Ate : Nat := 216967
+abbrev Aue : Nat := 249727
+abbrev Ave : Nat := 34385887
+abbrev Awe : Nat := 9265741
+abbrev Axe : Nat := 10485677
+abbrev Aye : Nat := 30146329
+abbrev Aze : Nat := 46136979
+abbrev AAe : Nat := 50331250
+abbrev ABe : Nat := 2281694846
+abbrev ACe : Nat := 2550136830
+abbrev ADe : Nat := 17825756
+abbrev AEe : Nat := 2228217
+abbrev AFe : Nat := 1245180
+abbrev AGe : Nat := 556984
+abbrev AHe : Nat := 38797235
+abbrev AIe : Nat := 55016887
+abbrev AJe : Nat := 1531428991
+abbrev AKe : Nat := 532610821
+abbrev ALe : Nat := 14598559
+abbrev AMe : Nat := 92273982
+abbrev ANe : Nat := 4898342047
+abbrev AOe : Nat := 622590
+abbrev APe : Nat := 29209
+abbrev AQe : Nat := 19592200063
+abbrev ARe : Nat := 723973
+abbrev ASe : Nat := 20971478
+abbrev ATe : Nat := 155188061
+abbrev AUe : Nat := 2952790014
+abbrev AVe : Nat := 499711
+abbrev AWe : Nat := 40665086
+abbrev AXe : Nat := 40616959
+abbrev AYe : Nat := 117211132
+abbrev AZe : Nat := 7657144639
+abbrev Aaf : Nat := 2281701374
+abbrev Abf : Nat := 10159
+abbrev Acf : Nat := 64502791
+abbrev Adf : Nat := 5771362300
+abbrev Aef : Nat := 18874330
+abbrev Aff : Nat := 20709212
+abbrev Agf : Nat := 12844954
+abbrev Ahf : Nat := 13631380
+abbrev Aif : Nat := 8388542
+abbrev Ajf : Nat := 6029264
+abbrev Akf : Nat := 1310717
+abbrev Alf : Nat := 557054
+abbrev Amf : Nat := 1114108
+abbrev Anf : Nat := 357703
+abbrev Aof : Nat := 47841278
+abbrev Apf : Nat := 1310716
+abbrev Aqf : Nat := 4860608503
+abbrev Arf : Nat := 1530728239
+abbrev Asf : Nat := 12244221943
+abbrev Atf : Nat := 2965397503
+abbrev Auf : Nat := 33302803
+abbrev Avf : Nat := 912511
+abbrev Awf : Nat := 192936508
+abbrev Axf : Nat := 384303103
+abbrev Ayf : Nat := 22544206
+abbrev Azf : Nat := 2621432
+abbrev AAf : Nat := 2424824
+abbrev ABf : Nat := 556985
+abbrev ACf : Nat := 50233342
+abbrev ADf : Nat := 671083339
+abbrev AEf : Nat := 120586009
+abbrev AFf : Nat := 81330173
+abbrev AGf : Nat := 96468254
+abbrev AHf : Nat := 16636749061
+abbrev AIf : Nat := 4294148101
+abbrev AJf : Nat := 16249951
+abbrev AKf : Nat := 48234114
+abbrev ALf : Nat := 71302604
+abbrev AMf : Nat := 39583432
+abbrev ANf : Nat := 21458050807
+abbrev AOf : Nat := 2684354558
+abbrev APf : Nat := 6291406
+abbrev AQf : Nat := 3221225470
+abbrev ARf : Nat := 121633886
+abbrev ASf : Nat := 1376251
+abbrev ATf : Nat := 7602116
+abbrev AUf : Nat := 75497323
+abbrev AVf : Nat := 257917441
+abbrev AWf : Nat := 68771743
+abbrev AXf : Nat := 45449214
+abbrev AYf : Nat := 95682557
+abbrev AZf : Nat := 180353692
+abbrev Aag : Nat := 7041480703
+abbrev Abg : Nat := 23363551
+abbrev Acg : Nat := 362203
+abbrev Adg : Nat := 2064105853
+abbrev Aeg : Nat := 47832991
+abbrev Afg : Nat := 35651513
+abbrev Agg : Nat := 20952577
+abbrev Ahg : Nat := 15204232
+abbrev Aig : Nat := 77594010
+abbrev Ajg : Nat := 5504980
+abbrev Akg : Nat := 11272102
+abbrev Alg : Nat := 7864258
+abbrev Amg : Nat := 5177328
+abbrev Ang : Nat := 331347482
+abbrev Aog : Nat := 44039843
+abbrev Apg : Nat := 2227948
+abbrev Aqg : Nat := 2588666
+abbrev Arg : Nat := 1802236
+abbrev Asg : Nat := 1409020
+abbrev Atg : Nat := 1212413
+abbrev Aug : Nat := 3014647
+abbrev Avg : Nat := 1442527
+abbrev Awg : Nat := 655358
+abbrev Axg : Nat := 55017470
+abbrev Ayg : Nat := 43057150
+abbrev Azg : Nat := 128958847
+abbrev AAg : Nat := 1605628
+abbrev ABg : Nat := 3858284959
+abbrev ACg : Nat := 205717498
+abbrev ADg : Nat := 131563516
+abbrev AEg : Nat := 241172479
+abbrev AFg : Nat := 135422
+abbrev AGg : Nat := 6122485471
+abbrev AHg : Nat := 327619
+abbrev AIg : Nat := 1777401343
+abbrev AJg : Nat := 6576668668
+abbrev AKg : Nat := 54525844
+abbrev ALg : Nat := 28311496
+abbrev AMg : Nat := 48234400
+abbrev ANg : Nat := 77585077
+abbrev AOg : Nat := 3407862
+abbrev APg : Nat := 1114109
+abbrev AQg : Nat := 753662
+abbrev ARg : Nat := 27262922
+abbrev ASg : Nat := 2861623
+abbrev ATg : Nat := 6553581
+abbrev AUg : Nat := 8522760703
+abbrev AVg : Nat := 88506365
+abbrev AWg : Nat := 7477757
+abbrev AXg : Nat := 607576063
+abbrev AYg : Nat := 9663676411
+abbrev AZg : Nat := 62193662
+abbrev Aah : Nat := 32505792
+abbrev Abh : Nat := 74153982
+abbrev Ach : Nat := 3178046
+abbrev Adh : Nat := 64585726
+abbrev Aeh : Nat := 4159668223
+abbrev Afh : Nat := 85899272191
+abbrev Agh : Nat := 104856798
+abbrev Ahh : Nat := 147454
+abbrev Aih : Nat := 1149601
+abbrev Ajh : Nat := 724153
+abbrev Akh : Nat := 60816927
+abbrev Alh : Nat := 29884180
+abbrev Amh : Nat := 23068626
+abbrev Anh : Nat := 5368709117
+abbrev Aoh : Nat := 2682256351
+abbrev Aph : Nat := 125828158
+abbrev Aqh : Nat := 134216668
+abbrev Arh : Nat := 26214348
+abbrev Ash : Nat := 19922904
+abbrev Ath : Nat := 83885417
+abbrev Auh : Nat := 4849064
+abbrev Avh : Nat := 4718578
+abbrev Awh : Nat := 3623878654
+abbrev Axh : Nat := 1572859
+abbrev Ayh : Nat := 1507323
+abbrev Azh : Nat := 30408644
+abbrev AAh : Nat := 15990658
+abbrev ABh : Nat := 4126679071
+abbrev ACh : Nat := 188973050
+abbrev ADh : Nat := 71761918
+abbrev AEh : Nat := 59801598
+abbrev AFh : Nat := 6916925
+abbrev AGh : Nat := 1342012159
+abbrev AHh : Nat := 17264374
+abbrev AIh : Nat := 76546046
+abbrev AJh : Nat := 5839420
+abbrev AKh : Nat := 3925822
+abbrev ALh : Nat := 2339831803
+abbrev AMh : Nat := 113245342
+abbrev ANh : Nat := 275085427
+abbrev AOh : Nat := 16777084
+abbrev APh : Nat := 2097148
+abbrev AQh : Nat := 1543221247
+abbrev ARh : Nat := 47848425727
+abbrev ASh : Nat := 66571722487
+abbrev ATh : Nat := 873402073
+abbrev AUh : Nat := 77580413
+abbrev AVh : Nat := 4563402749
+abbrev AWh : Nat := 57671566
+abbrev AXh : Nat := 24117200
+abbrev AYh : Nat := 1777399807
+abbrev AZh : Nat := 205519324
+abbrev Aai : Nat := 150993751
+abbrev Abi : Nat := 243267772
+abbrev Aci : Nat := 3758096382
+abbrev Adi : Nat := 5439477
+abbrev Aei : Nat := 10353408
+abbrev Afi : Nat := 8126400
+abbrev Agi : Nat := 3892314110
+abbrev Ahi : Nat := 28049186
+abbrev Aii : Nat := 2227949
+abbrev Aji : Nat := 2097146
+abbrev Aki : Nat := 83870717
+abbrev Ali : Nat := 2359291
+abbrev Ami : Nat := 1507324
+abbrev Ani : Nat := 67108732
+abbrev Aoi : Nat := 41942957
+abbrev Api : Nat := 63963007
+abbrev Aqi : Nat := 3211254
+abbrev Ari : Nat := 1703930
+abbrev Asi : Nat := 97517375
+abbrev Ati : Nat := 29360070
+abbrev Aui : Nat := 26919925
+abbrev Avi : Nat := 25424374
+abbrev Awi : Nat := 137543551
+abbrev Axi : Nat := 289439736
+abbrev Ayi : Nat := 138739708
+abbrev Azi : Nat := 55335402
+abbrev AAi : Nat := 62914063
+abbrev ABi : Nat := 12812189
+abbrev ACi : Nat := 37062967
+abbrev ADi : Nat := 56622656
+abbrev AEi : Nat := 14319505
+abbrev AFi : Nat := 11141110
+abbrev AGi : Nat := 26404337
+abbrev AHi : Nat := 110034940
+abbrev AIi : Nat := 6356093
+abbrev AJi : Nat := 10028570
+abbrev AKi : Nat := 482339839
+abbrev ALi : Nat := 153092092
+abbrev AMi : Nat := 2883227
+abbrev ANi : Nat := 2158046
+abbrev AOi : Nat := 65011198
+abbrev APi : Nat := 3551934
+abbrev AQi : Nat := 142605245
+abbrev ARi : Nat := 741606847
+abbrev ASi : Nat := 29197087
+abbrev ATi : Nat := 102759635
+abbrev AUi : Nat := 1760559103
+abbrev AVi : Nat := 275086687
+abbrev AWi : Nat := 7077832
+abbrev AXi : Nat := 3506168
+abbrev AYi : Nat := 85898166271
+abbrev AZi : Nat := 16642930621
+abbrev Aaj : Nat := 1929003007
+abbrev Abj : Nat := 3858006013
+abbrev Acj : Nat := 373816831
+abbrev Adj : Nat := 5043148
+abbrev Aej : Nat := 545736271
+abbrev Afj : Nat := 11958943
+abbrev Agj : Nat := 8589934588
+abbrev Ahj : Nat := 71916910
+abbrev Aij : Nat := 24379199
+abbrev Ajj : Nat := 18874219
+abbrev Akj : Nat := 686657626111
+abbrev Alj : Nat := 134216702
+abbrev Amj : Nat := 109051070
+abbrev Anj : Nat := 90176823
+abbrev Aoj : Nat := 8187281404
+abbrev Apj : Nat := 511703623
+abbrev Aqj : Nat := 4026531838
+abbrev Arj : Nat := 45088678
+abbrev Asj : Nat := 10603200506
+abbrev Atj : Nat := 14417806
+abbrev Auj : Nat := 222461945
+abbrev Avj : Nat := 10399252459
+abbrev Awj : Nat := 28415476
+abbrev Axj : Nat := 255950840
+abbrev Ayj : Nat := 33554366
+abbrev Azj : Nat := 239206393
+abbrev AAj : Nat := 61948637
+abbrev ABj : Nat := 27419888
+abbrev ACj : Nat := 23357682
+abbrev ADj : Nat := 196022902783
+abbrev AEj : Nat := 549686607871
+abbrev AFj : Nat := 8254406143
+abbrev AGj : Nat := 274842779647
+abbrev AHj : Nat := 24373234
+abbrev AIj : Nat := 23357510
+abbrev AJj : Nat := 61740101887
+abbrev AKj : Nat := 16077178
+abbrev ALj : Nat := 382681183
+abbrev AMj : Nat := 671006719
+abbrev ANj : Nat := 6123642367
+abbrev AOj : Nat := 165673699
+abbrev APj : Nat := 96468229
+abbrev AQj : Nat := 51242601
+abbrev ARj : Nat := 2079833983
+abbrev ASj : Nat := 11794171
+abbrev ATj : Nat := 14221254
+abbrev AUj : Nat := 13646167
+abbrev AVj : Nat := 47447690
+abbrev AWj : Nat := 6174015484
+abbrev AXj : Nat := 1099376361463
+abbrev AYj : Nat := 310377607
+abbrev AZj : Nat := 3355443198
+abbrev Aak : Nat := 1777393663
+abbrev Abk : Nat := 117439614
+abbrev Ack : Nat := 26214193
+abbrev Adk : Nat := 10878944
+abbrev Aek : Nat := 41942708
+abbrev Afk : Nat := 13107188
+abbrev Agk : Nat := 593007031
+abbrev Ahk : Nat := 52625406
+abbrev Aik : Nat := 209713543
+abbrev Ajk : Nat := 12451828
+abbrev Akk : Nat := 665845759
+abbrev Alk : Nat := 13421772793
+abbrev Amk : Nat := 82837340
+abbrev Ank : Nat := 22108157
+abbrev Aok : Nat := 22976852
+abbrev Apk : Nat := 39186755071
+abbrev Aqk : Nat := 69369854
+abbrev Ark : Nat := 172228603
+abbrev Ask : Nat := 11403580
+abbrev Atk : Nat := 17129504
+abbrev Auk : Nat := 43515561
+abbrev Avk : Nat := 44866543
+abbrev Awk : Nat := 9796632583
+abbrev Axk : Nat := 24494569471
+abbrev Ayk : Nat := 934306783
+abbrev Azk : Nat := 100662526
+abbrev AAk : Nat := 4527751166
+abbrev ABk : Nat := 158334664
+abbrev ACk : Nat := 301987579
+abbrev ADk : Nat := 83230082
+abbrev AEk : Nat := 90177358
+abbrev AFk : Nat := 145915900
+abbrev AGk : Nat := 57271142
+abbrev AHk : Nat := 133211713
+abbrev AIk : Nat := 12845019
+abbrev AJk : Nat := 24502937023
+abbrev AKk : Nat := 266286891007
+abbrev ALk : Nat := 23924212771
+abbrev AMk : Nat := 137412739231
+abbrev ANk : Nat := 3086442493
+abbrev AOk : Nat := 18792371
+abbrev APk : Nat := 607551103
+abbrev AQk : Nat := 10086302
+abbrev ARk : Nat := 30852220
+abbrev ASk : Nat := 10158038
+abbrev ATk : Nat := 65003713
+abbrev AUk : Nat := 612228103
+abbrev AVk : Nat := 7784628220
+abbrev AWk : Nat := 4966041727
+abbrev AXk : Nat := 2181021403
+abbrev AYk : Nat := 4126683103
+abbrev AZk : Nat := 15300820984
+abbrev Aal : Nat := 21474836479
+abbrev Abl : Nat := 7381975036
+abbrev Acl : Nat := 9854517245
+abbrev Adl : Nat := 4794089470
+abbrev Ael : Nat := 1039917313
+abbrev Afl : Nat := 6979321852
+abbrev Agl : Nat := 2129762718751
+abbrev Ahl : Nat := 2263586276
+abbrev Ail : Nat := 33277345663
+abbrev Ajl : Nat := 1289823943
+abbrev Akl : Nat := 6987202687
+abbrev All : Nat := 3062857981
+abbrev Aml : Nat := 191346245263
+abbrev Anl : Nat := 246960619519
+abbrev Aol : Nat := 274842779713
+abbrev Apl : Nat := 171798560701
+abbrev Aql : Nat := 274825478461
+abbrev Arl : Nat := 21267426532812408088767255751006617600
+abbrev Asl : Nat := 53168566332031020221918139377516544000
+abbrev Atl : Nat := 40564396920800033738646041395200
+abbrev Ba : Edge := ⟨Ac,5,0,[Aa]⟩
+abbrev Bb : Edge := ⟨Ag,19,0,[73]⟩
+abbrev Bc : Edge := ⟨Ad,9,0,[Aa]⟩
+abbrev Bd : Edge := ⟨Ah,5,0,[Ab]⟩
+abbrev Be : Edge := ⟨Ai,31,0,[]⟩
+abbrev Bf : Edge := ⟨Ab,19,0,[]⟩
+abbrev Bg : Edge := ⟨Af,3,0,[Ac]⟩
+abbrev Bh : Edge := ⟨Ae,1,0,[Ab]⟩
+abbrev Bi : Edge := ⟨Ak,10,0,[23,127]⟩
+abbrev Bj : Edge := ⟨Ao,1,0,[Al]⟩
+abbrev Bk : Edge := ⟨An,9,0,[Aj]⟩
+abbrev Bl : Edge := ⟨Aa,17,0,[]⟩
+abbrev Bm : Edge := ⟨Al,7,0,[Am]⟩
+abbrev Bn : Edge := ⟨Ax,3,0,[An]⟩
+abbrev Bo : Edge := ⟨Az,3,0,[Ak]⟩
+abbrev Bp : Edge := ⟨Ay,9,0,[At]⟩
+abbrev Bq : Edge := ⟨Av,2,0,[23,Aa]⟩
+abbrev Br : Edge := ⟨AA,1,0,[127,Aa]⟩
+abbrev Bs : Edge := ⟨Ap,18,1,[]⟩
+abbrev Bt : Edge := ⟨AB,1,0,[Aw]⟩
+abbrev Bu : Edge := ⟨AG,3,0,[Ap]⟩
+abbrev Bv : Edge := ⟨AE,2,0,[23,Au]⟩
+abbrev Bw : Edge := ⟨AH,11,0,[As]⟩
+abbrev Bx : Edge := ⟨AJ,25,0,[127]⟩
+abbrev By : Edge := ⟨Ar,5,0,[AF]⟩
+abbrev Bz : Edge := ⟨Aq,5,0,[Am]⟩
+abbrev BA : Edge := ⟨AK,5,0,[127,As]⟩
+abbrev BB : Edge := ⟨Aw,7,0,[AI]⟩
+abbrev BC : Edge := ⟨AD,5,0,[127,Aj]⟩
+abbrev BD : Edge := ⟨AR,9,0,[AI]⟩
+abbrev BE : Edge := ⟨AS,3,0,[Ad]⟩
+abbrev BF : Edge := ⟨Au,1,0,[Aq]⟩
+abbrev BG : Edge := ⟨AY,3,0,[Abb]⟩
+abbrev BH : Edge := ⟨AZ,1,0,[Ar]⟩
+abbrev BI : Edge := ⟨AC,11,0,[73]⟩
+abbrev BJ : Edge := ⟨AL,12,0,[23]⟩
+abbrev BK : Edge := ⟨AV,17,0,[Aj]⟩
+abbrev BL : Edge := ⟨AN,14,1,[127]⟩
+abbrev BM : Edge := ⟨Acb,11,0,[AM]⟩
+abbrev BN : Edge := ⟨AU,8,1,[Aj]⟩
+abbrev BO : Edge := ⟨Aib,5,0,[Af]⟩
+abbrev BP : Edge := ⟨Aeb,1,0,[AD]⟩
+abbrev BQ : Edge := ⟨AQ,7,0,[73,Aj]⟩
+abbrev BR : Edge := ⟨Akb,7,0,[AP]⟩
+abbrev BS : Edge := ⟨AW,6,0,[23,At]⟩
+abbrev BT : Edge := ⟨Alb,11,0,[Ae]⟩
+abbrev BU : Edge := ⟨Afb,7,0,[37,733]⟩
+abbrev BV : Edge := ⟨Ahb,3,0,[AN]⟩
+abbrev BW : Edge := ⟨Adb,4,1,[Ae]⟩
+abbrev BX : Edge := ⟨Aqb,1,0,[AQ]⟩
+abbrev BY : Edge := ⟨Anb,3,0,[Ar]⟩
+abbrev BZ : Edge := ⟨Arb,13,0,[Al]⟩
+abbrev Bab : Edge := ⟨Agb,13,0,[AM]⟩
+abbrev Bbb : Edge := ⟨Apb,7,0,[Azb]⟩
+abbrev Bcb : Edge := ⟨Ajb,3,0,[AX]⟩
+abbrev Bdb : Edge := ⟨Avb,15,0,[73,127]⟩
+abbrev Beb : Edge := ⟨Asb,13,1,[23]⟩
+abbrev Bfb : Edge := ⟨AX,3,0,[AT]⟩
+abbrev Bgb : Edge := ⟨Aab,7,1,[23,73]⟩
+abbrev Bhb : Edge := ⟨AGb,7,0,[73,Ab]⟩
+abbrev Bib : Edge := ⟨AJb,1,0,[Awb]⟩
+abbrev Bjb : Edge := ⟨ABb,7,0,[AF]⟩
+abbrev Bkb : Edge := ⟨AFb,2,0,[23,127,Aj]⟩
+abbrev Blb : Edge := ⟨ASb,3,0,[Aob]⟩
+abbrev Bmb : Edge := ⟨Amb,1,0,[Aab]⟩
+abbrev Bnb : Edge := ⟨APb,3,0,[Aub]⟩
+abbrev Bob : Edge := ⟨AKb,15,0,[AO]⟩
+abbrev Bpb : Edge := ⟨ACb,4,0,[23,AO]⟩
+abbrev Bqb : Edge := ⟨AQb,1,0,[Agb]⟩
+abbrev Brb : Edge := ⟨AHb,11,0,[31]⟩
+abbrev Bsb : Edge := ⟨AXb,3,0,[AV]⟩
+abbrev Btb : Edge := ⟨ARb,11,0,[AP]⟩
+abbrev Bub : Edge := ⟨AMb,1,0,[73,127,Aj]⟩
+abbrev Bvb : Edge := ⟨Ayb,7,0,[73,As]⟩
+abbrev Bwb : Edge := ⟨ADb,1,0,[31,Aa]⟩
+abbrev Bxb : Edge := ⟨AOb,6,0,[23,31]⟩
+abbrev Byb : Edge := ⟨ATb,19,1,[23]⟩
+abbrev Bzb : Edge := ⟨AWb,1,0,[AW]⟩
+abbrev BAb : Edge := ⟨Am,13,0,[]⟩
+abbrev BBb : Edge := ⟨Aac,6,1,[Ab]⟩
+abbrev BCb : Edge := ⟨AVb,10,1,[Am]⟩
+abbrev BDb : Edge := ⟨Ahc,4,1,[Aq]⟩
+abbrev BEb : Edge := ⟨Agc,13,0,[Atb]⟩
+abbrev BFb : Edge := ⟨ALb,3,0,[73,AAb]⟩
+abbrev BGb : Edge := ⟨Axb,4,1,[73,127]⟩
+abbrev BHb : Edge := ⟨AT,14,1,[]⟩
+abbrev BIb : Edge := ⟨AF,13,0,[31]⟩
+abbrev BJb : Edge := ⟨Aob,5,0,[37,733]⟩
+abbrev BKb : Edge := ⟨Awb,1,0,[Axb]⟩
+abbrev BLb : Edge := ⟨Abc,3,0,[127,At]⟩
+abbrev BMb : Edge := ⟨ANb,10,0,[23,31]⟩
+abbrev BNb : Edge := ⟨AIb,2,1,[AC]⟩
+abbrev BOb : Edge := ⟨Aec,2,0,[23,73,At]⟩
+abbrev BPb : Edge := ⟨As,1,0,[Am]⟩
+abbrev BQb : Edge := ⟨Awc,1,0,[Amb]⟩
+abbrev BRb : Edge := ⟨Axc,1,0,[AEb]⟩
+abbrev BSb : Edge := ⟨Acc,6,1,[Am]⟩
+abbrev BTb : Edge := ⟨AYb,4,1,[AC]⟩
+abbrev BUb : Edge := ⟨Adc,3,0,[127,AC]⟩
+abbrev BVb : Edge := ⟨Ayc,1,0,[AU]⟩
+abbrev BWb : Edge := ⟨ADc,1,0,[Ajb]⟩
+abbrev BXb : Edge := ⟨Aoc,4,0,[23,73]⟩
+abbrev BYb : Edge := ⟨Aqc,2,1,[Akc]⟩
+abbrev BZb : Edge := ⟨Abb,8,0,[23,73]⟩
+abbrev Bac : Edge := ⟨Amc,1,1,[23,Aj]⟩
+abbrev Bbc : Edge := ⟨Asc,5,0,[73,Ab]⟩
+abbrev Bcc : Edge := ⟨Azc,8,0,[23,AC]⟩
+abbrev Bdc : Edge := ⟨Auc,1,0,[AF]⟩
+abbrev Bec : Edge := ⟨Arc,1,0,[37,Aq]⟩
+abbrev Bfc : Edge := ⟨AUb,5,0,[Acb]⟩
+abbrev Bgc : Edge := ⟨Alc,11,0,[AHc]⟩
+abbrev Bhc : Edge := ⟨AEb,1,0,[127,AL]⟩
+abbrev Bic : Edge := ⟨AIc,5,0,[Anc]⟩
+abbrev Bjc : Edge := ⟨ACc,11,0,[Afc]⟩
+abbrev Bkc : Edge := ⟨AMc,15,0,[Ac]⟩
+abbrev Blc : Edge := ⟨Aub,7,0,[AAb]⟩
+abbrev Bmc : Edge := ⟨ABc,2,1,[127,Aj]⟩
+abbrev Bnc : Edge := ⟨AKc,7,0,[Aeb]⟩
+abbrev Boc : Edge := ⟨AP,5,0,[Aj]⟩
+abbrev Bpc : Edge := ⟨Atc,6,0,[23,31,127]⟩
+abbrev Bqc : Edge := ⟨AGc,7,0,[37,AM]⟩
+abbrev Brc : Edge := ⟨AVc,7,0,[AUb]⟩
+abbrev Bsc : Edge := ⟨AZb,11,1,[23]⟩
+abbrev Btc : Edge := ⟨ASc,3,0,[AIb]⟩
+abbrev Buc : Edge := ⟨Aic,2,1,[AO]⟩
+abbrev Bvc : Edge := ⟨AYc,5,0,[Afb]⟩
+abbrev Bwc : Edge := ⟨AOc,3,0,[73,Ae]⟩
+abbrev Bxc : Edge := ⟨Anc,11,0,[AT]⟩
+abbrev Byc : Edge := ⟨AJc,11,0,[Ak]⟩
+abbrev Bzc : Edge := ⟨AQc,15,0,[AZb]⟩
+abbrev BAc : Edge := ⟨AFc,1,0,[Aic]⟩
+abbrev BBc : Edge := ⟨ATc,12,1,[]⟩
+abbrev BCc : Edge := ⟨Apc,5,0,[Ar]⟩
+abbrev BDc : Edge := ⟨Avc,17,0,[61]⟩
+abbrev BEc : Edge := ⟨AZc,19,0,[61]⟩
+abbrev BFc : Edge := ⟨Aad,3,0,[Alc]⟩
+abbrev BGc : Edge := ⟨Add,1,0,[Adb]⟩
+abbrev BHc : Edge := ⟨APc,11,1,[23,127]⟩
+abbrev BIc : Edge := ⟨Aqd,5,0,[Ahb]⟩
+abbrev BJc : Edge := ⟨Ard,5,0,[127,Au]⟩
+abbrev BKc : Edge := ⟨Aed,1,0,[ADb]⟩
+abbrev BLc : Edge := ⟨Ajc,2,0,[23,At]⟩
+abbrev BMc : Edge := ⟨ALc,17,0,[Atb]⟩
+abbrev BNc : Edge := ⟨AEc,7,0,[Aid]⟩
+abbrev BOc : Edge := ⟨Aud,7,0,[Apb]⟩
+abbrev BPc : Edge := ⟨Amd,1,0,[Avc]⟩
+abbrev BQc : Edge := ⟨Agd,1,0,[73,AT]⟩
+abbrev BRc : Edge := ⟨AXc,12,1,[Am]⟩
+abbrev BSc : Edge := ⟨AAc,3,0,[73,127]⟩
+abbrev BTc : Edge := ⟨Aod,2,0,[23,127,AO]⟩
+abbrev BUc : Edge := ⟨Ahd,11,0,[AX]⟩
+abbrev BVc : Edge := ⟨Atd,13,0,[31,127]⟩
+abbrev BWc : Edge := ⟨Apd,23,0,[31]⟩
+abbrev BXc : Edge := ⟨Akc,3,0,[Afc]⟩
+abbrev BYc : Edge := ⟨229,1,1,[23]⟩
+abbrev BZc : Edge := ⟨Abd,1,0,[73,AAb]⟩
+abbrev Bad : Edge := ⟨Acd,2,1,[Abb]⟩
+abbrev Bbd : Edge := ⟨ARc,2,1,[Am]⟩
+abbrev Bcd : Edge := ⟨Awd,1,0,[73,Af]⟩
+abbrev Bdd : Edge := ⟨Axd,1,0,[127,Af]⟩
+abbrev Bed : Edge := ⟨AMd,19,0,[Aa]⟩
+abbrev Bfd : Edge := ⟨Ayd,11,0,[Ap]⟩
+abbrev Bgd : Edge := ⟨AO,7,0,[73]⟩
+abbrev Bhd : Edge := ⟨AUc,5,0,[Apc]⟩
+abbrev Bid : Edge := ⟨ANd,3,0,[37,AM]⟩
+abbrev Bjd : Edge := ⟨Azb,5,0,[ACd]⟩
+abbrev Bkd : Edge := ⟨AKd,20,1,[73]⟩
+abbrev Bld : Edge := ⟨Akd,4,0,[23,73,Aj]⟩
+abbrev Bmd : Edge := ⟨ATd,6,1,[127]⟩
+abbrev Bnd : Edge := ⟨Asd,6,1,[AO]⟩
+abbrev Bod : Edge := ⟨Aqe,3,0,[Ayb]⟩
+abbrev Bpd : Edge := ⟨Azd,10,0,[23,Aa]⟩
+abbrev Bqd : Edge := ⟨AAd,1,0,[31,Ab]⟩
+abbrev Brd : Edge := ⟨ABd,7,0,[31,At]⟩
+abbrev Bsd : Edge := ⟨Ajd,1,0,[AEc]⟩
+abbrev Btd : Edge := ⟨Aue,7,0,[ANc]⟩
+abbrev Bud : Edge := ⟨AM,8,1,[]⟩
+abbrev Bvd : Edge := ⟨Ave,5,0,[Aab]⟩
+abbrev Bwd : Edge := ⟨AId,4,0,[23,AT]⟩
+abbrev Bxd : Edge := ⟨Ame,7,0,[73,Aq]⟩
+abbrev Byd : Edge := ⟨ALd,6,1,[AP]⟩
+abbrev Bzd : Edge := ⟨Ane,8,0,[23,AP]⟩
+abbrev BAd : Edge := ⟨Ace,2,0,[23,Af]⟩
+abbrev BBd : Edge := ⟨Ape,11,0,[AE]⟩
+abbrev BCd : Edge := ⟨Ald,1,0,[73,Ak]⟩
+abbrev BDd : Edge := ⟨ASd,12,0,[23,AO]⟩
+abbrev BEd : Edge := ⟨AI,1,0,[73,127]⟩
+abbrev BFd : Edge := ⟨AQe,7,0,[Ayb]⟩
+abbrev BGd : Edge := ⟨Afd,6,0,[23,127,Atb]⟩
+abbrev BHd : Edge := ⟨AZd,17,0,[Al]⟩
+abbrev BId : Edge := ⟨AQd,1,0,[Am,Aa]⟩
+abbrev BJd : Edge := ⟨Awe,1,0,[ALb]⟩
+abbrev BKd : Edge := ⟨AIe,3,0,[73,AL]⟩
+abbrev BLd : Edge := ⟨Aoe,4,1,[Ak]⟩
+abbrev BMd : Edge := ⟨Aye,1,1,[23,Aa]⟩
+abbrev BNd : Edge := ⟨ANe,5,0,[73,Ao]⟩
+abbrev BOd : Edge := ⟨Ade,1,0,[At,Aa]⟩
+abbrev BPd : Edge := ⟨ARe,1,0,[31,Atb]⟩
+abbrev BQd : Edge := ⟨Afe,8,1,[31]⟩
+abbrev BRd : Edge := ⟨Axf,19,0,[733]⟩
+abbrev BSd : Edge := ⟨Ate,3,0,[37,733]⟩
+abbrev BTd : Edge := ⟨4513,1,0,[37,61]⟩
+abbrev BUd : Edge := ⟨ANc,5,0,[61]⟩
+abbrev BVd : Edge := ⟨2557,1,0,[AM]⟩
+abbrev BWd : Edge := ⟨Aqf,3,0,[AXg]⟩
+abbrev BXd : Edge := ⟨AKe,1,0,[127,Ao]⟩
+abbrev BYd : Edge := ⟨Aee,1,0,[31,Ajc]⟩
+abbrev BZd : Edge := ⟨AUd,1,0,[31,73,127]⟩
+abbrev Bae : Edge := ⟨Acg,2,0,[23,31,127]⟩
+abbrev Bbe : Edge := ⟨Asf,3,0,[ALc]⟩
+abbrev Bce : Edge := ⟨Acf,3,0,[127,AHb]⟩
+abbrev Bde : Edge := ⟨Avf,7,0,[7129]⟩
+abbrev Bee : Edge := ⟨991,5,0,[31]⟩
+abbrev Bfe : Edge := ⟨ANf,3,0,[Aoh]⟩
+abbrev Bge : Edge := ⟨Agg,1,0,[AM,Am]⟩
+abbrev Bhe : Edge := ⟨739,2,1,[37]⟩
+abbrev Bie : Edge := ⟨487,3,0,[61]⟩
+abbrev Bje : Edge := ⟨733,1,0,[367]⟩
+abbrev Bke : Edge := ⟨367,4,0,[23]⟩
+abbrev Ble : Edge := ⟨1471,6,0,[23]⟩
+abbrev Bme : Edge := ⟨AVf,1,0,[127,Aub]⟩
+abbrev Bne : Edge := ⟨AWf,5,0,[Amb]⟩
+abbrev Boe : Edge := ⟨AXe,10,1,[AAb]⟩
+abbrev Bpe : Edge := ⟨ADf,2,1,[Af]⟩
+abbrev Bqe : Edge := ⟨AZe,6,1,[AEb]⟩
+abbrev Bre : Edge := ⟨AJe,7,0,[127,AL]⟩
+abbrev Bse : Edge := ⟨ALe,5,1,[23,Aj]⟩
+abbrev Bte : Edge := ⟨AHf,1,0,[Aj,Ao]⟩
+abbrev Bue : Edge := ⟨Aag,11,0,[ACb]⟩
+abbrev Bve : Edge := ⟨APe,1,1,[23,127]⟩
+abbrev Bwe : Edge := ⟨AIf,1,0,[As,Aa]⟩
+abbrev Bxe : Edge := ⟨AJf,5,0,[31,As]⟩
+abbrev Bye : Edge := ⟨Abg,5,0,[ANb]⟩
+abbrev Bze : Edge := ⟨Atf,13,0,[31,Atb]⟩
+abbrev BAe : Edge := ⟨Auf,2,0,[23,31,Atb]⟩
+abbrev BBe : Edge := ⟨Aeg,5,0,[Ajd]⟩
+abbrev BCe : Edge := ⟨127,7,0,[]⟩
+abbrev BDe : Edge := ⟨AIg,9,0,[Afb]⟩
+abbrev BEe : Edge := ⟨AYh,11,0,[Aob]⟩
+abbrev BFe : Edge := ⟨Anf,3,0,[61,733]⟩
+abbrev BGe : Edge := ⟨AVe,13,0,[61]⟩
+abbrev BHe : Edge := ⟨ASg,3,0,[Anf]⟩
+abbrev BIe : Edge := ⟨Avg,5,0,[61,739]⟩
+abbrev BJe : Edge := ⟨AUg,9,0,[127,Aa]⟩
+abbrev BKe : Edge := ⟨AEf,1,1,[23,Ab]⟩
+abbrev BLe : Edge := ⟨ABg,5,1,[23,Al]⟩
+abbrev BMe : Edge := ⟨Arf,4,1,[73,Aq]⟩
+abbrev BNe : Edge := ⟨Aeh,15,0,[AP]⟩
+abbrev BOe : Edge := ⟨Afh,13,0,[AG]⟩
+abbrev BPe : Edge := ⟨Abf,4,1,[127]⟩
+abbrev BQe : Edge := ⟨ATh,1,0,[Ald]⟩
+abbrev BRe : Edge := ⟨Aih,1,0,[AUd]⟩
+abbrev BSe : Edge := ⟨Adg,1,0,[127,ADb]⟩
+abbrev BTe : Edge := ⟨Akj,13,0,[AUb]⟩
+abbrev BUe : Edge := ⟨ANg,1,0,[37,Al]⟩
+abbrev BVe : Edge := ⟨40927,5,0,[AM]⟩
+abbrev BWe : Edge := ⟨Api,7,0,[AVe]⟩
+abbrev BXe : Edge := ⟨31231,9,0,[61]⟩
+abbrev BYe : Edge := ⟨AHc,1,0,[2557]⟩
+abbrev BZe : Edge := ⟨At,10,1,[]⟩
+abbrev Baf : Edge := ⟨11743,5,0,[367]⟩
+abbrev Bbf : Edge := ⟨Awi,7,0,[Aab]⟩
+abbrev Bcf : Edge := ⟨ABh,5,0,[127,Aub]⟩
+abbrev Bdf : Edge := ⟨Azg,7,0,[127,AAb]⟩
+abbrev Bef : Edge := ⟨ACi,3,0,[ALb]⟩
+abbrev Bff : Edge := ⟨AGh,8,1,[Al]⟩
+abbrev Bgf : Edge := ⟨AKi,10,1,[AL]⟩
+abbrev Bhf : Edge := ⟨AGj,19,0,[Au]⟩
+abbrev Bif : Edge := ⟨ANh,2,0,[23,AIb]⟩
+abbrev Bjf : Edge := ⟨AEg,21,1,[23]⟩
+abbrev Bkf : Edge := ⟨ANj,9,0,[AYb]⟩
+abbrev Blf : Edge := ⟨AUi,20,0,[23,73]⟩
+abbrev Bmf : Edge := ⟨AVi,5,0,[Acd]⟩
+abbrev Bnf : Edge := ⟨AYi,17,0,[AX]⟩
+abbrev Bof : Edge := ⟨AGg,5,0,[73,Ay]⟩
+abbrev Bpf : Edge := ⟨ARh,8,0,[23,Ar]⟩
+abbrev Bqf : Edge := ⟨AZi,1,0,[AUc]⟩
+abbrev Brf : Edge := ⟨ASh,3,0,[AUc]⟩
+abbrev Bsf : Edge := ⟨Abj,1,0,[Aaj]⟩
+abbrev Btf : Edge := ⟨Acj,9,0,[ANb]⟩
+abbrev Buf : Edge := ⟨Aej,4,0,[23,127,Atb]⟩
+abbrev Bvf : Edge := ⟨228127,5,0,[7129]⟩
+abbrev Bwf : Edge := ⟨Afj,5,0,[AFc]⟩
+abbrev Bxf : Edge := ⟨AHg,2,1,[As]⟩
+abbrev Byf : Edge := ⟨Ajh,1,0,[127,2851]⟩
+abbrev Bzf : Edge := ⟨619,2,1,[31]⟩
+abbrev BAf : Edge := ⟨1459,2,1,[73]⟩
+abbrev BBf : Edge := ⟨151,3,0,[19]⟩
+abbrev BCf : Edge := ⟨AYj,3,0,[37,Ae]⟩
+abbrev BDf : Edge := ⟨Aak,13,0,[Ate]⟩
+abbrev BEf : Edge := ⟨3995647,11,0,[ANc]⟩
+abbrev BFf : Edge := ⟨Apj,3,0,[61,Ae]⟩
+abbrev BGf : Edge := ⟨12107551,5,0,[378361]⟩
+abbrev BHf : Edge := ⟨72223,5,0,[37,61]⟩
+abbrev BIf : Edge := ⟨15583,5,0,[487]⟩
+abbrev BJf : Edge := ⟨Akk,20,1,[127]⟩
+abbrev BKf : Edge := ⟨Apk,9,0,[73,Al]⟩
+abbrev BLf : Edge := ⟨765460459,2,1,[Ag]⟩
+abbrev BMf : Edge := ⟨ADj,13,0,[AEb]⟩
+abbrev BNf : Edge := ⟨AJj,8,0,[23,AG]⟩
+abbrev BOf : Edge := ⟨ALj,5,0,[73,ARc]⟩
+abbrev BPf : Edge := ⟨Awk,3,0,[Am,AC]⟩
+abbrev BQf : Edge := ⟨ARi,6,0,[23,127,Aj]⟩
+abbrev BRf : Edge := ⟨241141567,6,0,[23,ARc]⟩
+abbrev BSf : Edge := ⟨AHk,1,0,[73,Amc]⟩
+abbrev BTf : Edge := ⟨58417,1,0,[APe]⟩
+abbrev BUf : Edge := ⟨AQh,12,0,[23,As]⟩
+abbrev BVf : Edge := ⟨AJk,6,0,[23,127,Aa]⟩
+abbrev BWf : Edge := ⟨ALk,2,0,[23,Apc]⟩
+abbrev BXf : Edge := ⟨Afc,1,0,[31,127]⟩
+abbrev BYf : Edge := ⟨ATk,1,0,[31,Al]⟩
+abbrev BZf : Edge := ⟨AUk,3,0,[Am,AO]⟩
+abbrev Bag : Edge := ⟨94949219803,2,0,[23,127,Ar]⟩
+abbrev Za : List Edge := [Bc]
+abbrev Zb : List Edge := [Ba]
+abbrev Zc : List Edge := [Be]
+abbrev Zd : List Edge := [Bg]
+abbrev Ze : List Edge := [Bh]
+abbrev Zf : List Edge := [Bf]
+abbrev Zg : List Edge := [Bd]
+abbrev Zh : List Edge := [Bb]
+abbrev Zi : List Edge := [Bi]
+abbrev Zj : List Edge := [Bj]
+abbrev Zk : List Edge := [Bl]
+abbrev Zl : List Edge := [Bo]
+abbrev Zm : List Edge := [BF,Bf]
+abbrev Zn : List Edge := [Bt]
+abbrev Zo : List Edge := [Bm,Bh]
+abbrev Zp : List Edge := [Bx]
+abbrev Zq : List Edge := [Bn]
+abbrev Zr : List Edge := [BA]
+abbrev Zs : List Edge := [BE]
+abbrev Zt : List Edge := [Bu]
+abbrev Zu : List Edge := [Bk]
+abbrev Zv : List Edge := [Bg,Bb]
+abbrev Zw : List Edge := [Bq]
+abbrev Zx : List Edge := [BH]
+abbrev Zy : List Edge := [Bv]
+abbrev Zz : List Edge := [Bp]
+abbrev ZA : List Edge := [BX]
+abbrev ZB : List Edge := [By]
+abbrev ZC : List Edge := [BT,Be]
+abbrev ZD : List Edge := [Bz]
+abbrev ZE : List Edge := [BI]
+abbrev ZF : List Edge := [BD]
+abbrev ZG : List Edge := [BW]
+abbrev ZH : List Edge := [Ba,Bt]
+abbrev ZI : List Edge := [BV]
+abbrev ZJ : List Edge := [BZ]
+abbrev ZK : List Edge := [BC]
+abbrev ZL : List Edge := [Bcb]
+abbrev ZM : List Edge := [Bb,Bc]
+abbrev ZN : List Edge := [Bd,Bg]
+abbrev ZO : List Edge := [Bi,Ba]
+abbrev ZP : List Edge := [Br,Bc]
+abbrev ZQ : List Edge := [Bmb]
+abbrev ZR : List Edge := [BG,Ba]
+abbrev ZS : List Edge := [Bk,Bj]
+abbrev ZT : List Edge := [BJ,Bl]
+abbrev ZU : List Edge := [BEb]
+abbrev ZV : List Edge := [Bbb]
+abbrev ZW : List Edge := [BGc]
+abbrev ZX : List Edge := [Bn,Bd]
+abbrev ZY : List Edge := [BQ,Bb]
+abbrev ZZ : List Edge := [Bhb]
+abbrev Zab : List Edge := [BB,Bp]
+abbrev Zbb : List Edge := [BU,Ba]
+abbrev Zcb : List Edge := [Bw,Bb]
+abbrev Zdb : List Edge := [Bfb,Bh]
+abbrev Zeb : List Edge := [Bl,BI]
+abbrev Zfb : List Edge := [Br,Bb,Bc]
+abbrev Zgb : List Edge := [BB,Bp,Ba]
+abbrev Zhb : List Edge := [Bo,Bg,Bb]
+abbrev Zib : List Edge := [Bj,BB,Bp]
+abbrev Zjb : List Edge := [Bp,Ba,Bt]
+abbrev Zkb : List Edge := [BM,BU,Ba,Bqc,Bab]
+abbrev Ua : Step := N Ak Ak []
+abbrev Ub : Step := N Av Av []
+abbrev Uc : Step := N Ac AWc []
+abbrev Ud : Step := N Ai And []
+abbrev Ue : Step := N Ad AEd []
+abbrev Uf : Step := N AE AE []
+abbrev Ug : Step := N Adb Adb []
+abbrev Uh : Step := N Af AVd []
+abbrev Ui : Step := N Ac AYd []
+abbrev Uj : Step := N Ab Abe []
+abbrev Uk : Step := N Af Ahe []
+abbrev Ul : Step := N Ad Aje []
+abbrev Um : Step := N Ad AHd []
+abbrev Un : Step := N Ai Ale []
+abbrev Uo : Step := N Ad ARd []
+abbrev Up : Step := N Ac ADd []
+abbrev Uq : Step := N Ac APd []
+abbrev Ur : Step := N Ac AFd []
+abbrev Us : Step := N Ah ADe []
+abbrev Ut : Step := N Au AGe Zf
+abbrev Uu : Step := N AA AA []
+abbrev Uv : Step := N Ab AOe []
+abbrev Uw : Step := N Af Age []
+abbrev Ux : Step := N Ac Aie []
+abbrev Uy : Step := N Alb ABe Zc
+abbrev Uz : Step := N Ai ACe []
+abbrev UA : Step := N Ad Aae []
+abbrev UB : Step := N Ag AWe []
+abbrev UC : Step := N AD AD []
+abbrev UD : Step := N Ai Aaf []
+abbrev UE : Step := N Ad AMe []
+abbrev UF : Step := N AK AK []
+abbrev UG : Step := N Ah Aef []
+abbrev UH : Step := N Ah ASe []
+abbrev UI : Step := N Ah Ah []
+abbrev UJ : Step := N Ac Ake []
+abbrev UK : Step := N Ae AFe []
+abbrev UL : Step := N Ab Alf []
+abbrev UM : Step := N Ac Avd []
+abbrev UN : Step := N Ac Ac []
+abbrev UO : Step := N Ae Amf []
+abbrev UP : Step := N Af Af []
+abbrev UQ : Step := N Af AAe []
+abbrev UR : Step := N Ad ATe []
+abbrev US : Step := N Ai AUe []
+abbrev UT : Step := N Ad AGd []
+abbrev UU : Step := N Ah AWd []
+abbrev UV : Step := N Ae Apf []
+abbrev UW : Step := N AU AU []
+abbrev UX : Step := N Ad AGf []
+abbrev UY : Step := N Af Aze []
+abbrev UZ : Step := N Ai Ase []
+abbrev Uab : Step := N Ai AQf []
+abbrev Ubb : Step := N Ae AEe []
+abbrev Ucb : Step := N Ag Aof []
+abbrev Udb : Step := N Ag AXf []
+abbrev Ueb : Step := N Ad Ad []
+abbrev Ufb : Step := N Ac AXd []
+abbrev Ugb : Step := N Ac APf []
+abbrev Uhb : Step := N Ac Ajf []
+abbrev Uib : Step := N Aq ABf Zm
+abbrev Ujb : Step := N Ag Axg []
+abbrev Ukb : Step := N AW AW []
+abbrev Ulb : Step := N Ai AOf []
+abbrev Umb : Step := N Ac Ahf []
+abbrev Unb : Step := N Ao Apg []
+abbrev Uob : Step := N Ae ASf []
+abbrev Upb : Step := N Ab Awg []
+abbrev Uqb : Step := N Ag Ayg []
+abbrev Urb : Step := N Az Az []
+abbrev Usb : Step := N Ai Are []
+abbrev Utb : Step := N Ag AJd []
+abbrev Uub : Step := N Ak Ach []
+abbrev Uvb : Step := N Ag Adh []
+abbrev Uwb : Step := N Aa Ahh []
+abbrev Uxb : Step := N Ah Ash []
+abbrev Uyb : Step := N Ac Ajg []
+abbrev Uzb : Step := N Afb Afb []
+abbrev UAb : Step := N Ai Awh []
+abbrev UBb : Step := N Af Aog []
+abbrev UCb : Step := N Ad ARf []
+abbrev UDb : Step := N Ae Ayh []
+abbrev UEb : Step := N Ab AQg []
+abbrev UFb : Step := N Ag ACf []
+abbrev UGb : Step := N AN AN []
+abbrev UHb : Step := N Aab Aab []
+abbrev UIb : Step := N Ag AZg []
+abbrev UJb : Step := N Ag AYe []
+abbrev UKb : Step := N Ak AKh []
+abbrev ULb : Step := N Ad AMh []
+abbrev UMb : Step := N Ad AZf []
+abbrev UNb : Step := N Ac Axe []
+abbrev UOb : Step := N AMb AMb []
+abbrev UPb : Step := N Afd Afd []
+abbrev UQb : Step := N Ai Adf []
+abbrev URb : Step := N Ai Aci []
+abbrev USb : Step := N Ac Aif []
+abbrev UTb : Step := N Ae Axh []
+abbrev UUb : Step := N Aa 172030 []
+abbrev UVb : Step := N Ah ARg []
+abbrev UWb : Step := N Ah Amh []
+abbrev UXb : Step := N Ab 688126 []
+abbrev UYb : Step := N Ah Ati []
+abbrev UZb : Step := N Az Aui []
+abbrev Uac : Step := N Az Avi []
+abbrev Ubc : Step := N Av ABi []
+abbrev Ucc : Step := N Av AEi []
+abbrev Udc : Step := N AG AFi []
+abbrev Uec : Step := N Ag AYf []
+abbrev Ufc : Step := N Ak APi []
+abbrev Ugc : Step := N Adc Adc []
+abbrev Uhc : Step := N AB Adj []
+abbrev Uic : Step := N Af AKf []
+abbrev Ujc : Step := N Ah AXh []
+abbrev Ukc : Step := N Ad Aph []
+abbrev Ulc : Step := N Ac AOd []
+abbrev Umc : Step := N Ae AAf []
+abbrev Unc : Step := N Ac ATf []
+abbrev Uoc : Step := N Ae Ari []
+abbrev Upc : Step := N Af Aig []
+abbrev Uqc : Step := N Asb Asb []
+abbrev Urc : Step := N Az Awj []
+abbrev Usc : Step := N Ax ACj []
+abbrev Utc : Step := N Ao 2621116 []
+abbrev Uuc : Step := N Ao AMi []
+abbrev Uvc : Step := N AVb AVb []
+abbrev Uwc : Step := N Ah AHe []
+abbrev Uxc : Step := N Ah Azh []
+abbrev Uyc : Step := N Ae Azf []
+abbrev Uzc : Step := N Ad AQi []
+abbrev UAc : Step := N Ad Awf []
+abbrev UBc : Step := N Ag ADg []
+abbrev UCc : Step := N Ad Agh []
+abbrev UDc : Step := N AE AQj []
+abbrev UEc : Step := N Ac AWi []
+abbrev UFc : Step := N Ao 2359004 []
+abbrev UGc : Step := N AP 134876 Zk
+abbrev UHc : Step := N Ay Ay []
+abbrev UIc : Step := N AB 6229771 []
+abbrev UJc : Step := N AL AFg Zk
+abbrev UKc : Step := N Af Akh []
+abbrev ULc : Step := N Ah Afg Zd
+abbrev UMc : Step := N Ah Arh []
+abbrev UNc : Step := N Ai Agi []
+abbrev UOc : Step := N Ad Abk []
+abbrev UPc : Step := N Ao Ao []
+abbrev UQc : Step := N Al 1245030 Ze
+abbrev URc : Step := N Ae 1638394 []
+abbrev USc : Step := N Ab 917502 []
+abbrev UTc : Step := N Ab 884734 []
+abbrev UUc : Step := N Ab 720894 []
+abbrev UVc : Step := N Ad Abi []
+abbrev UWc : Step := N Axb Axb []
+abbrev UXc : Step := N Ak AFh []
+abbrev UYc : Step := N Ag Abh []
+abbrev UZc : Step := N Ag ACg []
+abbrev Uad : Step := N Ag AFf []
+abbrev Ubd : Step := N Ax AHh []
+abbrev Ucd : Step := N Ai Ai []
+abbrev Udd : Step := N An ANi []
+abbrev Ued : Step := N Akb AIj []
+abbrev Ufd : Step := N Avb Avb []
+abbrev Ugd : Step := N AFb AFb []
+abbrev Uhd : Step := N Af AOi []
+abbrev Uid : Step := N Af Aqh []
+abbrev Ujd : Step := N Af ALf []
+abbrev Ukd : Step := N Ah ALg []
+abbrev Uld : Step := N Ad Azk []
+abbrev Umd : Step := N AJ AAk []
+abbrev Und : Step := N AE AGk []
+abbrev Uod : Step := N Aa 139262 []
+abbrev Upd : Step := N Ayb Ayb []
+abbrev Uqd : Step := N Aec Aec []
+abbrev Urd : Step := N Atc Atc []
+abbrev Usd : Step := N Abc Abc []
+abbrev Utd : Step := N Ay 2784734 []
+abbrev Uud : Step := N AR AQk []
+abbrev Uvd : Step := N Aq 327638 []
+abbrev Uwd : Step := N AOb AOb []
+abbrev Uxd : Step := N Ai AVh []
+abbrev Uyd : Step := N Apb Ahj []
+abbrev Uzd : Step := N Ai Anh []
+abbrev UAd : Step := N Ai AZj []
+abbrev UBd : Step := N Ac Afi []
+abbrev UCd : Step := N Ad Ang []
+abbrev UDd : Step := N AS 570420982 []
+abbrev UEd : Step := N Al Aii Zj
+abbrev UFd : Step := N Ab Aqg Ze
+abbrev UGd : Step := N Al Al []
+abbrev UHd : Step := N Ab 1703932 Ze
+abbrev UId : Step := N Ae 1441787 []
+abbrev UJd : Step := N Ab Ali Ze
+abbrev UKd : Step := N Ai Aqj []
+abbrev ULd : Step := N Ac 7339974 []
+abbrev UMd : Step := N Aq 376784 []
+abbrev UNd : Step := N Ad Amj []
+abbrev UOd : Step := N Az 29911028 []
+abbrev UPd : Step := N Ag AVg Za
+abbrev UQd : Step := N Ag ADh []
+abbrev URd : Step := N Af AAi []
+abbrev USd : Step := N Af Aek []
+abbrev UTd : Step := N AG 15728626 []
+abbrev UUd : Step := N Af Anj []
+abbrev UVd : Step := N Af ADi []
+abbrev UWd : Step := N Ac AAh []
+abbrev UXd : Step := N AG 15073266 []
+abbrev UYd : Step := N Ac Alg []
+abbrev UZd : Step := N Ag Auj []
+abbrev Uae : Step := N Aac Aac []
+abbrev Ube : Step := N Ag AIh []
+abbrev Uce : Step := N AJ Acl []
+abbrev Ude : Step := N AJ Adl []
+abbrev Uee : Step := N Ag Axi []
+abbrev Ufe : Step := N Ao 2490060 []
+abbrev Uge : Step := N APc APc []
+abbrev Uhe : Step := N Ac Ahg []
+abbrev Uie : Step := N Af 195033595 []
+abbrev Uje : Step := N Amc Amc []
+abbrev Uke : Step := N Ab 851966 []
+abbrev Ule : Step := N Ae 1769466 []
+abbrev Ume : Step := N AAc AAc []
+abbrev Une : Step := N Ad 130022430 []
+abbrev Uoe : Step := N AH AH []
+abbrev Upe : Step := N Ar 8634332 []
+abbrev Uqe : Step := N Ay 3276158 []
+abbrev Ure : Step := N AR 13646174 []
+abbrev Use : Step := N AR 12459550 []
+abbrev Ute : Step := N AB 5636460 []
+abbrev Uue : Step := N Ay 3112350 []
+abbrev Uve : Step := N Ay 2948542 []
+abbrev Uwe : Step := N Ar ASk []
+abbrev Uxe : Step := N AB 7713050 []
+abbrev Uye : Step := N Agc 131529726 []
+abbrev Uze : Step := N Aa 180222 []
+abbrev UAe : Step := N ACb ACb []
+abbrev UBe : Step := N 229 229 []
+abbrev UCe : Step := N Ai Agj []
+abbrev UDe : Step := N Ai AJg []
+abbrev UEe : Step := N AQb 22264828 []
+abbrev UFe : Step := N Arc Arc []
+abbrev UGe : Step := N Af ALf ZV
+abbrev UHe : Step := N ASb 7810837 []
+abbrev UIe : Step := N AS 637529332 []
+abbrev UJe : Step := N AUb 120491984 []
+abbrev UKe : Step := N Ad AZh []
+abbrev ULe : Step := N Af 52428385 []
+abbrev UMe : Step := N Alb 2415912190 Zc
+abbrev UNe : Step := N Acb 4092798 [BU]
+abbrev UOe : Step := N Ad 419427193 []
+abbrev UPe : Step := N Ac Agf []
+abbrev UQe : Step := N Ao 3800618 []
+abbrev URe : Step := N Ae Ae []
+abbrev USe : Step := N Aq 442312 []
+abbrev UTe : Step := N Aq 278492 []
+abbrev UUe : Step := N Ab Ami Ze
+abbrev UVe : Step := N Ab Atg Ze
+abbrev UWe : Step := N Ae 1179644 []
+abbrev UXe : Step := N Ae Aqi []
+abbrev UYe : Step := N Ab Atg Zo
+abbrev UZe : Step := N AA 37453537 []
+abbrev Uaf : Step := N Az 32902131 []
+abbrev Ubf : Step := N Ah 22020052 []
+abbrev Ucf : Step := N AS 1543492069 []
+abbrev Udf : Step := N Ag AEh []
+abbrev Uef : Step := N Ag Ahk []
+abbrev Uff : Step := N Av 15073163 []
+abbrev Ugf : Step := N AG Ajk []
+abbrev Uhf : Step := N ALb ALb []
+abbrev Uif : Step := N AXe AXe []
+abbrev Ujf : Step := N AG Afk []
+abbrev Ukf : Step := N AG 11796469 []
+abbrev Ulf : Step := N Ak 3738878 []
+abbrev Umf : Step := N Ap 1474558 []
+abbrev Unf : Step := N AXc AXc []
+abbrev Uof : Step := N Ah AWd Zl
+abbrev Upf : Step := N Ag AHi []
+abbrev Uqf : Step := N Ak AIi []
+abbrev Urf : Step := N Ag Azj []
+abbrev Usf : Step := N Ag Ark []
+abbrev Utf : Step := N AD 19144740 []
+abbrev Uuf : Step := N Arf Arf []
+abbrev Uvf : Step := N AV ALh Zc
+abbrev Uwf : Step := N AJ 5060427774 []
+abbrev Uxf : Step := N AV 552460286 []
+abbrev Uyf : Step := N AEb AEb []
+abbrev Uzf : Step := N AD Atk []
+abbrev UAf : Step := N An 2538878 []
+abbrev UBf : Step := N ALd ALd []
+abbrev UCf : Step := N Ag Ag []
+abbrev UDf : Step := N Af Aze Zh
+abbrev UEf : Step := N ARb 324974078 []
+abbrev UFf : Step := N AG 13762547 []
+abbrev UGf : Step := N Ak AWg []
+abbrev UHf : Step := N Ak 4860542 []
+abbrev UIf : Step := N AJb 3152132 []
+abbrev UJf : Step := N Amb Amb []
+abbrev UKf : Step := N Acc Acc []
+abbrev ULf : Step := N Ap 1720318 []
+abbrev UMf : Step := N AYb AYb []
+abbrev UNf : Step := N Ag ACh []
+abbrev UOf : Step := N Ahb 208076777 []
+abbrev UPf : Step := N Ax 22342131 []
+abbrev UQf : Step := N Af 58719792 []
+abbrev URf : Step := N Af APj []
+abbrev USf : Step := N Ak AWg Zb
+abbrev UTf : Step := N AU 6029838 []
+abbrev UUf : Step := N Aqb 83402204 []
+abbrev UVf : Step := N Ag AJd Za
+abbrev UWf : Step := N Ao Auh Zb
+abbrev UXf : Step := N Af 115342448 []
+abbrev UYf : Step := N Af ATi []
+abbrev UZf : Step := N Ai Afl []
+abbrev Uag : Step := N Ah Aah []
+abbrev Ubg : Step := N AJ 6658457598 []
+abbrev Ucg : Step := N AY 4942962 Zb
+abbrev Udg : Step := N Asc Asc []
+abbrev Ueg : Step := N Ag AFk []
+abbrev Ufg : Step := N Aqb 78768748 []
+abbrev Ugg : Step := N Aqb 92669116 ZG
+abbrev Uhg : Step := N Ag ACf Zy
+abbrev Uig : Step := N AJ 19176357883 []
+abbrev Ujg : Step := N Ak AIi Zb
+abbrev Ukg : Step := N Ac Akg []
+abbrev Ulg : Step := N AJb 3708391 []
+abbrev Umg : Step := N Amb 2686396 []
+abbrev Ung : Step := N An An []
+abbrev Uog : Step := N An 2284990 []
+abbrev Upg : Step := N An 2411934 []
+abbrev Uqg : Step := N Aab 1208878 []
+abbrev Urg : Step := N Al 1113974 []
+abbrev Usg : Step := N Ae 1966074 []
+abbrev Utg : Step := N Ab 983038 []
+abbrev Uug : Step := N Ab Arg Ze
+abbrev Uvg : Step := N Ab APg Ze
+abbrev Uwg : Step := N Ab Akf Ze
+abbrev Uxg : Step := N Ab Asg Ze
+abbrev Uyg : Step := N Ab AAg Ze
+abbrev Uzg : Step := N AL AFg [Boc,Bl]
+abbrev UAg : Step := N Azd Azd []
+abbrev UBg : Step := N Ad Alj []
+abbrev UCg : Step := N AK 153948635 []
+abbrev UDg : Step := N AH 41935358 Zh
+abbrev UEg : Step := N AZ 17268664 []
+abbrev UFg : Step := N Ar ATj []
+abbrev UGg : Step := N Ar 9142234 []
+abbrev UHg : Step := N AB 9196330 []
+abbrev UIg : Step := N Aw 2818230 Zz
+abbrev UJg : Step := N AB AUj []
+abbrev UKg : Step := N Ac ADd Zn
+abbrev ULg : Step := N AB AB []
+abbrev UMg : Step := N Aw 3114886 Zz
+abbrev UNg : Step := N Auc 539644 Zf
+abbrev UOg : Step := N Aq 360402 []
+abbrev UPg : Step := N AOb 131188 Zk
+abbrev UQg : Step := N AHb 67454 []
+abbrev URg : Step := N Agc 107615230 []
+abbrev USg : Step := N AQd AQd []
+abbrev UTg : Step := N Ard Ahl Zc
+abbrev UUg : Step := N AHb 134909 ZT
+abbrev UVg : Step := N Aa 221182 []
+abbrev UWg : Step := N AC 158846 []
+abbrev UXg : Step := N Aoc Aoc []
+abbrev UYg : Step := N Af 67108334 []
+abbrev UZg : Step := N AQb 60246007 Zd
+abbrev Uah : Step := N Afb 3688454 []
+abbrev Ubh : Step := N AMc 618470424571 []
+abbrev Uch : Step := N Apb 75912294 []
+abbrev Udh : Step := N Agb 12442110 []
+abbrev Ueh : Step := N Acb 6057341 Zbb
+abbrev Ufh : Step := N Acb 2946814 []
+abbrev Ugh : Step := N Acb 5566205 Zb
+abbrev Uhh : Step := N AQd 2281405441 Zc
+abbrev Uih : Step := N Ah 31457218 []
+abbrev Ujh : Step := N Au 2096884 Zf
+abbrev Ukh : Step := N Al 1376086 Ze
+abbrev Ulh : Step := N Aob Aob []
+abbrev Umh : Step := N Aq 311256 []
+abbrev Unh : Step := N Aq 294874 []
+abbrev Uoh : Step := N Avc 9994238 []
+abbrev Uph : Step := N Avc 8994814 []
+abbrev Uqh : Step := N Aa 163838 []
+abbrev Urh : Step := N 72223 72223 []
+abbrev Ush : Step := N Ae 1900538 []
+abbrev Uth : Step := N 4513 4513 []
+abbrev Uuh : Step := N AG 16383985 []
+abbrev Uvh : Step := N AJ 10653532157 []
+abbrev Uwh : Step := N AJ 5593104382 []
+abbrev Uxh : Step := N AOc AOc []
+abbrev Uyh : Step := N Ak 8038588 Zb
+abbrev Uzh : Step := N ALb 6659751 []
+abbrev UAh : Step := N Aac 251657758 []
+abbrev UBh : Step := N Af 127925261 []
+abbrev UCh : Step := N Ae 5636079 []
+abbrev UDh : Step := N AIb 6914511 Zi
+abbrev UEh : Step := N Ap 5898235 Zi
+abbrev UFh : Step := N AIb AIb []
+abbrev UGh : Step := N Ap 1966078 []
+abbrev UHh : Step := N Arb Arb []
+abbrev UIh : Step := N Arb 9662487550 []
+abbrev UJh : Step := N Ah 126877446 []
+abbrev UKh : Step := N Ah 63963010 []
+abbrev ULh : Step := N Az 35893234 []
+abbrev UMh : Step := N Agd 14950216 []
+abbrev UNh : Step := N AV 714948606 []
+abbrev UOh : Step := N AQ 55601470 []
+abbrev UPh : Step := N Ajb 15073069 [BWb]
+abbrev UQh : Step := N Ajb 12123990 [BWb]
+abbrev URh : Step := N Ajb 5570482 []
+abbrev USh : Step := N Ak 4112766 []
+abbrev UTh : Step := N AV 584957950 []
+abbrev UUh : Step := N AZe AZe []
+abbrev UVh : Step := N Ax 20311028 []
+abbrev UWh : Step := N AS 671083508 []
+abbrev UXh : Step := N Ad 255850588 []
+abbrev UYh : Step := N Akb 19295334 []
+abbrev UZh : Step := N Ahb 447365071 []
+abbrev Uai : Step := N Awc 8596466 []
+abbrev Ubi : Step := N AY 5157874 []
+abbrev Uci : Step := N AY 3653494 []
+abbrev Udi : Step := N Ao 3407450 []
+abbrev Uei : Step := N Al 2621117 [Bh,Bj]
+abbrev Ufi : Step := N Ao 3145339 Zi
+abbrev Ugi : Step := N Ap 1638398 []
+abbrev Uhi : Step := N Az 59822057 []
+abbrev Uii : Step := N AS AXk [Bcc,Be]
+abbrev Uji : Step := N Azc 2200684157 Zc
+abbrev Uki : Step := N AS 1744817122 []
+abbrev Uli : Step := N Azc 935290766 []
+abbrev Umi : Step := N AEf AEf []
+abbrev Uni : Step := N ATb 139427837 Za
+abbrev Uoi : Step := N Ad AGd [BUb]
+abbrev Upi : Step := N Af 54525521 []
+abbrev Uqi : Step := N Av 21102429 Zq
+abbrev Uri : Step := N Aib 1140841676 []
+abbrev Usi : Step := N AA 35372785 []
+abbrev Uti : Step := N Aib Aib []
+abbrev Uui : Step := N AU 17454796 [BVb]
+abbrev Uvi : Step := N Ayc 20311034 []
+abbrev Uwi : Step := N AN 11054078 []
+abbrev Uxi : Step := N Aib 2080358352 []
+abbrev Uyi : Step := N Az 38884337 []
+abbrev Uzi : Step := N Ax 19295476 []
+abbrev UAi : Step := N AGb 7042222982 []
+abbrev UBi : Step := N AJ 6125780990 []
+abbrev UCi : Step := N AJ 5326766078 []
+abbrev UDi : Step := N AJ 6924795902 []
+abbrev UEi : Step := N Ahb 239288293 []
+abbrev UFi : Step := N Ahb 192471018 []
+abbrev UGi : Step := N Ahb 104038388 []
+abbrev UHi : Step := N Akd Akd []
+abbrev UIi : Step := N AE 66313954 []
+abbrev UJi : Step := N AE 54256872 []
+abbrev UKi : Step := N AJ 5859442686 []
+abbrev ULi : Step := N Avb 759480317 []
+abbrev UMi : Step := N AA 54099553 []
+abbrev UNi : Step := N Ax 18279925 []
+abbrev UOi : Step := N AY 6877166 Zb
+abbrev UPi : Step := N An 2792766 []
+abbrev UQi : Step := N Ao 3538506 []
+abbrev URi : Step := N Al 1310558 []
+abbrev USi : Step := N Al 1638198 Ze
+abbrev UTi : Step := N Ab 1900540 Ze
+abbrev UUi : Step := N Ap 1392638 []
+abbrev UVi : Step := N AKb 344420350 []
+abbrev UWi : Step := N AKb 325285886 []
+abbrev UXi : Step := N AFc 537217 Zf
+abbrev UYi : Step := N Ae 2818039 []
+abbrev UZi : Step := N Aa 352252 ZE
+abbrev Uaj : Step := N Aa 589819 Zf
+abbrev Ubj : Step := N Aa 532475 Zf
+abbrev Ucj : Step := N Aa 229374 []
+abbrev Udj : Step := N Aa 163838 ZE
+abbrev Uej : Step := N AC 168190 []
+abbrev Ufj : Step := N AGg AGg []
+abbrev Ugj : Step := N Ade Ade []
+abbrev Uhj : Step := N AK 166430957 []
+abbrev Uij : Step := N Anb 138149324 []
+abbrev Ujj : Step := N AK 141466313 []
+abbrev Ukj : Step := N AK 91537026 []
+abbrev Ulj : Step := N AK 87376252 []
+abbrev Umj : Step := N Aec 42974003 []
+abbrev Unj : Step := N Aec 40825303 []
+abbrev Uoj : Step := N Avb 1044285436 []
+abbrev Upj : Step := N Af 136313803 Zh
+abbrev Uqj : Step := N AK 70733156 []
+abbrev Urj : Step := N Ag 397082613 []
+abbrev Usj : Step := N Abc 13002257 []
+abbrev Utj : Step := N AWb AWb []
+abbrev Uuj : Step := N Ak AKj [Ba,Bwb]
+abbrev Uvj : Step := N ADb 16252802 [BKc]
+abbrev Uwj : Step := N Aed Aed []
+abbrev Uxj : Step := N Atc 15574768 []
+abbrev Uyj : Step := N ADb ADb []
+abbrev Uzj : Step := N Abc 6176071 []
+abbrev UAj : Step := N Ae 3997684 []
+abbrev UBj : Step := N Ar 11173842 []
+abbrev UCj : Step := N Alb 2550129534 Zc
+abbrev UDj : Step := N AZ 18284468 []
+abbrev UEj : Step := N AB 6823083 []
+abbrev UFj : Step := N ABd ABd []
+abbrev UGj : Step := N Ay 3931390 []
+abbrev UHj : Step := N Aw 2669902 Zz
+abbrev UIj : Step := N AR 23732477 []
+abbrev UJj : Step := N AZ 19300272 []
+abbrev UKj : Step := N Av 13565847 []
+abbrev ULj : Step := N Ay 3767582 []
+abbrev UMj : Step := N AR 10679614 []
+abbrev UNj : Step := N Aw 5488133 ZH
+abbrev UOj : Step := N AB 6526427 []
+abbrev UPj : Step := N Aw 5933117 Zjb
+abbrev UQj : Step := N Ay 7043740 ZH
+abbrev URj : Step := N Au 1113969 Zf
+abbrev USj : Step := N Al 1113974 Ze
+abbrev UTj : Step := N AC 252286 []
+abbrev UUj : Step := N Ab 786430 []
+abbrev UVj : Step := N Aq 393166 []
+abbrev UWj : Step := N AC 242942 []
+abbrev UXj : Step := N AC 224254 []
+abbrev UYj : Step := N AC 177534 []
+abbrev UZj : Step := N Aa 237566 []
+abbrev Uak : Step := N Ae 3801077 []
+abbrev Ubk : Step := N Al 1310558 Ze
+abbrev Uck : Step := N AF 539645 [Bdc,Bf]
+abbrev Udk : Step := N AOb 57038 []
+abbrev Uek : Step := N Asd Asd []
+abbrev Ufk : Step := N ACb 3653111 []
+abbrev Ugk : Step := N Aqc 1495844 []
+abbrev Uhk : Step := N Ap 1802238 []
+abbrev Uik : Step := N Ajb 9174912 []
+abbrev Ujk : Step := N AX 1638377 []
+abbrev Ukk : Step := N ACc ACc []
+abbrev Ulk : Step := N AC 738170 Zf
+abbrev Umk : Step := N AC 485884 []
+abbrev Unk : Step := N AHg AHg []
+abbrev Uok : Step := N AL 217853 Zk
+abbrev Upk : Step := N Aa 155646 []
+abbrev Uqk : Step := N AJb 18541956 [Ba,Bq,Bd]
+abbrev cfg := fiveCfg [3,7,13,23,79,157,313]
+def r0 : St := ⟨Ab,[37,733,AM,ACd,Aa,Aq,Ab],0,⟨100013551071929735800371788440833450150299153989632000,50086833540683088302162424580957878634052138782026333⟩⟩
+def l0 : List Step := [
+N 1061973 15000368 Zkb,N Acb 27176181 [BU,Ba,Bd,Bec],N 3678994 45067676 [Ba,Bd],N 29946486 394919283 [Bg,Bfc,Bvc],N 278525022 3411931519 [BO,BDe,Be],N Aib 4831800043 [BDe,Be],N AIg 5776554364 Zc,UCe,UDe,N AIg 4110240605 Zc,UQb,Uxd,N AUb 597221140 [Bvc],N AYc 1048389064 [],N AYc 548494940 [],N Ah AWh [],N Ac AVj [Bd,Bec,Bg],N Ah AKg [Bec,Bg],N Arc 59400902 Zd,UYg,UKc,N Arc 44853742 Zd,Uic,UY,N Ah ALg [Bec],N Arc 24245266 [],N Arc 23033002 [],N Afb 18659242 [Ba,Bab,Bd],N Ac Alh [Bab,Bd],N Agb 37981180 [Bd,Bqb,Bg],N Ah AMg [Bqb,Bg],UZg,UYg,UQ,N AQb 44529657 Zd,Uic,Uw,ULc,Uh,N Agb 22264829 [Bd,Bqb],N Ah Amh [Bqb],N AQb 23574524 [],UEe,UG,N Ac Aff [Bqc,Bab,Bd,Bec],N AGc 23093620 Zg,Ujc,N Agb 24229373 [Bd,Bec,Bqb],N Ah AWd [Bec,Bqb],N Arc 21820739 [Bqb],N AQb AQb [],N AQb 26193916 [],N Arc 20608476 [],N AQb 23574524 [],N Ah ASe [Bec],UFe,UFe,N AGc 16279108 [],N Agb 16371198 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d0 : ¬Viable cfg r0 :=
+  close_chunk cfg r0 l0 [] (by decide +kernel)
+    (closed_nil _)
+def r1 : St := ⟨Aq,[37,733,AM,ACd,Aa,Aq],0,⟨190760709899768325424903466111819172192190464000,95533235690915640292745051052110539902862628259⟩⟩
+def l1 : List Step := [
+N 351000 4299750 [Bid,Bjd,BF,Bf,BJb,BM,BU,Ba],N 4817707 49983709 [],N 1181077 14468193 Zkb,N Acb 27176181 [BU,Ba,Bec],N 5654345 58663829 [],N 4415095 54084913 [Bec,Bg],N Arc 59400902 Zd,UGe,Uyd,UKc,N Arc 23033002 [],N Afb 18659242 [Ba,Bab],N Ac 31719174 [Bab],N Agb 47149051 [Bqb,Bg],UZg,UGe,Uyd,UQ,N Agb 22264829 [Bqb],UEe,N Ac Aff [Bqc,Bab,Bec],N AGc 23093620 [],N Agb 24229373 [Bec,Bqb],UFe,N AQb 24884220 [],UFe,N AGc 15143357 [],N Agb 15716350 [],N 1062244 13012489 Zkb,N Acb 22264823 Zbb,N 3682248 38203323 Zb,N 30163399 312945264 [Bg,Bfc,Bvc],N 298489250 3096825968 [BO,BDe,Be],N Aib 4294933372 [BDe,Be],N AIg 5443291612 Zc,N Ai 8724152315 [],N Ai AWj [],N AIg 3776977853 Zc,Uzd,N Ai 4160749566 [],N AUb 523878193 [Bvc],N AYc 888700664 [],N AYc 444350332 [],N Ac AMf Zd,Uw,N Afb 15621691 [Ba,Bab],N Ac Aij [Bab],N Agb 32087548 [Bqb],N AQb 36671482 Zd,Uk,N Agb 17680894 [],N Ac Ajj [Bqc,Bab],N AGc 19686364 [],N Agb 19645438 [],N AGc 14007605 [],N Agb 13751806 [],R,N Aob 6183580 [BM,Ba],N Acb 8021884 [Ba,Blb],N Ac AXd [Blb],N ASb 10414450 [],UHe,Ux,N Acb 4911358 Zbb,N Afb 4122390 [],Up,Uah,Ui
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d1 : ¬Viable cfg r1 :=
+  close_chunk cfg r1 l1 [r0] (by decide +kernel)
+    (closed_cons d0 (closed_nil _))
+def r2 : St := ⟨Acb,[Aa,Azb,Ab,Aob,Al,Acb],0,⟨454197167387523523792713081144369610721786596276090915047273847062528000,227462002091862758395043604582597875388758589810523336629898969896592323⟩⟩
+def l2 : List Step := [
+N 3749525 45931681 [Ba,Blb,Bd],N 35360754 466319943 [Bbb,Bfc],N 79133414 1043571896 [Bfc],N 1415162646 17335742413 [BEe,Be,⟨Aoh,5,0,[AUb]⟩,BOc,BZ,Brc],N 6943820481 85061800892 [BOc,BZ,Brc],N 45868207198 561885538175 [BHd,Bkc],N AZd 858887782393 [Bkc,BTe],N 137955283689 1689952225190 [BTe,⟨AXj,3,0,[AZd]⟩],N Akj 2102888979964 [⟨AXj,3,0,[AZd]⟩],N AXj 2542307835882 [],N AXj 1855197609968 [],N Akj 901238134270 [],N AMc 858986700793 [BTe],N Akj 901238134270 [],N 36253827914 444109391946 [Bkc],Ubh,N 19682006088 241104574578 [BHd,Bkc],N AZd 292021846013 [Bkc],N AMc 343594680317 [],N AMc 292055478269 [],N 4149872309 58616946364 [BOc,BZ,Brc],N 8420348973 118937429243 [BZ,Brc],N 429133342853 6061508467798 [BTe],N 1144232608910 16162285600853 [⟨14560431455263,5,0,[Ab,Aob]⟩],N 14560431455263 14560431455263 [],N 39131571998 552733454471 [BHd,Bkc],N AZd 798765637625 [Bkc],N AMc 1297069918198 [⟨AXj,3,0,[AZd]⟩],N AXj 1374220451828 [],N AMc 798857631737 [],N Arb 113265826290 [Brc],N 31911654535 450752120306 [Bkc],Ubh,N AVc 101255177278 [],N 2995697147 36697290050 [BOc,BZ,Bfe],N Aud 58300642408 [BZ,Bfe],N 10507388896 128715513976 [Bfe],N ANf 262861122385 [Bkc],N AMc 292055478269 [],N ANf 73762049648 [],N Arb 57438120440 [Bfe],N ANf 73762049648 [],N ANf 41574973438 [],N Aud 21990593188 [BZ,Brc],N Arb 26303438332 [Brc],N AVc 32857640308 [],N AVc 24810871253 [],N Arb 21472194557 [Brc],N AVc 24810871253 [],N AVc 19446358550 [],N AUb 791056072 [],N 8151969 99861620 [Bd,Bbb,Bc,Bfc],N Ah 205520491 [Bbb,Bc,Bfc],N Apb 259699955 [Bc,Bfc],N Ad 390067289 [Bfc],N AUb 633892614 Zs,UIe,N AUb 377192299 [],N Ad 255850588 [Bfc],N AUb 340520825 [],N AUb 240983968 [],N Apb 111870750 [Bc,Bfc],N Ad Alj [Bfc],N AUb 151924676 [],UJe,N Ad Amj [Bfc],UJe,N AUb 104775638 [],N Ah 60817288 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d2 : ¬Viable cfg r2 :=
+  close_chunk cfg r2 l2 [] (by decide +kernel)
+    (closed_nil _)
+def r3 : St := ⟨Al,[AM,Aa,Azb,Ab,Aob,Al],0,⟨173397936386582658797428212785398142287136326397916354271248384000,86837742853916333374835450141883313865229967504096691417928430653⟩⟩
+def l3 : List Step := [
+N 1542094 18890651 [Bj,BM,Ba,Blb,Bab,Bd],N 5828440 71398390 [Blb,Bab,Bd,Bbb,Bc],N 36308384 478816814 [Bbb,Bc,⟨335279617,1,0,[AM,Aa]⟩],N 84042124 1108305510 [⟨335279617,1,0,[AM,Aa]⟩],N 335279617 1278253539 [],N 79110343 1043267647 Zs,N AS 1241504490 [],N 335279617 398144545 [],N 13135343 160907951 [Bd,Bqb,Bbb,Bc],N 60511738 797998544 [Bbb,Bc],N 1132930332 13878396567 [BEe,Be,BOc],N 3124539226 38275605518 [BOc],N Aud 61880506416 [],N 2398049788 33872453255 [BOc],N Aud 47561050385 [],N Aud 15853683462 [],N 615595235 7541041628 [BEe,Be],N AYh 11886361208 Zc,N Ai 24293408756 [],N Ai 12482248697 [],N 35199522 464193696 [Bbb,Bc],N 78330473 1032983112 [],N 74029103 976258795 Zs,N AS 1140841964 [],N Apb 207759964 Za,N Ad 272627675 [],UKe,N Ah 112197410 [Bbb,Bc],N Apb 127852286 Za,UR,Ukc,N Apb Ahj Za,Ue,Ul,R,N Ac Alh [Blb,Bab,Bd],N ASb 46431091 [Bab,Bd,Bg],N Agb 74652664 [Bd,Bqb,Bg,Bbb],N Ah 112197410 [Bqb,Bg,Bbb],N AQb 197764067 [Bg,Bbb],N Af 379581513 ZV,N Apb 723164492 [],N Apb 259699955 [],N Af Aai ZV,N Apb 195773812 [],N Apb 127852286 [],N AQb 103465968 [Bg,Bbb],N Af Aqh ZV,N Apb 159815357 [],N Apb 111870750 [],N Af Anj ZV,N Apb 95889214 [],Uch,N Ah 60817288 Zd,UGe,Uyd,UQ,N Agb 39945724 [Bd,Bqb,Bg],N Ah AMg [Bqb,Bg],UZg,UGe,Uyd,ULe,N AQb 48458744 Zd,UQ,Uw,ULc,Uh,N ASb 23866448 [Bab,Bd],N Agb 30123004 [Bd,Bqb],N Ah Afg [Bqb],N AQb 40600570 [],N AQb 32742394 [],UMc,N Agb 22264829 [Bd,Bqb],N Ah AXh [Bqb],N AQb 24884220 [],UEe,Uxb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d3 : ¬Viable cfg r3 :=
+  close_chunk cfg r3 l3 [r2] (by decide +kernel)
+    (closed_cons d2 (closed_nil _))
+def r4 : St := ⟨Aob,[AM,Am,Aa,Azb,Ab,Aob],0,⟨165385347090730926853242328456345133270449584908280004608000,82825114530268419266625256347610622058368203165345211935299⟩⟩
+def l4 : List Step := [
+N Aob 8190532 [Bm,Bh,BM,Ba,Blb],R,N 1541822 18887319 [BM,Ba,Blb,Bab],N 3747915 45911958 [Ba,Blb],N 35218026 464437717 [Bbb,Bfc],N 78422162 1034192261 [Bfc],N 1217666082 14916409504 [BEe,BT,Be,⟨Aoh,5,0,[AUb]⟩,BOc,Brc],N 3866623295 47366135363 [BOc,Brc],N Aud 92565055052 [Brc],N 23144326358 283517997885 [Bkc],N AMc 343594680317 [],N AVc 76444306024 [],N 2812301999 34450699487 [BOc,Brc],N Aud 54720778400 [Brc],N AVc 85832203256 [],N AVc 48280614331 [],N 2812291462 39723616900 [BOc,Brc],N Aud 61880506416 [Brc],N AVc 101255177278 [],N AVc 57668511562 [],N Aoh 27828409641 [BOc,Bfe],N Aud 36821458363 [Bfe],N ANf 45598357964 [],N ANf 28163691683 [],N Aud 17387910893 [Brc],N AVc 20116922638 [],N AVc 16093538110 [],N AUb 791056072 [],N 8144360 99768410 [Bbb,Bc,Bfc],N Apb 111870750 [Bc,Bfc],N Ad Alj [Bfc],N AUb 151924676 [],UJe,N Ad Amj [Bfc],UJe,N AUb 104775638 [],N Ac Alh [Blb,Bab,Bge],N ASb 46431091 [Bab,Bge,Bg],N Agb 74652664 [Bqb,Bg,Bbb],N AQb 103465968 [Bg,Bbb],N Af Aqh ZV,N Apb 159815357 [],N Apb 111870750 [],N Af Anj ZV,N Apb 95889214 [],Uch,N Agg 48452833 Zd,ULe,UQ,N Agb 39945724 [Bqb,Bg],N AQb 48458744 Zd,UQ,Uw,N Agg 26190721 [],N ASb 23866448 [Bab,Bge],N Agb 30123004 [Bqb],N AQb 32742394 [],N Agg Agg [],N Agb 22264829 [Bqb],UEe,N Acb 9986428 [Ba,Blb],N Ac Agf [Blb],N ASb 14753804 [],N ASb 10848385 [],N Ac Avd [Blb],N ASb 9546579 [],UHe
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d4 : ¬Viable cfg r4 :=
+  close_chunk cfg r4 l4 [r3] (by decide +kernel)
+    (closed_cons d3 (closed_nil _))
+def r5 : St := ⟨Ao,[37,733,AM,Aa,Azb,Ab,Ao],0,⟨418952440476714144178374731320315267888631549359620330847469568000,209811659942753222586489042212914278344136008980099373705785998999⟩⟩
+def l5 : List Step := [
+N Ao 11270799 Zkb,N Acb 15225209 Zbb,N Afb 18659242 [Ba,Bd],N Ac Alh Zg,ULc,Uh,UG,N Ac Aff Zg,UH,N Afb 11933236 [Ba,Bab],N Ac Ahg [Bab],N Agb 17026046 Zg,UI,Udh,N Ac Ahf [Bqc,Bab],N AGc 14007605 [],N Agb 13751806 [],N AGc 10221766 [],N Agb 11132414 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d5 : ¬Viable cfg r5 :=
+  close_chunk cfg r5 l5 [] (by decide +kernel)
+    (closed_nil _)
+def r6 : St := ⟨Afb,[AM,Aa,Azb,Ab,Al,Afb],0,⟨693591745546330635189712851141592569148545305591665417084993536000,347351271590724255561491733571805118041812186604799689124708757341⟩⟩
+def l6 : List Step := [
+N Afb 8027813 Zb,Ufb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d6 : ¬Viable cfg r6 :=
+  close_chunk cfg r6 l6 [] (by decide +kernel)
+    (closed_nil _)
+def r7 : St := ⟨Ac,[37,733,AM,Azb,Ab,Al,Ac],0,⟨838001582542154628193566361048446587799758321496305242088669184000,419671848186698845220550586783113007265863199753621372312435945853⟩⟩
+def l7 : List Step := [
+N Ac AXd [Bqc],N AGc 8328846 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d7 : ¬Viable cfg r7 :=
+  close_chunk cfg r7 l7 [] (by decide +kernel)
+    (closed_nil _)
+def r8 : St := ⟨Al,[37,733,AM,Aa,Azb,Ab,Al],0,⟨199796670922189745489459520281099220031452018728471887872000,100058352974020716644334757287526964105529470974484331678243⟩⟩
+def l8 : List Step := [
+N Al 7928880 [Bh,Bj,BM,BU,Ba,Bqc],N 1180586 16675777 [Bj,BM,BU,Ba,Bqc,Bab],N 2701678 38161201 [BU,Ba,Bqc,Bab],N 12183346 149245988 [Bbb,Bc,Bvc],N Apb 183787660 [Bc,Bvc],N Ad Abi [Bvc],N AYc 298547878 [],N AYc 215232192 [],N Ad Awf [Bvc],N AYc 208289218 [],N AYc 159688400 [],N 7591873 107235206 [Bab,Bg,Bbb],N 27565085 415199092 [Bg,Bbb,⟨147829207,3,0,[37,Azb]⟩,BCf,BRd],N 154434956 2181393753 [BCf,BRd,⟨732154117,1,0,[733,Azb]⟩,BO,BT,Be],N AYj 3802125685 [BRd,⟨732154117,1,0,[733,Azb]⟩,BO,Be],N 1535571640 18810752590 Zc,N 5389034617 76120113965 [],N 732154117 5536915509 [BO,Be],N Aib 11139983433 Zc,N Ai 26306674675 [],UCe,N Aib 5301558380 Zc,N Ai AVk [],Uzd,N Axf 3626860534 [BO,BT,Be],N Aib 4831800043 ZC,N Alb 5771345788 Zc,N Ai Aoj [],N Ai AJg [⟨AWk,7,0,[37,Ae]⟩],N AWk 5897174550 [],N Alb 4160737662 Zc,UQb,N Ai Are [⟨AWk,7,0,[37,Ae]⟩],N AWk AWk [],N 732154117 2379500880 [BO,BT,Be],N Aib 2885658358 ZC,N Alb 3086998910 Zc,Uxd,URb,UMe,UZ,US,N Aib 2684333357 ZC,N Alb 2684346878 Zc,UAd,UZ,Uy,Ulb,Uz,N Apb 723164492 [BCf,BRd],N AYj 775944017 [BRd],N Axf 888700925 [],N Axf 888700925 [],N 147829207 425008969 [BRd],N Axf 432340990 [],N AYj 349174807 [],N Axf 408322046 [],N Af Aai [Bbb,⟨147829207,3,0,[37,Azb]⟩],N Apb 171801508 [],N 147829207 147829207 [],N Apb 123856902 [],N AGc 62844933 [],N Agb 51732986 [Bqb],N AQb 64175094 ZV,N Apb Apb [],N Acb 32087539 Zbb,N 5643113 69128134 [Bbb,Bc],N Apb Ahj Za,Ul,Ul,N 4408244 62266446 Zd,N Af Aig [Bbb,BUe],Uch,N ANg ANg [],N Afb 21696793 [Ba,Bab],N Ac AMf [Bab,Bg],N Agb 56316922 [Bqb,Bg],N AQb 68104182 [Bg,Bbb],N Af Ath ZV,N Apb 87898446 [],Uyd,UKc,Uw,N Agb 26193917 [Bqb],N AQb 27503611 [],N Ac Aij [Bqc,Bab],N AGc 27258043 [],N Agb 28158460 [Bqb],N AQb 28813307 [],N AGc 18550612 [],N Agb 18335742 [],R,N Acb 9986428 Zbb,N Afb 10631428 Zb,Umb,Ulc,R,R,N AGc 6814510 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d8 : ¬Viable cfg r8 :=
+  close_chunk cfg r8 l8 [r5,r6,r7] (by decide +kernel)
+    (closed_cons d5 (closed_cons d6 (closed_cons d7 (closed_nil _))))
+def r9 : St := ⟨Ab,[37,733,AM,Am,Aa,Azb,Ab],0,⟨190564215795337246567745391551225449456198131646464000,95434822145535937099667181352540437528582246860818269⟩⟩
+def l9 : List Step := [
+N Ab Adi [BJb,Bm,Bh,BM,BU,Ba],R,R,N Ae 7929833 [BM,BU,Ba,Bqc],N Acb 9986428 Zbb,N Afb 10631428 Zb,Umb,Ulc,N Afb 8027813 Zb,Ufb,N Ac AXd [Bqc],N AGc 8328846 [],N AGc 6814510 [],Ueh,N Afb 5641166 Zb,Ugb,UJ,N Afb 4773294 Zb,Uc,Uyb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d9 : ¬Viable cfg r9 :=
+  close_chunk cfg r9 l9 [r4,r8] (by decide +kernel)
+    (closed_cons d4 (closed_cons d8 (closed_nil _)))
+def r10 : St := ⟨Azb,[37,733,AM,Am,Aa,Azb],0,⟨363472396460222714553347380735827349579235328000,182027824732514704922432143754356750269570381987⟩⟩
+def l10 : List Step := [
+N Azb 2684398 [Bf,BJb,Bm,BM],R,N Aob 2983306 [Bm,BM],N Al 3997204 [Bj,BM],N Ao Auh [BM,Ba],N Acb 6057341 Zb,Ux,Uq,N Acb 4583934 Zb,Uc,Ufh,N Al 3407452 [Bj,BM],N Ao 3669562 [BM,BU],UNe,Uzb,Uzb,N Acb 3437950 [],N Acb Acb []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d10 : ¬Viable cfg r10 :=
+  close_chunk cfg r10 l10 [r9] (by decide +kernel)
+    (closed_cons d9 (closed_nil _))
+def r11 : St := ⟨Ab,[37,733,AM,Am,ACd,Aa,Ab],0,⟨381567997924283267459604247195219792112910336000,191090162338410399800704375554470734284528840003⟩⟩
+def l11 : List Step := [
+N Ab 3047417 [BJb,Bm,Bh,BM],N Aob 3471484 [Bm,Bh,BM],N Al 4718011 [Bh,Bj,BM,Ba],N Ae 7471082 [Bj,BM,Ba,Blb],N Ao Aei [BM,Ba,Blb],N Acb 15225209 [Ba,Blb],N Ac Aff [Blb],N ASb 26470061 [],N ASb 17357417 [],N Ac Agf [Blb,Bab],N ASb 14753804 [Bab],N Agb 15716350 [],N Agb 13096958 [],N ASb 10848385 [Bab],N Agb 11132414 [],N Acb 9495292 [Ba,Blb],N Ac Akg [Blb],N ASb 13018063 [],N ASb 9980514 [],N Ac Aif [Blb],N ASb 8678708 [],N ASb 7376902 [],N Ao 5635399 [BM,Ba],N Acb 7039612 [Ba,Blb],N Ac Alg [Blb],UHe,N ASb ASb [],Uhb,Ugh,Ur,Uc,N Ae Avh [BM,Ba],Ugh,Ur,Uc,N Acb 3601662 [],N Al 3800620 [Bh,Bj,BM,BU],N Ae Amg [Bj,BM,BU,Ba],N Ao 6028567 [BM,BU,Ba],N Acb 7039612 Zbb,N Afb 7376909 Zb,USb,UBd,N Afb 5641166 Zb,Ugb,N Ac Ake [Bqc],N AGc AGc [],Ueh,N Afb 5424198 Zb,Ur,Ugb,N Afb 4556326 Zb,Ui,Uq,N Ao 4455897 [BM,BU,Ba],N Acb 4747646 Zbb,N Afb 4122390 [],Up,Uah,Ui,UNe,Uzb,Uzb,N Ae 3801077 [BM,BU],UNe,Uzb,Uzb,N Acb 3110526 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d11 : ¬Viable cfg r11 :=
+  close_chunk cfg r11 l11 [] (by decide +kernel)
+    (closed_nil _)
+def r12 : St := ⟨Aa,[37,733,AM,Am,ACd,Aa],0,⟨727783199165884528083046430960120758272000,364476255063372541758053080763915058516669⟩⟩
+def l12 : List Step := [
+N 150055 1838173 [BSd,Bz,Bid,Bjd,Bf,BJb,Bm],N 486575 5048215 [Bjd,Bf,Bm,BM,Ba],N 18914614 196239120 [Bge,Bbb,Bc],N 194463823 2017562163 [BDf],N Aak 1999567870 [],N Apb 287667643 Za,N Ad 478147000 [],N Ad 272627675 [],N 6764646 82866913 [Bab,Bd,Bge,Bc],N 19089295 233843863 [Bqb,Bc],N 214390952 2626289162 [BDf,BId,Be],N Aak 2888264702 [BId,Be],N AQd 2415605761 Zc,UAb,UNc,Uhh,US,Uab,UCd,N Ah 142606055 [Bge,Bc],N 24693921 256199430 Za,UOe,UT,N Agg 103453348 Za,UOc,UA,N Al 9894718 [Bj,BM,Ba],N Ao 16775144 [BM,Ba,Bab],N 4119928 42744253 Zb,N 232438839 2411552954 [BDf,Be],N Aak 2555003390 Zc,UAb,UZ,N Ac Ack [Bab],N Agb 36016636 [Bqb,Bg],N AQb 41910266 Zd,UBb,Uh,N Agb 18990590 [],N Acb 14079226 Zb,N Ac Ayf [],N Ac AOd [Bab],Udh,N Acb 6057341 Zb,Ux,Uq,R,N ANd 2531773 [Bjd,Bf,Bm],N Azb 5181513 [Bf,Bm,Ba],N 8843395 108331588 [Bd,Bbb,Bc],N 18700688 229083428 [Bbb,Bc],N Apb 343603018 Za,N Ad 570420983 [BRd,BE],N Axf 600473598 Zs,UIe,UDd,UCd,N Apb 123856902 Za,UR,UCb,N Al 9894718 [Bj,Ba],N Ao 17823590 Zb,N Ac Alh [],UPe,Uq,N Ab 5930996 [Bm,Bh,Ba],N Al 10877637 [Bh,Bj,Ba],N 4809550 58916987 [],N Ao 17823590 [Ba,Bd],N Ac Ahi Zg,Uih,Us,Umb,N Ae Adk Zb,Umb,Ugb,N Al 3407452 Zj,UQe,R,R,N Aob 1844225 [Bm],UEd,Unb,UEd,Unb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d12 : ¬Viable cfg r12 :=
+  close_chunk cfg r12 l12 [r1,r10,r11] (by decide +kernel)
+    (closed_cons d1 (closed_cons d10 (closed_cons d11 (closed_nil _))))
+def r13 : St := ⟨ACd,[37,733,AM,Am,ACd],0,⟨5552545159651828980125781486206976000,2780754362623101538540585490031471939⟩⟩
+def l13 : List Step := [
+N 69960 725835 [Bl,BSd,Bz,Bid,Bjd,Bf],R,N Ate 827186 [Bz,Bjd,Bf],N Aq 1408846 [Bjd,BF,Bf],N Azb 2247403 Zm,N Au 4193768 [Bf,BM],N 19163878 198825234 ZV,N Apb 287667643 [],N Acb 5075070 [],N Ab Adi [Bh,BM],N Ae Adk [BM,Bab],N Acb 16371193 [],N Agb Agb [],N Acb 6548477 [],Ujh,N Ab 4947958 [Bh,BM],N Ae 9895907 [BM],N Acb 14079226 [],N Acb 6057341 [],UFd,N Ae AOg [BM],N Acb 3601662 [],N Azb 1061273 [Bf,Bm],N Ab Arg Zo,N Al 2096894 [Bh,Bj],N Ae Azf [Bj,BM],N Ao 2752171 [BM],Ufh,N Acb Acb [],UPc,N Ae Aji [],UGd,N Ab Akf Zo,Ukh,UTb,Uob,N Aq 999298 [Bid,Bjd,BF,Bf,BJb],N ANd 1088425 [Bjd,BF,Bf],N Azb 1435840 Zm,Ujh,N Ab Adi Ze,N Ae 9895907 [],UFd,N Ae AOg [],N Au 1408843 Zf,UFd,N Ae AOg [],UHd,N Ae 2031610 [],N Azb 1248557 [BF,Bf,BJb],N Au 1605426 [Bf,BJb],N Ab Aqg [BJb,Bh],N Aob 2983306 [Bh,BM],N Ae 3997684 [BM],N Acb 4583934 [],Ufh,N Ae AOg [BM],N Acb 3437950 [],N Aob 1410290 [],N Ab 1900540 [BJb,Bh],N Aob 2006951 Ze,Umc,Ubb,N Aob 976354 [],N Au 1212260 [Bf,BJb],N Ab Arg [BJb,Bh],N Aob 1844225 Ze,Ubb,Ubb,N Aob 922112 [],N Ab Asg [BJb,Bh],N Aob 1301806 Ze,UId,UDb,Ulh,N ANd 686181 [Bjd,Bf],N Azb 811562 Zf,N Ab Akf Zo,Ukh,UTb,Uob,N Ab 1048574 Zo,UGd,URe,N Azb 780348 Zf,N Ab Atg [BJb,Bm,Bh],N Aob 976354 [],UQc,UK,UK,N Ab 983038 [BJb],Ulh
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d13 : ¬Viable cfg r13 :=
+  close_chunk cfg r13 l13 [r12] (by decide +kernel)
+    (closed_cons d12 (closed_nil _))
+def r14 : St := ⟨40927,[37,733,ANc,Am,40927],0,⟨14560133796401208130355457756758016000,7292108271870037590046167895849173579⟩⟩
+def l14 : List Step := [
+N 40927 202076 [⟨81853,1,0,[40927]⟩,Bl],N 81853 266022 [Bl,BSd,Btd,Bz],N Aa 401404 [BSd,Btd,Bz],N Ate 393252 [Btd,Bz],N Aue 468238 ZD,Uib,Ut,Uj,Uj,N Aq 458694 [],N Aue 452630 ZD,Uib,Ut,UL,UL,USe,N Ate Ate [],N Aue 280942 ZD,UTe,UTe,N Aa 303101 [BSd,Btd,Bz],N Ate 244087 [],N Aue 296550 ZD,Umh,Unh
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d14 : ¬Viable cfg r14 :=
+  close_chunk cfg r14 l14 [] (by decide +kernel)
+    (closed_nil _)
+def r15 : St := ⟨Am,[37,733,AM,ANc,Am],0,⟨355749946159138197086480105472000,178173535120337126836713365158677⟩⟩
+def l15 : List Step := [
+N 12760 144347 [⟨ACd,3,0,[ANc]⟩,BPb,BVe,Bl],R,N 57733 598979 [Bl,BSd,Btd,Bid,Bf],N Aa 1359861 [BSd,Btd,Bid,Bf,BJb],N Ate 2047625 [Btd,Bf],N 927555 9623382 [BM,Ba],N Acb 15225209 Zb,N Ac Ayf [],N Ac AOd [Bab],Udh,N Ab 3964920 [Bh,BM],N Ae 5636079 [BM,BEf,Ba],N Acb 6548477 [BEf,Ba],N 3995647 7491838 Zb,UM,Unc,N 3995647 5993470 Zb,UJ,Ur,N Acb 4256510 [BEf,Ba],N 3995647 4245374 Zb,UN,UN,N Aue 2122679 [Bid,Bf,BJb],N ANd 3572876 Zf,N 878493 10761539 [Bh,Ba],N 5416075 66346918 [Bw],N AH Aki Za,Um,Umb,N Ab 3735544 [BJb,Bh,BM,BU],N Aob 4664806 [Bh,BM,Ba],N Ae 7471082 [BM,Ba,Blb],N Acb 9495292 [Ba,Blb],N Ac AOd [Blb],N ASb 13451998 [],N ASb 9980514 [],N Ac Aif [Blb],N ASb 9112643 [],N ASb 7376902 [],Ugh,Ur,Uc,N Ae Amg [BM,BU,Ba],Ueh,N Afb 5424198 Zb,Ur,Ugb,N Afb 4556326 Zb,Uc,Uq,UNe,Uzb,Uzb,N Aob 2332402 [],N ANd 1443347 Zf,UJd,N Ae Aug [],N Ab Arg [BJb,Bh],N Aob 1844225 Ze,Ubb,N Ae Aji [],N Aob 1084838 [],N Ate 664460 [Btd,Bf],N Aue 952084 Zf,UUe,URc,USc,N Aue 764788 [Bid,Bf],N ANd 757166 Zf,UVe,UWe,N Ab APg [BJb,Bh],Ulh,UO,N ANd 544212 Zf,UEb,UEb,R,UUb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d15 : ¬Viable cfg r15 :=
+  close_chunk cfg r15 l15 [r13,r14] (by decide +kernel)
+    (closed_cons d13 (closed_cons d14 (closed_nil _)))
+def r16 : St := ⟨ANc,[37,733,AM,ANc],0,⟨43426507099504174449033216000,21752354428071923676805440747⟩⟩
+def l16 : List Step := [
+N 4988 47074 [BAb,⟨ACd,3,0,[ANc]⟩,BVe],R,N ACd 70231 [BVe],N 40927 86969 [⟨81853,1,0,[40927]⟩],N 81853 92084 [],N 40927 46042 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d16 : ¬Viable cfg r16 :=
+  close_chunk cfg r16 l16 [r15] (by decide +kernel)
+    (closed_cons d15 (closed_nil _))
+def r17 : St := ⟨Ab,[37,61,733,AHc,Am,Ab],0,⟨1249960275679194705897133089037605666816000,625981556287345624524222206066474725438809⟩⟩
+def l17 : List Step := [
+N Ab Adi [BJb,Bm,Bh,BU],N Aob 9004161 [Bm,Bh,Blb,BDc],N 4746257 49242416 [Blb,BDc,Bgc,Bd,BEc],N 15001123 155636650 [Bd,BEc],N 141705049 1735886850 [],N AZc 301826038 [],N 11679478 121174584 [BPc,Bd],N 43319626 490053268 [],N 38438630 398800786 [⟨255852511,5,0,[Avc]⟩],N 255852511 463732676 [],N Alc 89007095 [Bd,BEc,BFc],N 17988993 186635802 [BEc,BFc],N 41115828 465122804 [BFc],N Aad 947663769 [],N Aad 240842725 [],N AZc 121929724 [BFc],N Aad 136128497 [],N Aad 89007094 [],N Ah Ani [BEc],N AZc 85950460 [],N AZc 55967742 [],N 4743676 49215638 [Blb,BDc,Bgc,BEc],N 14975376 155369526 [BEc],N AZc 301826038 [],N 11663865 121012599 [BPc],N 43105612 487632235 [],N Alc 89007095 [BEc,BFc],N AZc 121929724 [BFc],N Aad 136128497 [],N Aad 89007094 [],N AZc 55967742 [],N ASb 9546579 [BDc],Uoh,Uph,N Al 8911799 [Bh,Bj,BU,BDc],N 2443433 29932054 [BU,BDc,Bgc],N 8250887 85602952 [Bgc,BEc],N 38908880 440156705 [BFc,Bvc],N Aad 790592426 [Bvc,BFf],N 209999485 2178744656 [BFf,⟨2046820351,25,0,[61]⟩,BT,Be],N Apj 2974277308 Zc,N Ai 4294967294 [],N 2046820351 2174746622 ZC,Uy,Uab,Un,Uy,Un,Ulb,N Apj 703592481 [],N AYc 645696575 [BFf],N Apj Apj [],N AZc 115933180 [Bvc],N AYc 118030556 [],N Avc 42975226 [Bgc,BPc],N Alc 65446393 [BPc],N Amd 99942381 [BUe,BFc],N ANg 82434144 [],N Aad 99478516 [],N Amd 54968309 [],N Alc 39922300 [BEc],N AZc 39976958 [],N Ao 14022971 [BU,BDc,Bgc],N Afb 17140466 [BDc,Bgc,Bd],N Avc 21487612 [Bgc,BPc,Bd],N Alc 28141948 [BPc,Bd],N Amd 31981562 Zg,N Ah Aoi [],Uih,N Amd 23986171 Zg,UVb,UWb,N Alc 20288382 Zg,UH,UI,N Avc 15990782 [Bgc,BPc],N Alc 17670526 [BPc,Bd],N Amd 18989052 Zg,UG,Us,N Amd Amd [],N Alc 15052670 [],N Afb 9329620 [BDc],Uoh,Uph,N Ae 8912870 [BU,BDc],N Afb 9329620 [BDc],Uoh,Uph,N Afb 4773294 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d17 : ¬Viable cfg r17 :=
+  close_chunk cfg r17 l17 [] (by decide +kernel)
+    (closed_nil _)
+def r18 : St := ⟨Am,[37,61,733,AHc,Am],0,⟨2384110022886647617143884828639232000,1193967342862488721872223049716042407⟩⟩
+def l18 : List Step := [
+N 236737 2456146 [Bz,BFe,⟨378361,1,0,[37,AHc]⟩,BGe,Bf,BJb,Bm],N 2445537 25372446 [BU,BDc,Bgc,Bec],N 8274921 70336828 [Bgc,BEc],N 39449202 335318217 [BFc,Bvc],N Aad 670171064 [Bvc],N 226762632 2352662307 [⟨2046820351,25,0,[61]⟩,Be],N 2046820351 2174746622 Zc,Ud,Ud,N AYc 548494940 [],N AZc 91947004 [],N Avc 35979259 [Bgc,BPc,Bec],N Alc 56283898 [BPc,Bec],N Amd 85950447 [Bec,BFc],N Arc 112740487 [BFc],N Aad 125657074 [],N Aad Aad [],N Arc 59400902 [],N Amd 45973495 [Bec],N Arc 48490532 [],N Arc 33943372 [],N Alc 32068732 [Bec,BEc],N Arc 29094319 [],N AZc 33980414 [],N Arc 20608476 [],N 700050 5950425 [Bm,BHe],N 2106701 17906958 [BHe,Bgc],N 7985712 67878552 [Bgc,⟨22892983,3,0,[ASg]⟩],N 33640992 285948432 [BUe,BFc],N ANg 383076317 [BFc],N 204110296 1543584113 [],N Aad 486921163 [],N 22892983 103018423 [BUe,⟨96860671,9,0,[37,AHc]⟩],N ANg ANg [],N 96860671 96860671 [],N Alc 22251773 [],N ASg 7690611 [],N 632469 5375986 [Bm],N 1594102 13549867 [Bj,BDc,BGf],N 6648224 56509904 [BDc,BGf,BEc],N 39457008 335384568 [⟨255852511,5,0,[Avc]⟩],N 255852511 367787984 [],N 14744258 125326193 [BEc],N AZc 227868664 [],N AZc 67960829 [],N Avc 15990782 [BGf,BPc],N 12107551 18161326 [BPc],N Amd 18989052 [],N Amd Amd [],N 12107551 13620994 [],N AVe 4716022 [Bf,BJb,Bm,BU],N 3168836 38818241 [BU,Bgc,Bd],N 36347513 377105447 [BWe,Bvc],N 84188114 952378039 [Bvc,⟨127926013,1,0,[Api]⟩],N 347674318 3607121049 [⟨2046816223,5,0,[Api]⟩,Be],N 2046816223 4349484473 Zc,UDe,Uzd,N 246236110 2554699641 [BDe,Be],N AIg 2777189598 Zc,UKd,Uab,N AYc 597095758 [],N Alc 56283898 Zg,N Ah AUf [BWe],N Api 79953758 [],N Ah AMg [],N 933985 7938872 [Bm,Blb],N 8555191 72719123 [Bgc,BWe],N 46750621 397380278 [BWe,BFc],N 173730148 1802450285 [BEe],N AYh AYh [],N 105788320 998377270 [],N Api 71958382 [],UHe,N Al 7928880 [Bj,BU],N Ao 13105581 [BU,Bgc],N Afb 17140466 [Bgc],N Alc 19633918 [],N Alc 13743742 [],N Afb 8678717 [],Uah,R,N Aob 2657854 [Bm],N Al 3800620 Zj,N Ao 5242232 [],N Al 3210868 Zj,N Ao 3538506 [BU],Uzb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d18 : ¬Viable cfg r18 :=
+  close_chunk cfg r18 l18 [r17] (by decide +kernel)
+    (closed_cons d17 (closed_nil _))
+def r19 : St := ⟨AHc,[37,61,733,AHc],0,⟨291029055528155226702134378496000,145765760329933917943135520658777⟩⟩
+def l19 : List Step := [
+N 7917 74716 [BAb,BXe,⟨40903,3,0,[AHc]⟩,BHf],R,N 31231 107356 [⟨40903,3,0,[AHc]⟩],N 40903 132934 Zk,Uqh,N 40903 102257 [BHf],Urh,Urh
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d19 : ¬Viable cfg r19 :=
+  close_chunk cfg r19 l19 [r18] (by decide +kernel)
+    (closed_cons d18 (closed_nil _))
+def r20 : St := ⟨2557,[37,61,733,2557],0,⟨56908301824042867951140864000,28508852010548389975187858529⟩⟩
+def l20 : List Step := [
+N 3106 29312 [BTd,BYe,BAb],N 9969 75390 [],R,N Am 58360 [BPb,BXe],N As 88047 [BXe,BHf],N 31231 119068 [],Urh,N 31231 72221 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d20 : ¬Viable cfg r20 :=
+  close_chunk cfg r20 l20 [r19] (by decide +kernel)
+    (closed_cons d19 (closed_nil _))
+def r21 : St := ⟨AM,[37,61,733,AM],0,⟨22247186014090253303808000,11149335944680637456076597⟩⟩
+def l21 : List Step := [
+N 1402 11917 [BUd,BVd,BTd,BAb],R,R,N 4513 12974 [BAb],N Am 23548 [BPb],N As 26618 [],N Am 18941 [BPb],N As 18428 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d21 : ¬Viable cfg r21 :=
+  close_chunk cfg r21 l21 [r16,r20] (by decide +kernel)
+    (closed_cons d16 (closed_cons d20 (closed_nil _)))
+def r22 : St := ⟨733,[37,61,733],1,⟨17380614073508010393600,8717229041970787690443⟩⟩
+def l22 : List Step := [
+N 733 6917 [Bhe,Bud,BUd,BTd,BZe],N 7033 50110 [BAb,BXe],N 49795 516622 [Bl,Bz,BFe,BGe],N Aa 819193 [Bz,BFe,BGe,Bf],N Aq 1179499 [BFe,BGe,BF,Bf],N Anf 1430812 Zm,Ujh,N Ab 4947958 [Bh,BHe,Ba],N Ae 9895907 [BHe,Ba],N ASg 14129263 Zb,N Ac Aff [],Ulc,N ASg 6080948 Zb,Ux,Uq,UFd,N Ae AOg [BHe],N ASg 3577028 [],N AVe 1530364 Zm,N Au 2129647 Zf,N Ab 4456439 [Bh,Ba],N Ae ATg Zb,ULd,Ui,UFd,UXe,N Au 1507135 [Bf,BIe],N Ab Aqg [Bh,BIe],N Ae Aqi [BIe],N Avg 3335843 [],N Avg 2344106 [],N Avg Avg [],N Ab Arg [Bh,BIe],N Ae Aji [BIe],N Avg 1803158 [],N Avg 1532684 [],N Anf 894257 Zf,N Ab Akf Zo,Ukh,UTb,Uob,N AVe 968190 Zf,N Ab Asg Zo,N Al 1507142 Ze,Uoc,UDb,UYe,N Al 1179502 Ze,UK,UWe,N Aq ABf [BFe,BGe,BF,Bf],N Anf 536554 Zm,Ut,UXb,Uj,N AVe 530942 Zm,Ut,UTc,UUc,Ut,UUc,Upb,N Anf 380059 [],N AVe AVe [],N 31231 66365 [],R,N ANc 8779 [BZe,BAb],N At 10877 [BAb],N Am 15358 [],N Am 11262 [],N 4513 5077 [],N At 7358 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d22 : ¬Viable cfg r22 :=
+  close_chunk cfg r22 l22 [r21] (by decide +kernel)
+    (closed_cons d21 (closed_nil _))
+def r23 : St := ⟨367,[37,61,367],1,⟨23679310726850150400,11892536210055644871⟩⟩
+def l23 : List Step := [
+N 367 3119 [Bie,Bje,Bhe,Bud,BUd],N 1239 10531 [Bud,BZe,BAb,⟨9739,2,1,[487]⟩],N 40138 416431 [BVe,⟨108631,3,0,[37,367]⟩,Bl,Bid],N 2083469 17709486 [],N 108631 536365 [Bl,Bf],N Aa 991224 Zf,UHd,Ush,N Ab Ab [],N Aa 589819 [Bid,Bf],N ANd 544212 Zf,UEb,UEb,N ANd ANd [],N At 13756 [BAb,Baf],N Am 22012 [Baf,BIf,BPb],N 11743 27155 [BIf,BPb],N 15583 33113 [BPb],N As 40952 [],N As 30714 [],N 15583 24348 [BPb],N As 27642 [],N As 23547 [],N 11743 14678 [],N Am 14846 [⟨9739,2,1,[487]⟩,Baf,⟨11839,6,1,[37]⟩],N 9739 12173 [Baf],N 11743 12476 [],N 11743 16146 [⟨11839,6,1,[37]⟩,BIf],N 11839 11839 [],N 15583 16556 [BPb],N As As [],N 11839 11839 [],N 9739 9739 [],R,N 739 4941 [BUd],N ANc 8779 [BAb],N Am 8702 [],N AM 4636 [BUd,BVd,BTd],N ANc 6340 [BVd],N 2557 8310 [BYe,BAb],N AHc 8308 [BAb],N Am 11262 [],N Am 9214 [],N 2557 5912 [BTd,BYe],Uth,N AHc 6071 [],Uth,N ANc 3902 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d23 : ¬Viable cfg r23 :=
+  close_chunk cfg r23 l23 [r22] (by decide +kernel)
+    (closed_cons d22 (closed_nil _))
+def r24 : St := ⟨61,[23,37,61],1,⟨64345953062092800,32404730817590313⟩⟩
+def l24 : List Step := [
+N 178 1513 [BYc,Bke,Bie,Bhe,⟨919,3,1,[23]⟩,Bud,Ble],N 818 6544 [⟨1831,3,0,[229]⟩,BUd,BTd],N 1831 9841 [BUd,BTd,BAb],N 6130 43676 [BAb,⟨ACd,3,0,[ANc]⟩],N 24370 229991 Zk,N Aa 352252 [Btd,Bz],N Aue 374590 ZD,USe,UMd,N ACd 77059 [],N 4513 9589 [BAb],N Am 20477 [BPb],N As 21499 [],N Am 14846 [],N ANc 8779 [BAb],N Am 13822 [],Uth,R,N 487 2617 [Bhe,⟨919,3,1,[23]⟩,Bud,Ble],N 739 3325 [Ble],N 1471 5056 [],N 919 2813 [],N AM 3436 [Ble,BVd],N 1471 4504 [BVd],N 2557 5912 [BYe],N AHc 6071 [],N 2557 3675 [],N 1471 3125 [],N 739 1570 [Ble],N 1471 1562 [],N 919 1320 [],N AM 1678 [Ble],N 1471 1746 [],N 1471 1562 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d24 : ¬Viable cfg r24 :=
+  close_chunk cfg r24 l24 [r23] (by decide +kernel)
+    (closed_cons d23 (closed_nil _))
+def r25 : St := ⟨Aab,[127,Aa,Ab,Aub,Aab],0,⟨23205612468287946688527735549650771981887340544000,11621382172699756645186356459357142252850599830897⟩⟩
+def l25 : List Step := [
+N Aab 11148549 [Bmb,Ba,Bnb],N Amb 20282291 [Ba,BQb,Bnb,Bd],N Ac AMf [BQb,Bnb,Bd,Bg],N 20512887 212821202 Zd,N 52778018 597051328 [Bme],N AVf 596434081 [],N APb 64987064 ZN,N Ah 104857393 [Bg,Bne],N Af Aai [Bne],N AWf 197718760 [],N AWf 120350550 [],N Af Ath [Bne],N AWf 81666444 [],N Ah AMg Zd,UQ,Uk,N Awc 36534980 [Bnb,Bd,Br],N APb 61433083 [Bd,Br],N Ah Asi ZP,N AA 114441363 [],UNd,N AA 58261057 [],N Ah Arj [Br],UZe,Uu,N APb 26400994 Zg,UYb,UH,N Ac Ahf [Bnb],N APb 16246766 [],N APb 11169651 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d25 : ¬Viable cfg r25 :=
+  close_chunk cfg r25 l25 [] (by decide +kernel)
+    (closed_nil _)
+def r26 : St := ⟨Ap,[23,73,127,Aa,Ab,Aub,Ap],0,⟨28305595196577554983981418943230959510962044928000,14175458415981674649993174829908952543800838632177⟩⟩
+def l26 : List Step := [
+N Ap 12369910 [Bi,Ba,Bnb,Bu,Bq],N Ak 14768570 [Ba,Bnb,Bu],N Ac Ayf [Bnb,Bu,Bd],N APb 26400994 [Bu,Bd,Bo],N AG 34078690 [Bd,Bo,Bg],N Ah Aoi Zhb,N Az 46362094 Zv,N Af AAe Zh,Ujb,UFb,N Af Aek Zh,Uqb,UB,N Az 37388785 Zd,Uk,UP,N Ah Azh Zl,Uaf,UZb,N AG 26214377 [Bd,Bo],N Ah ALg Zl,UOd,Uac,Ubf,N APb 18785322 [Bu,Bd],N AG 20316142 Zg,UH,Us,Uuh,N Ac AAh [Bnb,Bu],N APb 18785322 [Bu,Bd],N AG 20316142 Zg,UH,UG,N AG 17039345 Zg,UI,N APb 13708208 [Bu,Bq],N AG 14417907 Zw,Ub,Ub,N AG Afk Zw,Ub,Ub
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d26 : ¬Viable cfg r26 :=
+  close_chunk cfg r26 l26 [] (by decide +kernel)
+    (closed_nil _)
+def r27 : St := ⟨Aub,[23,73,127,Aa,Ab,Aub],1,⟨21595455319654506671128401903710143669862400,10815024742894300494608817625981581516557583⟩⟩
+def l27 : List Step := [
+N Aub 7679136 [Bh,Bgb,Bs,Bi,Ba],N Ae 14811093 [Bgb,Bs,Bi,Ba,Bnb,BL,Bq],N 31791787 329839789 [Br,Bvd,Bc,Bbf,Bme],N 705493344 5996693424 ZC,N Alb 8589910012 Zc,N Ai 22280142837 [],N Ai Asj [],N 421413600 4372166100 [BT,Be,Bcf,Bx],N Alb 5368693757 [Be,Bcf,Bx],N Ai Agj [Bcf,Bx,BJe],N ABh 8769193025 [],Uvh,N AUg AUg [],N ABh 4384596512 [],Uwh,N Ai AJg [Bcf,Bx],N ABh 5674183722 [],N AJ 7191134206 [],N ABh ABh [],N AJ AJ [],N Ad 696249141 [Bbf,Bme,BE],N Awi 1298067262 [Bme,BE],N AVf 1837661767 Zs,N AS 2415900631 ZC,UMe,UAb,UZ,Ucf,N AVf 693153122 Zs,N AS 771746034 [],N AS 704637683 [],N Awi 447016540 [Bme],N AVf 402996001 [],N AVf 274037281 [],N 5021874 70933970 [Bnb,Bu,Bq,Br,Bb,Bc],N 13153152 198119352 Zfb,N AA 266336264 Zh,N 50347095 663952314 [],N Ag Axi Za,UOe,UVc,N AG 138280840 [Bq,Br,Bb,Bc],N 48001996 633026322 [Bme,Bdb,⟨Agk,3,0,[73,Aub]⟩,Bwc],N AVf 644793602 [Bwc],Uxh,N Avb 607584254 [],N Agk Agk [],Uxh,N AA 178944677 Zh,N Ag 272695288 [],N Ag ACh Za,N Ad 230684956 [],UT,N Av 113802385 Zh,N Ag Ayi [],N AA 76987825 Zh,N Ag AVg [],UPd,UA,Ul,N Ak 20003000 [Ba,Bnb],N Ac 31719174 [Bnb,Bo],N APb 47217163 Zhb,N Az Azi Zv,N Af AAi Zh,UQd,Udf,N Af AAe Zh,Uef,Ucb,Uaf,N APb 24877859 Zl,Urb,N Ac Aff [Bnb,BL],N APb 23354725 [BL],N AN 24058877 [],N AN 18856958 [],N APb 17262188 [BL,Bq],N AN 15605758 Zw,Ub,Uff,N AN 13655038 Zw,Ub,Ubc,R,R,Uyh,N Ac AXd [Bnb],N APb 9138805 [],N Ac Aif [Bnb],N APb 8631094 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d27 : ¬Viable cfg r27 :=
+  close_chunk cfg r27 l27 [r25,r26] (by decide +kernel)
+    (closed_cons d25 (closed_cons d26 (closed_nil _)))
+def r28 : St := ⟨Ae,[23,73,127,AAb,Aa,Ae],1,⟨22300470509217237999271036431856013043302400,11168097373932740692827966004835802296738733⟩⟩
+def l28 : List Step := [
+N Ae 7471082 [Bgb,BZc,Bs,Bi,Ba,BFb],N Aab 10141150 [Bmb,Ba],N Amb 18267494 [Ba,BQb],N Ac 33554168 [BQb,Bg],N 12518147 129875774 [Bg,Bdf],N Af Aik [Bdf],N Azg 185378342 [],N Azg Azg [],UP,N Awc 32505387 [],Umb,N Abd 12016501 [Bs,Bi,Ba,BL],N 3119697 38216288 [Ba,Bu,Bq,Br],N 12176787 149165640 [Bg,⟨106555963,2,0,[23,Abd]⟩],N Af 239073439 [⟨106555963,2,0,[23,Abd]⟩],N 106555963 246410664 [],N 106555963 133194953 [],N AG 56360911 [Bq,Br],N Av 75365818 [],N AA 49938049 [],N Av 43712174 [],Uu,N Ak 13459963 Zb,N Ac Aff [],N Ac Atj [BL],N AN 12354558 [],UGb,N Ap 12369910 [Bi,Ba,BFb,Bu,Bq],N Ak 14768570 [Ba,BFb,Bu],N Ac Aff [BFb,Bu],N ALb 26928562 [BJd,Bu,Bo],N Awe 35325637 [Bu,Bo,Bg],N AG 56360911 [Bo,Bg],N Az 68795365 Zd,N Af Ath [⟨74125927,3,0,[Awe]⟩],N 74125927 88024537 [],URd,N Az 40379888 Zd,USd,Uh,N AG 34078690 [Bo,Bg],N Az 37388785 [Bg,Bef],N Af Age [Bef],N ACi 39379402 [],N ACi 39379402 [],UP,UZb,N AG 24248298 Zl,Urb,N ALb 15925493 [BJd,Bu],N Awe 19689699 Zt,N AG 24248298 Zl,Urb,N AG 18350064 [],UTd,N Ac Ahg [BFb,Bu],N ALb 16794157 [BJd,Bu],N Awe 19689699 Zt,N AG 24248298 [],N AG 19005423 [],Uuh,N ALb 12450840 [BJd,Bu,Bq],N Awe 13319502 [Bu,Bq],N AG 14417907 Zw,Ub,Ub,N AG Afk Zw,Ub,Ub,N AG Ajk Zw,Ub,Ub,N Ak AWg [Ba,BFb],N Ac Avd [BFb],N ALb 8686633 [],N ALb 6949306 [],N Ac Aif [BFb],N ALb 7817969 [],Uzh
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d28 : ¬Viable cfg r28 :=
+  close_chunk cfg r28 l28 [] (by decide +kernel)
+    (closed_nil _)
+def r29 : St := ⟨Ab,[23,73,127,AAb,Aa,Ab],1,⟨Arl,10650758100707094968903420176597911921⟩⟩
+def l29 : List Step := [
+N Ab 4947958 [BGb,Beb,Blc,Bh,Bgb,BZc,Bs,Bi,Ba,BFb],N Axb 6999595 [Blc,Bh,BKb,Ba],N 1762257 18283416 [Ba,Bnb,Bq,Bd],N Ac 31719174 [Bnb,Bd],N APb 50771143 ZN,N Ah AUf Zd,UUd,UVd,N Ah AHe Zd,Uw,N APb 23354725 [Bq,Bd],N Av 21856087 Zg,UU,UU,Uff,UG,N 1670597 17332443 [Ba,Bq],N Ac Ahi [],Ucc,N Awb 11866856 [Bib,Ba],Uqk,N Ac 33554168 ZN,N Ah Aoi Zd,UBb,UP,N Av 16580479 [],Uxb,UWd,Unc,N Asb 6712312 [Blc,Bh,BZc,Ba,BFb],N 1170598 14339825 [Ba,Bnb],N Ac Aff [Bnb,Bd],N APb 24877859 Zg,UVb,UH,N APb 17262188 Zg,UI,N 1129435 13835578 [BZc,Ba,BFb],N 45450217 514155579 Za,N 140828814 1725152971 Zs,N AS AXk ZC,Uy,Ud,Ud,N Ac Ajj [BFb],N ALb 24901681 [BJd],N Awe 31850984 [],N ALb 15056830 [BJd],N Awe 17952373 [],N Abd 10930672 Zb,Umb,N Ac ATf [BFb],Uzh,N ALb 5791088 [],R,R,N Aab 5305634 [Bmb,Ba],N Amb 6984630 [Ba,BQb],N Ac Alg [BQb],N Awc 9939663 [],N Awc 7790546 [],Uyb,N Abd 6225416 [Bs,Bi,Ba],N Ap 9912312 ZO,N Ak 10842748 [Ba,Bu],N Ac Atj Zt,UTd,Udc,N Ac AOd Zt,Ugf,N Ak 5982206 Zb,UJ,UJ,N Ap 7045114 [Bi,Ba,BFb],N Ak AFh [Ba,BFb],N Ac ATf [BFb],N ALb 6949306 [],N ALb 5791088 [],N Ac 7339974 [BFb],Uzh,N ALb 6080642 [],N Ak 4486654 Zb,N Ac AWc [BFb],Uhf,N Ac ADd [BFb],Uhf,Uhf
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d29 : ¬Viable cfg r29 :=
+  close_chunk cfg r29 l29 [r27,r28] (by decide +kernel)
+    (closed_cons d27 (closed_cons d28 (closed_nil _)))
+def r30 : St := ⟨Axb,[23,AAb,Aa,Axb],0,⟨30085801908218969023278995981991936000,15067021721641653310956250628298933057⟩⟩
+def l30 : List Step := [
+N Axb 2410456 [Blc,BKb],N Aub 3300124 [BKb],N Awb 4542780 [Bib,Ba],N AJb 5377166 Zb,Ugb,Uc,N Awb 2874004 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d30 : ¬Viable cfg r30 :=
+  close_chunk cfg r30 l30 [] (by decide +kernel)
+    (closed_nil _)
+def r31 : St := ⟨Asb,[73,127,AAb,Aa,Asb],0,⟨38214907051147295784503662677590016000,19138097150522594153983534164587686257⟩⟩
+def l31 : List Step := [
+N Asb 2708476 [Blc,BZc],N Aub 3680908 [],N Abd 2895542 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d31 : ¬Viable cfg r31 :=
+  close_chunk cfg r31 l31 [] (by decide +kernel)
+    (closed_nil _)
+def r32 : St := ⟨Aub,[23,73,127,Aa,Aub],1,⟨41190062178906453459030917937679564800,20628062002098660646952561528288097009⟩⟩
+def l32 : List Step := [
+N Aub 3300124 [Bgb,Bs,Bi],N Aab 2887876 ZQ,N Amb 3089355 [],N Ap 4014076 Zi,N Ak 3364990 [],Ua
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d32 : ¬Viable cfg r32 :=
+  close_chunk cfg r32 l32 [] (by decide +kernel)
+    (closed_nil _)
+def r33 : St := ⟨Abd,[23,127,Aa,Abd],1,⟨46982414672815173476707140772665753600,23528886077905172956030595087573607111⟩⟩
+def l33 : List Step := [
+N Abd 2678376 [Bs],N Ap 3276797 Zi,Ua
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d33 : ¬Viable cfg r33 :=
+  close_chunk cfg r33 l33 [] (by decide +kernel)
+    (closed_nil _)
+def r34 : St := ⟨Ap,[23,73,127,AAb,Aa,Ap],0,⟨Asl,26626925723889211081995399448108075377⟩⟩
+def l34 : List Step := [
+N Ap 3031037 Zi,Ua
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d34 : ¬Viable cfg r34 :=
+  close_chunk cfg r34 l34 [] (by decide +kernel)
+    (closed_nil _)
+def r35 : St := ⟨Aa,[23,73,127,AAb,Aa],1,⟨Atl,20314747649106491232671075530383⟩⟩
+def l35 : List Step := [
+N 207990 2547877 [Bsc,BZb,Bf,BGb,Beb,Blc,Bgb,BZc,Bs],N 1779443 18461720 [Ba,BFb],N Ac 31719174 [BFb],N 9284691 78919873 [Bg,Bef],N Af 109051042 [Bef],N ACi 166783351 [],N ACi 106556029 [],N ALb 24901681 [BJd],N Awe 35325637 [Br],Uu,N Abb 4056454 [Bf,Blc,Bs,BG],N 1742100 21340725 [BG,Ba,Bad,BL,Bd],N 3531046 43255313 [Ba,BL,Bd,Br,Boe],N 22330545 294484062 [Bg,Boe,Bdf,BBb],N 66759453 880390286 [Bdf,BBb,BJf,Bpe],N 138413280 1695562680 [BBb,Bpe,BO],N 790973816 6723277436 [BO,Be,⟨AYk,5,0,[Azg]⟩],N 3003594507 25530553309 [⟨AYk,5,0,[Azg]⟩],N 11036424697 93809609924 [],N Ai Alk [⟨AYk,5,0,[Azg]⟩],N AYk 18570073963 [],N AYk 7737530818 [],N ADf 1677708347 [],N Aib 1811925016 [],N Aac 1268774532 [BO],N Aib 1342166678 [],N Akk 749076478 [],N ADf 754968756 [],N 49599602 561095497 [],N Azg 298217333 [BBb],UAh,UAh,N AN 55920634 Zg,N Ah Amk Za,N Ad AHd ZI,N Ahb Ahb [],N Ah AKg [Br,Boe],N AA 49938049 [Boe],Uif,N AXe 48232638 [],UZe,Uif,N Ac AMf [Bad,BL,Bd,Bg],N Acd 46205966 ZN,N Ah 63963010 Zd,Upc,ULe,N AN 42265595 ZN,N Ah AWh Zd,UYg,UY,N Ah Arj [Bg,Boe],N Af AKf [Boe],Uif,Uif,Uk,N Acd 23102983 Zg,Ujc,N AN Ank Zg,UWb,UWb,N Aub 6790640 [Bs,BG,Ba],N 1363103 14142193 [BG,Ba,Bnb,Bu],N AY 22995523 [Ba,Bnb,Bu],N 4892806 50762862 [Bnb,Bu,Bg],N 12303114 127644807 Zd,N Af Aik [],N AG 98959274 Zd,UBh,UVd,N APb 32493532 Zt,N AG 47185879 [Br],UZe,N AG 30146533 [],N Ac Aff [Bnb,Bu],N APb 27924128 Zt,N AG 38010847 Zd,Uk,N AG 26214377 [],N APb 17262188 Zt,N AG 19660783 [],UXd,N AY 8596457 [Ba,Bnb],N Ac Axe [Bnb,BL],N APb 11169651 [BL],UGb,UGb,N APb 8631094 [],UYd,N Ap 5898235 ZR,N AY 7306988 Zb,UM,UJ,N AY 4298228 Zb,Ui,R,R,R,R,N Aab 2081958 [],R,R
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d35 : ¬Viable cfg r35 :=
+  close_chunk cfg r35 l35 [r29,r30,r31,r32,r33,r34] (by decide +kernel)
+    (closed_cons d29 (closed_cons d30 (closed_cons d31 (closed_cons d32 (closed_cons d33 (closed_cons d34 (closed_nil _)))))))
+def r36 : St := ⟨Ab,[23,73,127,AAb,Ab],1,⟨162257587683200134954584165580800,81259455567647267274251513886351⟩⟩
+def l36 : List Step := [
+N Ab Atg [BGb,Beb,Blc,Bh,Bgb,BZc],UWc,Uqc,N Aub 1205814 [Bh,Bgb],N Ae AFe [Bgb],UHb,UHb,N Ae 1179644 [Bgb,BZc],UHb,N Abd Abd [],UHb,N Abd Abd []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d36 : ¬Viable cfg r36 :=
+  close_chunk cfg r36 l36 [] (by decide +kernel)
+    (closed_nil _)
+def r37 : St := ⟨AAb,[23,73,127,AAb],1,⟨309481788031006116780441600,154990407100781189070588273⟩⟩
+def l37 : List Step := [
+N 80402 834170 [BHb,BJ,Bl,BI,Bsc,BZb,Bf,BGb],N 4343590 45064746 [BFb,BQc,Bwd,Bb],N 69563301 656503652 [Bxc,⟨482339071,8,0,[23,AT]⟩],N Anc 1121962616 [],N 482339071 482339071 [],N Agd 59053353 [],N AId 37682738 [],Udb,N 548707 5692834 [BGb,Blc,BZc,Bs,BFb],N 2108936 13180850 [],N 1193811 12385788 [Bs,Bnb,BL],N 13384484 138864021 [Bhc,Bb,BKd],N 30374514 258183369 [Bb,BRb],N 147182800 1389037675 [],N 83147510 784704625 [⟨Agk,3,0,[73,Aub]⟩],N Agk Agk [],UZd,N AIe 147857883 [],N APb 13708208 [BL],UGb,UGb,N Abd 8759016 [Bs],N 5098698 43338933 [Bu,Bhc],N AG 83886008 [Bhc],N AEb 107678596 [BRb],N Axc 164508963 [],N AEb 35892865 [],N Ap 9912312 [BFb],N ALb 9844850 [BJd],N Awe 9844849 [],Uhf,R,N 173957 1804803 [Bsc,Bf,Beb,Blc,Bs],N 665516 5656886 [Blc],N 1931322 16416237 [Bnb],N APb 21831591 [],N Ab 3276793 [Beb,Blc,Bh,Bs,BNb,Bi],N Asb 3768316 [Blc,Bh],N Aub 5902145 Ze,N 1188771 12333498 [Bnb],N APb 13708208 [],UCh,N Aub 4569403 [Bh,Bs,BNb,Bi],N Ae ATg [Bs,BNb,Bi],N Ap 11141111 [Bi,Bnb,Bu],N Ak 13459963 [Bnb,Bu],N APb 14723631 Zt,Uuh,Ujf,N APb 11677362 Zt,Ukf,Udc,UDh,UXc,UXc,UEh,N Ak 5795262 [],N AIb 3737573 Zi,Ua,Ulf,N Ae 4194292 [Bs,BNb,Bi],UEh,N Ak 5608318 [],N AIb 3737573 Zi,Ua,Ulf,N Ap 4014076 Zi,N Ak 3364990 [],UFh,Ua,N Asb 1707518 [Blc],N Aub 2348165 [],N Aub 2157773 [Bs],N Ap 2539518 [],UGh,N AZb 1059835 [Bf,Blc],N Ab AAg [Blc,Bh,BZc],N Aub 1903918 Ze,Umc,N Ae 1835002 [BZc],N Abd 1520159 [],N Abd 1375382 [],N Aub Aub [],N Abb 779054 Zf,N Ab Akf [Blc,Bh],N Aub 1332742 [Bh,Bs],N Ae 1441787 [Bs],Umf,N Ap Ap [],UV,R,UWc
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d37 : ¬Viable cfg r37 :=
+  close_chunk cfg r37 l37 [r35,r36] (by decide +kernel)
+    (closed_cons d35 (closed_cons d36 (closed_nil _)))
+def r38 : St := ⟨Al,[23,Aj,AAc,Al],1,⟨24848278641817149006269549391328051200,12444042465440801271012826929374821779⟩⟩
+def l38 : List Step := [
+N Al 5176706 [Bs,Bk,Bj,BN],N Ap 8765432 ZS,N An 14471608 [Bj,Bu],N 4195089 43524048 [Bu,Bn],N AG 74710975 Zq,N Ax 129990584 [],N Ax 58901983 [],UTd,N Ao 14022971 Zt,UXd,N An 6981916 Zj,N Ao Aei [],N Ao 6814902 [BN],N AU 5712478 [],UW
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d38 : ¬Viable cfg r38 :=
+  close_chunk cfg r38 l38 [] (by decide +kernel)
+    (closed_nil _)
+def r39 : St := ⟨Ap,[23,Aj,Am,AAc,Ap],0,⟨31064140311586815507776850905530368000,15556955092875559376049205634660824083⟩⟩
+def l39 : List Step := [
+N Ap 4751356 Zu,N An 6220252 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d39 : ¬Viable cfg r39 :=
+  close_chunk cfg r39 l39 [] (by decide +kernel)
+    (closed_nil _)
+def r40 : St := ⟨An,[23,Am,AAc,An],1,⟨48137283053150350437246393571187097600,24107209981700751477144734845666007571⟩⟩
+def l40 : List Step := [
+N An 4316093 [BSb],N Acc 3440218 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d40 : ¬Viable cfg r40 :=
+  close_chunk cfg r40 l40 [] (by decide +kernel)
+    (closed_nil _)
+def r41 : St := ⟨Acc,[23,Aj,AAc,Acc],0,⟨62120696604542872515673873478320128000,31110123967137802470392752240500476883⟩⟩
+def l41 : List Step := [
+N Acc 2784938 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d41 : ¬Viable cfg r41 :=
+  close_chunk cfg r41 l41 [] (by decide +kernel)
+    (closed_nil _)
+def r42 : St := ⟨AAc,[23,Aj,Am,AAc],1,⟨23700058221120312124463539814400,11869023866195240456611375614957⟩⟩
+def l42 : List Step := [
+N 341956 3547793 [Bf,Bac,Beb,Bm,Bs,Bk,BSb],N 983289 12045290 [Bm,Bh,Bs,Bk,BSb,BN],N 15822192 193821852 [Bd,Byb,BKe,BBb],N 277962712 3405043222 [⟨379735039,10,1,[AAc]⟩,BK,⟨AXg,13,0,[AAc]⟩,⟨934307839,11,1,[23,Aj]⟩,Bff,Be],N 1037140303 10760330643 [Be,⟨3037880311,3,0,[379735039]⟩,BZ],N Ai 24293408756 [⟨3037880311,3,0,[379735039]⟩,BZ],N 5904877563 72334750146 ZJ,N 18895777595 231473275538 [],N Arb 32745096700 [],N 3037880311 16328606671 ZJ,N Arb 19861779965 [],N Arb 11272902142 [],N 597232540 7316098615 [⟨AXg,13,0,[AAc]⟩,Bff,Be,BLe,Bsb],N 35081296799 429745885787 [BHd,⟨Aml,4,0,[23,AV]⟩,⟨Anl,31,1,[23]⟩],N AZd 618399203323 [⟨Aml,4,0,[23,AV]⟩,⟨Anl,31,1,[23]⟩],N Aml 657752718091 [],N Anl 617401548797 [],N Aml 442488192170 [],N Anl 401311006718 [],N AGh 11407103351 [Be,Bsb],N 2157131232 26424857592 [Bsb],N 4480753246 54889227263 [⟨27948498943,14,0,[23,AAc]⟩],N 27948498943 54150216702 [],N AXb 15078916063 [],N Ai 12482248697 [BLe,Bsb,BZ,⟨Avj,2,1,[AV]⟩],N ABg 11092569256 [Bsb],N AXb 14298972128 [],N AXb 15078916063 ZJ,N Arb 16640950782 [],N Arb 12346511870 [⟨Avj,2,1,[AV]⟩],N Avj Avj [],N Avj Avj [],N ABg 5305141818 [Bsb],N AXb 5979570162 [],N AXb 8839364588 ZJ,UHh,N AXg 6303601653 [⟨934307839,11,1,[23,Aj]⟩,Bff,Be,BLe,BWd],N 1134546643 9643646465 [Be,BWd,BZ],N 2405302951 24955018116 [BWd,BZ],N Aqf 50428813218 ZJ,N 10685719496 110864339771 [],N Arb 34355511292 [],N Aqf 12151521257 ZJ,N Arb 13956926462 [],UIh,N AGh 8387575993 [Be,BWd],N Ai 16240345080 [BWd],N Aqf 23999254483 [],N Aqf 10328793068 [],N Ai AYg [BLe,BWd,BZ],N ABg 8198855537 [BWd],N Aqf 10328793068 [],N Aqf 11240157162 ZJ,N Arb 11809707006 [],UIh,N ABg 4340570578 [],N Aqf 6683336691 [],N 934307839 3211683196 Zc,Usb,N AGh 3606657676 Zc,Uzd,N Ai AVh [BLe],N ABg ABg [],N ATb 229867516 [],N AEf 135659260 [],Uae,N 15793552 193471012 [BCb,Byb,BW,BRc],N AVb 262111993 [],N ATb 218562556 [],N Adb 209714597 ZW,N Add 209714596 [],Unf,N 3936173 48218119 [Bu,Bd],N AG 79298491 Zg,UJh,UKh,N An Aok [BSb,Bn,Bd],N 6986460 72484522 ZX,N Ax 129990584 Zg,N 45482836 514524582 [],UJh,N Ax 25388785 Zg,UYb,UU,N Acc 16381993 [],N AU 12694397 [BVb],N Ayc 13329115 [],N Amc 3307482 [Bm],N 1143439 7146493 Zj,N 2514724 15717025 [],N Asb 4651514 [Bm,Bk],N 1100023 9350195 ZS,N 2399645 20396982 Zq,N Ax 21326579 [],N 2313875 19667937 [],N An 6220252 [],R,R,R,R
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d42 : ¬Viable cfg r42 :=
+  close_chunk cfg r42 l42 [r38,r39,r40,r41] (by decide +kernel)
+    (closed_cons d38 (closed_cons d39 (closed_cons d40 (closed_cons d41 (closed_nil _)))))
+def r43 : St := ⟨An,[23,73,127,AT,Ab,Al,An],0,⟨29226160375036777117583739135762610532495917056000,14636473509217554262477016413271429463621023621883⟩⟩
+def l43 : List Step := [
+N An 17264375 [Bj,Bi,BQc,Bn,Bd],N 2703783 38190934 [Bi,BQc,Bn,Bd,Bwd],N 28147395 371193771 [Bb,Bxc],N 106392015 1502787211 [Bxc],N 290810591 3562429739 Zc,Usb,N Anc 419425277 [],N Agd 43355627 ZX,N Ax 55855328 Zg,N Ah AUf [],N Ah AKg [],N Ax 46715365 [Bd,Bwd,Bb],N Ah AWh [Bwd,Bb],N AId 56524108 Zh,N Ag AZg [⟨60292381,1,0,[AId]⟩],N 60292381 64060654 [],UIb,N AId 43335149 Zh,Uqb,Ucb,N Ah AMg [Bwd,Bb],N AId 41451012 Zh,Uqb,Ucb,N AId 33914464 [],N Ak 23928824 [BQc,Bn,Bd,Bo],N Agd 23920346 ZX,N Ax AGi [Bd,Bo],N Ah Aah Zl,ULh,Urc,N Ah Arh Zl,UZb,N Ax AGi [Bd,Bo],N Ah Azh Zl,Uaf,UZb,N Ah Arh Zl,UZb,Urb,UMh,N Ax AHh Zg,UI,UI
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d43 : ¬Viable cfg r43 :=
+  close_chunk cfg r43 l43 [] (by decide +kernel)
+    (closed_nil _)
+def r44 : St := ⟨Al,[23,73,127,Aj,AT,Ab,Al],0,⟨14389297827701967559309488404218893041664000,7206170001825389585105736347822552309568261⟩⟩
+def l44 : List Step := [
+N Al 10877637 [Bh,Bk,Bj,Bi],N 2594608 36648838 [Bi,BQc,BC,Bwd],N 19573371 239773794 [Bo,BQ,Bb,Bxc],N 107535971 1518945590 [Bxc,BK,Bwc],N 299519878 3669118505 [BK,Bwc,BT,Be],N 706483408 8654421748 [BT,Be,Bsb,Bic,BZ],N Alb 13421734393 [Be,Bsb,Bic,BZ],N Ai 30333206513 [Bsb,Bic,BZ],N AXb 58755776384 [Bic,BZ,BKf],N 17400741434 245785472755 [BKf,BHd],N Apk 406562583861 [],N AZd 292021846013 [],N Arb 113265826290 [],N Apk 53881788222 [],N AIc 50666573512 [BZ,BKf],N Arb 81057534454 [],N Apk 41635927262 [],N Arb 38649950203 [],N AXb 18718654423 [Bic,BZ],N AIc 24158895979 ZJ,N Arb 29524267516 [],N Arb 21472194557 [],N AIc 16441470874 ZJ,N Arb 19861779965 [],N Arb 13956926462 [],N Ai AZk [Bsb,Bic,BZ],N AXb 20538523603 [Bic,BZ],N AIc 28856459086 ZJ,N Arb 34892316155 [],N Arb 24693023740 [],N AIc 18454712206 ZJ,N Arb 23082609148 [],N Arb 17177755646 [],N AXb 10399252457 [Bic,BZ],N AIc 12414988211 ZJ,N Arb 13420121598 [],N Arb 10736097278 [],N AIc 9730666436 ZJ,N Arb 10199292414 [],UHh,N AOc 6353303796 [Be,Bic],N Ai Asj [Bic,BZ],N AIc 11408367545 ZJ,N Arb 12346511870 [],N Arb 10199292414 [],N AIc 6039723994 [],N Alb 4160737662 Zc,N Ai AWj [Bic],N AIc 6039723994 [],Usb,N AV 1884864508 [Bwc],N AOc 2105010293 [],N AOc 1530916577 [],N 41472927 469162486 [BX,Bxc],N 94133035 1064879957 [Bxc],N 214466827 2225093329 ZC,Uy,US,Ulb,N Anc 608166652 [],N 40061285 528308195 [Bxc,BK],N Anc 671080444 [BK],UNh,N AV AV [],N Anc 262140798 [],N Agd 41113094 ZK,N AD 43327570 [BP],N Aeb 46350423 [],N AD 37281863 [Bwd,BP],N AId 32030327 [],N Aeb 40304716 Zh,UB,N AId 32030327 [],R,N Ao 16775144 [Bi,BQc,BC],N Ak 23928824 [BQc,Bd,Bo],N Agd 22425324 Zg,Uof,Uac,Uof,Uac,Urb,UMh,UC,N Ak 11964412 [BQc],N Agd Agd []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d44 : ¬Viable cfg r44 :=
+  close_chunk cfg r44 l44 [r43] (by decide +kernel)
+    (closed_cons d43 (closed_nil _))
+def r45 : St := ⟨Ab,[23,73,127,Aj,Am,AT,Ab],0,⟨13724379108646272928470928843603968000,6873184816996366611860910802188906363⟩⟩
+def l45 : List Step := [
+N Ab 6422515 [Bfb,Bm,Bh,Bk,Bi],N 1303808 18416288 [Bk,Bi,Bcb,BC,Bd],N 3641123 51430862 [Bcb,Bn,Bd,Bb],N 11918526 179522797 [Bn,Bd,Bb],N 44722586 673633951 [Bdb],N Avb 702519293 [],N 41155272 619901284 [Bdb],N Avb 607584254 [],N Ag Axj [],N Ax 66010843 [Bd,Bb],N Ah Asi Zh,UJb,Ube,N Ah Ani Zh,UYc,Ujb,N Ak 28228534 [Bcb,Bd,Bo],N Ajb 54394122 [BWb,Bd,Bo,BQ,Bb],N ADc 83884904 [Bd,Bo,BQ,Bb],N Ah 142606055 [Bo,BQ,Bb],N Az 293128081 ZY,N 55006773 622264119 ZA,N 213186563 2211810590 Zc,Ulb,N 52550764 693013200 [BK],UNh,N AQ 183021506 ZA,N Aqb 227039334 [],UZc,N Az 118148563 ZY,N AQ 134370220 ZA,N Aqb 171437864 [],N Ag 155484155 [],N AQ 85718933 ZA,N Aqb 88035660 [],Utb,N Ah Ani [Bo,BQ,Bb],N Az 86741983 ZY,N AQ 92669117 ZA,N Aqb 97302571 [],Upf,N AQ 64868382 [],Uad,N Az 64308711 ZY,UOh,N Ag Aqk [],N AQ 44017830 [],Ujb,N Ah Aah Zl,ULh,UOd,N Ajb 25886359 [BWb,BC,Bd],N ADc 30146137 [BC,Bd],N AD 28213302 Zg,N Ah Ayj [BP],N Aeb 34259008 [],N Ah Ayj [],N AD 22167594 Zg,Ujc,UVb,UC,UG,R,N Ae Adk [Bk,Bi],N An 17264375 [Bi,BQc,Bn],N Ak 23928824 [BQc,Bn,Bo],N Agd 23920346 Zq,N Ax AGi Zl,Urc,N Ax AGi Zl,UZb,Urb,UMh,Ubd,N Ak 11964412 [BQc],N Agd Agd [],N An 8124412 Zi,N Ak 8599420 [],Uqf
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d45 : ¬Viable cfg r45 :=
+  close_chunk cfg r45 l45 [r44] (by decide +kernel)
+    (closed_cons d44 (closed_nil _))
+def r46 : St := ⟨AX,[23,73,127,Aj,Am,AX],0,⟨17155264468402008545340118712451072000,8591379421964278830964070738212662099⟩⟩
+def l46 : List Step := [
+N AX 4669375 [Bm,Bk,Bi],N Al 7011488 [Bk,Bj,Bi,Bcb],N An AJi [Bj,Bi,Bcb],N Ao 16775144 [Bi,Bcb,Bn],N Ak 25424375 [Bcb,Bn,Bo],N Ajb 44563859 [BWb,Bn,Bo,Bb],N ADc 79297448 [Bn,Bo,Bb],N Ax 153348266 [Bo,Bb],N 36311830 376735236 Zh,N 708632077 7352057798 Zc,N Ai Alk [],Urf,N Az 118148563 Zh,Usf,Utb,N Ax AAj [Bo,Bb],N Az 82255328 Zh,Upf,UQd,N Az Azi Zh,UIb,Ucb,N Ax ABj Zl,UOd,Uac,N Ajb 23592631 [BWb,Bn],N ADc 26214032 Zq,N Ax 29450991 [],Usc,N Ax Ax [],N Ak Ask ZL,UPh,N ADc 15728419 [],UQh,N ADc 12451665 [],N Ao Aei [Bi,Bcb],N Ak Ask ZL,N Ajb 14090043 [BWb],N ADc 15728419 [],UQh,N ADc 11796314 [],N Ak AWg ZL,N Ajb 8191885 [],N Ajb 7536534 [],N An AJh [Bi,Bcb],N Ak 5421374 ZL,URh,URh,USh
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d46 : ¬Viable cfg r46 :=
+  close_chunk cfg r46 l46 [] (by decide +kernel)
+    (closed_nil _)
+def r47 : St := ⟨AT,[23,73,127,Aj,Am,AT],0,⟨26177175729076906067792756736000,13109584668314046718421228834949⟩⟩
+def l47 : List Step := [
+N 238081 2916492 [Bz,BZb,Bf,Bfb,Bm,Bk],N 2596980 31813005 [Bi,BQc,BC,Bwd],N 19709171 204482648 [Bo,BQ,Bb,Bxc],N 111766870 1264362716 [Bxc,BK],N 334822421 3473782617 [BK,Be,Bxd],N 940342203 9756050355 [Be,Bxd,Bsb,Bic],N Ai 20266876918 [Bxd,Bsb,Bic],N 5277630656 54755418056 [Bic],N 311315424531 3229897529508 [⟨1064883451903,11,0,[AV]⟩],N 1064883451903 4791975533563 [],N AXb 35357458355 [Bic],N 5844102539 71590256102 [],N AIc 31205240639 [],N Ame 13164262858 [Bsb,Bic],N AXb 20538523603 [Bic],N AIc 35902803746 [],N AIc 17448091540 [],N AXb 12739084259 [Bic],N AIc 16441470874 [],N AIc 11408367545 [],N Ai Are [Bxd],N Ame 4745257542 [],N Ame 2908383654 [],N AV 1689878524 [],N 42087371 357742653 [BX,Bxc],N 97359187 918827326 [Bxc],N 231980509 2189316053 Zc,Ud,N Anc 482339068 [],N 40634324 459675790 [Bxc],N Anc 576709756 [BK],UTh,N Anc 220198270 [],N Agd 34385497 ZK,N AD 34259009 [BP],N Aeb 34259008 [],N AD 31236156 [Bwd],N AId AId [],N AId AId [],N 533703 5537168 [Bfb,Bm,Bk,BG],N 2875233 29830542 [BG,Bcb,BC],N 17549907 182080284 [],N 6366981 66057427 [BWb,BC],N 16209684 168175471 [],N AD 86655142 [BP],N Aeb 128975092 [],N AD 27205684 [],N 1087067 11278319 [Bk,Bj,BG],N 2338841 24265475 [BG,Bn],N 7312899 75871326 Zq,N Ax 138114995 [],N Ax AGi [],N 2257288 23419363 [BG,BC],N 6570651 68170503 ZK,N AD 93708467 [BP],N Aeb 145096978 [],Utf,N AY 16978003 ZK,UC,N An 7362748 [BG],N AY 9241191 [],N AY 6232431 [],R,R,N Al 3800620 [Bk,Bj,Bi],N An 4696925 [Bj,Bi],N Ao 5635399 Zi,N Ak 5047486 [],UKb,N Ao 4455897 Zi,Ulf,Uub,N An 3173598 Zi,Ua
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d47 : ¬Viable cfg r47 :=
+  close_chunk cfg r47 l47 [r45,r46] (by decide +kernel)
+    (closed_cons d45 (closed_cons d46 (closed_nil _)))
+def r48 : St := ⟨AEb,[73,Aj,Aq,Ab,AEb],1,⟨98990687687676663805216931833378601976070353715200,49574537790043299165254311481816434743237741341733⟩⟩
+def l48 : List Step := [
+N 35510450 468294059 [BQ,Bb,BRb,BBb,Bkd],N 845294258 8769927926 [Be,Bqe],N Ai 17179869176 [Bqe],N AZe 17707146977 [],UUh,N 491966293 6026587089 [BK,BLf,Be],N 9137057908 111928959373 [⟨Avj,2,1,[AV]⟩,⟨Aal,32,1,[]⟩],N 75280448565 781034653861 [BMf,⟨Aol,1,0,[Aq,Ab]⟩,⟨AEj,21,0,[Aq]⟩],N ADj 1225143142393 [⟨Aol,1,0,[Aq,Ab]⟩,⟨AEj,21,0,[Aq]⟩],N Aol 1838011089330 [],N AEj 1580348997628 [],N Aol 841706012870 [],N AEj 858885324798 [],N Aal 202668769270 [BMf],N ADj ADj [],N 1376924236 14285588948 Zc,N 3837370933 47007793929 [⟨24494734687,5,0,[765460459]⟩],N 24494734687 56644073963 [],N Ai AYg [Bqe],N AZe 8135716178 [],N 137642352 1944198222 [BBb,Bkd,BK,Bbc,BMe],N 766442228 7951838115 [Be,Bxd],N Ai 14361296888 [Bxd],N Ame 25410088773 [],N Ame 9337442260 [],N AKd 2224619513 [BK,Be],N AV 3704733688 Zc,N Ai Anh [Bsb],N AXb 5719588851 [],Un,N AV ALh [Bbc,BMe,Be],N Asc 2219831156 Zc,Un,N Arf 2009080813 [],N Ai Ale [Bxd],N Ame Ame [],N Asc 1760555744 [],Uuf,N Aac 482344036 [],N AKd AKd []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d48 : ¬Viable cfg r48 :=
+  close_chunk cfg r48 l48 [] (by decide +kernel)
+    (closed_nil _)
+def r49 : St := ⟨Ab,[73,127,Aj,AL,Aq,Ab],1,⟨4136923125464315673301477916212931749478400,2071771246156564143586737793969797482869029⟩⟩
+def l49 : List Step := [
+N 14295565 215326947 [BC,Bd,BDb,Bhc,BQ,Bb,BKd,Bub,BBb],N 126194414 1782496097 [BBb,Bkd,Bgf,Bbc,BMe],N 509215509 5283110905 [Be,Bxd,⟨3521080831,9,0,[73,AL]⟩],N Ai Aoj [Bxd,⟨3521080831,9,0,[73,AL]⟩],N Ame 9337442260 [⟨AFj,9,0,[AD]⟩],N AFj 9802107294 [],N 3521080831 8802702077 [⟨AFj,9,0,[AD]⟩],N AFj AFj [],N Ame 5204476013 [],N 3521080831 4401351038 [],N AKd 2224619513 Zc,Ud,N AKi 2170529275 [Bbc,Be],N Asc 1837101646 [],Ucd,N Asc 1530918038 [],Uuf,N 96646395 1546342320 [Bdb,Bkd,Bgf,BK,BJf,BMe,Bre],N Avb 2031609848 [Bgf,BK],N AKi 2170529275 [BK,Be],N AV 3477250040 Zc,N Ai Are [Bsb],N AXb 4939644916 [],Uz,Uvf,US,N AKd 1889730554 [BK,Bre],N AV ALh [Bre,Be],N AJe 2201429174 Zc,UD,Uz,N AJe AJe [],N AKi 1658043196 [BK],Uvf,UD,N AV 1884864508 [BJf,BMe,Bre],N Akk 2039152636 [],Uuf,N AJe 1627143302 [],N Akk 1539768317 [],Uuf,N AJe AJe [],N 44919518 592376143 [BKd,Bub,Bdb,BK],N 244750113 2539282422 [BK,Be],N AV 4907147254 [Be,Bsb,Bx],N Ai Abl [Bsb,Bx],N AXb 8319401966 Zp,Uce,N AJ 8256487422 [],N AXb 4939644916 Zp,Uwf,Ude,Uab,N 115380521 1088903666 [],N Avb 550623230 [BK],Uxf,UTh,R,N AQ 296541176 [BX,BBb],N Aqb 430911390 [BBb],N Aac 450886816 [],N Aac 272629238 [],N Ag 361201654 [BBb],N Aac 325057938 [],N AIe 247575991 [BBb],N Aac 209714798 [],N AMb 183890282 [BBb],Uae,N Aac 178257578 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d49 : ¬Viable cfg r49 :=
+  close_chunk cfg r49 l49 [r48] (by decide +kernel)
+    (closed_cons d48 (closed_nil _))
+def r50 : St := ⟨Aq,[73,127,Aj,AL,Aq],1,⟨7890554667404776903727489311624396800,3951597590931234502451401224844021467⟩⟩
+def l50 : List Step := [
+N 505739 6195302 [BF,Bf,BGb,Bs,Bk,BN],N 14344810 175723922 [BC,Bhc,BQ,Bb,BKd,Bub],N 130138118 1594191945 [Bkd,Bgf],N AKd 2057175034 [],N AKi 1748481916 [],N 35815866 371589609 [BQ,Bb,BRb],N 1060577318 9014907203 [Be,Bqe],N Ai 22280142837 [Bqe,⟨Aal,32,1,[]⟩],N AZe 23450005456 [],N Aal Aal [],UUh,N 557873117 5787933588 [BLf,Be],N 2057109124 17485427554 Zc,N 48881123704 507141658429 [BMf,Bhf],N ADj 673828728316 [Bhf],N AGj 893239033852 [],N AGj 635573927933 [],N Ai AYg [Bqe],UUh,N 142347368 1743755258 [Bkd,BK],N AKd 2224619513 [BK,Be],N AV 3249766393 Zc,N Ai Are [Bsb],N AXb 5199626228 [],Ud,Uvf,Ud,N AQ 247889888 ZA,N Aqb 366043008 [],Uee,N AIe 199436215 [],N AMb 147112226 [],R,N 1589796 13513266 Zu,N 7317015 62194627 Zq,N Ax 108664003 [],N Ap 9912312 Zu,N An 17264375 [Bu,Bn],N AG 19005423 Zq,UVh,Ubd,N An 8124412 [],UW
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d50 : ¬Viable cfg r50 :=
+  close_chunk cfg r50 l50 [r49] (by decide +kernel)
+    (closed_cons d49 (closed_nil _))
+def r51 : St := ⟨Ae,[73,127,Aj,Am,AL,Ae],1,⟨16549681164390105538153247102441165212876800,8288104623217365672303628649069640175362447⟩⟩
+def l51 : List Step := [
+N Ae Amg [Bs,Bk,BSb,BN],N Ap 6471674 Zu,N An 9139963 [],N An AJh [BSb],N Acc 6061337 [],N Acc 4750778 [],UW
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d51 : ¬Viable cfg r51 :=
+  close_chunk cfg r51 l51 [] (by decide +kernel)
+    (closed_nil _)
+def r52 : St := ⟨Ap,[73,127,Aj,Am,AL,Ab,Ap],0,⟨20687140913077569280726228231971881877504000,10360152515503300501382488238091110205022341⟩⟩
+def l52 : List Step := [
+N Ap 4505596 Zu,N An 5458588 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d52 : ¬Viable cfg r52 :=
+  close_chunk cfg r52 l52 [] (by decide +kernel)
+    (closed_nil _)
+def r53 : St := ⟨An,[73,127,Am,AL,Ab,An],1,⟨32056987500851061459625370076653302893772800,16054193808662497574430122709636137273322117⟩⟩
+def l53 : List Step := [
+N An 4316093 [BSb],N Acc 3767858 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d53 : ¬Viable cfg r53 :=
+  close_chunk cfg r53 l53 [] (by decide +kernel)
+    (closed_nil _)
+def r54 : St := ⟨Acc,[73,127,Aj,AL,Ab,Acc],0,⟨41369231254643156733014779162129317494784000,20717783599141765326422494972711262055007941⟩⟩
+def l54 : List Step := [
+N Acc 3276398 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d54 : ¬Viable cfg r54 :=
+  close_chunk cfg r54 l54 [] (by decide +kernel)
+    (closed_nil _)
+def r55 : St := ⟨Ab,[73,127,Aj,Am,AL,Ab],1,⟨15783035974943213867741568170144563200,7904175124876728346337001476358479739⟩⟩
+def l55 : List Step := [
+N Ab 3735544 [BGb,Bm,Bh,Bs,Bk,BSb],N Axb 3986524 [Bm,Bh,BKb,Bk],N Al 6552793 [Bh,BKb,Bk,Bj],N 1588907 16484909 ZS,N 7298217 75719001 Zq,N Ax 138114995 [],N 6558795 68047497 [],N Awb 11217887 [Bk,Bj,Bib],N 2400671 24906961 [Bib,Bn,Bd],N 12582305 130541414 ZX,N 55760717 630793110 [],N 50322240 569270340 [],N Ax ABj Zg,N Ah Afg [],UVb,N 2314828 24016340 [Bib,Bd],N 10534748 109298010 Zg,N 28313220 293749657 [],UMc,N AJb 18541956 Zg,Us,N An AJi Zj,N Ao 16775144 Zq,N Ax AHh Zg,UI,N Ao 9436018 [],N Ae ATg [BKb,Bk],N Awb 11217887 [Bk,Bib],N 2400011 24900113 [Bib,Bn],N 12564186 130353429 Zq,N 55406625 626787445 [],N Ax ABj [],N AJb 18541956 [],N An AJi [],N Awb 5377169 [Bk,Bib],N An 7362748 [Bib],N AJb 10198075 [],N AJb 6860523 [],N An 5077757 [],N Al 5176706 [Bh,Bs,Bk,Bj,BN],N Ae 7471082 [Bs,Bk,Bj,BN],N Ap 12369910 [Bk,Bj,Bu],N An 21072693 [Bj,Bu,Bn],N 4073728 57541408 [Bu,Bn,Bhc,Bb,BKd],N AG 98959274 [Bn,Bhc,Bb,BKd],N Ax 168581538 [Bhc,Bb,BKd],N AEb 270692027 [Bb,BRb],N 48435961 638749235 [],N Axc 496517962 [],Urf,N AIe 178804882 [],N AEb 118147348 [Bb,BRb],N Ag ALi [BRb],N Axc 215357188 [],N Axc 146562530 [],UJb,N AIe 89402441 [],N Ax 80228563 [Bhc,Bb,BKd],N AEb 86741091 [Bb,BRb],N Ag AHi [BRb],N Axc 128616098 [],N Axc 101696449 [],Uec,N AIe 68771108 [],N AEb 59821442 [Bb,BRb],N Ag 66977790 [BRb],N Axc 74776801 [],N Axc 62812513 [],Uvb,N AIe AIe [],N AG 24248298 [Bn,Bhc],N Ax AHj [Bhc],Uyf,Uyf,UVh,N Ao 19789427 [Bu,BC],N AG 22282220 ZK,Utf,Uzf,Ukf,N An AJi Zj,N Ao 14022971 [BL],N AN 12354558 [],N Ao 9436018 [BN],N AU 9203438 [],N AU 6347198 [],N Ap 6471674 ZS,N An 9139963 Zj,N Ao 12188190 Zt,Ugf,N Ao 8387572 [],N An AJh Zj,N Ao 7208069 [],N Ao 6028567 [BN],UW,UW,R,R,R,R
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d55 : ¬Viable cfg r55 :=
+  close_chunk cfg r55 l55 [r51,r52,r53,r54] (by decide +kernel)
+    (closed_cons d51 (closed_cons d52 (closed_cons d53 (closed_cons d54 (closed_nil _)))))
+def r56 : St := ⟨AL,[73,127,Aj,Am,AL],1,⟨30103752088438441977961670246400,15076046373220637449215794929797⟩⟩
+def l56 : List Step := [
+N 172637 2114803 [Bz,Bf,BGb,Bm,Bs,Bk],R,R,N Axb 1854197 [Bm,BKb],N Al 2424533 [BKb,Bk,Bj],N Awb 2874004 ZS,N An 3300542 [Bj,Bib],N Ao 4455897 [Bib],N AJb 5191747 [],N AJb 3522971 [],N Ao 3276394 [Bib],N AJb 3522971 [],N An 2411934 Zj,Utc,Ufe,N Awb 1946905 [],N Al 2621117 [Bs,Bk,Bj],N Ap 3031037 ZS,N An 3300542 Zj,UQe,N Ao 3276394 [],N An 2665822 Zj,Uuc,Utc,N Ap 2375678 Zu,UAf,Udd
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d56 : ¬Viable cfg r56 :=
+  close_chunk cfg r56 l56 [r50,r55] (by decide +kernel)
+    (closed_cons d50 (closed_cons d55 (closed_nil _)))
+def r57 : St := ⟨Ak,[73,Am,AP,Aa,Ak],1,⟨15903271143000331270986023436464724482457600,7964362696799031171410868078260408016157989⟩⟩
+def l57 : List Step := [
+N Ak 21311608 [Ba,BR],N Ac AMf [BR,Bo,Bg,Bb],N Akb 46715020 [Bo,Bg,Bb,BCb],N Az Azi [Bg,Bb,BCb],N Af AAi [Bb,BCb],N Ag ADh [BCb],N AVb 62906878 [],N AVb 52422398 [],N Ag AEh [BCb],N AVb 49801278 [],N AVb 47180158 [],N Af AAe [Bb,BCb],N Ag Ahk [BCb],Uvc,Uvc,N Ag Aof [BCb],Uvc,Uvc,N Az 41875440 [Bg,Bb,Byd],N Af Aog [Bb,Byd,BCb],N Ag Aof [Byd,BCb],UBf,Uvc,UBf,Uvc,N Ag Ayg [Byd,BCb],UBf,Uvc,UBf,Uk,UCf,Ued
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d57 : ¬Viable cfg r57 :=
+  close_chunk cfg r57 l57 [] (by decide +kernel)
+    (closed_nil _)
+def r58 : St := ⟨Aa,[23,73,127,Am,AP,Aa],1,⟨5316856633203102022191813937751654400,2662684199373619421133564467108089563⟩⟩
+def l58 : List Step := [
+N 1110623 15687549 [Bs,BSb,Bi,Ba,BL,Bq],N 7275113 102760971 [Bu,Bq,BR,Br,Bb,Bc],N 23760086 357886295 [Br,Bb,Bc,Btb,Bdb],N 82986363 1094382661 [Btb,Bzd],N ARb 1738611320 [],N Ane 981015502 [],N 62659292 943805585 [Bc,Btb,Bzd],N 945135235 13350035194 [Be,BNe,Bx,⟨8254341631,9,0,[127,AP]⟩],N Ai 28319940594 [BNe,Bx,⟨8254341631,9,0,[127,AP]⟩,⟨23731232191,6,0,[23,127,AP]⟩],N Aeh 47056246772 Zp,N 8523651417 140640248380 [BNf,BOe,⟨98783492671,6,0,[23,Ad]⟩],N AJj 142773985613 [],N Afh 150323726334 [⟨98783492671,6,0,[23,Ad]⟩],N 98783492671 135827302422 [],N 98783492671 129653334130 [],N AJ 48207233012 [],N 8254341631 29921988412 [],N 23731232191 23731232191 [],N Aeh 18718507003 Zp,N AJ 24769462265 [],N AJ 17045651452 [],N 8254341631 12381512446 [],N ARb 1283647610 [],N Ane 840870430 [],N Ad 536866808 [Btb,Bdb,BE],N ARb 649948157 [Bdb,BE],N Avb 645558269 Zs,UWh,UWh,N Avb 512649214 [],N AS AS [],N ARb 373720190 [Bdb],Ufd,Ufd,N 18339853 224663199 Zh,N Ag 468844531 [Btb],N ARb 519958526 [],N Akb 199046611 Zfb,N AA 282982280 Zh,N 50642537 667848456 [],N Ag Axi Za,UOe,UVc,N AA 114441363 Zh,N Ag ALi [],N Ag ADg Za,UR,ULb,N Acc 24736810 [Bi,Ba,Bq,BR],N 5418482 56216750 [BR,Bo,Bb],N Akb 87336778 [Bo,Bb,Bc],N Az 128617423 ZM,N Ag ACh Za,UXh,UR,N Ag AHi Za,UCb,UA,N Az 73282019 ZM,UPd,UX,Ue,UIb,N Ac Auk [BR,Bg,Bb],N Akb 55854916 Zv,N Af AOi Zh,UYc,UIb,UDf,Ucb,Udb,N Av 23363403 [BR],N Akb 26404142 [],N Akb 25388598 [],R,N Ac Ayf [BL,BR],N AN Ank [BR],Ued,N Akb 22341966 [],N AN 14305278 Zw,Ub,Ucc
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d58 : ¬Viable cfg r58 :=
+  close_chunk cfg r58 l58 [r57] (by decide +kernel)
+    (closed_cons d57 (closed_nil _))
+def r59 : St := ⟨Au,[23,73,127,AP,Au],1,⟨5573745963964949396225704875988502760652800,2791339814193803789050027135531465465868943⟩⟩
+def l59 : List Step := [
+N Au 4455878 [Bf,BGb,Beb,Bgb,Bs,Bi],N 1111472 15699542 [Bs,Bi,BL],N 7311692 103277649 [Bu,BR,Bd,Bb,Bv],N 24154751 363830936 [Bb,Bv,Btb,Bdb],N 65480776 986304188 [Btb,Bzd],N ARb 1397388538 [],N Ane 887585454 [],N 48390949 638155639 [Btb,Bdb],N ARb 796186492 [Bdb],N Avb 816441340 [],N Avb 645558269 [],N ARb 373720190 [Bdb],N Avb 322779134 [],Ufd,N Akb 199046611 [Bd,Bb,Bv],N 64024182 964364241 [Bdb],N Avb 1101246460 [],N Ag 306184184 Zy,N AE 455154873 [],N AE 238127383 [],N Ah 189791882 [Bb,Bv],N Ag Axi [Bv,Btb],N AE 409940813 [Btb],N ARb 471212414 [],N ARb 292476670 [],N AE 217027489 [],N Ag ADg Zy,N AE 138656451 [],N AE 111528015 [],N Ak 21311608 [BR,Bd],N Akb AIj Zg,Uof,Uac,UWb,N AN 14305278 [],N Axb 5608947 [BKb],N Awb 10568918 [Bib],N AJb 18541956 [BR],UYh,N Asb 5887993 [],N Aab 4298236 ZQ,N Amb 5775751 [BQb],N Awc 6447349 [],UEh,N Ak 5982206 [],UKb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d59 : ¬Viable cfg r59 :=
+  close_chunk cfg r59 l59 [] (by decide +kernel)
+    (closed_nil _)
+def r60 : St := ⟨Aq,[23,73,127,AP,Aq],1,⟨10632415205704738443303991202178662400,5324738639226211443360771765212506683⟩⟩
+def l60 : List Step := [
+N Aq 2719401 [BZb,BF,Bf,BGb,Beb,Bgb,Bs],N Abb 4459413 [BF,Bf,Bs,BG],N 2081073 21591132 [BG,Bad,BL,BR],N 5271379 54690556 [BL,BR,Byd],N 10685440 90826240 [BR,BV],N 31209124 265277554 ZI,UZh,N Ahb 88432630 [],N Akb 80227970 [],N ALd 43160618 [],N Acd 23102983 [BR],N Akb 25388598 [],N AN Ank [BR],Ued,Ued,N 2080034 25480416 [BG,Bad,BL,BR,Bd,BDb],N 5264715 64492758 [BL,BR,Bd,BDb,Byd],N 10658091 110577693 [BR,Bd,BV],N 30976968 321386043 ZI,N Ahb 520191943 [],N 29222112 303179412 [BV,Btb],N Ahb 483778507 [Btb],N ARb 601202045 [],UEf,N Ahb 119644146 [],N Akb 94445585 [Bd,BDb],N Ah 189791882 [BDb],N 47380052 535986838 [],N Ahc 131055493 [],N Ah Asi [BDb,Byd],N Ahc 131055493 [],N ALd 101554397 [],N Ahc 72080521 [],N ALd 58393778 [],N Acd 27938491 [BR,Bd],N Akb 34528493 Zg,N Ah Aoi [],N Ah Ayj [],N AN 27960316 [BR,Bd],N Akb 31481862 Zg,Uwc,Uxc,N Akb 28435230 [Bd,BDb],N Ah Ayj [BDb],N Ahc 28832208 [],N Ahc 23589988 [],N Ah ALg [BDb],N Ahc 23589988 [],N Ahc Ahc [],N Ap 6471674 [BG],N AY 7951722 [],N AY 4513139 [],R,N Ab Adi [BGb,Beb,Bh,Bgb,Bs,Bi],N Axb 6999595 [Bh,BKb],N 1978905 20531139 [BR],N Akb 21326422 [],N Awb 13999181 [Bib],N AJb 22435767 [BR,Bd],N Akb 25388598 Zg,UYb,UU,N Asb 7124472 Ze,N 1262403 15464436 [],N Ae 7929833 [Bgb,Bs,Bi],N 1083414 11240420 ZQ,N 2184837 22667683 [BQb,BR],N 4443533 46101654 [BR],N Akb 61948180 [],N Akb 24373054 [],N Ap 13598709 [Bi,Bu],N Ak AKj Zt,N AG 18350064 [BR],N Akb 18279790 [],UFf,N Ak 8038588 [],N Aab 5775754 ZQ,N Amb 7387589 [BQb],Uai,N Ap 7045114 Zi,UGf,UHf,N Axb 2410456 [BKb],N Awb 3152133 [Bib],UIf,N Asb 2885116 [],N Aab 2149118 ZQ,UJf,N Ap 3276797 Zi,Ua
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d60 : ¬Viable cfg r60 :=
+  close_chunk cfg r60 l60 [r59] (by decide +kernel)
+    (closed_cons d59 (closed_nil _))
+def r61 : St := ⟨Abb,[127,Am,AP,Abb],1,⟨17435551342085953701679796096650444800,8731778277630957423456692021467757019⟩⟩
+def l61 : List Step := [
+N Abb 1638700 [Bf,Bm,Bs],N Ab 2818042 [Bm,Bh,Bs,BSb],N Al 3604036 [Bh,Bs,Bj,BG],N Ae Amg [Bs,Bj,BG],N Ap 7618553 [Bj,BG],N Ao 11270799 [BG,Bu],N AY 15473623 Zt,UXd,N AG AG [],N AY 9241191 [],N Ao 6421734 [BG],N AY 7951722 [],N AY 5587697 [],N Ap 4751356 [Bj,BG],N Ao 6028567 [BG],N AY 6662254 [],Ubi,N Ao 4193786 [BG],N AY 4513139 [],Uci,N Ae 3604469 [Bs,BSb,BG],N Ap 4751356 [BG],Ubi,N Acc 3112578 [],Uci,N Ap 3522556 [BG],N AY AY [],UKf,N Al 1900310 [Bs],N Ap 2211838 Zj,Unb,ULf
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d61 : ¬Viable cfg r61 :=
+  close_chunk cfg r61 l61 [] (by decide +kernel)
+    (closed_nil _)
+def r62 : St := ⟨Ab,[23,73,127,Am,AP,Ab],1,⟨Arl,10650797741964254529589711788013358811⟩⟩
+def l62 : List Step := [
+N Ab 2129915 [BGb,Beb,Bm,Bh,Bgb,Bs],N Axb 1993261 [Bm,Bh,BKb],N Al 2424533 [Bh,BKb,Bj],N Ae Aug [BKb,Bj],N Awb 3986521 [Bj,Bib],N Ao Auh [Bib],N AJb 5377166 [],N AJb 4079230 [],Udi,N Awb 2781294 Zj,N Ao 3014283 [Bib],UIf,Ufe,N Ae AAf [BKb],N Awb 2781294 [],N Awb 2039615 [],N Asb 2178557 Zo,Uei,N Ae AOg Zj,UQe,N Ao 2752171 [],Uyc,N Al 2621117 [Bh,Bgb,Bs,Bj],N Ae Aug [Bgb,Bs,Bj,Bi],N Aab 2686397 [Bj,Bmb],N Ao AMi ZQ,N Amb 3223675 [],N Amb 2820715 [],N Ap 3768316 [Bj,Bi],N Ao 4062730 Zi,Ufc,Uub,N Ao 3276394 Zi,Ua,Ua,N Aab 2149118 [Bj,Bmb],N Ao Apg ZQ,UJf,UJf,N Ap 3031037 [Bj,Bi],Ufi,Ua,Ua,Utc,N Ae Azf [Bgb,Bs,BSb],N Aab 2149118 ZQ,UJf,N Ap 3031037 Zi,Ua,UKf,N Aab 1746158 [],N Ap 2375678 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d62 : ¬Viable cfg r62 :=
+  close_chunk cfg r62 l62 [] (by decide +kernel)
+    (closed_nil _)
+def r63 : St := ⟨Al,[23,73,127,AP,Al],1,⟨42529660822818953773215964808714649600,21299015501374622618498540980431027291⟩⟩
+def l63 : List Step := [
+N Al 1572670 [Bgb,Bs],UHb,Ugi
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d63 : ¬Viable cfg r63 :=
+  close_chunk cfg r63 l63 [] (by decide +kernel)
+    (closed_nil _)
+def r64 : St := ⟨Aab,[127,Am,AP,Aab],0,⟨43588878355214884254199490241626112000,21829476166312281981169457013459892827⟩⟩
+def l64 : List Step := [
+UHb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d64 : ¬Viable cfg r64 :=
+  close_chunk cfg r64 l64 [] (by decide +kernel)
+    (closed_nil _)
+def r65 : St := ⟨Ap,[23,73,127,Am,AP,Ap],0,⟨Asl,26627024827145524746502006429823897307⟩⟩
+def l65 : List Step := [
+Umf
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d65 : ¬Viable cfg r65 :=
+  close_chunk cfg r65 l65 [] (by decide +kernel)
+    (closed_nil _)
+def r66 : St := ⟨AP,[23,73,127,Am,AP],1,⟨Atl,20314823258948351817973193666853⟩⟩
+def l66 : List Step := [
+N AP 1436042 [Bl,BI,Bbd,Bsc,Bz,BZb,Bf,BGb,Beb,Bm,Bgb,Bs],R,N 543179 6653942 [Beb,Bm,Bs,BSb,BNb,Bi],N 1282823 13309288 [],N 1127115 13807158 [Bs,Bj,BNb,Bi,BL,BTb],N 8046300 98567175 [Bu,BR],N 34586270 456106435 [BUb,Btb],N Adc 493658902 [Btb],N ARb 601202045 [],N ARb 503709822 [],N Akb 199046611 [BUb],N Adc 170881927 [],N 2437094 29854401 [BNb,Bi,BL,BTb,BR],N 13178179 136723606 [BR,Btc],N 69736753 788897018 [Bif,BXd],N ANh 842449119 [BXd],N AKe 665763526 [],N AKe 632475349 [],N 29344602 304450245 [Btb],UEf,N 13157938 136513606 [BR,Bo,Byd],N 69173645 782526858 [BLd,⟨324974059,2,1,[Akb]⟩],N Aoe 867419866 [],N 324974059 812435147 [],N 29231953 303281512 [Byd,Btb],N 104255809 983914197 [],UEf,N ALd 162487036 [],N AN 33812476 [BR],N Akb 40621757 [],N AYb 32143141 [BR],N Akb 40621757 [],N Akb 34528493 [BHc],Uge,N AIb 18687868 [Bi,BR],N 4577618 38909753 [BR,Btc,Bo],N Akb 52808284 [Btc,Bo],N ASc 73256441 Zl,N Az 118148563 [],N Az 73282019 [],N ASc 44850883 Zl,Uhi,N Az Avk [],UYh,N Ak 18694393 [BTb,BR],N AYb 15697813 [],UYh,N AN 11704318 [],UMf,N Ap 11141111 [Bi,Bu],N Ak 14768570 Zt,UXd,Ukf,N Acc 7044256 Zi,UGf,UDh,UXc,UXc,N 412279 4277394 [BZb,Bf,Bi],N 10100753 85856400 [BR],N 26695752 226913892 [],N 1929799 23640037 [Bi,BR,Bd],N 5438812 56427674 [BR,Bd,Bo,Bb],N Akb 87336778 [Bd,Bo,Bb],N Ah 174063273 [Bo,Bb],N 47789930 540623582 [BOf],N ALj 406598756 [],Uee,N Az 128617423 Zh,UNf,Upf,N Ah Amk [Bo,Bb],N Az 128617423 Zh,UNf,Upf,N Az 73282019 Zh,N Ag AVg [],UIb,N Akb 25388598 Zg,UYb,UU,Ufc,N AZb 2443509 [Bz,Bf,Bm],N 2133491 22134968 [BR],Ued,N Ab Adi Zo,N Al 8911799 [Bh,Bj],N 2131890 26115652 [BR],N Akb 29450774 [],N Ao 13105581 [],N Ae 8912870 [],N Al 3014284 Zj,Udi,R,R,R,N Axb 1066163 [Bm],UGd,N Asb 1295358 [Bm],N Al 1376086 [],R,R,R
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d66 : ¬Viable cfg r66 :=
+  close_chunk cfg r66 l66 [r58,r60,r61,r62,r63,r64,r65] (by decide +kernel)
+    (closed_cons d58 (closed_cons d60 (closed_cons d61 (closed_cons d62 (closed_cons d63 (closed_cons d64 (closed_cons d65 (closed_nil _))))))))
+def r67 : St := ⟨ALe,[127,Am,Aa,AC,Ab,ALe],0,⟨47926478593272370924598313279399753958306086912000,24001583197881435179249515051334185986018421698459⟩⟩
+def l67 : List Step := [
+N ALe 110401602 [Bd,Br,Bc],N 18638210 228318072 [Br,Bc,BUb],N 42344169 479018411 [],N Ad Ang [BUb],N Adc 322776974 [],N Adc 208855689 [],N AA 126925875 [],UCb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d67 : ¬Viable cfg r67 :=
+  close_chunk cfg r67 l67 [] (by decide +kernel)
+    (closed_nil _)
+def r68 : St := ⟨AD,[23,Am,Aa,AC,Ab,AD],1,⟨52927502446483400934121615534641467414824982937600,26506096398784505878812109226835946322070046402587⟩⟩
+def l68 : List Step := [
+N AD 121921770 [Bd,BMd,BP,BCb,Byb,Bc,BKe],N Ah 236977709 [BMd,BP,BCb,Byb,Bc,BRc],N 37100084 384913371 [],N 34350201 517399902 [BCb,Byb,Bc,BRc,Bjf],N 189856289 2325739540 [Bcc,Be],N Azc 2530786780 Zc,Uab,Un,N 79832222 1052787427 [],N 70369827 1059945519 [BRc,Bjf,BE,⟨AMj,14,1,[Am]⟩,Bcc],N AXc 1740423669 [BE,Bcc],Uii,Uji,Ud,UD,N Azc 1595496014 [],N AEg 1401815033 [⟨482344957,1,0,[AEg]⟩,BE],N 482344957 1748500469 Zs,N AS AXk Zc,Ud,Uki,N AS 1241504490 [⟨AMj,14,1,[Am]⟩,Bcc],N AMj 1216199678 [Bcc],Uli,N Azc 1100342078 [],N AMj 1006510078 [Bcc],N Azc Azc [],Uli,N AXc 545192956 [],N AEg 512491517 [⟨482344957,1,0,[AEg]⟩],N 482344957 512491516 [],N AVb 356472311 Za,N Ad 633335062 Zs,N AS 603975157 [],N ATb 297697274 Za,N Ad 448787096 [],N Ad Ang [BRc,Bjf],N AXc 314534398 [],N AEg 286392318 [],N AXc 220174078 [],N Aye 120585316 [BP],N Aeb 187416930 [],N Aeb 173310279 [BCb,Byb,Bc,BKe,BRc,BBb],N AVb 188720635 Za,UXh,N ATb 173342716 Za,N Ad 218102140 [],N Ad Awf [BKe,BRc,BBb],N AEf 143195885 [],Unf,Uae,Umi,Unf,Uae,N AVb 128434876 Za,UR,N ATb 116817918 Za,Uzc,N Ad AQi [BKe],Umi,Umi
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d68 : ¬Viable cfg r68 :=
+  close_chunk cfg r68 l68 [] (by decide +kernel)
+    (closed_nil _)
+def r69 : St := ⟨Ah,[23,127,Aj,Am,Aa,AC,Ah],1,⟨55078812556265256923849751480840102154817293516800,27583472697584881515011647154865629713416680523483⟩⟩
+def l69 : List Step := [
+N Ah 134217464 [BHc,BMd,Br,BCb,Bkb,Byb,Bc],N APc 147685754 Za,UT,N Aye 148847499 [],N AA 164379412 [BCb,Byb],N AVb 188720635 [],N ATb 162037756 [],N AVb 144161596 [Bkb,Bc],N AFb 133257477 Za,UT,N Ad AZf [BUb],Ugc,N AFb 124566772 Za,Uzc,Uni,Uoi,Ugc,N Ad ATe [BUb],Ugc
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d69 : ¬Viable cfg r69 :=
+  close_chunk cfg r69 l69 [] (by decide +kernel)
+    (closed_nil _)
+def r70 : St := ⟨AA,[23,Aj,Am,AC,Ab,AA],1,⟨109296393262588635049096519248503147459171372236800,54735642050432119367050937720840420885010831123333⟩⟩
+def l70 : List Step := [
+N AA 95714594 [BCb,Byb],N AVb 96981437 [],N ATb 86671358 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d70 : ¬Viable cfg r70 :=
+  close_chunk cfg r70 l70 [] (by decide +kernel)
+    (closed_nil _)
+def r71 : St := ⟨AVb,[23,127,Aj,Aa,AC,Ab,AVb],0,⟨137680485275696317311168368280597848659259817984000,68950397914240206869124318572273738374628324733819⟩⟩
+def l71 : List Step := [
+N AVb 96981437 [Bkb,Bc],N AFb 69525640 Za,Ueb,UX
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d71 : ¬Viable cfg r71 :=
+  close_chunk cfg r71 l71 [] (by decide +kernel)
+    (closed_nil _)
+def r72 : St := ⟨ATb,[127,Aj,Am,Aa,AC,Ab,ATb],0,⟨197939860164399930735724417637934350605718913024000,99128298343573904736301530971815998032623701809019⟩⟩
+def l72 : List Step := [
+N ATb 82903038 Za,UA
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d72 : ¬Viable cfg r72 :=
+  close_chunk cfg r72 l72 [] (by decide +kernel)
+    (closed_nil _)
+def r73 : St := ⟨Ad,[23,127,Aj,Am,AC,Ab,Ad],1,⟨220313989568682602933611881319817368106676151910400,110333264385829437576189839876984952518190688259451⟩⟩
+def l73 : List Step := [
+UX
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d73 : ¬Viable cfg r73 :=
+  close_chunk cfg r73 l73 [] (by decide +kernel)
+    (closed_nil _)
+def r74 : St := ⟨Ab,[23,127,Aj,Am,Aa,AC,Ab],1,⟨3282959318814483820636988393334668210995200,1644106325691558679130557683901142981716101⟩⟩
+def l74 : List Step := [
+N 5501824 90780096 [Bmc,BL,BTb,Bq,Bse,BC,Bd,BHc,BMd,Br,BCb,Bkb,Byb,Bc],N 12119166 148459783 [Bd,Bc],N 43650656 575643026 Za,N 124876875 1763885859 [BE,Bcc],Uii,Uji,Uz,Ud,N Azc 1705530222 [],UMb,N 11676850 175882553 [Bq,Bd,Bc,BV],N 368909914 4519146446 [BK,Be],N 1269883661 15556074847 [Be,Bsb,BPf],N 3107400230 43892028248 [Bsb,BPf],N 12283423496 173503356881 [],N Awk 56942926888 [],N AXb 22358392783 [BPf],N Awk 22654712847 [],N Awk 14082659337 [],UDe,N 38410177 578553291 [Bc,BV,BK],N 89819085 1437105360 [BK,BE,Bcc],N AV 1787371516 [BE,Bcc],Uii,Uji,UD,UD,N Azc 1705530222 [],N AS 1744817122 [Bcc],N Azc 1650513118 [],N Azc 1265393390 [],N Ahb 1097605000 [BK,Bcc,⟨Ael,1,0,[Aj,Aa]⟩],N AV 1299906557 [Bcc],N Azc 1155359182 [],Uli,N Ael Ael [],UTh,N Ad AZh ZI,N Ahb 254894051 [],UOf,N AYb 146512927 [Bq,BC,Bd,Br,Bkb,Bc],N 65708703 866533520 [BK],N AV 974929918 [],N 27685457 365101964 [BP,Bc],N 195836317 2398994883 [BId,Be],Uhh,Uz,US,N Ad 633335062 Zs,N AS 603975157 [],N 25945208 390799695 [Br,Bkb,Bc],N 117570356 1660681278 [BK],Uvf,Ucd,N 58934508 666696621 Za,N 483860294 5020050550 [BE,Be],N 4900690913 50844668222 [Bkf,⟨Axk,11,0,[AYb]⟩],N 24539059511 254592742426 [],N Axk 65829155452 [⟨48989138941,1,0,[Axk]⟩],N 48989138941 67360066043 [],N Ai AVk [Bkf],N ANj 8037280606 [],N Ad 633335062 [BK,BE],N AV 649953278 Zs,UWh,UIe,N AA 178944677 [],N AFb 133257477 Za,UT,UMb,N Av 147717004 [BC,Bd,BCb],N 27172750 358340640 [BP,BCb,BRc,BBb],N 172776223 2278486440 [⟨AMj,14,1,[Am]⟩,Be],N AMj 2432399356 [⟨1342013437,1,0,[AMj]⟩,Be],N 1342013437 2851778553 Zc,UNc,UZ,Uz,N 77179524 873093365 [],N AXc 335503358 [],N Aac 335543678 [],N 25494406 384009490 [BCb,BUb,BRc],N 65021532 857471453 [BUb,BK],N Adc 1291107899 [BK],N AV 1689878524 [],N AV 974929918 [],N Adc 379737617 [BRc],N AXc 419379197 [],N AXc 387925757 [],N AVb 167751676 [BUb],Ugc,R,R,R,N APc 85994236 Za,UA,N Aye 86670695 [],R,R,N AFb 75319443 Za,Ue,R,R
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d74 : ¬Viable cfg r74 :=
+  close_chunk cfg r74 l74 [r67,r68,r69,r70,r71,r72,r73] (by decide +kernel)
+    (closed_cons d67 (closed_cons d68 (closed_cons d69 (closed_cons d70 (closed_cons d71 (closed_cons d72 (closed_cons d73 (closed_nil _))))))))
+def r75 : St := ⟨Ac,[23,127,AC,Al,An,Ac],1,⟨55928250171140103038250746775047700426529676228925849600,28008879016794995021202497002983410335709926845864646053⟩⟩
+def l75 : List Step := [
+N Ac 35651303 [BL,BTb,Bn,BHc,Bg],N AN 39664636 [Bn,Bg],N Ax 49762019 Zd,Upi,USd,N AYb 38870776 [Bn,Bg],N Ax 46715365 Zd,UQ,Uw,N Ax 43668711 [BHc,Bg],Uge,UBb,Uge,Uh
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d75 : ¬Viable cfg r75 :=
+  close_chunk cfg r75 l75 [] (by decide +kernel)
+    (closed_nil _)
+def r76 : St := ⟨An,[23,127,Aa,AC,Al,An],1,⟨13334435671110529559897580980691691055451262156800,6677889677799788096954750182566508061999314504443⟩⟩
+def l76 : List Step := [
+N An Aok [Bj,BNb,Bi,Ba,BL,BTb,Bq,Bn],N 6021266 85050382 [BL,BTb,Bq,Bn,BHc,BMd,Br,Byb,Bc],N 14293956 175100961 [Bn,Bc,BV],N 118811169 1678207762 [Bcc],N Azc 1540478910 [],N Ad 230684956 ZI,N Ahb 286105568 [],N Ahb 223682535 [],N 12125969 148543120 [Bn,Br,Bc],N 47790382 630235662 [Bc,BXd],N 166018167 2189364576 [BXd,BE,Be],N AKe 2629765928 [BE,Be],N AS 4563367859 Zc,N Ai Afl [⟨5979566863,4,0,[23,Ax]⟩,Bkf],N 5979566863 5979566863 [],N ANj 6889097662 [],Uab,N AS 2885659087 Zc,URb,Ud,N AKe AKe [],N AA 208075206 [],UMb,N Av 147717004 Zq,N 46282924 610356060 [BUb,BXd],N Adc 749981794 [],N AKe AKe [],N Ax 138114995 [BHc,BMd,Br,Byb,Bc],N APc 147685754 Za,UAc,N Aye 148847499 [],N AA 164379412 [Byb],N ATb 184647676 [],Uni,Uoi,Ugc,Uoi,Ugc,N APc 80385916 Za,Uo,N Aye 81018258 [],N AA 89472338 [Byb],N ATb 79134718 [],N ATb 79134718 Za,Uo,UE,N 3241149 39704075 [Ba,Bq,Bn,Btc,Br],N 14262892 174720427 [Bn,Btc,Bg],N 116698536 1648366821 [Bif,⟨1530910207,9,0,[AIb]⟩],N ANh 2200683416 Zc,Uz,N 1530910207 1626592094 [],N 35327188 465877291 [],N Af 316667450 [Bif],N ANh ANh [],N Av 45973149 [Bn,Btc],N Ax AAj [Btc],N ASc 86711707 [],N ASc 55316088 [],N Ax 49762019 [Btc,Br],N ASc 59801177 [Br],N AA 56180305 [],N AA 43695793 [],N ASc 44850883 [Br],UZe,Uu,N 3239924 39689069 [Ba,BTb,Bn,Bo],N 14239184 174430004 [Bn,Bo,Bg],N 115130183 1626213834 [BLd,⟨1299905839,4,1,[Ax]⟩,Bff],N Aoe 2258282755 Zc,Un,N 1299905839 1299905839 [],N AGh AGh [],N 35164052 463725935 [],N Af 316667450 [BLd],N Aoe 269199268 [],N AYb 45598411 [Bn,Bo],N Ax AAj Zl,N Az 86741983 Za,UA,N Az Azi [],N Ax 49762019 Zl,Uhi,N Az Avk [],R,N AN Ank [Bq,Bn],Uqi,Usc,N Ax AHj [],N AYb 21677933 [Bq,Bn],N Av 19595112 Zq,UPf,Usc,Uqi,Usc,Usc
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d76 : ¬Viable cfg r76 :=
+  close_chunk cfg r76 l76 [r75] (by decide +kernel)
+    (closed_cons d75 (closed_nil _))
+def r77 : St := ⟨Ao,[23,127,Aj,Aa,AC,Ao],1,⟨13766354727349088363260511609906003249478814924800,6894194986739043299127487367490685006939543976433⟩⟩
+def l77 : List Step := [
+N Ao 21755264 [BNb,Bi,Ba,BN,Bmc,BL,BTb,Bq,Bse,BC],N 3086612 37810997 [Ba,Bq,BC,Btc,Br],N 11687804 143175599 [BC,Btc,Bg,Bkb],N 42495707 480732684 [Bif],N ANh 395435300 [],N ASc 293025769 [Bg,Bkb],N 71676820 945238063 [BK,BXd,BQf],N AV 1104920573 [BXd,BO],N AKe 1131797994 [BO],Uri,Uri,N AKe 865492583 [],N ARi ARi [],N AFb 393978629 [],N Af 224393491 [Bkb],N AFb 249133544 [],N AFb 133257477 [],N Av 43712174 [BC,Btc],N AD 46350424 [Btc,BP],N ASc 59801177 [BP],N Aeb 80609432 [],N Aeb 52396130 [],N ASc 50831000 [],N AD 40304717 [Btc,BP],N ASc 46345912 [BP],N Aeb 52396130 [],N Aeb 40304716 [],N ASc 41860824 [Br],Usi,Uu,N 3085500 37797375 [Ba,BN,BTb,Bo],N 11671880 142980530 [BTb,Bo,Bg],N 484113568 5022678268 [BK,Be],N 7021690475 72850038677 [⟨Axk,11,0,[AYb]⟩],N Axk 99509188475 [⟨48989138941,1,0,[Axk]⟩],N 48989138941 131658310903 [],N Ai AVk [Bkf,Byc],N ANj 8037280606 [Byc],N AJc 8805807230 [],N AJc 8040084862 [],N Az 293128081 Zd,N 71008429 936423657 [BK,Bpe],N AV 1104920573 [Bpe,BO],N ADf 964682299 [],Uti,N ADf 796911464 [],N Af 224393491 [],N 7864158 81590639 [BVb,Bo,Bc],N 34854704 361617554 Za,N 72520225 820385045 Zs,N AS 905962736 [],N Az 128617423 Za,UR,Um,N AYb 43355866 Zl,N Az 50848748 [],N Az 41875440 [],N Ac 33554168 [BN,Bmc,BL,BTb,Bse,BC,BHc,Bg],N AU 57442148 [BVb,Bg],N Ayc 105363488 Zd,UBh,URd,N ABc 32747581 [],N AN 37713916 Zd,Uw,N AYb 36628231 [BC,Bg],N AD 37281863 [BP,Bg],N Aeb 38289480 Zd,Uw,Uk,Uk,N ALe 29197118 [],N AD 34259009 [BP,Bg],N Aeb 34259008 Zd,Uh,Uh,Uge,UP,N AU 27292954 [BVb,Bq],N Ayc 34909589 [Bq,Br],N Av 36929250 [],Uu,N Av 27885352 [],N ABc 17633313 Zw,Ucc,N AN Ank Zw,N Av 20348770 [],N AYb 20930418 [Bq,BC],N Av 18841454 ZK,UC,Uzf,N Av 20348770 ZK,Uzf,N ALe 15510968 [],Utf
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d77 : ¬Viable cfg r77 :=
+  close_chunk cfg r77 l77 [] (by decide +kernel)
+    (closed_nil _)
+def r78 : St := ⟨Ac,[23,127,Aj,AC,Al,Ac],1,⟨27535886971390979013507307737588868136013555302400,13789984563458866941362647292128173871886323266651⟩⟩
+def l78 : List Step := [
+N Ac AAh [BN,Bmc,BL,BTb,Bse],Uui,Uvi,N ABc 11965462 [],N AN 14305278 [],N AYb 14202783 [],N ALe ALe []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d78 : ¬Viable cfg r78 :=
+  close_chunk cfg r78 l78 [] (by decide +kernel)
+    (closed_nil _)
+def r79 : St := ⟨ABc,[23,Aa,AC,Al,ABc],0,⟨66151301962149892738554405646400186095402745856000,33128606346287209967680328245206084889662508904799⟩⟩
+def l79 : List Step := [
+N ABc ABc []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d79 : ¬Viable cfg r79 :=
+  close_chunk cfg r79 l79 [] (by decide +kernel)
+    (closed_nil _)
+def r80 : St := ⟨AN,[23,Aj,Aa,AC,Al,AN],0,⟨68302428242239969916087432701702838983304675328000,34205891610416049602030823244632377909560906667259⟩⟩
+def l80 : List Step := [
+Uwi
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d80 : ¬Viable cfg r80 :=
+  close_chunk cfg r80 l80 [] (by decide +kernel)
+    (closed_nil _)
+def r81 : St := ⟨AYb,[23,127,Aj,Aa,Al,AYb],0,⟨78520376549424844844709795238701706573888094208000,39323045932243938288178386014293253378552746615659⟩⟩
+def l81 : List Step := [
+UMf
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d81 : ¬Viable cfg r81 :=
+  close_chunk cfg r81 l81 [] (by decide +kernel)
+    (closed_nil _)
+def r82 : St := ⟨Av,[127,Aj,AC,Al,Av],1,⟨79165675042749064663833509745567995891038971494400,39646211784596230009290449905166747834732485713711⟩⟩
+def l82 : List Step := [
+Ub
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d82 : ¬Viable cfg r82 :=
+  close_chunk cfg r82 l82 [] (by decide +kernel)
+    (closed_nil _)
+def r83 : St := ⟨Al,[23,127,Aj,Aa,AC,Al],1,⟨6565117133889022698934954084424869950259200,3287814393361532180768159065574964963371781⟩⟩
+def l83 : List Step := [
+N Al 12843475 [Bs,Bk,Bj,BNb,Bi,Ba,BN,Bmc,BL,BTb,Bq],N 2685447 37931938 [Bi,Ba,Bu,Bq,BC,Br],N 26279398 346559560 Za,N Ad 570420983 [BK,BE],N AV 552460286 Zs,UDd,UDd,N 7465083 105444297 [Bu,BC,Bg,Bkb],N 25913812 390326793 [Bg,Bkb,BUb],N 113805760 1820892160 [BUb,BK,BQf,Bcc,BO],N 453842351 5559568799 [BK,BO,Be,BAd],N 3568966914 43719844696 [Bsb,BZ],N 25131164732 307856767967 [BNf,BOe,BHd],N AJj 439898225944 [BHd],N AZd 618399203323 [],N Afh 461708588026 [BHd],N AZd 618399203323 [],N AZd 369321746428 [],N Arb 81057534454 [BNf],N AJj AJj [],N Aib 10133358424 [Be,BZ],N Ai 18253610999 ZJ,N Arb 21472194557 [],UIh,N Ai Aoj [BAd],N Ace 8875077168 ZJ,UHh,N Ace 5209284424 [],N AV ALh [Bcc,BO,Be],N Azc 2200684157 [BO,Be],N Aib 2684333357 Zc,Uab,Uz,N Aib 2483008355 Zc,Un,Ud,N ARi 1575914549 [BO],N Aib 1744816682 [],N Azc 1870581533 [BO],Uxi,N Aib 2013250018 [],N 58772760 664866847 [],N Adc 408217938 [],N AD 182378846 [BP,Bg],N Aeb 304300607 Zd,N 89983131 1186652539 [Bcc,BO],N Azc 1045324974 [],N Aib 1207950010 [],N Af 316667450 [],N Af 136313803 [Bkb],N AFb 124566772 [],N AFb 89803952 [],N AG 51773395 [Bq,BC,Br,Bkb],N Av 64814603 ZK,N AD 79601816 [BP],N Aeb 104792262 [],N AD 58441840 [BP],N Aeb 68518017 Za,Ueb,N AA 47857297 [],Ugd,N Av 43712174 ZK,N AD 46350424 [BP],N Aeb 50380894 [],N AD 40304717 [BP],N Aeb 42319951 [],Uu,R,R,N AIb 16071566 [Bi,Ba,Bq],N Ak 22620216 Zb,N 4383456 45478356 [Btc,Bo,Bg],N ASc 55316088 [Bo,Bg],N Az 73282019 Zd,UUd,Uhd,N Az Azi Zd,Uhd,Uic,N Ac Ayf ZK,Utf,Ubc,N Ak AKj [Ba,BN,BTb],N Ac Ayf [BN,BTb],N AU 29514473 [BVb,Bo],N Ayc 38717908 [Bo,Bg],N Az Avk Zd,UQ,Uw,UOd,N AYb 20930418 [],Uui,Uvi,N AYb 12707753 [],R,N AU 13646476 [BVb,Bq],N Ayc 13963835 Zw,Ub,Ub,R,R,R,R
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d83 : ¬Viable cfg r83 :=
+  close_chunk cfg r83 l83 [r76,r77,r78,r79,r80,r81,r82] (by decide +kernel)
+    (closed_cons d76 (closed_cons d77 (closed_cons d78 (closed_cons d79 (closed_cons d80 (closed_cons d81 (closed_cons d82 (closed_nil _))))))))
+def r84 : St := ⟨Ac,[23,127,Aj,Am,AC,Ac],1,⟨26263474174580884329511151471116229070028800,13152772208284125894167895269983293263165733⟩⟩
+def l84 : List Step := [
+N Ac ATf [BN],N AU 6664558 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d84 : ¬Viable cfg r84 :=
+  close_chunk cfg r84 l84 [] (by decide +kernel)
+    (closed_nil _)
+def r85 : St := ⟨AC,[23,127,Aj,Am,Aa,AC],1,⟨6261747968319862023614861284894310400,3135889933741555062648049034023622523⟩⟩
+def l85 : List Step := [
+N 478672 6761242 [Bf,Bac,Beb,Bm,Bs,Bk,BSb,BNb,Bi,Ba,BN],R,N 1006938 10446981 [Bm,Ba],N 25433624 263873849 [⟨ASi,5,0,[Amc]⟩,Br,Bc,BUb],N 197315063 2232126649 [⟨Ayk,5,0,[ASi]⟩,Be],N Ayk 2510949478 Zc,UAd,Uz,N 107749188 1016882961 [],N Ad 448787096 [BUb],N Adc 493658902 [],N Adc 246829451 [],Umb,N 973115 11920658 [Bm,Bk,Ba],N 13543602 165909124 [BC,Br,Bc,BUb],N 84687485 958027173 [],N AA 237205735 [],N Ad 218102140 [BUb],N Adc 180375367 [],Ugc,N An Aok [Ba,Bn],N Ac Auk [Bn,Bg],N Ax 52808674 Zd,UQf,UBb,N Ax AHj [],UWd,R,N Ap 11141111 [Bk,Bi,Ba,Bu],N An 17264375 [Bi,Ba,Bu,Bq,Bn],N Ak 25424375 [Ba,Bu,Bn,Bo],N Ac AVj [Bu,Bn,Bo,Bg],N AG 74710975 [Bn,Bo,Bg],N Ax 122881723 [Bo,Bg],N Az 203394995 Zd,N Af 379581513 [],N Af AOj [],N Az 107679703 Zd,Uid,UUd,N Ax AAj [Bo,Bg],N Az 77768674 Zd,URf,Ujd,N Az Azi Zd,Uhd,UQ,N AG 30146533 [Bn,Bo],N Ax 37575402 Zl,Uyi,N Az 31406579 [],N Ax ABj Zl,Urc,Uac,N Ac Aij [Bu,Bn],N AG 28180455 Zq,N Ax 32497646 [],N Ax AGi [],N AG 19005423 [Bq,Bn],N Av 17334137 Zq,Ubd,Uzi,Uff,Ubd,N Ak 12151355 [Ba,Bu],N Ac AAh Zt,N AG 18350064 [],Ujf,N Ac Ahf Zt,UFf,Udc,N An 9139963 [BSb,BNb,Bi,Ba],N Acc 9993016 ZO,N Ak Ask Zb,UWd,UPe,N AIb 9717691 ZO,N Ak 10842748 Zb,Uhe,Ulc,N Ak 9721084 Zb,N Ac AOd [BTb],UMf,N Ac Axe [BL],UGb,N Acc 7044256 ZO,USf,UM,USb,N AIb 6914511 ZO,USf,UM,UYd,N Ak AFh [Ba,BN],N Ac Alg [BN],N AU 6981918 [],UTf,R,UTf
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d85 : ¬Viable cfg r85 :=
+  close_chunk cfg r85 l85 [r74,r83,r84] (by decide +kernel)
+    (closed_cons d74 (closed_cons d83 (closed_cons d84 (closed_nil _))))
+def r86 : St := ⟨Ak,[73,Aj,Aa,ARc,Ab,Ak],0,⟨10759971572407666493630212000953186963123339264000,5388596091120977616834695668604928138060056586519⟩⟩
+def l86 : List Step := [
+N Ak 28228534 [Ba,Bd,Bo],N 5166892 63294427 [Bd,Bo,Bg,BQ,Bb],N Ah Asi [Bo,Bg,BQ,Bb],N Az 139086283 [Bg,BQ,Bb],N Af Aik ZY,N AQ 296541176 ZA,N Aqb 495779771 [],N Ag 361201654 [],N AQ 166804411 ZA,N Aqb 199238599 [],UNf,N Af 121633855 ZY,N AQ 134370220 ZA,N Aqb 171437864 [],Usf,N AQ 99619300 ZA,N Aqb 101936027 [],UJb,N Az 82255328 [Bg,BQ,Bb],N Af ATi ZY,N AQ 106569484 ZA,N Aqb 120469850 [],UBc,N AQ 85718933 ZA,UUf,Utb,N Af Aig ZY,N AQ 74135294 ZA,N Aqb Aqb [],N Ag AVg [],N AQ 57918198 [],UQd,N Ah Aah Zl,ULh,UOd
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d86 : ¬Viable cfg r86 :=
+  close_chunk cfg r86 l86 [] (by decide +kernel)
+    (closed_nil _)
+def r87 : St := ⟨Ac,[23,73,127,Aj,ARc,Ab,Ac],0,⟨15088157244597796719730031637034996238911537152000,7556153136719823392888468179348976129056502433783⟩⟩
+def l87 : List Step := [
+N Ac Ahi [BC,Bd],N AD 25190448 Zg,Ukd,Uxc
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d87 : ¬Viable cfg r87 :=
+  close_chunk cfg r87 l87 [] (by decide +kernel)
+    (closed_nil _)
+def r88 : St := ⟨AD,[23,73,Aa,ARc,Ab,AD],0,⟨57995661994213604592705232347528930275421585408000,29044247981327993207902991387671403855007544541751⟩⟩
+def l88 : List Step := [
+UC
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d88 : ¬Viable cfg r88 :=
+  close_chunk cfg r88 l88 [] (by decide +kernel)
+    (closed_nil _)
+def r89 : St := ⟨Ah,[23,73,127,Aj,Aa,ARc,Ah],0,⟨60352974321539051726141549975861686209079148544000,30224790899484677263383965708132496297881695930359⟩⟩
+def l89 : List Step := [
+UG
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d89 : ¬Viable cfg r89 :=
+  close_chunk cfg r89 l89 [] (by decide +kernel)
+    (closed_nil _)
+def r90 : St := ⟨Ab,[23,73,127,Aj,Aa,ARc,Ab],0,⟨3597324456925491889827372101054723260416000,1801541468522139697908997339310925815012073⟩⟩
+def l90 : List Step := [
+N 1304996 18433068 [Bk,Bi,Ba,Bq,BC,Bd],N 3650408 51562013 [Ba,Bq,Bn,Bd,Br,Bb],N 28151987 424039304 [Bg,Bb,BRf,Bdb,BOf],N 174858391 2469874772 [BRf,Bdb,BOf,BO,Bbc,Blf,Be],N 636143732 7792760717 [BO,Bbc,Be,Bx,Bcd,Bhb],N 1560934542 19121448139 [Be,Bx,Bhb],N 5714920330 80723249661 [],N AJ 30362566648 ZZ,N 4954124473 51399041407 [],N AGb 24188505026 [],N 1323682375 13733204640 [Be,Bx,Bdd],N 3450572795 42269516738 [Bx,Bdd],N 18134667842 222149681064 [],N Axd 60724653721 [],N AJ 21040726010 [],N Axd 11718792823 [],N Ai Alk [Bx,Bcd,Bhb,Bdd],N AJ 16246636540 [Bcd,Bhb],N Awd 18677088202 [],N AGb 18677200084 [],N Awd 14084361595 [],N AGb 14084445964 [Bdd],N Axd 12251465224 [],N Axd 11718792823 [],N AJ 9055502333 [Bcd,Bhb],N Awd 8879271440 [],N AGb 8879324630 [],N Awd 7042180797 [],UAi,N 411999254 5046990861 [BO,Be,BAd],N Aib 8120108406 Zc,N Ai 14361296888 [],N Ai Abl [BAd],N Ace 7717458407 [],N Ace 4630475044 [],N ALj 3970317273 [BO,Be,BAd],N Aib 5771316718 [Be,Bx],N Ai Agj Zp,Uce,UBi,N Ai Anh [BAd,Bx],N Ace 5209284424 Zp,UCi,Uwh,N Ace 3279919823 [],N Aib 3086983360 [Bbc,Blf,Be],N Asc 3061836077 Zc,UKd,N AUi 2750873598 Zc,URb,URb,N Asc 2449468862 Zc,N Ai Ase [BAd],N Ace Ace [],N AUi 2200698878 Zc,Un,US,N 106457646 1703322336 [BRf],N 241141567 2501843757 Zc,Un,N 241141567 391855046 [Bdb],N Avb 322779134 [],N Avb 360753150 [],N ALj ALj [],N Av 64814603 [Bn,Bd,Bb],N Ax 94446283 [Bd,Bb],N Ah 189791882 Zh,Uee,UJb,N Ah Asi Zh,UJb,UYc,N Ax 73119703 [Bd,Br,Bb,Bc],N Ah Asi Zfb,N AA 101956850 Zh,UBc,N Ag AYe Za,Ukc,Uld,N AA 66584066 Zh,Uad,N Ag AIh Za,Uo,Ueb,N Ah Ani Zfb,N AA 66584066 Zh,Ube,N Ag AIh Za,Uo,Ueb,N AA 47857297 Zh,UFb,Ujb,R,R,N Av 17334137 [BC,Bd],UC,UI,R,R
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d90 : ¬Viable cfg r90 :=
+  close_chunk cfg r90 l90 [r86,r87,r88,r89] (by decide +kernel)
+    (closed_cons d86 (closed_cons d87 (closed_cons d88 (closed_cons d89 (closed_nil _)))))
+def r91 : St := ⟨ARc,[23,73,127,Aj,Aa,ARc],0,⟨6861351884699806003241295053586432000,3436174210922909967077187378880128279⟩⟩
+def l91 : List Step := [
+N 374022 4581769 [BZb,Bf,Bk,Bi,Ba],N 2881020 29890582 [BG,Ba,BC],N 17767742 184340323 ZP,N 38103145 323876732 [],UXh,N 9201428 95464815 [BC,Bg],N 21435633 182202880 [BP,Bg],N 63948634 603515233 [],N 59351643 504488965 [],Uid,N AD 27205684 [],R,N An AJh ZO,N Ak 5421374 Zb,Uhb,Uhb,USh,Uc
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d91 : ¬Viable cfg r91 :=
+  close_chunk cfg r91 l91 [r90] (by decide +kernel)
+    (closed_cons d90 (closed_nil _))
+def r92 : St := ⟨Ae,[73,127,Aj,Am,Aa,AZb,Ae],0,⟨5422999523947349782742056010527921016955469824000,2715842699639943638790233253688709810076877436529⟩⟩
+def l92 : List Step := [
+N Ae 8388584 [Bk,Ba],N An 12694393 Zb,Uhe,UNb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d92 : ¬Viable cfg r92 :=
+  close_chunk cfg r92 l92 [] (by decide +kernel)
+    (closed_nil _)
+def r93 : St := ⟨Ac,[73,127,Aj,Am,AZb,Ab,Ac],0,⟨21691873972943920665552539684742292236530614272000,10863316407786130336955415044238406466522554750683⟩⟩
+def l93 : List Step := [
+Ur
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d93 : ¬Viable cfg r93 :=
+  close_chunk cfg r93 l93 [] (by decide +kernel)
+    (closed_nil _)
+def r94 : St := ⟨Ab,[73,127,Aj,Am,Aa,AZb,Ab],0,⟨5171785228269392320181557057992970469376000,2590036840200866929427167449179704045475973⟩⟩
+def l94 : List Step := [
+N Ab Adi [Bm,Bh,Bk,Ba],N Al 8387576 [Bh,Bk,Bj,Ba],N 1394381 19695631 [Bk,Bj,Ba,BC],N 4447990 62827858 [Bn,Br,Bb],N Ax 87337423 Zfb,N AA 95714594 Zh,UJb,UVf,ULb,UE,N AA 62422561 Zh,UQd,N Ag ADh Za,Ul,N 4162021 58788546 [Ba,BC,Br,BQ,Bb],N 541296036 7645806508 [Bwc,BT,Be,Bx,BNd],N 4663977200 57133720700 [Bzc,Bte],N 11787807701 144400644337 [Bte,⟨61739892727,3,0,[AQc]⟩,Bkc],N 40444044214 419606958720 [⟨61739892727,3,0,[AQc]⟩,Bkc],N 117253414428 1216504174690 [Bkc],N 798389534135 8283291416650 [⟨4225734261493,1,0,[127,AHf]⟩],N 4225734261493 7923251740299 [],Ubh,N 61739892727 177502191589 [Bkc],N AMc 188977074174 [],N AMc 146027739134 [],N AHf 66546996244 [],N Alb 10603170170 [Be,Bx,BNd,Bzc],N Ai 18253610999 [Bx,BNd,Bzc,Bte],N AJ 24769462265 [BNd,Bzc,Bte],N ANe 30614637793 [Bzc],N AQc 41481490426 [],N AQc 29422917628 [Bte],N AHf 28074514039 [],N AHf 21835733142 [],N ANe 19899514565 [Bzc],N AQc 25081831420 [],N AQc 20740745212 [Bte],N AHf 18716342693 [],N AHf AHf [],N AJ 12251561980 [BNd,Bzc],N ANe 13164294250 [Bzc],N AQc 14952630270 [],N AQc 13987944446 [],N ANe 10408976849 [Bzc],N AQc 11093886974 [],N AQc 11093886974 [],N Ai 12482248697 [Bx,BNd,Bzc],N AJ 14648606716 [BNd,Bzc],N ANe 15001172518 [Bzc],N AQc 17846687741 [],N AQc 16399659005 [],N ANe 12245855117 [Bzc],N AQc 13505601534 [],N AQc 12540915710 [],N AJ 9055502333 [BNd,Bzc],N ANe 8265952204 [Bzc],N AQc 8682172414 [],N AQc 9164515326 [],N ANe 7041366692 [],N AD 72548491 [BP,Bb,Bc],N Aeb 86655139 ZM,UVf,ULb,UA,N Ag AFf Za,Um,Ul,N AA 56180305 ZY,N AQ 48651286 [],Uvb,UOh,Uvb,N Ac Alh ZK,N AD 29220920 [],Uzf,N An 12694393 [Bj,Ba],N Ao 21755264 [Ba,Bn,Bd],N Ac 31719174 ZX,N Ax 37575402 ZN,N Ah Aoi Zv,N Af Aog Zh,Udb,Uqb,Uh,ULc,Uh,N Ax 21326579 Zg,Ubf,UH,Uhe,N Ao 12188190 Zb,Uhe,UNb,R,N An 6601084 Zb,ULd,R
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d94 : ¬Viable cfg r94 :=
+  close_chunk cfg r94 l94 [r92,r93] (by decide +kernel)
+    (closed_cons d92 (closed_cons d93 (closed_nil _)))
+def r95 : St := ⟨AZb,[73,127,Aj,Am,Aa,AZb],0,⟨9864397484339508667338480106340352000,4940112648608237338379871042348377979⟩⟩
+def l95 : List Step := [
+N AZb 2664308 [Bz,Bf,Bm,Bk],N 1395065 17089546 [Bk,Ba,BC],N 4454966 54573333 [Bn,Br,Bb],N Ax 80228563 Zfb,N AA 76987825 Zh,Uec,UPd,UX,Uo,N AA 49938049 Zh,Ujb,Udf,N Ac Ack ZK,N AD 23175212 [],UC,R,N Al 3407452 ZS,N An 3935262 Zj,UWf,Uc,N Ao 3931674 [],N An 2919710 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d95 : ¬Viable cfg r95 :=
+  close_chunk cfg r95 l95 [r94] (by decide +kernel)
+    (closed_cons d94 (closed_nil _))
+def r96 : St := ⟨AY,[127,Aj,Aa,Aq,Ab,AY],1,⟨8506871888256745115623008724174015058738673457142169600,4260243307797506658517867890457818390084810365178662733⟩⟩
+def l96 : List Step := [
+N AY 32451626 [Ba,BN,Bmc,BL,BC,Bd,BDb],N 5009516 70759413 [BN,Bmc,BL,BC,Bd,BDb,Bg],N 372747432 4566156042 [Be,Bx],N Ai AJg Zp,UDi,Umd,N ABc 104540356 ZN,N 24527051 254468153 Zd,N 91168079 1031338893 [],N Af Aai [],N AN 117693428 [Bd,Bg,BV],N 22780645 300419755 [Bg,BV],N 70950391 935658280 [BV,BK],N 480871174 5890671881 [BK,BO,Be,BIc],N 6396156808 78352920898 [],N Aib 11139983433 [Be,BIc],N Ai 22280142837 [BIc],N 3256210462 45993972775 [],N Aqd 16646142193 [],N Ai 8724152315 [BIc],N Aqd 11985222379 [],N Aqd 7157841142 [],N AV 1104920573 [BO],Uti,N Ahb 410951635 [],N Af AOj ZI,UOf,N Ahb 130047985 [],N AD 93708467 [Bd,BDb,BP,Bg],N Ah ABk [BDb,BP,Bg],N 33005395 342430972 Zd,N 2018087197 20937654668 [Be,⟨AFj,9,0,[AD]⟩],N 33492489763 410282999596 [⟨132070498303,13,0,[AD]⟩],N 132070498303 594317242363 [],N AFj 26826819964 [],N Aeb 274072070 Zd,N 58236032 767987672 [Bpe],N ADf ADf [],N Af 268433336 [],N Ahc 112707724 [BP,Bg],N Aeb 173310279 Zd,N 34380163 356694190 [],N Af 180353647 [],N Aeb 116883677 Zd,N Af AOj [],UXf,N Ah 104857393 [BDb,Bg],N Ahc 140229377 Zd,Uie,Uid,N Ahc 79943851 Zd,UYf,N Af Ath [],N AU 52681749 [BVb,Bd,Br],N Ayc 86321894 [Bd,Br,Bc],N Ah ABk ZP,N AA 193509941 [],UMb,N AA 95714594 [],UE,N Ah Ani ZP,N AA 66584066 [],Ueb,N AA 45776545 [],N ABc 30858297 Zg,Uwc,N AN 35763196 Zg,N Ah Arj [],N AD 32243774 [Bd,BDb,BP],N Ah AHe [BDb,BP],N Ahc 36695538 [BP],N Aeb 38289480 [],N Aeb 40304716 [],N Ahc 28832208 [],N Aeb Aeb [],N Ah AHe [BDb,Br],N Ahc 36695538 [Br],Uu,Uu,N Ahc 30142763 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d96 : ¬Viable cfg r96 :=
+  close_chunk cfg r96 l96 [] (by decide +kernel)
+    (closed_nil _)
+def r97 : St := ⟨AD,[Aa,Aq,Abb,Ab,AD],1,⟨39884683873601389408727894061670839882724492042253107200,19974263003341091731789709194423786295537793656235471237⟩⟩
+def l97 : List Step := [
+N AD Atk Zg,UI
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d97 : ¬Viable cfg r97 :=
+  close_chunk cfg r97 l97 [] (by decide +kernel)
+    (closed_nil _)
+def r98 : St := ⟨Ah,[127,Aj,Aa,Aq,Abb,Ah],1,⟨41505850935649922190619304922919637461009977510042009600,20786144059760691003728215479467784523804790815547931333⟩⟩
+def l98 : List Step := [
+Uxb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d98 : ¬Viable cfg r98 :=
+  close_chunk cfg r98 l98 [] (by decide +kernel)
+    (closed_nil _)
+def r99 : St := ⟨Ab,[127,Aj,Aa,Aq,Abb,Ab],1,⟨2473946219797668201685056617541992593096074854400,1238953169895130249442246381854914768695363865051⟩⟩
+def l99 : List Step := [
+N 1372009 19379627 [Bk,BG,Ba,BN,Bad,Bmc,BL,BC,Bd],N 4228066 59721432 [Bad,BL,Bn,Bd,BDb,Br],N Acd 105306622 [Bn,Bd,Br,Bc],N 17051807 208884635 ZP,N 34955757 362665978 [Bmf],N AVi 395437112 [],N Ad ACk [Bmf],N AVi 292279604 [],N Ah 205520491 ZP,N AA 345404842 [Bmf],N AVi 361051276 [],N Ad 268433404 [],N AA 114441363 [],ULb,N AN 88432631 [Bn,Bd,Bc,BV],N Ax 168581538 [Bd,Bc,BV],N 51951708 685113149 [Bc,BV],N 230024126 2817795543 [BE,Be],N AS 5066680490 Zc,UZf,UAb,N 138238986 1952625677 [],N Ad Awf ZI,UEi,UFi,N Ah ABk [Bc,BV],N Ad Awf ZI,UEi,UFi,N Ad AMe ZI,N Ahb 93634549 [],N Ahb 88432630 [],N Ax 87337423 [Bd,BDb,Br,Bc],N Ah 126877446 [BDb,Br,Bc],N Ahc 197893795 ZP,N AA 282982280 [],UVc,N AA 149814148 [],Uzc,N Ahc 103533839 ZP,N AA 108199107 [],UCc,N AA 89472338 [],Um,N Ah Amk [BDb,Br,Bc],N Ahc 94359955 ZP,N AA 101956850 [],UCc,N AA ADk [],Um,N Ahc 64217191 [Br],N AA 64503313 [],N AA 58261057 [],R,N Ac Alh [BN,Bad,Bmc,BL,BC,Bd,BDb],N AU 43160951 [BVb,Bd,Bg],N Ayc 63471981 ZN,N Ah AEk Zd,UXf,Upc,N Ah AKg Zd,UQf,UBb,N Acd 32773999 [BC,Bd],N AD 32243774 [Bd,BP],N Ah Aoi [BP,Bg],N Aeb 42319951 Zd,Uic,USd,N Aeb Aeb [],N Ah AHe Zd,Uw,N ABc 27079730 Zg,Uxc,N AN 31861756 Zg,N Ah AHe Zd,Uk,N AD 28213302 [Bd,BDb],N Ah Aah [BDb,BP],N Ahc 27521653 [],N Aeb 34259008 Zd,UP,N Ahc 22279433 [],N Ah Aah [BDb],N Ahc 30142763 [],N Ahc 26211098 [],N AU 22849915 [BVb,Bd],N Ayc 29197111 Zg,Uag,UU,N Acd 19879311 [BC,Bd],N AD Atk Zg,UI,UH,N ABc 15114268 [],N AN 18856958 Zg,Uxb,R,R
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d99 : ¬Viable cfg r99 :=
+  close_chunk cfg r99 l99 [r96,r97,r98] (by decide +kernel)
+    (closed_cons d96 (closed_cons d97 (closed_cons d98 (closed_nil _))))
+def r100 : St := ⟨Abb,[127,Aj,Aa,Aq,Abb],1,⟨4718677939982735064859498248180375276748800,2363120142012161753852844685935212524238373⟩⟩
+def l100 : List Step := [
+N Abb 4862372 [BF,Bf,Bs,Bk,BG,Ba],N 1372461 16812647 [Bk,BG,Ba,BN,Bad,Bmc,BL,BC],N 4232363 51846446 [Bad,BL,Bn,Br],N Acd 89188261 [Bn,Br,Bc],N 17121918 177639899 ZP,N 35251666 299639161 [Bmf],N AVi 309472522 [],UVc,N AA 95714594 [],UE,N AN 74127352 [Bn,Bc],N Ax 129990584 [Bc,BV],N Ad AGd ZI,UOf,N Ahb 150855663 [],Ue,N Ax 73119703 ZP,N AA 70745569 [],Ul,N AA 45776545 [],N AY 27508664 [Ba,BN,Bmc,BL,BC],N 5015550 61440487 [BN,Bmc,BL,BC,Bg],N 409392372 4247445859 [BJc,Be],N Ard 3994564018 Zc,UZf,N Ai AWj Zp,Ubg,N ABc 85647521 Zd,UXf,N AN 98186230 [Bg,BV],N Af Aai ZI,N Ahb 166461422 [],UGi,N AD 79601816 [BP,Bg],N Aeb 98746554 Zd,Uid,URf,Ujd,N AU 43160951 [BVb,Br],N Ayc 72358058 ZP,N AA 76987825 [],Ue,Usi,N ABc 25190447 [],N AN 29911036 [],N AD 26198066 [],N Ac Ack [BN,Bad,Bmc,BL,BC],N AU 36179032 [BVb,Bg],N Ayc 54585903 Zd,UKc,Uh,N Acd 27938491 ZK,N AD 24182830 [],N ABc 21411880 [],N AN 26009597 [],N AD 22167594 [],N AU 19358956 [BVb],N Ayc 23484632 [],N Acd 16655639 ZK,UC,N ABc 11965462 [],N AN 14955518 [],UC,R,N Ap 6471674 [Bk,BG,Ba],N An 9139963 ZR,N AY 11175394 [Ba,Bu],N Ac Atj Zt,UTd,Udc,N Ac Akg Zt,Udc,N AY 7951722 Zb,Ufb,ULd,N An AJh ZR,N AY 6447343 Zb,ULd,Uhb,Ucg,N Ac APd [BN],UW,Uc
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d100 : ¬Viable cfg r100 :=
+  close_chunk cfg r100 l100 [r99] (by decide +kernel)
+    (closed_cons d99 (closed_nil _))
+def r101 : St := ⟨Asb,[73,127,Aj,Aa,Au,Ab,Asb],0,⟨2842514049829639934298616438709256857288790251667456000,1423531159036894098694492091010278500381039555526724783⟩⟩
+def l101 : List Step := [
+N 11584516 174491772 [BC,Bd,Br,BQ,Bb,Bc,Bub],N 41161350 542815302 Za,N 106458177 1503721750 [BE,Bbc],N AS 1845479648 [Bbc],N Asc 1684009842 [],Udg,N 37428859 563772188 [Bb,Bc,Bub,Bdb,BK],N 1696964093 23969617813 [BJc,Be,Bx,BJe],N 8340299990 102168674877 [Bed],N AMd 111668297726 [],N 8088888967 133466667955 [BJe,Bed],N 158894113980 2244379359967 [Bhf,⟨Agl,5,0,[Aj,Ah]⟩],N 376639952732 5320039332339 [⟨Agl,5,0,[Aj,Ah]⟩],N Agl 5723737306642 [],N Agl Agl [],N AMd 158912577533 [],N AJ 40217083894 [],N AUg 26100954652 [],N 84630460 1354087360 [Bdb,BK,BE],N Avb 1632882682 [BK,BE],N AV ALh [BE,Be],N AS 2650779859 Zc,Uab,Ucd,N AS 2147467228 [],N AV 1592385532 Zs,N AS 2046804701 [],N AS 1644154595 [],N 76206219 862082851 [],N Avb 531636222 [BK],Uxf,Uxf,N AA 222640470 ZY,N AQ 384576837 ZA,N Aqb 699651827 [],N Ag 432963572 [],N AQ 215455697 [Bc,BX],N Ad ACk ZA,N Aqb 430911390 [],N Aqb 268740437 [],N Ag Azj Za,UCd,N Ad AZh [Bub],N AMb 183890282 [],N AMb 137917711 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d101 : ¬Viable cfg r101 :=
+  close_chunk cfg r101 l101 [] (by decide +kernel)
+    (closed_nil _)
+def r102 : St := ⟨Av,[73,127,Aj,Au,Ae,Av],1,⟨38151213916378106235408718521464314533679835509522418997657600,19106130053889798028831744827949842544676087308469917792718151⟩⟩
+def l102 : List Step := [
+N Av 136412131 [BC,BQ,Bb,Bub,BW],N 20337293 249131839 [BP,Bb,BW],N 55075149 726303527 [BW,Bkd,Bwc],N 160358018 1964385720 ZW,N 3628914488 37649987813 [Bnc,⟨24494664841,1,0,[73,Add]⟩],N 30057422391 311845757306 [Bhf],N AGj 309198127102 [],N 24494664841 32149247603 [],N AKd 669777918 [],Uxh,N 43397719 572307418 ZG,N 89914132 1017153618 ZW,N 193751871 2191818040 Zc,Ud,N Adb 288357571 ZW,N Add 335543354 [],N AQ 148270588 [BX,BW],N Aqb 185338232 ZG,N Adb 178257407 ZW,N Add 178257406 [],N Adb 136314488 [],N Ag Ark ZG,N Adb 167771678 ZW,N Add Add [],N AMb 96542398 ZG,Ug,N Adb 120585893 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d102 : ¬Viable cfg r102 :=
+  close_chunk cfg r102 l102 [] (by decide +kernel)
+    (closed_nil _)
+def r103 : St := ⟨AD,[23,73,Aa,Au,Ae,AD],1,⟨51007004652298405343151305169366658802975232469669058602598400,25544311304263780909436492067652502877262606132478836564212627⟩⟩
+def l103 : List Step := [
+N AD 107815118 [BMd,BP,Bb,Bv,Byb,Bc,BW],N Aye 103628005 [BP,Bb],N Aeb 159203628 Zh,N Ag Axj [],Ueg,N Aeb 145096978 [Bb,Bv,Byb,Bc,BW],N Ag ACg [Bv,Byb,Bc,BW],N AE 238127383 [Bc,BW],N Ad Ang ZG,N Adb 414186329 ZW,N Add 513800760 [],N Adb 256900381 ZW,N Add 272628974 [],N ATb 218562556 Za,N Ad ACk [],N Ad Abi [BW,Bjf],N Adb 256900381 ZW,N Add 293600434 [],N AEg AEg [],N Adb 193986002 ZW,N Add 209714596 [],N AE 156742075 [Bc,BW],N Ad Awf ZG,N Adb 193986002 ZW,N Add 199228866 [],N Adb 146800218 [],N ATb 150732797 Za,UMb,N Ad AGd ZG,N Adb 167771678 ZW,N Add Add [],N Adb 131071623 [],N Ag Ayi [Bv,Byb,Bc,BW],N AE 147699263 [Bc,BW],N Ad AZf ZG,N Adb 178257407 ZW,N Add 178257406 [],N Adb 136314488 [],Uni,UT,N Ad AGd ZG,N Adb 152043083 [],N Adb 125828758 [],N AE 111528015 [Bc,BW],N Ad Aph ZG,N Adb 110100163 [],N Adb 94371568 [],N ATb 105512958 Za,UOc,N Ad ARf ZG,N Adb 104857298 [],N Adb 94371568 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d103 : ¬Viable cfg r103 :=
+  close_chunk cfg r103 l103 [] (by decide +kernel)
+    (closed_nil _)
+def r104 : St := ⟨Aye,[73,127,Aj,Au,Ae,Aye],0,⟨95378034790945265588521796303660786334199588773806047494144000,47765327511398327136258410350931166395807459999386212829923909⟩⟩
+def l104 : List Step := [
+N Aye 75365822 [BQ,Bb,Bub],N AQ 78768749 ZA,Ufg,Uec,UOb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d104 : ¬Viable cfg r104 :=
+  close_chunk cfg r104 l104 [] (by decide +kernel)
+    (closed_nil _)
+def r105 : St := ⟨AA,[23,73,Aj,Au,Ae,AA],1,⟨105330525377826510693411027222303650995159545863246678537011200,52749535764878071328854352181014874891656394380415133705959693⟩⟩
+def l105 : List Step := [
+N AA 89472338 [BQ,Bb,Bv,Byb,BW],N AQ 92669117 [Bv,Byb,BX,BW],N AE 87413849 [BX,BW],Ugg,Ug,Ug,N ATb 79134718 ZA,UUf,Ugg,Ug,Ug,N Ag AJd [Bv,Byb,BW],N AE 111528015 ZG,Ug,N ATb 97976318 [],N Adb 89128703 [],N AE 84399579 ZG,Ug,N ATb 79134718 [],Ug
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d105 : ¬Viable cfg r105 :=
+  close_chunk cfg r105 l105 [] (by decide +kernel)
+    (closed_nil _)
+def r106 : St := ⟨AQ,[23,127,Aa,Au,Ae,AQ],1,⟨117275947704497120946458118972087121027313132922388701668966400,58731804427394846870985440902919310581996673864465167677513587⟩⟩
+def l106 : List Step := [
+N AQ 85718933 [Bv,Byb,Bc,BX,BW],N AE 81385308 [Bc,BX],N Ad Aae [BX,BW],Ugg,Ug,Ug,UUf,N ATb 75366398 [Bc,BX],N Ad ARd ZA,Ufg,Ufg,N Ad Aae [BX,BW],Ugg,Ug,Ug,N Aqb 88035660 ZG,Ug,Ug
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d106 : ¬Viable cfg r106 :=
+  close_chunk cfg r106 l106 [] (by decide +kernel)
+    (closed_nil _)
+def r107 : St := ⟨Ag,[23,127,Aj,Aa,Au,Ae,Ag],1,⟨121089559313743435189486376432989374269693620481498392245043200,60641661492060308127319325457657766651573596908867030195370483⟩⟩
+def l107 : List Step := [
+N Ag AJd [Bkb,Bv,Byb,Bc,BW],N AFb 81113247 Za,N Ad Aae ZG,Ug,N AE 96456662 [Bc,BW],N Ad Agh ZG,Ug,Ug,N ATb 90439678 Za,UX,N Ad Agh ZG,N Adb 89128703 [],Ug
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d107 : ¬Viable cfg r107 :=
+  close_chunk cfg r107 l107 [] (by decide +kernel)
+    (closed_nil _)
+def r108 : St := ⟨AE,[73,127,Aj,Aa,Ae,AE],1,⟨152586518073850411066003874480552863937561909580588780198297600,76415341501219760255842517871364518417916794881382010698483951⟩⟩
+def l108 : List Step := [
+N AE 81385308 [Bc,Bub],N Ad AHd [Bub],UOb,UOb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d108 : ¬Viable cfg r108 :=
+  close_chunk cfg r108 l108 [] (by decide +kernel)
+    (closed_nil _)
+def r109 : St := ⟨ATb,[73,127,Aj,Aa,Au,Ae,ATb],0,⟨190757524946308151325903195750599699191983100758524864495616000,95531385453887708663544325746578449943647211135748331318016499⟩⟩
+def l109 : List Step := [
+N ATb 75366398 [Bc,Bub],N Ad ARd [Bub],UOb,UOb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d109 : ¬Viable cfg r109 :=
+  close_chunk cfg r109 l109 [] (by decide +kernel)
+    (closed_nil _)
+def r110 : St := ⟨Ad,[23,73,127,Aj,Au,Ae,Ad],1,⟨212319799186799895570970259597714446100479084574733462247833600,106329774489785321399260726854414741222032438976476033123344371⟩⟩
+def l110 : List Step := [
+N Ad Aae [Bub,BW],UOb,Ug
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d110 : ¬Viable cfg r110 :=
+  close_chunk cfg r110 l110 [] (by decide +kernel)
+    (closed_nil _)
+def r111 : St := ⟨Ae,[23,73,127,Aj,Aa,Au,Ae],1,⟨3163835690478584477398137561144616486789588940803276800,1584449221376119365520704373356078161152140945565419021⟩⟩
+def l111 : List Step := [
+N 5151264 84995856 [Bmc,BL,Bq,Bse,BC,BHc,BMd,Br,BQ,Bb,Bkb,Bv,Byb,Bc,Bub,BW],N 10539284 129106229 [Bq,Bb,Bv,Bc],N 83652178 946315263 [Bwc],N AOc 803731202 [],N Ag ACh [Bv,Bc],N AE 217027489 Za,UCd,N Ad 230684956 [],N AE 138656451 Za,UMb,UR,N AN 146954225 [Bq,BQ,Bb,Bv,Bc,BV,Bld],N 66313591 874510480 [BV,BK,Bwc],N 326256934 3996647441 [BK,Bwc,BT,Be,BIc],N 875768872 10728168682 [BT,Be,BIc,Bsb],N Alb 18253558775 [Be,BIc,Bsb],N 4749919695 67092615691 [],N 3325255262 40734376959 [Bsb],N 16576353921 203060335532 [],N AXb 27818000323 [],N Ai 22280142837 [BIc,Bsb],N 3325240531 46969022500 [Bsb],N 16575987854 234135828437 [],N AXb 33277607864 [],N Aqd 16646142193 [Bsb],N AXb 24178261963 [],N AXb 13519028194 [],N 698294616 7244806641 [Be,BIc],N Ai 12482248697 [BIc],N Aqd 21307062008 [],N Aqd 9654762472 [],N Alb 4966041725 [Be,BIc],N Ai AJg [BIc],N Aqd 8156609674 [],N Aqd 5659688345 [],N Ai Adf [BIc],N Aqd 6658456877 [],N Aqd 4327996970 [],N AV 974929918 [Bwc],N AOc 880277031 [],N AOc 765458288 [],N AQ 183021506 [Bv,Bc,BX,BV],N AE 217027489 [Bc,BX,BV],N Ad ACk [BX,BV],N Aqb 495779771 ZI,N 101098169 1143673036 Zs,N AS 1442829543 [],UZh,N Aqb 282640804 ZI,UZh,N Ahb 270499810 [],N Ad 218102140 [BX,BV],N Aqb 296541172 ZI,N Ahb 410951635 [],N Ahb 286105568 [],N Aqb 213138967 ZI,N Ahb 270499810 [],UOf,N Ag ACg [Bv,Bc,BV],N AE 259227278 [Bc,BV],N Ad 360707386 ZI,N Ahb 520191943 [BK],N AV AV [],N Ahb 317317085 [],N Ad 255850588 ZI,N Ahb 332922844 [],UEi,N AE 165784887 [Bc,BV],N Ad AZh ZI,N Ahb 254894051 [],UFi,N Ad AZf [BV,Bld],N Ahb 208076777 [Bld],N Akd 153193637 [],N Akd 126551265 [],N Ahb 166461422 [Bld],N Akd 113230079 [],UHi,R,N ALe 97627862 Zfb,N AA 108199107 Zh,N Ag ALi [],N Ag 124387324 Za,UR,UNd,R,N APc 80385916 [BQ,Bb,Bc],N AQ 78768749 [Bc,BX],N Ad ARd ZA,UUf,Ufg,N Ag AYf Za,UX,Uo,R,R,R,R,N AFb 69525640 Za,Ueb,R,R,R,UOb,Ug
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d111 : ¬Viable cfg r111 :=
+  close_chunk cfg r111 l111 [r102,r103,r104,r105,r106,r107,r108,r109,r110] (by decide +kernel)
+    (closed_cons d102 (closed_cons d103 (closed_cons d104 (closed_cons d105 (closed_cons d106 (closed_cons d107 (closed_cons d108 (closed_cons d109 (closed_cons d110 (closed_nil _))))))))))
+def r112 : St := ⟨AD,[23,73,Au,Ab,Ap,Ac,AD],0,⟨267422074338384044668835478461441463363256811708467586677440774144000,133924986134074688578444216101436351630686571267196382909913111064751⟩⟩
+def l112 : List Step := [
+N AD 182378846 [Bd,BP,Bg,Bb,Bv],N 40304303 607083563 Zy,N 245305738 3004995290 [Be,Bfd],N Ai Agi [Bfd],N Ayd 4194300798 [],N Ayd 3019896574 [],N Aeb 274072070 [Bg,Bb,Bv],N 42373403 638249382 Zy,N 349039085 4275728791 [BO,Bbc,Be,Bfd,Bnc],N Aib 6241075055 [Bbc,Be,Bfd,Bnc,Bhb],N Asc 9262054134 [Be,Bfd,Bnc],N Ai 20266876918 [Bfd,Bnc],N 3584427541 43909237377 [Bnc],N 27255582791 333880889189 [⟨85899280351,5,0,[Ayd]⟩,BBd],N 85899280351 499289567039 [BBd,⟨Apl,1,0,[85899280351]⟩],N Ape 839558786039 [⟨Apl,1,0,[85899280351]⟩],N Apl 1374388485608 [],N Apl 654982012672 [],N Ape 487684883066 [],N AKc 29406320968 [],N Ayd 14428394746 [Bnc],N AKc 20378064530 [],N AKc 11865708460 [],N Ai AYg [Bfd,Bnc,Bhb],N Ayd 13253990522 [Bnc,Bhb],N AKc 16508811772 ZZ,N AGb 18677200084 [],N AGb 14084445964 [],N AKc 11865708460 ZZ,N AGb 12247344317 [],N AGb 9491691846 [],N Ayd 7717513468 [Bnc,Bhb],N AKc 9544156805 ZZ,N AGb 8879324630 [],UAi,N AKc 6964654966 ZZ,N AGb 5817488550 [],N AGb 5511304942 [],N Asc 4898937724 [Be,Bfd,Bnc],N Ai AVk [Bfd,Bnc],N Ayd 10234093948 [Bnc],N AKc 12639559012 [],N AKc 9544156805 [],N Ayd 6207565181 [Bnc],N AKc 6964654966 [],N AKc 5159003678 [],N Ai AWj [Bfd,Bnc,Bcd,Bhb],N Ayd 7214197372 [Bnc,Bcd,Bhb],N AKc 7996455702 [Bcd,Bhb],N Awd 7348362571 [],N AGb 7348406590 [],N Awd 6429817249 [],N AGb 6429855766 [],N AKc 6448754598 [Bcd,Bhb],N Awd 5511271928 [],N AGb 5511304942 [],N Awd 5205090154 [],N AGb 5205121334 [],N Ayd 4865388926 [Bnc],N AKc 4901053494 [Bcd,Bhb],N Awd Awd [],N AGb AGb [],N AKc 4385153126 [],N Ag 540606449 Zy,N 152916838 2159950336 Zc,Ucd,N AE 385826648 [],N Af 268433336 [Bb,Bv],N Ag 540606449 Zy,N 129020860 1822419647 [BO],Uxi,N AE 364726753 [],N Ag Axj Zy,N AE 343626858 [],N AE 192913324 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d112 : ¬Viable cfg r112 :=
+  close_chunk cfg r112 l112 [] (by decide +kernel)
+    (closed_nil _)
+def r113 : St := ⟨Af,[23,73,127,Aj,Au,Ab,Ap,Af],0,⟨556580296877054789323533943955918089981555763643209060001496694784000,278735445187987391986689264553937407109154129225500033212934099101191⟩⟩
+def l113 : List Step := [
+N Af Aai [BQ,Bb,Bkb,Bv,Bub,Bld],N AQ 166804411 [Bv,BX],N AE 183870511 ZA,N Aqb 227039334 [],N Aqb 199238599 [],N Ag ACh [Bkb,Bv],N AFb 176711002 [],N AE 217027489 [],N AFb 133257477 [],N AE 147699263 [Bub],N AMb 119528683 [],N AMb 114931426 [],UHi
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d113 : ¬Viable cfg r113 :=
+  close_chunk cfg r113 l113 [] (by decide +kernel)
+    (closed_nil _)
+def r114 : St := ⟨Ag,[23,127,Aj,Au,Ab,Ap,Ac,Ag],0,⟨634854396041130955805387825495762791671611207861117813752816730112000,317935119789893183079662621817610048935174564112783218777548275073679⟩⟩
+def l114 : List Step := [
+N Ag Ayi [Bkb,Bv],N AFb 124566772 [],N AE 147699263 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d114 : ¬Viable cfg r114 :=
+  close_chunk cfg r114 l114 [] (by decide +kernel)
+    (closed_nil _)
+def r115 : St := ⟨AFb,[73,Au,Ab,Ap,Ac,AFb],0,⟨768838463722854128422902000576644207169363333661844311697642225664000,385034350711144487335937313788506904396766264482593349074458543888171⟩⟩
+def l115 : List Step := [
+N AFb 98494657 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d115 : ¬Viable cfg r115 :=
+  close_chunk cfg r115 l115 [] (by decide +kernel)
+    (closed_nil _)
+def r116 : St := ⟨AE,[73,127,Aj,Ab,Ap,Ac,AE],0,⟨799988226274755540405157727718816065069363223236475900435382665216000,400634154081626081331740330345672435359281560299327032684327380639163⟩⟩
+def l116 : List Step := [
+N AE 120570827 [Bub],N AMb 78153370 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d116 : ¬Viable cfg r116 :=
+  close_chunk cfg r116 l116 [] (by decide +kernel)
+    (closed_nil _)
+def r117 : St := ⟨AMb,[23,Au,Ab,Ap,Ac,AMb],0,⟨1220113214168877203801561870480326676594859203419883364215823532032000,611032778830507306217681101706870401886237988376450618622549433429249⟩⟩
+def l117 : List Step := [
+N AMb 87347884 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d117 : ¬Viable cfg r117 :=
+  close_chunk cfg r117 l117 [] (by decide +kernel)
+    (closed_nil _)
+def r118 : St := ⟨Akd,[127,Au,Ab,Ap,Ac,Akd],0,⟨1767723081945459885822735308412441799161055853773689283588279762944000,885275840774126054939447185558812808726043133643974706866820705339551⟩⟩
+def l118 : List Step := [
+UHi
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d118 : ¬Viable cfg r118 :=
+  close_chunk cfg r118 l118 [] (by decide +kernel)
+    (closed_nil _)
+def r119 : St := ⟨Ac,[23,73,127,Aj,Au,Ab,Ap,Ac],0,⟨16587515949644610151666819572338020420639121901136367321088000,8307029204092218769331667943177889265114348665711177786441073⟩⟩
+def l119 : List Step := [
+N 6828572 112671438 [Bu,BC,Bd,Bg,BQ,Bb,Bkb,Bv,Bub,Bld],N 19578676 323048154 [Bg,BQ,Bb,Bkb,Bv,Bub,Bld,Bdb],N 47007023 866691986 [Bv,Bub,Bld,Bdb,BK,BQf],N 1856265374 26219748407 [Be,Bx,Bcd,Bhb,Bdd],N 13688356521 225857882596 [BOe,⟨97978857343,7,0,[73,AG]⟩,BBd],N Afh 263066521084 [BBd],N Ape 321007771132 [⟨313532612461,1,0,[73,Ai]⟩],N 313532612461 313532612461 [],N 97978857343 226576107605 [BBd],N Ape 283968412924 [],N Ape 265448733820 [],N AJ 48207233012 [Bcd,Bhb],N 10007504344 122591928214 [BOe,BBd],N Afh 134217612798 [BBd],N Ape 141984206462 [],N Ape 129637753726 [],N 10007381884 122590428079 [BOe,BBd],N Afh 134217612798 [BBd],N Ape 141984206462 [],N Ape 129637753726 [],N Awd 37047994631 [],N AGb 37048216560 [Bdd],N Axd 49538533298 [],N Axd 29296982058 [],N 130236256 1839587116 [BO],Uxi,N Akd 1105658427 [BO],Uri,N Avb 873402364 [BK],N AV 909934590 [],N AV 877436926 [],N ARi ARi [],N 41496753 625044842 [Bv,BX],N 297303163 3641963746 Zc,N Ai Are Zp,Uwf,N 94255873 1508093968 [],N 40083517 739039844 [Bkb,Bv,BK],N 296460042 3631635514 Zc,Usb,N 237348742 3352550980 [BK,Be],N AV 6369542131 [Be,Bsb,Bx],N Ai AYg [Bsb,Bx],N AXb 10399252457 Zp,N AJ 12251561980 [],Uvh,N AXb 6759514097 Zp,N AJ 7723810814 [],Ubg,N Ai 4294967294 Zp,Umd,UNh,N AFb 437432154 [],N AE 500368933 [Bub,Bdb],N AMb 694185816 [],N Avb 455688190 [],N AMb 331002508 [],N Akd 306387274 [],Ufd,R,N Ah 189791882 [Bg,BQ,Bb,Bkb,Bv,Bub,Bld],N Af 285210419 [BQ,Bb,Bkb,Bv,Bub,Bld],N AQ 488829594 [Bv,BX],N 107252851 1514946520 [BO],N Aib 1543491680 [],N Aqb 908157339 [],N Ag 540606449 [Bkb,Bv,BK],N 107142926 1513393829 [BO],N Aib 1543491680 [],N 98295545 1572728720 [BK,BO],N AV 1982357500 [BO],N Aib 2281683353 Zc,UD,N Aib 1677708348 [],Uxf,N AFb 350525104 [],N AE 409940813 [Bub,Bdb],N AMb 459725706 [],N Avb 360753150 [],N AMb 294224452 [],N Akd 266423717 [],N AQ 247889888 [Bv,BX],N AE 322526963 ZA,N Aqb 495779771 [],N Aqb 333608818 [],N Ag 272695288 [Bkb,Bv],N AFb 330246792 [],N AE 364726753 [],N AFb 188298609 [],N AE 217027489 [Bub],N AMb 197682053 [],N AMb 170098510 [],N Akd 153193637 [],R,N AQ 120469852 [Bv,BX],N AE 129613639 ZA,N Aqb 143637130 [],N Aqb 134370218 [],R,R,R,R,R
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d119 : ¬Viable cfg r119 :=
+  close_chunk cfg r119 l119 [r112,r113,r114,r115,r116,r117,r118] (by decide +kernel)
+    (closed_cons d112 (closed_cons d113 (closed_cons d114 (closed_cons d115 (closed_cons d116 (closed_cons d117 (closed_cons d118 (closed_nil _))))))))
+def r120 : St := ⟨AG,[23,73,127,Aj,Aa,Au,Ab,AG],0,⟨41469074619866777878750032583552650448458639247307867947008000,20767718581808182411851381674394786493186073726716668566564313⟩⟩
+def l120 : List Step := [
+N AG 56360911 [Bq,BC,Bd,Br,BQ,Bb,Bkb,Bv],N Av 70090210 [BC,Bd,BQ,Bb],N AD 86655142 [Bd,BP,Bb],N Ah ABk [BP,Bb],N Aeb 229736882 Zh,N Ag 468844531 [],UZd,N Aeb 110837969 Zh,Ueg,Utb,N Ah Asi [BQ,Bb,Bub],N AQ 106569484 ZA,N Aqb 111202939 [],UJb,UOb,N AQ 67185110 [],Uad,N AD 64487548 [Bd,BP,Bb,Bv],N Ah AEk [BP,Bb,Bv,Bc],N Aeb 104792262 [Bb,Bv,Bc],N Ag ADg [Bv,Bc],N AE 138656451 Za,UT,UR,N AE 111528015 Za,UOc,ULb,N Ag AJd [Bv,Bc],N AE 102485203 Za,ULb,UNd,N AE 81385308 Za,Um,UA,N Aeb 74563724 [Bb,Bv,Bc],N Ag AVg [Bv,Bc],N AE 78371037 Za,Um,UA,UIi,Ue,N Ag Aqk [Bv,Bc],N AE 60285413 [],Ul,UJi,N Ah AUf [Br,BQ,Bb,Bkb,Bv,Bc,Bub],N AA 70745569 [BQ,Bb,Bv],N AQ 69501838 Zy,Und,N Ag AFf Zy,N AE 78371037 [],N AE 63299683 [],N AQ 69501838 [Bv,Bc],N AE 60285413 [],Ul,N Ag AFf [Bkb,Bv,Bc],N AFb 60834934 [],N AE 75356766 Za,Uo,Um,N AFb 55041131 [],UIi,Ul,UOb,N AA 54099553 [BQ,Bb,Bv],N AQ 46334558 [],N Ag 57409534 Zy,Uf,Uf,N AQ 53284742 Zy,Uf,N Ag AEh [Bkb,Bv],Ugd,UJi,Ugd,UDc
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d120 : ¬Viable cfg r120 :=
+  close_chunk cfg r120 l120 [] (by decide +kernel)
+    (closed_nil _)
+def r121 : St := ⟨Ap,[23,73,127,Aj,Aa,Au,Ab,Ap],0,⟨3954802156284716430328509827769400844923534263189504000,1980565682115490098119951701541910206830781479239462063⟩⟩
+def l121 : List Step := [
+N 2598320 42872280 [Bi,Ba,Bu,Bq,BC,Bd,Br,BQ,Bb],N 19786645 298036340 [Bo,BQ,Bb,Bc],N 114304901 1828878416 [BK,⟨Ael,1,0,[Aj,Aa]⟩,Bbc],N AV ALh [Bbc,Be],N Asc 2219831156 Zc,Ud,Ud,N Ael 1754860465 [Bbc],N Asc 1454372136 [],N Asc 1684009842 [],N 42442240 559707040 [Bc,BX],N 115471342 1631032705 Zs,N AS 2046804701 [],N 99279425 1402321878 [],N 40965017 617035568 [Bc,BK],N 105154716 1682475456 [BK,BE],N AV 2112348155 Zs,N AS 2650779859 Zc,N Ai AUe [Bfd],N Ayd 3019896574 [],N AS 2147467228 [],N AV 617455614 [],UOe,R,R,N Av 48234124 [BC,Bd,BQ,Bb],N AD 52396132 [Bd,BP,Bb],N Ah Ani [BP,Bb],N Aeb 86655139 Zh,Utb,Uad,N Aeb 58441838 Zh,Uvb,Ujb,N Ah 60817288 ZY,UOh,Uvb,N AQ 41701102 [],UFb,N AD 46350424 [Bd,BP,Bb],N Ah AKg [BP,Bb,Bv],N Aeb 60457074 [Bb,Bv],N Ag Aqk [Bv,Bc],Und,Ueb,UDc,N Ag 57409534 Zy,Uf,Uf,N Aeb 46350423 Zh,Uhg,Uf,Udb,N Ah 51380122 [Br,BQ,Bb,Bkb,Bv],N AA 45776545 ZY,N AQ 39384374 [],Ucb,N AQ 46334558 [],N Ag Ahk [Bkb,Bv],Ugd,Uf,Ugd,Uf,N AA 37453537 [BQ],N AQ AQ [],N AQ AQ [],Uqb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d121 : ¬Viable cfg r121 :=
+  close_chunk cfg r121 l121 [r119,r120] (by decide +kernel)
+    (closed_cons d119 (closed_cons d120 (closed_nil _)))
+def r122 : St := ⟨Ac,[23,73,127,Au,Ab,An,Ac],1,⟨25704170223531315809243075485728487112763826789768737954201600,12872653816355235423493409918062102113451890846147778689081201⟩⟩
+def l122 : List Step := [
+N Ac AMf [BL,Bn,Bd,BHc,Bg,Bb],N AN 46817275 [Bn,Bd,Bg,Bb],N Ax 55855328 [Bd,Bg,Bb,Bv],N Ah AUf [Bg,Bb,Bv],N Af Ath [Bb,Bv,BV],N Ag AJd [Bv,BV],N AE 102485203 ZI,UGi,UGi,N AE 81385308 [],N Ahb Ahb [],N Ag AFf Zy,N AE 78371037 [],UIi,N Af Akh [Bb,Bv],N Ag Aqk Zy,Und,UDc,N Ag AEh Zy,UDc,Uf,N Ah AKg [Bg,Bb,Bv],N Af Akh [Bb,Bv],N Ag Aqk Zy,Und,UDc,N Ag AEh Zy,Uf,Uf,UDf,Uhg,Uf,Udb,N Ax 46715365 [Bd,BHc,Bg,Bb],N Ah AKg [BHc,Bg,Bb,Bv],N APc 44866558 Zv,N Af AKf Zh,Uef,Ucb,N Af Akh [Bb,Bv,Byb],N Ag 66977790 [Bv,Byb],Und,N ATb ATb [],UJi,N ATb ATb [],N Ag AEh Zy,UDc,Uf,N APc 35519358 Zd,Uh,N Af AKf [Bb,Bv],Uhg,Uf,Uf,Ucb,N Ah Arj [BHc,Bg,Bb],N APc 35519358 Zd,Uh,N Af AKf [Bb,Bv],Uhg,Uf,Uf,Ucb,Uge,N Af Age Zh,UB,UB
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d122 : ¬Viable cfg r122 :=
+  close_chunk cfg r122 l122 [] (by decide +kernel)
+    (closed_nil _)
+def r123 : St := ⟨An,[23,73,127,Aa,Au,Ab,An],1,⟨6128398497649011749653593158891098887426429852372172800,3069103979298246446997204023789140499851318821828102831⟩⟩
+def l123 : List Step := [
+N An 24881011 [Bi,Ba,BL,Bq,Bn,Bd],N 3113948 43984515 [Ba,Bn,Bd,Bo,Bb],N 12089668 182100624 [Bn,Bd,Bo,Bg,Bb,BBb],N 47231446 711423655 [BBb,BLd,Bkd,BCd],N Aac 901773634 [BCd],N Ald 846108259 [],N Aoe 777686776 [],N AKd 669777918 [],N Ald 655051555 [],N 43270390 651760249 [BLd,Bkd,BCd],N Aoe 687953686 [],N AKd 598015998 [],N Ald 573170110 [],N 24435152 368054477 [Bg,Bb,BBb],N 89911159 1438578544 [BBb,Bkd,Bpe,BO,Bbc],N 193737848 2373288638 [BO,Be],N Aib 2885658358 Zc,URb,US,N AKd 1722286075 [BO],N Aib 1811925016 [],N ADf 1426052095 [Bbc],Udg,N Aib 1476383346 [Bbc],Udg,Udg,N 67583168 1017971468 [BBb,BLf],N Aac 1583346730 [],N 765460459 908984294 [],N Aac 356515157 [],N Af 285210419 [Bb,BBb,BLd],N Ag 576487408 [BBb,BLd],N Aac 608172916 [],N Aoe 598220597 [],UAh,N Aoe Aoe [],N Ag Axj [BBb,BLd],N Aac 230686278 [],N Aoe Aoe [],Uae,N Ax 55855328 [Bd,Bo,Bb],N Ah AUf [Bo,Bb,Bc],N Az 91228637 ZM,N Ag AHi Za,UCb,UX,N Ag AFf Za,Um,Ul,N Az 68795365 ZM,N Ag Abh Za,Ue,Ueb,Udf,N Ah AKg [Bo,Bb],N Az 64308711 Zh,N Ag Abh Za,Ue,Udf,N Az 50848748 Zh,Ujb,Udb,R,N AN 26009597 [Bq,Bn,Bd],N Av 25624378 ZX,N Ax 28435440 Zg,N Ah Afg [],Ukd,N Ax 28435440 Zg,Uag,Ukd,N Av 25624378 ZX,N Ax ABj Zg,Uxc,UVb,N Ax AGi Zg,UYb,UMc
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d123 : ¬Viable cfg r123 :=
+  close_chunk cfg r123 l123 [r122] (by decide +kernel)
+    (closed_cons d122 (closed_nil _))
+def r124 : St := ⟨Ak,[73,Aj,Aa,Au,Ab,Ak],1,⟨9024982108209106791398107192901890521891909049044172800,4519714716482090195501005092881931402064188414830022831⟩⟩
+def l124 : List Step := [
+N Ak 17385785 [Ba,BN,Bd],N Ac Ack [BN,Bd,Bo],N AU 33957512 [BVb,Bd,Bo,Bg],N Ayc 45699826 [Bd,Bo,Bg,Bb],N Ah AWh Zhb,N Az 68795365 Zv,N Af Ath Zh,Utb,Uad,N Af AAi Zh,UYc,UIb,N Az 50848748 Zv,N Af ADi Zh,Uvb,Ujb,UDf,UFb,Udb,N Ah AHe Zhb,N Az 43370991 Zv,UDf,UFb,Udb,N Af Age Zh,UB,UCf,N Az 34397682 Zd,Uh,UP,N Ah ARg Zl,Urc,Uac,N AU 20311036 [BVb,Bd],N Ayc 23484632 Zg,Uof,UZb,UH,Us
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d124 : ¬Viable cfg r124 :=
+  close_chunk cfg r124 l124 [] (by decide +kernel)
+    (closed_nil _)
+def r125 : St := ⟨AU,[23,73,127,Aa,Au,Ab,AU],0,⟨15320996244122529374133982897227747218566074630930432000,7672762214824892967248867096662021707114081762178996143⟩⟩
+def l125 : List Step := [
+N AU 15550636 [BVb,Bq],N Ayc 16502714 Zw,Ucc,Ubc
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d125 : ¬Viable cfg r125 :=
+  close_chunk cfg r125 l125 [] (by decide +kernel)
+    (closed_nil _)
+def r126 : St := ⟨ABc,[23,73,Aa,Au,Ab,ABc],0,⟨30402601921930644226797122311686310886842054345752576000,15225639007485797414536751825594092437779552211192180483⟩⟩
+def l126 : List Step := [
+N ABc 10705940 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d126 : ¬Viable cfg r126 :=
+  close_chunk cfg r126 l126 [] (by decide +kernel)
+    (closed_nil _)
+def r127 : St := ⟨AN,[23,73,Aj,Aa,Au,Ab,AN],0,⟨31391242115509936665732546757919619206580553214066688000,15720750584720858083947955427988825632591082264153648303⟩⟩
+def l127 : List Step := [
+N AN 13004798 Zw,Ub
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d127 : ¬Viable cfg r127 :=
+  close_chunk cfg r127 l127 [] (by decide +kernel)
+    (closed_nil _)
+def r128 : St := ⟨Av,[73,127,Aj,Au,Ab,Av],1,⟨36383902248556712483247456566216895072431545612920422400,18221077649233575563009675843217251011304017277261495187⟩⟩
+def l128 : List Step := [
+Ubc
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d128 : ¬Viable cfg r128 :=
+  close_chunk cfg r128 l128 [] (by decide +kernel)
+    (closed_nil _)
+def r129 : St := ⟨Ab,[23,73,127,Aj,Aa,Au,Ab],1,⟨3017274594333432335150535452094574619234874163200,1511052851233170571358126113638323856471739159377⟩⟩
+def l129 : List Step := [
+N 871228 14375262 [Bac,Beb,Bh,Bgb,Bs,Bk,Bi,Ba,BN,Bmc,BL,Bq],N 19303325 236465731 [⟨ASi,5,0,[Amc]⟩,Br,Bb,Bc,BSf],N 56965282 751229656 [Bc,Bdb],N 376892459 4616932622 [BE,⟨Ayk,5,0,[ASi]⟩,Bbc,BJc,Be,Bx],N 1264834356 15494220861 [BJc,Be,Bx,Bhb],N 3113039470 32297784501 ZZ,N 8539448677 72585313754 [],N 3077339015 43467413586 [Bx,Bhb,⟨29664240391,3,0,[127,ASi]⟩],N 11075164021 156436691796 [],N 8276077555 101381950048 [⟨29664240391,3,0,[127,ASi]⟩],N 29664240391 118656961564 [],N 29664240391 38934315512 [],N AJ 22905094138 ZZ,N AGb 28475075537 [],N AGb 17758649260 [],N Ayk 7941607655 [Bbc,BJc,Be,Bx,Bhb],N 1304697903 13536240743 [BJc,Be,Bx],N 3366175333 28612490330 [],N 3324471771 40724779194 Zp,N 15120424215 185225196633 [],Uig,N Ard 9586953643 [Be,Bhb],N Ai 20266876918 ZZ,N AGb 24188505026 [],N AGb 8573141022 [],N Ai Alk [Bx,Bhb],N AJ 16246636540 ZZ,N AGb 17758649260 [],N AGb 13165895140 [],N AJ 9055502333 ZZ,N AGb 8573141022 [],UAi,N Asc 5511304939 [BJc,Be,Bx],N Ard 6124998160 Zc,N Ai 11542724602 [],N Ai AYg Zp,Uvh,UKi,N Ard 4926628955 [Be,Bhb],N Ai Abl ZZ,N AGb 6123672158 [],N AGb AGb [],N Ai AJg [Bx,Bhb],N AJ 7191134206 ZZ,N AGb 6123672158 [],N AGb 5817488550 [],Ude,ULi,N 45940412 519700910 [BSf],N AHk 657732832 [],N 38946148 513602326 Za,N 92805662 1223874667 Zs,Ucf,N Ad 360707386 [BSf,Bdb],N AHk 358006478 [],Ufd,N AHk 224794765 [],R,R,N 4604268 56402283 [BC,Bd,Br,Bvd],N AD 65495165 [Bd,BP,Bvd],N Ah 112197410 [BP,Bvd,Bc],N Aeb 159203628 [Bvd,Bc,Bbf],N Ave 292280039 Za,N Ad 536866808 Zs,N AS AS [],N Ad AZh [Bbf],N Awi 240701214 [],N Awi 163332966 [],N Ave 154736491 Za,UKe,Ukc,N Aeb 86655139 [Bvd,Bc],N Ave 111754132 Za,Ukc,UA,N Ave 85964717 Za,UA,N Ah Amk [Br,Bvd,Bc],N AA ADk [Bvd],N Ave 105306778 [],N Ave 98859424 Za,UCc,Uo,N AA 52018801 [Bvd],N Ave 62324420 [],N Ave 64473538 [],R,R,R,N Ac Ajj [BN,Bmc,BL,Bse,BC,Bd],N AU 20311036 [BVb,Bd],N Ayc 23484632 Zg,UU,UH,N ABc 14484506 [],N AN 16906238 Zg,UI,N ALe ALe [],UC,Us,R,R,R,R
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d129 : ¬Viable cfg r129 :=
+  close_chunk cfg r129 l129 [r101,r111,r121,r123,r124,r125,r126,r127,r128] (by decide +kernel)
+    (closed_cons d101 (closed_cons d111 (closed_cons d121 (closed_cons d123 (closed_cons d124 (closed_cons d125 (closed_cons d126 (closed_cons d127 (closed_cons d128 (closed_nil _))))))))))
+def r130 : St := ⟨Au,[23,73,127,Aj,Aa,Au],1,⟨5754994572321762724209853080929898489446400,2882110087095752081127562029267030951505071⟩⟩
+def l130 : List Step := [
+N Au 4947335 [Bf,BGb,Bac,Beb,Bgb,Bs,Bk,Bi,Ba],R,N Axb 5933432 [BKb,Bk,Ba],N Awb 9919949 [Bk,Bib,Ba],N An 19168534 [Bib,Ba,Bq,Bn],N 4918839 51032954 [Bq,Bn,Bv],N Av 70090210 Zq,N 16998643 144488465 [],N Ax 73119703 [Bv,Bc],N AE 63299683 [],Ue,Uf,N Ac 33554168 [Bn,Bg],N Ax 43668711 Zd,UY,UP,N Av 16580479 Zq,N Ax Ax [],Uzi,N AJb 14648145 [Ba,Bq],N Ac Ayf [],Ub,UPe,N An 8251355 Zb,UNb,UJ,N Amc 5303377 Zb,Uyb,N Asb 6300152 [Bk,Ba],N An 8124412 Zb,Ufb,Ux,N Aab 4835515 [Bk,Bmb,Ba],N An 6220252 [Bmb,Ba],N Amb 8596468 [Ba,BQb],N Ac Akg [BQb],N Awc 14775175 [],N Awc 10745582 [],UEc,N Amb 6178711 [Ba,BQb],N Ac Aie [BQb],Uai,N Awc 6715988 [],Up,N Ap 6471674 [Bk,Bi,Ba],N An 8124412 ZO,N Ak 8599420 Zb,UNb,Ufb,Ujg,Ux,Ux,N An AJh ZO,N Ak 5421374 Zb,Ur,Ur,N Ak 4299710 Zb,UN,Uc
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d130 : ¬Viable cfg r130 :=
+  close_chunk cfg r130 l130 [r129] (by decide +kernel)
+    (closed_cons d129 (closed_nil _))
+def r131 : St := ⟨An,[23,73,127,Aa,Aq,Ae,An],1,⟨12258316755637525411717300672217257430600549492431257600,6138974911124697735625240528015189054522037329600987503⟩⟩
+def l131 : List Step := [
+N An AJi ZO,N Ak Ask Zb,Umb,N Ac AOd [BL],UGb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d131 : ¬Viable cfg r131 :=
+  close_chunk cfg r131 l131 [] (by decide +kernel)
+    (closed_nil _)
+def r132 : St := ⟨Ac,[23,73,127,Aj,Aq,Ae,Ac],1,⟨25313679031355024156150717110035734633952681852193996800,12677114080112085451254128035199984939660470213703029071⟩⟩
+def l132 : List Step := [
+N Ac Avd [BN],N AU 8251358 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d132 : ¬Viable cfg r132 :=
+  close_chunk cfg r132 l132 [] (by decide +kernel)
+    (closed_nil _)
+def r133 : St := ⟨AU,[23,73,127,Aa,Aq,Ae,AU],0,⟨30645791889093813529293251680543143576501373731078144000,15347441811536703972841695235689119832081763331902606959⟩⟩
+def l133 : List Step := [
+N AU 7299278 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d133 : ¬Viable cfg r133 :=
+  close_chunk cfg r133 l133 [] (by decide +kernel)
+    (closed_nil _)
+def r134 : St := ⟨Ae,[23,73,127,Aj,Aa,Aq,Ae],1,⟨6035297432153905172614154997586168620907914854400,3022483306422519062610434098130517780005266758801⟩⟩
+def l134 : List Step := [
+N Ae 7929833 [Bgb,Bs,Bk,Bi,Ba,BN],N Aab 11148549 [Bk,Bmb,Ba],N An 19168534 [Bmb,Ba,Bn],N 4684865 57389596 [Bn,Br],N Ax 80228563 [Br,Bc,Bne],N AA ADk [Bne],N AWf 90262912 [],N Ad AHd [Bne],N AWf 90262912 [],N AWf 85964678 [],UMi,N Ac Ahi Zq,N Ax 32497646 [],UNi,N Amb 17192936 [Ba,BQb,BC],N Ac Ack [BQb,BC],N Awc 52653354 [BC,Bg],N AD 58441840 [BP,Bg],N Aeb 74563724 Zd,UUd,Ujd,UQf,N AD 24182830 [],N Awc 26863956 ZK,N AD 23175212 [],UC,Umb,N Ap 12369910 [Bk,Bi,Ba,Bu,Bq],N An 19168534 [Bi,Ba,Bu,Bq,Bn],N Ak 28228534 [Ba,Bu,Bn,Bo],N Ac 51379819 [Bu,Bn,Bo,Bg,Bb],N AG 79298491 [Bn,Bo,Bg,Bb],N Ax 122881723 Zhb,N Az 191430584 Zv,N Af 316667450 Zh,N 52471802 790356517 [],N Ag 306184184 [],N Af AOj Zh,Urf,Usf,N Az 107679703 Zv,N Af Aqh Zh,UNf,UBc,N Af APj Zh,UJb,Uec,N Ax 73119703 Zhb,N Az 86741983 Zv,N Af ATi Zh,N Ag 124387324 [],Utb,N Af Aig Zh,Uec,Ube,N Az 64308711 Zv,N Af ALf Zh,Uad,N Ag Aqk [],N Af ADi Zh,UIb,Ujb,N AG 34078690 [Bn,Bo],N Ax 40622057 [Bo,Bb],N Az Avk Zh,Ucb,UB,N Az 37388785 [],N Ax 31482094 Zl,Uaf,Urc,N Ac Ahi [Bu,Bn],N AG 32112611 Zq,N Ax 37575402 Zd,Uk,N Ax 29450991 [],N AG 22282220 [Bq,Bn],Uqi,UPf,UPf,N Av 18087796 Zq,UNi,UVh,N Ak 14768570 [Ba,Bu],N Ac Ajj Zt,N AG 20971502 [],UXd,N Ac Ahg Zt,UTd,N AG Ajk Zw,Ub,Ub,R,N Ak 8038588 [Ba,BN],N Ac AXd [BN],N AU 8886078 [],N AU 7299278 [],R,R
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d134 : ¬Viable cfg r134 :=
+  close_chunk cfg r134 l134 [r131,r132,r133] (by decide +kernel)
+    (closed_cons d131 (closed_cons d132 (closed_cons d133 (closed_nil _))))
+def r135 : St := ⟨An,[23,73,127,Aa,Aq,Ab,An],1,⟨11690464150014710847033495654305044212998366822400,5854599451945355960553285777924082590837297288411⟩⟩
+def l135 : List Step := [
+N An 6601084 ZO,Ujg,UEc,Ux
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d135 : ¬Viable cfg r135 :=
+  close_chunk cfg r135 l135 [] (by decide +kernel)
+    (closed_nil _)
+def r136 : St := ⟨Ak,[73,Aj,Aa,Aq,Ab,Ak],1,⟨17215954515852266389808339201525099140997342822400,8621773481951486482802110355903199990202964808411⟩⟩
+def l136 : List Step := [
+N Ak 5047486 Zb,N Ac APd [BN],UW
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d136 : ¬Viable cfg r136 :=
+  close_chunk cfg r136 l136 [] (by decide +kernel)
+    (closed_nil _)
+def r137 : St := ⟨Ac,[23,73,127,Aj,Aq,Ab,Ac],1,⟨24141051591356474751568050619255993982258459443200,12089872693758169866336562199484427826827955911227⟩⟩
+def l137 : List Step := [
+N Ac Ajg [BN],UW
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d137 : ¬Viable cfg r137 :=
+  close_chunk cfg r137 l137 [] (by decide +kernel)
+    (closed_nil _)
+def r138 : St := ⟨Ab,[23,73,127,Aj,Aa,Aq,Ab],1,⟨5755719131080787023723795361687557216665600,2882472947923052627342525602061580624339237⟩⟩
+def l138 : List Step := [
+N Ab Adi [BGb,Bac,Beb,Bh,Bgb,Bs,Bk,Bi,Ba,BN],N Axb 7694919 [Bh,BKb,Bk,Ba],N 1327269 16259045 [BKb,Bk,Ba,Bq],N 12613512 154515522 Za,UAc,N 3830196 46919901 [Ba,Bq,Bn],N 44125276 581902077 [⟨272937871,4,0,[23,Axb]⟩],N 272937871 579992975 [⟨545875741,1,0,[272937871]⟩],N 545875741 579992974 [],N Av 59538996 Zq,N Ax 87337423 [],N Ax AAj [],N Ac Aij [],Ucc,N Awb 11866856 [Bk,Bib,Ba],N An Aok [Bib,Ba,Bq,Bn,Bd],N 4913035 60184678 [Bq,Bn,Bd],N Av 85917033 ZX,N 16929537 175643946 [],N Ah 174063273 [],N Ax 87337423 [Bd,Bc],N Ah ABk Za,UMb,UE,N Ah AEk Za,UE,N Ac Auk [Bn,Bd,Bg],N Ax 52808674 ZN,N Ah Ani Zd,N Af Ath [],UVd,N Ah 51380122 Zd,UVd,USd,N Av 21856087 ZX,N Ax AHj Zg,Ukd,Ujc,N Ax AHj Zg,UVb,Ujc,Uqk,N Ac Ahi Zg,Uxc,N Av 15826821 [],Us,Uhe,N An AJi Zb,UPe,USb,N Amc 6500914 [Bh,Ba],N Ae AIk Zb,UWd,Ux,N Asb 7124472 [Bh,Bk,Ba],N Ae 13828056 [Bk,Ba],N An 26785170 [Ba,Bn],N Ac AVj [Bn,Bg,Bb],N Ax 58901983 Zv,N Af AOi Zh,UYc,UIb,N Af AKf Zh,Uef,Ucb,N Ax 28435440 [],N Ac Ajj ZK,UC,N An AJi Zb,Ukg,UBd,R,N Aab 5775754 [Bk,Bmb,Ba],N An 7362748 [Bmb,Ba],N Amb 10611264 [Ba,BQb],N Ac Ahf [BQb],N Awc 17461571 ZX,N Ax 18279925 Zg,Us,Us,N Awc 13163338 [],UM,N Amb 7387589 [Ba,BQb],N Ac Avd [BQb],N Awc 10745582 [],Uai,Ugb,N Ap 7045114 [Bk,Bi,Ba],N An 9139963 ZO,N Ak 9721084 Zb,N Ac AOd Zt,Ukf,UNb,USf,UBd,UYd,R,R,R,UW
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d138 : ¬Viable cfg r138 :=
+  close_chunk cfg r138 l138 [r134,r135,r136,r137] (by decide +kernel)
+    (closed_cons d134 (closed_cons d135 (closed_cons d136 (closed_cons d137 (closed_nil _)))))
+def r139 : St := ⟨Aq,[23,73,127,Aj,Aa,Aq],1,⟨10978163015519689605186072085738291200,5497891322735548711569284765904133851⟩⟩
+def l139 : List Step := [
+N Aq 2965130 [BZb,BF,Bf,BGb,Bac,Beb,Bgb,Bs,Bk],R,R,R,N Axb 2827651 [BKb,Bk],N Awb 3430262 [Bk,Bib],N An 4316093 [Bib,Ba],N AJb 4635488 Zb,Uc,UN,Ulg,N An 3046654 [],N Amc 2623175 [],N Asb 3238396 Zu,N An 3554430 [],N Aab 2484917 [Bk,Bmb],N An 2665822 ZQ,N Amb 2955035 [],Umg,N Ap 3522556 [Bk,Bi],N An 3808318 Zi,Uub,Ua,N An 3046654 Zi,Ua
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d139 : ¬Viable cfg r139 :=
+  close_chunk cfg r139 l139 [r100,r130,r138] (by decide +kernel)
+    (closed_cons d100 (closed_cons d130 (closed_cons d138 (closed_nil _))))
+def r140 : St := ⟨Ao,[127,Aj,Aa,Abb,Ab,Ao],1,⟨20750411938465646664416740443936396066030403142968934400,10391838652070617294290969066061767081516713119772810511⟩⟩
+def l140 : List Step := [
+N Ao Auh ZR,Ucg,Up,Uc
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d140 : ¬Viable cfg r140 :=
+  close_chunk cfg r140 l140 [] (by decide +kernel)
+    (closed_nil _)
+def r141 : St := ⟨AY,[127,Aj,Aa,Ab,Al,AY],1,⟨34027487553026980462492034896696060234954693828568678400,17041021991943766051798982248539085798113200792566788141⟩⟩
+def l141 : List Step := [
+N AY 4083316 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d141 : ¬Viable cfg r141 :=
+  close_chunk cfg r141 l141 [] (by decide +kernel)
+    (closed_nil _)
+def r142 : St := ⟨Al,[127,Aj,Aa,Abb,Ab,Al],1,⟨9895784879190672806740226470167970372384299417600,4955826860059439033985505729697112385570800760827⟩⟩
+def l142 : List Step := [
+N Al 3997204 [Bh,Bs,Bk,Bj,BG],N Ae 5636079 [Bs,Bk,Bj,BG,Ba,BN],N Ap 7618553 [Bk,Bj,BG,Ba],N An 10917178 [Bj,BG,Ba,Bu],N Ao 15857753 [BG,Ba,Bu],N AY 22995523 [Ba,Bu,Bn],N Ac AMf [Bu,Bn,Bg],N AG 51773395 [Bn,Bg],N Ax 64995292 Zd,Upc,UVd,N Ax 46715365 Zd,Uic,Uw,N AG 28180455 Zq,N Ax 30466543 [],N Ax 25388785 [],N Ac Ayf [Bu,Bn],N AG 26214377 Zq,N Ax ABj [],UPf,N AG 17039345 Zq,Ubd,N AY 13109597 [Ba,Bu],N Ac AOh [Bu,Bn],N AG 18350064 Zq,Uzi,Ubd,UFf,N Ac Agf Zt,Ujf,N AG AG [],N Ao Aei ZR,N AY 13109597 [Ba,Bu],N Ac AOh [Bu,BC],N AG 18350064 ZK,UC,UC,UFf,N Ac Agf Zt,Ugf,N AY 9241191 Zb,UNb,UM,N An 6601084 [Bj,BG,Ba],N Ao 8518627 ZR,N AY 10530659 [Ba,BL],N Ac Agf [BL],Uwi,UGb,N Ac Axe [Bad,BL],N Acd Acd [],UGb,N AY 7951722 Zb,UM,ULd,N Ao 6814902 [BG,Ba,BN],N AY 7951722 [Ba,BN],N Ac Avd [BN],N AU 8251358 [],N AU 6981918 [],N Ac 7339974 [BN],N AU 6347198 [],N AU 5712478 [],N AY 6017520 [Ba,BN],N Ac Ake [BN],UW,UW,N Ac AFd [BN],UW,UW,N Ap 4997116 [Bk,Bj,BG,Ba],N An 6220252 [Bj,BG,Ba],N Ao 7601237 ZR,N AY 9241191 Zb,N Ac Akg Zt,Udc,UM,UOi,UYd,UJ,N Ao 6028567 ZR,UOi,Unc,UJ,N AY 5372785 Zb,Ur,Uq,N An 4696925 [Bj,BG,Ba],N Ao 5635399 ZR,N AY 6017520 Zb,UJ,Ur,Ucg,Up,Uc,R,R
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d142 : ¬Viable cfg r142 :=
+  close_chunk cfg r142 l142 [r140,r141] (by decide +kernel)
+    (closed_cons d140 (closed_cons d141 (closed_nil _)))
+def r143 : St := ⟨Ab,[127,Aj,Am,Aa,Abb,Ab],1,⟨9438508041591640984331341630837171106611200,4726826306012072173400759151103596448433541⟩⟩
+def l143 : List Step := [
+N Ab 3276793 [Bm,Bh,Bs,Bk,BSb],R,N Ae 3997684 [Bs,Bk,BSb,BG],N Ap 4997116 [Bk,BG,Ba],N An 6220252 ZR,UOi,UYd,UJ,N AY 5372785 Zb,Ur,Uq,N An 4696925 [BSb,BG,Ba],N Acc 4423138 ZR,N AY 4728051 Zb,Uc,Ui,Ucg,Up,Uc,N Acc 3604038 [BG],Uci,N AY 4083316 [],N Ap 3768316 [Bk,BG],N An 4316093 ZR,N AY 4513139 Zb,Uc,Ui,N AY 3868405 [],N An 3427486 [BSb],N Acc 2948758 [],N Acc 2784938 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d143 : ¬Viable cfg r143 :=
+  close_chunk cfg r143 l143 [r142] (by decide +kernel)
+    (closed_cons d142 (closed_nil _))
+def r144 : St := ⟨Abb,[127,Aj,Am,Aa,Abb],1,⟨18002525408919603317892726194071142400,9015722888441010693381218971867691643⟩⟩
+def l144 : List Step := [
+N Abb 1934203 [Bf,Bm,Bs],R,N Al Aii [Bs,Bk,Bj],N Ap 2539518 ZS,N An 2792766 Zj,Uuc,N Ao 2752171 [],N An 2284990 Zj,UFc,Unb,N Ap 2047998 Zu,Ung
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d144 : ¬Viable cfg r144 :=
+  close_chunk cfg r144 l144 [r143] (by decide +kernel)
+    (closed_cons d143 (closed_nil _))
+def r145 : St := ⟨Al,[23,73,127,Aj,Aa,Ab,Al],1,⟨23022876524323148094895181446750228866662400,11529924783130356062810751704066819098956549⟩⟩
+def l145 : List Step := [
+N Al 2817700 [Bh,Bgb,Bs,Bk,Bj],N Ae AOg [Bgb,Bs,Bk,Bj,Bi],N Aab 3089356 [Bk,Bj,Bmb],N An 3300542 [Bj,Bmb],N Ao 3931674 ZQ,N Amb 4969832 [Ba,BQb],N Ac AWc [BQb],N Awc 4835512 [],N Awc 4835512 [],N Amb 3895274 [],N Ao 3276394 ZQ,N Amb 3760954 [],N Amb 3357994 [],N Ap 4014076 [Bk,Bj,Bi],N An 4696925 [Bj,Bi,Ba],N Ao 5242232 ZO,N Ak 4860542 Zb,Up,Uq,USh,Ui,N Ao 4455897 ZO,UKb,Ui,Ufc,N An 3554430 [Bj,Bi],N Ao 4062730 Zi,Ufc,Uub,N Ao 3538506 Zi,Uub,Ua,N Aab 2484917 [Bk,Bj,Bmb],N An 2538878 [Bj,Bmb],N Ao 2752171 ZQ,N Amb 2955035 [],Umg,N Ao 2490060 ZQ,Umg,N Amb 2552076 [],N Ap 3276797 [Bk,Bj,Bi],N An 3427486 [Bj,Bi],N Ao 3800618 Zi,Uub,Ua,N Ao 3407450 Zi,Ua,Ua,N An 2919710 Zj,Ufi,Ua,Uuc
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d145 : ¬Viable cfg r145 :=
+  close_chunk cfg r145 l145 [] (by decide +kernel)
+    (closed_nil _)
+def r146 : St := ⟨Ab,[23,73,127,Aj,Am,Aa,Ab],1,⟨21959006573834036685553486149766348800,10997146048517813549765273498867199867⟩⟩
+def l146 : List Step := [
+N Ab Ali [BGb,Bac,Beb,Bm,Bh,Bgb,Bs,Bk],N Axb 2271391 [Bm,Bh,BKb,Bk],N Al 2817700 [Bh,BKb,Bk,Bj],N Ae AOg [BKb,Bk,Bj],N Awb 4264651 [Bk,Bj,Bib,Ba],N An 5077757 [Bj,Bib,Ba],N Ao 6421734 [Bib,Ba],N AJb 7416782 Zb,UM,Ux,N AJb 5748006 Zb,Ugb,Uq,N Ao 5242232 [Bib,Ba],N AJb 5748006 Zb,Ugb,Uq,N AJb 4450069 Zb,Uc,UN,N An 3808318 Zj,UWf,Uc,UQe,N Awb 3152133 [Bk,Bj,Bib],N An 3554430 [Bj,Bib],N Ao 4193786 [Bib],N AJb 4450069 Zb,Uc,Ulg,N Ao 3407450 [Bib],Ulg,UIf,N An 2792766 Zj,N Ao 3145339 [],Uuc,N Ae 2818039 [BKb,Bk],N Awb 3152133 [Bk,Bib],N An 3554430 [Bib],Ulg,UIf,UPi,N Awb 2410454 Zu,UAf,Uog,N Amc 2109945 Zo,Uei,N Ae Aqi Zj,UQi,Utc,Uyc,N Asb 2531836 [Bm,Bh,Bk],N Al 3014284 [Bh,Bk,Bj],N Ae 3604469 ZS,N An 4316093 [Bj,Ba],UWf,Up,UN,N Ao 4193786 [],N An 3173598 Zj,UQi,N Ao 3145339 [],N Ae Aug Zu,N An 3173598 [],UAf,R,N Ae 2818039 [Bgb,Bs,Bk,BSb],N Aab 2484917 [Bk,Bmb],N An 2538878 ZQ,Umg,N Amb 2552076 [],N Ap 3276797 [Bk,Bi],N An 3427486 Zi,Ua,Ua,N An 2919710 [BSb],UKf,UKf,N Aab 2014798 [],N Ap 2621438 Zu,UPi,Upg
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d146 : ¬Viable cfg r146 :=
+  close_chunk cfg r146 l146 [r145] (by decide +kernel)
+    (closed_cons d145 (closed_nil _))
+def r147 : St := ⟨Aa,[23,73,127,Aj,Am,Aa],1,⟨41883481166523049708468410777600,20975431487940409641599493214341⟩⟩
+def l147 : List Step := [
+N Aa 1605619 [BI,Bbd,Bsc,Bz,BZb,Bf,BGb,Bac,Beb,Bm,Bgb,Bs],R,R,R,R,R,R,N Axb 1344293 [Bm],N Al 1441614 [],N Amc 1254562 [Bm],URi,N Asb 1530878 [Bm],N Al 1703726 [],N Al 1769254 [Bgb,Bs],Uqg,N Ap 1884158 [],Uqg,ULf
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d147 : ¬Viable cfg r147 :=
+  close_chunk cfg r147 l147 [r85,r91,r95,r139,r144,r146] (by decide +kernel)
+    (closed_cons d85 (closed_cons d91 (closed_cons d95 (closed_cons d139 (closed_cons d144 (closed_cons d146 (closed_nil _)))))))
+def r148 : St := ⟨Ap,[23,127,Aj,AC,Au,Ab,Ap],0,⟨4510946209512254678343456522299472838740906268950528000,2259084856095643705619299000050508515627578362038416559⟩⟩
+def l148 : List Step := [
+N Ap 11141111 [Bk,Bi,Bu],N An 17264375 [Bi,Bu,Bn,Bd],N Ak 25424375 [Bu,Bn,Bd,Bo],N AG 30146533 [Bn,Bd,Bo],N Ax 37575402 [Bd,Bo],N Ah Arj Zl,N Az 50848748 [],Uyi,N Ah Afg Zl,Uyi,N Az 31406579 [],N Ax ABj [Bd,Bo],N Ah 31457218 Zl,N Az 34397682 [],Urc,N Ah ARg Zl,Urc,Uac,N AG 19005423 ZX,N Ax 19295476 Zg,UH,Uxb,N Ax AHh Zg,Us,Us,N Ak 12151355 Zt,Ujf,Udc
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d148 : ¬Viable cfg r148 :=
+  close_chunk cfg r148 l148 [] (by decide +kernel)
+    (closed_nil _)
+def r149 : St := ⟨Ab,[23,127,Aj,AC,Au,Ab],1,⟨3441578834161571257281079500045374175064778342400,1723546279634035751079597533911165181574066113361⟩⟩
+def l149 : List Step := [
+N Ab 6914034 [Bac,Beb,Bh,Bs,Bk,BNb,Bi,BN],N 1007635 10454212 Ze,N 25809800 267776675 [⟨ASi,5,0,[Amc]⟩,BUb],N 222470388 2308130275 [⟨Ayk,5,0,[ASi]⟩,BJc,BT,Be],N Ayk 3036497044 [BJc,BT,Be],N Ard 2529890544 ZC,N Alb 2684346878 Zc,Usb,UNc,N Alb 3221216254 Zc,N Ai Are Zp,Uwf,UKd,N Ard Ahl ZC,Uy,Ud,Ud,Uy,UZ,Un,N Adc 246829451 [],N 973767 11928645 [Bh,Bk],N 13649539 167206852 [BC,BUb],N 89007061 1006892377 [],Ugc,N An Aok ZX,N Ax AHj Zg,Ukd,UU,N Ae AIk [Bs,Bk,BNb,Bi,BN,Bmc,BL,BTb],N 2689586 37990402 [Bi,Bu,BC],N 26681206 351858403 [],N AG 51773395 [BC,Bkb,Bv],N AD 58441840 [BP,Bv],N Aeb 68518017 Zy,Und,Uf,Ugd,Uf,N AD 40304717 [BP],N Aeb 42319951 [],N An Aok [BNb,Bi,BL,BTb,Bn],N 3247181 39777967 [Bn,Btc],N Ax 49762019 [Btc,Bv],N ASc 59801177 Zy,UDc,Uf,N ASc 44850883 [],N 3245950 39762887 [BTb,Bn,Bo],N AYb 45598411 [Bn,Bo],N Ax AAj Zl,N Az 86741983 [],N Az Azi [],N Ax 49762019 Zl,Uhi,N Az Avk [],N AN Ank Zq,N Ax AHj [],N AYb 21677933 Zq,Usc,Usc,N AIb 16071566 Zi,N Ak 22620216 [],N Ak AKj [BN,BTb],Uui,Uvi,N AYb 12707753 [],N AU 13646476 [BVb],N Ayc 13963835 [],N ABc ABc [],Uwi,UMf,R,N An 9139963 [BNb,Bi],N AIb 9717691 Zi,N Ak 10842748 [],N Ak 9721084 [],UDh,UGf,N Ak AFh [BN],UTf,UTf
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d149 : ¬Viable cfg r149 :=
+  close_chunk cfg r149 l149 [r148] (by decide +kernel)
+    (closed_cons d148 (closed_nil _))
+def r150 : St := ⟨Au,[23,127,Aj,AC,Au],1,⟨6564290684054510607301863670435665464524800,3287409910285846780636555043156067538531503⟩⟩
+def l150 : List Step := [
+N Au 3047034 [Bf,Bac,Beb,Bs,Bk,BNb,Bi],R,N Amc 2794252 [],N Asb 3415036 Zu,N An 4316093 [],N Ap 3768316 [Bk,Bi],N An 4696925 Zi,UKb,Uub,N An 3427486 [BNb,Bi],UFh,Ua,UFh,Ua
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d150 : ¬Viable cfg r150 :=
+  close_chunk cfg r150 l150 [r149] (by decide +kernel)
+    (closed_cons d149 (closed_nil _))
+def r151 : St := ⟨Aq,[23,127,Aj,AC,Aq],1,⟨12521967189577145955915363472795238400,6271038188637705816128226536434190043⟩⟩
+def l151 : List Step := [
+N Aq 2096888 [BF,Bf,Bac,Beb,Bs,Bk],R,N Ab AXi [Bac,Beb,Bh,Bs,Bk,BNb,Bi],N Amc 3478559 Ze,N Ae Amg [],N Asb 4239355 [Bh,Bk],N Ae 6094830 Zu,N An 8124412 [],N An 5077757 [],N Ae Avh [Bs,Bk,BNb,Bi],N Ap 6471674 [Bk,Bi],N An 8124412 Zi,N Ak 8599420 [],Uqf,N An AJh [BNb,Bi],N AIb 5419481 Zi,N Ak 5047486 [],N Ak 5421374 [],N AIb 4298209 Zi,Ufc,N Ak 4299710 [],N Ap 4505596 [Bk,Bi],N An 5458588 Zi,UHf,UKb,N An 4062206 [BNb,Bi],N AIb 3550694 Zi,Ua,Ufc,N AIb 3176937 Zi,Ua,Uub,N Amc 1653740 [],N Asb 2178557 Zu,Udd,N Ap 2293758 Zu,Upg,Udd
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d151 : ¬Viable cfg r151 :=
+  close_chunk cfg r151 l151 [r150] (by decide +kernel)
+    (closed_cons d150 (closed_nil _))
+def r152 : St := ⟨AC,[23,127,Aj,Am,AC],1,⟨47773345705565353573721781043200,23925124045300295737791342356613⟩⟩
+def l152 : List Step := [
+N AC 1270775 [Bbd,Bsc,Bz,Bf,Bac,Beb,Bm],N 276681 2870565 [Bf,Bk],N 585856 7176736 [Bh,Bk,Bi],N 1327623 16263381 [Bk,Bi,BC],N 3833145 46956026 Zq,N Ax AAj [],N Ak 23928824 Zl,Urb,UC,N An AJi Zi,N Ak Ask [],UGf,N An 3046654 Zi,Ua,N AZb 1884152 [Bz,Bf,Bm],N 603343 6259683 Zu,N An 9139963 [],N Ab AXi [Bm,Bh,Bk],N Al 4718011 [Bh,Bk,Bj],N Ae 7471082 ZS,N An 10917178 Zj,N Ao 17823590 Zq,UNi,N Ao Aei [],N An AJh Zj,N Ao 7601237 [],N Ao 5635399 [],N Ae Avh Zu,N An AJh [],N An 3935262 [],N Al Aii ZS,N An 2284990 Zj,UFc,UFc,R,N Ab Arg [Bac,Beb,Bm,Bh,Bs],N Amc 1425638 Zo,USi,N Ae Aji Zj,UPc,URc,N Asb 1766398 Zo,N Al 2096894 [Bh,Bk,Bj],N Ae Azf ZS,N An 2665822 Zj,Uuc,Utc,N An ANi Zj,UPc,UPc,N Ae Aji Zu,Udd,N Al 2096894 [Bh,Bs,Bk,Bj],N Ae AAf [Bs,Bk,Bj],N Ap 2785277 ZS,N An 2919710 Zj,Ufi,Ua,Uuc,N An 2538878 Zj,Utc,Ufe,N Ap 2293758 ZS,N An 2411934 Zj,UFc,UFc,N An ANi Zj,UPc,UPc,N Ae Aji [Bs,Bk],N Ap 2293758 Zu,Upg,Udd,UGh,Uje,N Asb 1059838 [Bm],Urg,URi
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d152 : ¬Viable cfg r152 :=
+  close_chunk cfg r152 l152 [r151] (by decide +kernel)
+    (closed_cons d151 (closed_nil _))
+def r153 : St := ⟨Am,[23,73,127,Aj,Am],1,⟨319545602161583326022860800,160031063224820209211797371⟩⟩
+def l153 : List Step := [
+N 60947 746600 [BSc,BHb,BJ,Boc,Bl,BI,Bbd,Bsc,Bz,BZb,Bf,BGb],R,R,R,R,R,R,N ARc 1023868 [BZb,Bf],N Abb 1074557 Zf,UHd,Usg,UUe,UTb,N AZb 853756 [Bz,Bf],N Aq 1294172 Zm,N Au 1605426 Zf,N Ab 2818042 [Bh,Bk],N Ae AOg Zu,N An 3935262 [],N An 2919710 [],UTi,N Ae AEe Zu,Uog,UYe,UQc,UK,UK,N Aq 999298 [BZb,BF,Bf,BGb,Bac,Beb],N Abb 993965 Zm,N Au 1212260 Zf,N Ab 1900540 [Bh,Bs],N Ae AEe [Bs,Bk],N Ap 2539518 Zu,UPi,Uog,N Ap 2047998 Zu,Ung,N Ab Ami [Bh,Bs],N Ae Axh [Bs],Ugi,Umf,N Au 1212260 [Bf,BGb,Bac,Beb,Bgb],N Ab AAg [BGb,Bac,Beb,Bh,Bgb,Bs],N Axb 1344293 Ze,UId,N Amc 1254562 Ze,UV,N Asb 1530878 Ze,Uoc,N Ae 1769466 [Bgb,Bs],Uqg,N Ap 1884158 [],Uqg,ULf,UWc,Uje,Uqc,UHb,N Ab Akf [BGb,Bac,Beb,Bh,Bgb],N Axb 1019808 [],Uje,N Asb 1177598 Ze,UK,N Ae ASf [Bgb,Bs],UHb,UUi,UHb,UWc,Uje,Uqc,N Abb 698462 Zf,Utg,N Ab 983038 [BGb,Bac,Beb],UWc,Uje,Uqc,UWc
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d153 : ¬Viable cfg r153 :=
+  close_chunk cfg r153 l153 [r42,r47,r56,r66,r147,r152] (by decide +kernel)
+    (closed_cons d42 (closed_cons d47 (closed_cons d56 (closed_cons d66 (closed_cons d147 (closed_cons d152 (closed_nil _)))))))
+def r154 : St := ⟨Ajb,[23,127,AO,AP,Aa,Ab,Ajb],0,⟨894944863732887532790937347521281762872481800276712357888000,448188441894498488751766727899507910143630673222251148848779⟩⟩
+def l154 : List Step := [
+N 8278770 116937626 [BWb,Bq,BR,Bd,Br,Bc,BTc],N 39335844 592496150 [Bc,BTc,Btb,Bob],N 95049528 1520792448 [BTc,Btb,Bob,BE,Bzd,BDd],N 735148754 7627168322 [Be,BNe],N Ai Alk [BNe],N Aeh 18718507003 [],N Aeh 9619232765 [],N ARb 2209823735 [Bob,BE,BDd,Be],N AKb 4324388849 [BE,Be,Bx],N 647101295 9140305791 [Be,Bx],N Ai AZk Zp,Uig,N AJ 11452547068 [],N Ai Adf Zp,UKi,N AJ AJ [],N AS 3120538315 [BDd,Be],N ASd 3355706620 Zc,N Ai AVh Zp,Umd,UAb,N ASd 2200463357 Zc,Ulb,Uz,N AKb 2181328888 [BE,Bzd,Be],N AS 2650779859 [Bzd,Be],N Ane 2989761532 Zc,UNc,Uab,N Ane 2148891100 Zc,Ud,UD,N AS 1845479648 [Bzd,BDd],N Ane 2008746028 [],N ASd 1870393853 [],N Ane 1448165742 [],N ASd 1375289598 [],N Aod 682272568 [Btb],N ARb 893678716 [],N ARb 698694268 [Bob],N AKb 822781948 [],N AKb 707975165 [],N 26411682 348304056 [Btb,Bob],N ARb 357471486 [Bob],N AKb 363554814 [],UVi,N 16878349 254230131 [Br,Bc,BTc],N 34234520 451467732 [Bob],N AKb 478361598 [],N Ad Ang [BTc,Bob],N Aod 293377204 [],UVi,N Aod 204681770 [],N Ah 236977709 [Br,Bc,BTc],N AA 407827404 [Btb,Bob],N ARb 454963710 [Bob],N AKb 516630526 [],N AKb 440092670 [],N Ad Ang [BTc,Btb,Bob],N Aod 293377204 [Btb],N ARb 292476670 [],N ARb 324974078 [Bob],UWi,UWi,N Aod 191036319 [],N AA 135248883 [],N Ad Alj [BTc],N Aod Aod [],N Aod Aod []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d154 : ¬Viable cfg r154 :=
+  close_chunk cfg r154 l154 [] (by decide +kernel)
+    (closed_nil _)
+def r155 : St := ⟨Ah,[23,127,AO,AP,Aa,AX,Ah],0,⟨2863857430732077350332033790258290605255045712124810625024000,1434220162624500165467054569676367987306656165115921146095251⟩⟩
+def l155 : List Step := [
+N Ah AWh [Br],UMi
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d155 : ¬Viable cfg r155 :=
+  close_chunk cfg r155 l155 [] (by decide +kernel)
+    (closed_nil _)
+def r156 : St := ⟨AX,[23,127,AO,AP,Aa,Ab,AX],0,⟨170699530429664319729224748936310801935238101467136000,85486351470595520443870378577641311256285168083099597⟩⟩
+def l156 : List Step := [
+N 3209980 45340967 [Bpb,Ba,Bcb,Bq,BR,Bd,Br],N 48354741 637678146 [Bc,Btb],N 173033725 2281882248 [Btb,BE,BUc,Be],N 517394929 6338087880 [BE,BUc,Be,Bx],N 14265299798 174749922525 [⟨Ail,7,0,[ARb]⟩,Bnf],N Ail 314054949694 [Bnf],N AYi 424122195962 [],N AYi 214745415677 [],N Ahd 10150076280 [Be,Bx,Bue],N Ai 20266876918 [Bx,Bue],N AJ 30362566648 [Bue],N Aag 40928606585 [⟨Ail,7,0,[ARb]⟩],N Ail 43676516182 [⟨42949083103,5,0,[Ahd]⟩],N 42949083103 42949083103 [],N Aag 24205089916 [],N AJ 13050576892 [Bue],N Aag 14963146493 [],N Aag 11442406142 [],N Ai AYg [Bx,Bue],N AJ 11452547068 [Bue],N Aag 12762683774 [],N Aag 10562221054 [],UDi,N AS 3120538315 [BUc,Be],N Ahd 3858706684 Zc,N Ai Anh [BNe,Bx],N Aeh 5459564542 Zp,UKi,Uwh,UKd,N Ahd 2348777982 Zc,US,Uz,N ARb 796186492 [],N 13678403 206030945 [BR,Bd,Bg,BTc],N 86470988 1383535808 [BTc,Bob,BDd,BUc],N 415971551 4315704841 [BUc,⟨ARj,7,0,[Akb]⟩,Be],N Ahd 6039714811 [⟨ARj,7,0,[Akb]⟩,Be],N ARj 9359252923 Zc,N Ai 17179869176 [],N Ai Asj [],N ARj 5589553828 Zc,UCe,UDe,N AKb 1913446393 [BUc],N Ahd 2097123198 [⟨ARj,7,0,[Akb]⟩],N ARj ARj [],N ASd 1210254846 [],N Ahd Ahd [],N 74056608 1115477658 [BTc,Btb,Bob,Bzd,BDd],N 230275622 2389109578 [Btb,BUc,Be],N 2015473024 20910532624 Zc,N 32786720395 401637324838 [⟨Ail,7,0,[ARb]⟩,⟨55891768831,9,0,[Aod]⟩,Bnf,Bkc],N 2223805214084 27241613872529 [],N 79312008465 971572103696 [Bnf,⟨111783537661,1,0,[55891768831]⟩,Bkc],N 1034405231708 12671464088423 [⟨10994965282687,7,0,[AYi]⟩],N 10994965282687 13056521273190 [],N 273032318006 3344645895573 [],N 187532244531 2297269995504 [],N AYi 649604882424 [Bkc],N AMc 1039373907960 [],N AMc 523981887484 [],N Ahd 2852087549 Zc,URb,US,N ARb 1624870393 [Bob,BDd,BUc],N AKb 2315270136 [BUc,Be],N Ahd 2516547838 Zc,UZ,Ulb,N ASd 1595335934 [BUc],N Ahd 1677698558 [],N Ahd 1677698558 [],N AKb 1511622650 [Bzd,BUc],N Ane 1588310813 [BUc],N Ahd 1593813630 [],N Ahd 1593813630 [],N Ane 1027730526 [],N ASd 990208510 [],N Af 348124482 [BTc,Btb,Bob],N Aod 313845381 [Btb],UEf,N ARb 357471486 [Bob],N AKb 363554814 [],UVi,N Aod 150099964 [],R,N Av 54263389 [BR,Bd],N Akb 73119163 Zg,N Ah 119537428 [],N Ah AUf [],N Akb 58901548 [Bd,Br],N Ah AUf ZP,N AA 76987825 [],Ue,UMi,R,N AA 41615041 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d156 : ¬Viable cfg r156 :=
+  close_chunk cfg r156 l156 [r154,r155] (by decide +kernel)
+    (closed_cons d154 (closed_cons d155 (closed_nil _)))
+def r157 : St := ⟨Ab,[23,127,AO,AT,AP,Aa,Ab],0,⟨260469992354741146329338659127172575860359168000,130443611851657387329645302406864888061947213147⟩⟩
+def l157 : List Step := [
+N 544238 7687361 [Bfb,Bh,Bi,Bpb,Ba],R,N 1131540 15983002 [Bi,Bpb,Ba,Bq],N Ak 22620216 [Ba,BR],N Ac AMf [BR,Bo,Bg],N Akb 49761652 [Bo,Bg],N Az 59822057 Zd,Ujd,Upi,N Az Avk Zd,Uic,USd,N Akb 24373054 Zl,Urb,N ACb 21488893 [Ba,BR],N Ac 35651303 [BR,Bg],N Akb 43668388 Zd,UBb,Uh,N Akb 22341966 [],N Ac Ayf [BR],Ued,Ucc,Uyh,Ufb,N ACb 7950890 Zb,Ufb,UM
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d157 : ¬Viable cfg r157 :=
+  close_chunk cfg r157 l157 [r156] (by decide +kernel)
+    (closed_cons d156 (closed_nil _))
+def r158 : St := ⟨Aa,[23,127,AO,AT,AP,Aa],0,⟨496807083806497852953603094343514587136000,248801919276383712221827553242527257135781⟩⟩
+def l158 : List Step := [
+N 267038 3271215 [Bf,Bfb,Bi],R,N AX 5570483 [Bi,Bpb,Ba,Bcb],N Ak 5234430 Zb,N Ac AFd ZL,N Ajb 5898157 [],N ACb 4942445 Zb,N Ac APd ZL,N Ajb Ajb [],N Ac AFd ZL,N Ajb 5898157 [],URh,Ua
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d158 : ¬Viable cfg r158 :=
+  close_chunk cfg r158 l158 [r157] (by decide +kernel)
+    (closed_cons d157 (closed_nil _))
+def r159 : St := ⟨AP,[23,127,AO,AT,AP],0,⟨3790337248279555152539086107967488000,1898222484579988801655801460601714011⟩⟩
+def l159 : List Step := [
+N AP 904468 [Bl,Bf,Bfb],R,N Ab Akf Zdb,N AX 1515498 Ze,Uoc,Uob,N AX 983026 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d159 : ¬Viable cfg r159 :=
+  close_chunk cfg r159 l159 [r158] (by decide +kernel)
+    (closed_cons d158 (closed_nil _))
+def r160 : St := ⟨AT,[23,127,Aj,AO,AT],0,⟨29858341065978345983576113152000,14953345080705425282652855695877⟩⟩
+def l160 : List Step := [
+N AT 547832 [BJ,Boc,Bl,Bf],N 115782 1201238 [Boc,Bl,Bf,Bfb],N 1316941 13663262 [],N 992622 12159619 [Bk,Ba],N An 24881011 [Ba,Bn,Bhc],N Ac AVj [Bn,Bhc,Bg],N Ax 58901983 [Bhc,Bg],N AEb 59821442 [Bg,BRb],N Af ALf [BRb],N Axc 80758945 [],N Axc 62812513 [],Uhd,N AEb 41875009 Zd,UY,Uic,N Ax AGi [Bhc],Uyf,Uyf,UWd,N Ab Arg Zdb,N AX 2375647 [Bh,Bk],N Ae Aug Zu,N An 3173598 [],Upg,N Ae Aji Zu,Udd,N AX 1515498 [],R,N Aa 1048568 [Bf,Bfb],N Ab Ami Zdb,N AX 1761255 Ze,Usg,UTb,N AX 1187823 [],N Ab Awg [Bfb],N AX AX []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d160 : ¬Viable cfg r160 :=
+  close_chunk cfg r160 l160 [r159] (by decide +kernel)
+    (closed_cons d159 (closed_nil _))
+def r161 : St := ⟨AO,[23,127,Aj,AO],1,⟨364481702465555981244825600,182538178941459554958591483⟩⟩
+def l161 : List Step := [
+N 31787 389390 [Bmd,BHb,BJ,Boc,Bl,Buc,Bsc],N 145937 1240464 Zf,N Ab APh [Bh,Bk],N Ae Azf Zu,N An 2665822 [],Ung,R,N AL 547577 [Boc,Bl,Buc,Bf],N AP 793393 [Bl,Buc,Bf],N 187370 2295282 [Bf,Bs],N Ab 4194296 [Bh,Bs,Bnd,Ba],N Ae 6094830 [Bs,Bnd,Ba],N Ap 8191993 Zb,Ufb,N Asd 5605798 Zb,Uhb,Uhb,N Ap 5324795 Zb,Uyb,N Asd 3737198 [],UN,N Ap 2785277 [],N Aic 1086117 [BAc,Bf],N AFc 1681726 Zf,N Ab AXi Ze,N Ae Amg [],Uug,Ubb,Uvg,UO,N Aa 933880 [Buc,Bf],N Aic 1331370 [BAc,Bf],N AFc 2008728 Zf,N Ab 3735544 [Bh,Bk],N Ae Amg [Bk,Ba],N An 6601084 Zb,Unc,Uyb,N An 4316093 Zb,Ui,N Ab APh [Bh,Bk],N Ae AAf Zu,UAf,Ung,Uwg,UV,N Aic 537219 [BAc,Bf],N AFc 607289 Zf,USc,UXb,Uj,N AP 507772 [Bl,Buc,Bsc],N Aa 761849 [Buc,Bsc,Bf],N Aic 1004366 [BAc,Bf],N AFc 1284652 Zf,N Ab 1998844 Ze,Umc,Uxg,UDb,N AZb 897916 Zf,Uwg,UV,N Ab 1015806 [Beb],Uqc,N Aic 537219 [BAc,Bf],UXi,UXb,UL,N AZb 544637 Zf,N Ab Ab [],N Aa 532475 [Buc,Bsc,Bf],N Aic 572255 [BAc,Bf],N AFc 630646 Zf,Uke,UXb,N AZb 544637 Zf,Upb,Uv,N Aic 362039 [],N AZb 323838 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d161 : ¬Viable cfg r161 :=
+  close_chunk cfg r161 l161 [r160] (by decide +kernel)
+    (closed_cons d160 (closed_nil _))
+def r162 : St := ⟨Aj,[23,73,127,Aj],1,⟨39007031513865152102400,19537426837360543182981⟩⟩
+def l162 : List Step := [
+N 7220 88445 [⟨AAb,1,0,[Aj]⟩,BAb,Bgd,BPe,BEd,BBc,BXb,Bve,Bmd,BSc,BHb],R,R,R,N 24965 235606 [BXb,BJ,Boc,Bl,BI],N 353377 2208606 [Bf,Bk],N 1084034 9214289 Zu,N 2324843 19761165 ZX,N Ax 20311028 Zg,Ubf,Uxb,Uog,N AL 323836 [Boc,Bl,BI],N AP 460168 Zeb,N Aa 761849 [BI,Bf],N AC 1410934 Zf,UJd,UYi,N Ab 1015806 [],N AC 541948 Zf,UEb,N Aa 532475 [BI,Bf],N AC 672763 Zf,UTc,UL,N AC 429820 [],N AP 293555 Zeb,N Aa 499708 [BI,BZb],N AC 569980 Zf,UUc,N Abb Abb [],N AC 373757 [],UZi,N AC 457852 [],N AC 270974 [],N AI 123992 [BBc,BHb,BJ],N 27992 264174 [BJ,Boc,Bl],N AL 376828 [Boc,Bl],N AP 571243 [Bl,Bf],N Aa 1048568 Zf,Uyg,Ule,Uv,Uaj,UEb,N AP 341158 Zk,Ubj,Uv,N Aa 425980 [],N AT 133118 [BJ,Boc,Bl],Uzg,UGc,Ucj,N Aa 188414 [],UGc,Uqh,Uwb,Uzg,UGc,Uwb,Uod,N ATc 136952 [BXb,BSc,BJ,Boc,Bl],N Aoc 167893 [Boc,Bl],N AP 190414 Zk,N Aa 303101 [],N Aa 245758 [],N AAc 134427 [BJ,Boc,Bl],Uzg,UGc,N Aa 196606 [],UUb,UGc,Uwb,Uod,Uzg,UGc,N Aa 180222 ZE,N AC 196222 [],Udj,Uej,UGc,Uwb,Uwb,N Aoc 97378 [Bmd,BHb],N ATd 109216 [],N AT 107518 [],N APe 73022 [BTf],N 58417 80323 [],N ATd 86357 [],Ume,N AT 87038 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d162 : ¬Viable cfg r162 :=
+  close_chunk cfg r162 l162 [r37,r153,r161] (by decide +kernel)
+    (closed_cons d37 (closed_cons d153 (closed_cons d161 (closed_nil _))))
+def r163 : St := ⟨Av,[73,127,As,AF,Ay,Av],0,⟨7105737478028843169563418939398357408722910598660096000,3558553498119146893870174520623211635569709800149844339⟩⟩
+def l163 : List Step := [
+N 21041301 257755937 [Bjb,Bw,Bb,BA,Bvb],N 59659580 786760711 [BA,Bvb,Bdb],N 574539807 5960850497 Zc,N Ai AYg [Bof],N AGg 8801072864 [],N Ayb 1090581448 [],N Avb 816441340 [],N 56440429 744308157 [Bdb],ULi,N 46734403 616309939 Zr,N 156831529 1921186230 [],N AK 328701140 [],N Ayb 239162598 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d163 : ¬Viable cfg r163 :=
+  close_chunk cfg r163 l163 [] (by decide +kernel)
+    (closed_nil _)
+def r164 : St := ⟨ABb,[23,73,127,As,Aa,Ay,ABb],0,⟨19154667392366794915374970584655867693906004419805184000,9592658386395158946395864173648845559135891115832882063⟩⟩
+def l164 : List Step := [
+N ABb 146275771 [Br,Bw,Bb,BA,Bc],N AA 178944677 [Bw,Bb,Bvb],N AH 316611958 Zh,N 72899345 961360112 [],Uee,Upd,N AH 209676793 ZM,N Ag 361201654 Za,N Ad 507506904 [],N Ad 268433404 [],N Ag ACg [BA,Bc],N AK 216360244 Za,N Ad ACk [],UVc,N AK 153948635 Za,UMb,N Ad AGd [Bvb],Upd
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d164 : ¬Viable cfg r164 :=
+  close_chunk cfg r164 l164 [] (by decide +kernel)
+    (closed_nil _)
+def r165 : St := ⟨AH,[23,73,127,Aa,AF,Ay,AH],0,⟨19769017270535526460380617876503594390657993606692864000,9900324845518504715932243783090570718094271423454450703⟩⟩
+def l165 : List Step := [
+N AH 150967291 ZM,N Ag ACg Za,UVc,UT
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d165 : ¬Viable cfg r165 :=
+  close_chunk cfg r165 l165 [] (by decide +kernel)
+    (closed_nil _)
+def r166 : St := ⟨Ag,[23,127,As,Aa,AF,Ay,Ag],0,⟨22553164932041262346107868071308172393176032264323072000,11294626176293328416991402057334027939392212972248476687⟩⟩
+def l166 : List Step := [
+N Ag Ayi [BA,Bc],N AK 141466313 Za,UT,UT
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d166 : ¬Viable cfg r166 :=
+  close_chunk cfg r166 l166 [] (by decide +kernel)
+    (closed_nil _)
+def r167 : St := ⟨Ad,[23,73,127,As,AF,Ay,Ad],0,⟨39544973790769214161048592358390858622457937244717056000,19804125162845917929339769509340667216188785370008635919⟩⟩
+def l167 : List Step := [
+UCb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d167 : ¬Viable cfg r167 :=
+  close_chunk cfg r167 l167 [] (by decide +kernel)
+    (closed_nil _)
+def r168 : St := ⟨Ay,[23,73,127,As,Aa,AF,Ay],0,⟨589270524640050975488842169129572107842224128000,295106717237708879619762516729708754372295414769⟩⟩
+def l168 : List Step := [
+N 7665512 108275357 [By,Bq,Bjb,Br,Bw,Bb,BA,Bc],N 135150268 2162404288 [Bvb,BCc,Bdb,BUf,Blf,⟨2064113473,1,0,[127,Ar]⟩,Be],N 1154788814 14146162971 [Bod,⟨2064113473,1,0,[127,Ar]⟩,Be,Bpd,Bx,BJe],N 20280816728 248440004918 [BVf,Bpf,Bed,Bag],N 117699056499 1000441980241 [⟨196023496183,3,0,[AJk]⟩,⟨AKk,15,0,[Ar]⟩],N 294566812678 2503817907763 [⟨1065147564031,17,0,[Ar]⟩],N 1065147564031 3262014414844 [],N AKk 1780793583608 [],N ARh 361853719560 [Bed],N 72169215668 748755612555 [],N AMd 369364369402 [Bag,⟨AKk,15,0,[Ar]⟩],N 94949219803 344190921785 [],N AKk 382787405822 [],N 94949219803 219570070794 [],N 2621302667 27196015169 [Bpd,BFd],N 17376510522 147700339437 [BFd],N 153651522177 1306037938504 [],N AQe 29388300094 [],N 2498139424 35286219364 [Bpd,Bx,BJe,BFd,BVf],N 13096349573 160430282269 [BFd],N 39500031804 483875389599 [⟨AKk,15,0,[Ar]⟩],N AKk 565859643389 [],N 6037409311 85278406517 [BFd,Bpf,Bed],N AQe 122451250393 [Bpf,Bed],N ARh 128592644140 [Bed],N AMd 158912577533 [],N AMd 146027773949 [],N ARh 83734745022 [Bed],N AMd 85898690558 [],N AMd 90193625086 [],N AUg 45809838778 [BFd],N AQe 52654037668 [Bpf],N ARh ARh [],N AQe 41633425133 [BVf],N AJk 29097237714 [],N AJk 26034370586 [],N Azd 19293651193 Zp,N AJ 34091302904 [BFd],N AQe 39184400126 [],Uig,N AUg 12784141054 [],N 281397266 3974736382 [Bdb,BUf,Blf,Be,Bpd],N 3817227445 46761036201 [Bwe,Bhd,BWf],N 34369951862 356588250568 [⟨133143444991,9,0,[Apc]⟩,⟨AMk,5,0,[AIf]⟩],N 133143444991 482644988092 [⟨AMk,5,0,[AIf]⟩],N AMk 738593473366 [⟨Aql,1,0,[AMk]⟩],N Aql 944712582209 [],N AMk 472356291106 [⟨Aql,1,0,[AMk]⟩],N Aql 584004141729 [⟨532573779967,11,0,[Apc]⟩],N 532573779967 565859641214 [],N AUc 86335202601 [Bqf,Brf,Bed],N AZi 157067657735 [Bed],N AMd 184682184700 [],N ASh 91536118419 [Bed],N AMd 98783494142 [],N AMd 90193625086 [],N ALk 44857898945 [],N AQh 4147407100 [Be,⟨ANk,1,0,[AQh]⟩],N Ai Adf [⟨ANk,1,0,[AQh]⟩,Bx],N ANk 7137398264 [Bx,Bof],N AJ 7457472510 [Bof],Ufj,Ufj,N AJ 6125780990 [Bof],Ufj,N ANk 4436761083 Zp,Umd,N AUi 4071292925 Zc,N Ai Adf [Bx,Bwe],N AJ 5859442686 [Bwe],N AIf 5099300869 [],N AIf 5099300869 [],N Ai Anh [Bpd,Bx,Bwe],N Azd 5016349310 Zp,UCi,N AJ 5593104382 [Bwe],N AIf 4830916613 [],N AIf 4830916613 [],N Azd 3472857214 [],N Avb 3151843317 [BUf,Be,Bpd],N AQh 2893539838 Zc,N Ai Aqj [⟨ANk,1,0,[AQh]⟩],N ANk 4436761083 [],N Ai Agi [Bpd],N Azd 3279920702 [],UAg,N AQh 2025477886 [],N AUi 1980628990 [],N 2064113473 2064113473 [],UD,R,R,N AA 120683619 Zcb,N AH 180322042 Zh,Uee,Usf,R,R,N AK 104019348 Za,UOc,R
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d168 : ¬Viable cfg r168 :=
+  close_chunk cfg r168 l168 [r163,r164,r165,r166,r167] (by decide +kernel)
+    (closed_cons d163 (closed_cons d164 (closed_cons d165 (closed_cons d166 (closed_cons d167 (closed_nil _))))))
+def r169 : St := ⟨ABb,[73,At,As,Aa,Ak,ABb],0,⟨21860044326275994509791087742832502259777081035456512000,10947511806899512695333181167347882218187702795324357007⟩⟩
+def l169 : List Step := [
+N ABb 87359140 [Bw,Bb,Bc],N AH 109031932 ZM,N Ag Ayi Za,UT,UOc,UVf,ULb,UA
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d169 : ¬Viable cfg r169 :=
+  close_chunk cfg r169 l169 [] (by decide +kernel)
+    (closed_nil _)
+def r170 : St := ⟨Ag,[At,As,Aa,AF,Ak,Ag],0,⟨25738540639379772343419059439848084219756667413200896000,12889863105607101421767273055639467627904121861437321743⟩⟩
+def l170 : List Step := [
+N Ag AFf Za,Um
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d170 : ¬Viable cfg r170 :=
+  close_chunk cfg r170 l170 [] (by decide +kernel)
+    (closed_nil _)
+def r171 : St := ⟨Ak,[73,At,As,Aa,AF,Ak],0,⟨672498223275479155851888250059574185195208704000,336787170054664911673354703537253057536221318641⟩⟩
+def l171 : List Step := [
+N 5628286 68946503 [By,Bo,Bjb,Bw,Bb,Bc],N 18308741 224282077 [Bo,Bw,Bb,BY,Bc,Bvb],N 77953786 1028015552 [Bvb,BCc],N 158858734 1946019491 [BCc,Bod,BOd],N 408259189 4235689085 [Bod,BOd,Be],N Aqe 6581754703 [BOd,Be],N Ade 9561072391 [Be,Bhd],N 2370217304 24591004529 [Bhd],N AUc 33285861244 [Bqf],N AZi 41607326552 [],N AUc 9361648474 [],N Ai Asj [Bhd],N AUc 10921923220 [],N Ade 4864405251 Zc,N Ai Aoj [],N Ai AWj [],N Aqe 2219428911 [BOd,Be],N Ade 1845119233 [],Ucd,N Ade 1593512065 [],N Apc 1511516159 [BOd],Ugj,N 40304805 531519615 [BY,Bc,BCc,BCd],N 106055442 1498033118 [BCd,BOd],N Ald 1664922703 [BQe,BOd],N ATh 2019742293 [BOd],N Ade 1677381121 [],Ugj,Ugj,N 100911616 1425376576 [BCc,BCd,BE],N Apc 2210389223 [BCd,BE,Be],N Ald 2729381481 [BE,BQe,Be],N AS 5569993122 [BQe,Be],N 1304322221 13532343042 [Be,Bhd],N 3322033668 40694912433 [Bhd],N AUc 66571722488 [Bqf,Brf],N AZi 104018316381 [],N ASh ASh [],N AUc 15602747458 [],N Ai Agj [Bhd],N AUc AUc [],N ATh 3930309328 Zc,UQb,UAb,N AS 2885659087 Zc,URb,Ud,N Ald 1501159814 [BE,BQe],N AS 2147467228 [BQe],N ATh 2183505182 Zc,Un,N ATh 1855979404 [],Uki,N Apc 601355891 [BCd],N Ald 518582481 [],N Ald Ald [],N Ag 468844531 [BY,Bc,BCc],N 76284938 1006007619 [],N 73586880 970426980 [BCc,BE],N Apc 1397746126 Zs,Uki,N AS 1140841964 [],N Apc 503838720 [],N Anb 320994019 [Bc,Bvb],N Ad 536866808 [Bvb,BCd,BE],N Ayb 612256252 Zs,UIe,N Ald Ald [],N AS AS [],N Ayb 325261133 [],N Ad Ang [Bvb,BCc],N Ayb 325261133 [BCc],N Apc 341310100 [],N Apc 325057238 [],N Ayb 200896582 [],N Az 91228637 [Bjb,Bw,Bb,Bc],N ABb 117833260 [Bw,Bb,Bc],N AH 165644666 ZM,N Ag Axj Za,N Ad 360707386 [],UKe,N Ag 155484155 Za,UAc,Uzc,N AH 115322236 ZM,N Ag ALi Za,UAc,UBg,N Ag AYe Za,Une,UX,R,N AH Aki ZM,UVf,ULb,UA,R,Ul
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d171 : ¬Viable cfg r171 :=
+  close_chunk cfg r171 l171 [r169,r170] (by decide +kernel)
+    (closed_cons d169 (closed_cons d170 (closed_nil _)))
+def r172 : St := ⟨Ar,[23,73,127,At,As,Ac,Ar],0,⟨7663305240845710149544322528513348659735647542575104000,3837783842290473147791921229443958634947258397197815247⟩⟩
+def l172 : List Step := [
+N Ar 99548779 [BH,Bw,Bg,BOb,Bb,BY,BA],N AZ 168623432 [Bw,Bg,BOb,Bb,BA,Bvb],N AH 253708920 [Bg,BOb,Bb],N 34030852 512589708 [BOb,Bb,Bdb],N 3358553304 34844990529 [Bx,Bdd],N 15852058193 164465103752 [],N Axd 45809826491 [],N 307027651 4336765570 [BO,⟨Aaj,14,0,[23,At]⟩,Be,BAd,Bx],N Aib 6241075055 [⟨Aaj,14,0,[23,At]⟩,Be,Bx],N Aaj 6992635900 [Be,Bsf,Bx],N Ai Asj [Bsf,Bx],N Abj 13261895669 Zp,N AJ 17045651452 [],N AJ 13050576892 [],N Abj 8198262777 Zp,Uce,N AJ 7723810814 [],N Ai 8724152315 Zp,Uce,Ubg,N Aaj 4460819453 [Be,Bsf,Bx],N Ai AWj [Bsf,Bx],N Abj 6992635898 Zp,N AJ 7990149118 [],Ubg,N Abj 4581382140 Zp,Ude,Umd,N Ai Adf [BAd,Bx],N Ace 5788093805 Zp,UBi,UBi,N Ace 3858729203 [],Umd,N Avb 474675198 [],N Aec 356684230 [],N Ag 468844531 [],N Af 253753387 [BOb,Bb,BA,Bvb],N Aec 356684230 Zr,N AK 565865255 [],N Ag 468844531 Zr,N AK 753100082 [],N AK 299575723 [],N Ayb 229596094 [],N Aec 169747314 Zr,N AK 191395600 [],N Ag Azj Zr,N AK 266289532 [],Uhj,Upd,N AH 121612540 [Bg,BOb,Bb,BY],N Af AOj [BOb,Bb,BY],N Aec 169747314 [BY],N Anb 223476848 [],N Ag Auj [BY],N Anb 292551511 [],N Anb 199097555 [],N Aec 111732409 [BY],Uij,N Ag ALi [BY],N Anb 186907909 [],Uij,N Af 121633855 [BOb,Bb,BY,BA],N Aec 111732409 [BY,BA],N Anb 138149324 Zr,N AK 133144766 [],N AK 99858574 [],N Ag ALi [BY,BA],N Anb 186907909 Zr,N AK 191395600 [],UCg,N Anb 138149324 Zr,Ujj,N AK 112340896 [],N Aec 85948007 [BY,BA],N Anb 89390739 Zr,UF,UF,N Ag AYe [BY,BA],N Anb 130022894 Zr,N AK 128983992 [],N AK 108180122 [],N Anb 101580385 Zr,Ukj,Ulj
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d172 : ¬Viable cfg r172 :=
+  close_chunk cfg r172 l172 [] (by decide +kernel)
+    (closed_nil _)
+def r173 : St := ⟨ABb,[23,73,127,At,As,Ac,ABb],0,⟨30653220963382840598177290114053394638942590170300416000,15351136785940245458671198252936582023140077219356165999⟩⟩
+def l173 : List Step := [
+N ABb 56885022 [Bw,Bg,BOb,Bb],N AH 67096574 [Bg,BOb,Bb],N Af Aig [BOb,Bb],N Aec 60163605 [],Uec,Umj,Ube,N Af 67108334 [BOb,Bb,BA],Umj,N Ag AIh Zr,UF,UF,Unj,Uvb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d173 : ¬Viable cfg r173 :=
+  close_chunk cfg r173 l173 [] (by decide +kernel)
+    (closed_nil _)
+def r174 : St := ⟨Af,[23,73,127,At,As,AF,Af],0,⟨31641910187228222722729399762149205354987865921028096000,15846272484700380586511570230967063545868087042359410279⟩⟩
+def l174 : List Step := [
+N Af ADi [BOb,Bb],Unj,Uvb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d174 : ¬Viable cfg r174 :=
+  close_chunk cfg r174 l174 [] (by decide +kernel)
+    (closed_nil _)
+def r175 : St := ⟨Ag,[23,127,At,As,AF,Ac,Ag],0,⟨36091837771141584012584298397812481243235687205961728000,18074796828400025972819137999042495536648871370826272751⟩⟩
+def l175 : List Step := [
+Ujb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d175 : ¬Viable cfg r175 :=
+  close_chunk cfg r175 l175 [] (by decide +kernel)
+    (closed_nil _)
+def r176 : St := ⟨Ac,[23,73,127,At,As,AF,Ac],0,⟨943009827787362294983126977314687264931971072000,472259450955834504445053582494450347876854968337⟩⟩
+def l176 : List Step := [
+N Ac 51379819 [BLb,BS,By,Bjb,Bw,Bg,BOb,Bb],N 12299513 150669034 [Bjb,Bw,Bg,Bb],N ABb 245824560 [Bw,Bg,Bb,Bvb],N 48233606 636080678 [],N 48221457 635920464 [Bvb],N Ayb 755753810 [],N 40963209 540202318 [],N Ayb 220029590 [],N AH 239031544 Zv,N 46096364 607895800 [],N 39419464 519844181 [],N Af 239073439 [Bb,Bvb],N 39411349 519737164 [],N Ayb 220029590 [],UZd,N AW 92305795 [By,Bzb,Bjb,Bw,Bg,Bb,BA],N 56141884 740371095 [BY,BA,Bvb,BCc,Bdb],N 411504525 5040930431 [⟨2080366303,5,0,[Anb]⟩,Be,Bx],N 2080366303 6371121802 [Be,Bx],N Ai AYg Zp,N AJ 11452547068 [],UDi,N Ai Abl Zp,N AJ 8256487422 [],UCi,N 358324101 3717612547 Zc,Uzd,N Ayb 1023615920 [BCc],N Apc 1625286193 [Bod],N Aqe 1683704691 [],N Apc 942665992 [Bdb],Uoj,ULi,N AWb 170483141 [Bjb,Bw,Bg,Bb,BA,Bvb],N ABb 306772798 [Bw,Bg,Bb,BA,Bvb,Bdb],N 71735322 946009558 [Bdb],Uoj,N 71708453 945655223 [Bvb,Bdb],N Ayb 1588039653 [BO,Bod],N Aib 1744816682 [Bod],N Aqe 2066364848 [],N Aqe 1683704691 [],Uoj,N 56754169 748445603 Zr,N 384821567 3992523757 Zc,UQb,N AK 386951975 [],N Ayb 277428614 [],Ufd,N AH 285160439 Zv,N 67107852 884984798 [Bdb],N Avb 987324412 [],N 53833252 709926010 [],N Af 285210419 [Bb,BA,Bvb],N 53818118 709726430 Zr,N 280910011 2914441363 [BO,Be],N Aib 3892283368 Zc,UQb,UNc,N AK 357826558 [],N Ayb 267862110 [],N Ag Axj Zr,N AK 328701140 [],N AK 178913278 [],Upd,N ABb 111738436 [Bw,Bg,Bb,BA],N AH 165644666 Zv,N Af 253753387 Zh,N 41042402 541246676 [],Urf,N Af AOj [Bb,BA,Bvb],N Ag Azj Zr,N AK 266289532 [],Uhj,Upd,N Ag AFk Zr,UCg,N AK 104019348 [],N AH 109031932 Zv,N Af Aai Zh,UZd,Ueg,N Af 109051042 [Bb,BA],N Ag AFk Zr,UCg,N AK 104019348 [],N Ag AHi Zr,N AK 95697800 [],N AK 74893930 [],R,R,N AH 56612734 [Bg,BOb,Bb],N Af 67108334 [BOb,Bb],Umj,Ube,Unj,Uvb,R,N Aec 38676603 [],R
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d176 : ¬Viable cfg r176 :=
+  close_chunk cfg r176 l176 [r172,r173,r174,r175] (by decide +kernel)
+    (closed_cons d172 (closed_cons d173 (closed_cons d174 (closed_cons d175 (closed_nil _)))))
+def r177 : St := ⟨AW,[73,127,As,Aa,AF,AW],0,⟨1694152758340146554530421236247519810046394368000,848432023176500186887237631532144666966010928049⟩⟩
+def l177 : List Step := [
+N AW 33908251 [By,Bzb,Bjb,Br,Bw],N Ar 47234879 [Bzb,BH,Br,Bw,Bb],N AWb 67816498 [BH,Br,Bw,Bb,BY,BA,Bc],N AZ 94469754 [Br,Bw,Bb,BA,Bc],N AA 108199107 Zcb,N AH 150967291 Zh,N Ag Axj [],Ueg,N AH 127902844 ZM,N Ag Ark Za,N Ad 218102140 [],UR,N Ag 124387324 [BA,Bc],N AK 112340896 Za,Uzc,Uzc,N AK 83215478 Za,UE,UCc,N AA 62422561 Zcb,N AH AUh [Bb,BY],N Ag AJd [BY],N Anb 113770032 [],N Anb 85327523 [],N Ag AIh [BY],N Anb 81264308 [],N AH AUh [Bb,BY,Bc],N Ag AYf [BY,Bc],N Anb 101580385 Za,ULb,Uld,N Anb 81264308 Za,Um,Uo,N Ag Abh [BY,BA,Bc],N Anb 77201092 [BA,Bc],UF,Uo,UF,Ue,N Anb Anb [],UF,Ueb,N AZ 61964032 [Br,Bw,Bb],N AA 60341809 Zcb,N AH AUh Zh,Uec,UQd,N AH AUh ZM,UPd,UX,Ue,N Ag ADh [BA,Bc],UF,Ue,N AA 41615041 Zcb,N AH 46128894 Zh,UFb,Uqb,N AH 52419198 Zh,N Ag 57409534 [],UFb,N AWb 40501519 [Bjb,Br,Bw,Bb],N ABb 40632158 [Br,Bw,Bb],Uu,UDg,Udb,UB,Uu,N AH 39838590 Zh,UB,UB,N ABb ABb [],Uu,Uoe
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d177 : ¬Viable cfg r177 :=
+  close_chunk cfg r177 l177 [] (by decide +kernel)
+    (closed_nil _)
+def r178 : St := ⟨AF,[23,73,127,At,As,Aa,AF],0,⟨224832778557843243114210756315920203776000,112596313150922890877831590399011019525647⟩⟩
+def l178 : List Step := [
+N 1953129 27587947 [Bp,Bi,Ba,BLb,BS,By,Bq],R,R,R,N Abc 39331828 [By,Bq,Bjb,Bw,Bb],N Ar 61456134 [Bq,BH,Bw,Bb],N Av 91192640 [BH,Bw,Bb,BY],N 19152412 198706274 [Bw,Bb,Bvb],N 44632971 504910483 [],N 38336681 397743065 [],N Ayb 162630566 [],N AH 121612540 [Bb,BY],N Ag ACh [BY],N Anb 247856141 [],N Anb 150338970 [],N Ag AYe [BY],N Anb 150338970 [],N Anb 97517170 [],N AZ 94469754 [Bw,Bb,Bc],N AH 115322236 ZM,N Ag 155484155 Za,UAc,UBg,N Ag AYe Za,Une,UX,N AH AUh [Bb,BY,Bc],N Ag AVg [BY,Bc],N Anb 93453954 Za,UCc,UE,N Anb 77201092 Za,Uo,Ue,N Ag ADh [BY,Bc],N Anb 73137877 Za,Ue,Ul,N Av 43712174 [Bjb,Bw,Bb],N ABb 46726982 Zcb,N AH 52419198 Zh,Uvb,UFb,N AH 46128894 Zh,UFb,Udb,N ABb 40632158 Zcb,UDg,Uqb,UB,N AH 39838590 Zh,UB,UCf,R,N Ar 36568939 [Bq,BH,Br,Bw,BOb],N Av 41451199 [BH,Bw,Bb],N AZ 49774386 Zcb,N AH 54515966 Zh,UIb,Uef,UDg,Uqb,UB,N AZ 43679563 [Br,Bw,BOb,Bb],N AA 39534289 [Bw,BOb,Bb],N AH 39838590 [BOb,Bb],Uqd,UB,Uqd,UCf,N AH 46128894 [BOb,Bb],Uqd,Ucb,Uqd,Udb,Uu,N AH 37741822 [BOb],Uqd,Uqd,N Av 30146327 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d178 : ¬Viable cfg r178 :=
+  close_chunk cfg r178 l178 [r168,r171,r176,r177] (by decide +kernel)
+    (closed_cons d168 (closed_cons d171 (closed_cons d176 (closed_cons d177 (closed_nil _)))))
+def r179 : St := ⟨AAd,[73,127,As,Ajc,Ac,AAd],0,⟨29803566281146464790727169803842772885976869032317646012416000,14925628230127920149912030569538549075086520247433020614862099⟩⟩
+def l179 : List Step := [
+N AAd 81264482 [Bw,Bg,Bb,BA],N AH 102741628 Zv,Upj,UZc,UBc,N Af ATi [Bb,BA],N Ag ADg Zr,N AK 128983992 [],Ukj,N Ag AJd Zr,Ulj,Uqj
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d179 : ¬Viable cfg r179 :=
+  close_chunk cfg r179 l179 [] (by decide +kernel)
+    (closed_nil _)
+def r180 : St := ⟨AH,[31,73,127,Ajc,Ab,Ac,AH],0,⟨30759397079394232639915666173366534332228376382206621253632000,15404308380344190092588475731069003667579718208757251018743341⟩⟩
+def l180 : List Step := [
+N AH 96451324 Zv,N Af 121633855 Zh,N Ag ALi [],UJb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d180 : ¬Viable cfg r180 :=
+  close_chunk cfg r180 l180 [] (by decide +kernel)
+    (closed_nil _)
+def r181 : St := ⟨Af,[31,73,127,As,Ajc,Ab,Af],0,⟨30764788271184014523507541386703781085978478409860830461952000,15407008289680139908379202102203800676487069238127766796076181⟩⟩
+def l181 : List Step := [
+N Af APj [Bb,BA],N Ag AYe Zr,N AK 108180122 [],Ulj
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d181 : ¬Viable cfg r181 :=
+  close_chunk cfg r181 l181 [] (by decide +kernel)
+    (closed_nil _)
+def r182 : St := ⟨Ag,[31,127,As,Ajc,Ab,Ac,Ag],0,⟨35091362714102888686572490656728758537371582799015770587136000,17573757162027555544937685229357486775892995947521406075282989⟩⟩
+def l182 : List Step := [
+N Ag AYf Zr,N AK 83215478 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d182 : ¬Viable cfg r182 :=
+  close_chunk cfg r182 l182 [] (by decide +kernel)
+    (closed_nil _)
+def r183 : St := ⟨Ac,[31,73,127,As,Ajc,Ab,Ac],0,⟨916869352003721699298505669599788052738440077246464000,459168254413233978014688968502892671318202273897241043⟩⟩
+def l183 : List Step := [
+N 5536831 78207737 [Bxe,Bd,BYd,BVc,Bqd,Bw,Bg,Bb,BA],N AJf 108671546 [Bd,Bg,Bb],N 16816533 206002529 Zv,N 33712339 444581470 [Bb,⟨275033047,3,0,[73,Ajc]⟩,Bdb],N 282912241 3465674952 [BO,⟨1913928607,5,0,[127,Ajc]⟩,Be],N Aib 4831800043 [⟨1913928607,5,0,[127,Ajc]⟩,Be,Bx],N 1913928607 5143683130 Zc,N Ai AVk [],N Ai AJg Zp,N AJ 7457472510 [],Ude,N 1913928607 3229754524 Zc,Usb,N Ai AVh Zp,Ude,N 275033047 378170439 [],N Avb 379740158 [],Urj,Upj,UZc,UBc,N Ah 119537428 [BYd,BVc,Bw,Bg,Bb,BA],N Aee 144168645 [Bw,Bg,Bb,BA],N AH 224354168 Zv,N 36838505 485807784 [Bb,Bdb],N 982853953 12039960924 [BO,Be,⟨3737435263,7,0,[Aee]⟩,Bx,Bdd],N 11612347551 142251257499 [⟨118663569631,5,0,[127,Aee]⟩],N 118663569631 118663569631 [],N Ai 26306674675 [⟨3737435263,7,0,[Aee]⟩,Bx,Bdd],N 3737435263 49287427530 [Bx,Bdd],N 20178883400 285026728025 [],N Axd 72443446544 [],N AJ 44212158453 [],N Axd 27698964855 [],N 3737435263 16818458683 [Bx,Bdd],N AJ 24769462265 [],N Axd 15980172031 [],N AJ 15447621628 [],N Axd 10653448021 [],N Avb 417714174 [],N Ag 432963572 [],N Af 224393491 [Bb,BA,Bvb],N Ag 432963572 Zr,N AK 690688473 [],N AK 253807210 [],N Ayb 191330078 [],N Ag ACg Zr,N AK 228842566 [],Ujj,N Atd 145133563 [Bw,Bg,Bb],N AH 209676793 Zv,N Af 411038545 [Bb,⟨275033047,3,0,[73,Ajc]⟩],N 234763411 2875851784 [BO,Be],N Aib 3690958366 Zc,Usb,UAb,N 275033047 360980873 [],Urj,N Af Aik [Bb,Bvb],Urj,N Ayb 181763574 [],UZc,N AH 165644666 Zv,N Af 239073439 Zh,N Ag 432963572 [BWc],N Apd 455081982 [],UZd,N Af AOj [Bb,BA,Bvb],N Ag Auj Zr,N AK 253807210 [],Uhj,Upd,N Ag ALi Zr,UCg,N AK 112340896 [],N Aee 83946299 [Bw,Bg,Bb,BA],N AH 109031932 Zv,N Af Aai Zh,UZc,N Ag Ayi [],N Af 109051042 [Bb,BA],N Ag Ayi Zr,Ujj,N AK 95697800 [],N Ag AJd Zr,Ukj,Uqj,N Atd 86676988 [Bw,Bg,Bb],N AH 102741628 Zv,Upj,UZc,UBc,N Af ATi Zh,UBc,Utb,R,R,R,R,Uqj
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d183 : ¬Viable cfg r183 :=
+  close_chunk cfg r183 l183 [r179,r180,r181,r182] (by decide +kernel)
+    (closed_cons d179 (closed_cons d180 (closed_cons d181 (closed_cons d182 (closed_nil _)))))
+def r184 : St := ⟨Ab,[31,73,127,As,Aa,Ajc,Ab],0,⟨218600355914857619939409191773873523876954112000,109475104115407415976385161689097502597758293133⟩⟩
+def l184 : List Step := [
+N 2386468 33708860 [Ba,Bwb,Bxe,Bd,BYd,BVc,Bqd,Br,Bw],R,N ADb 43679405 [BKc,Bd,Bw,Bb],N Aed 52821603 [Bd,Bw,Bb],N Ah AUf [Bw,Bb,BA],N AH Aki Zh,Utb,N Ag AFf Zr,UF,UF,N AH 58709502 Zh,N Ag 66977790 [],N Ag 57409534 [],N Ah 51380122 Zcb,N AH 58709502 Zh,N Ag 66977790 [],Ujb,N AH 44032126 Zh,Udb,Uqb,N AJf 34531145 [Bd,Br],N Ah Aoi [Br,Bb],Usi,Uqb,Uu,N Ah Aoi [BYd,BVc,Br,Bw,Bb],N Aee 34673471 [Br,Bw],Uu,N AH 35645054 [],N Atd 34267646 [Bw],N AH 35645054 [],N AA 35372785 [Bw],Uoe,UDg,UB,UB,N Aee Aee [],N Atd Atd [],N AAd AAd [],Uu,Uoe
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d184 : ¬Viable cfg r184 :=
+  close_chunk cfg r184 l184 [r183] (by decide +kernel)
+    (closed_cons d183 (closed_nil _))
+def r185 : St := ⟨Ajc,[31,73,127,As,Aa,Ajc],0,⟨416947089986529579047029861018893287424000,208807588430396740671397844480403867724659⟩⟩
+def l185 : List Step := [
+N Ajc 5327587 [Bf,BZd,Ba],R,N 1704597 14489074 Zb,N Ac Aij [],Uyb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d185 : ¬Viable cfg r185 :=
+  close_chunk cfg r185 l185 [r184] (by decide +kernel)
+    (closed_cons d184 (closed_nil _))
+def r186 : St := ⟨ANb,[73,127,At,As,Aa,Ab,ANb],0,⟨338896742438036739956857070896163368917270528000,169719687652335026841522606123382602966261394929⟩⟩
+def l186 : List Step := [
+N 852693 12044288 [Bh,Bp,Ba,BLb],N 4564591 64474847 [BLb,Bye,Br,Bw,Bb],N 37308750 492009140 [Bb,Bc,Bvb,Btf,⟨426384823,3,0,[73,ANb]⟩],N 1480825006 18140106323 [BT,Be,Bwe],N 4770158969 58434447370 [],N 4770128654 67378067237 [],N AIf 23081046042 [],N 84018870 1107998847 [Bvb,Btf,⟨426384823,3,0,[73,ANb]⟩,BE,Bwc],N 186258728 2281669418 [Btf,BE,Bod,BT,Be],N Acj 3878349621 [BE,Bod,BT,Be],N 1203210789 12483311935 [Bod,BT,Be],N 69165641465 717593530199 [],N 2736375292 28389893654 [BFd],N AQe 30612812598 [],N 2736365317 33520475133 [BFd],N AQe 39184400126 [],N Aqe 5510306263 ZC,N Alb 7381953916 Zc,N Ai Alk [],UCe,N Alb 4563389693 Zc,UZf,UQb,N AS 2885659087 [Bod,BT,Be],N Aqe 3750069539 ZC,N Alb 4563389693 Zc,UZf,UQb,N Alb 3221216254 Zc,Usb,UNc,N Aqe 2219428911 ZC,Uy,UZ,Un,Uy,UD,UD,N Acj 1495267324 [BE,Bwc],N AS 1946142175 [Bwc],N AOc 2105010293 [],N AOc 1530916577 [],N 426384823 1225856365 Zs,Ucf,N AS 1342167017 [Bwc],N AOc 1416097833 [],N AOc 1071641604 [],N Ayb 526157716 [Btf],N Acj 584088798 [],N Acj 490634590 [],N 426384823 426384823 [],N Abg 80312206 [Br,Bw,Bb,BA,Bc],N AA ADk Zcb,N AH 109031932 Zh,N Ag Ayi [],Utb,N AH 96451324 ZM,N Ag 124387324 Za,UBg,UCc,N Ag AYf [BA,Bc],N AK 87376252 Za,UE,Uld,N AK 70733156 Za,Ul,Um,N AA 64503313 Zcb,N AH AUh Zh,Uec,UYc,N AH AUh ZM,UPd,UE,Uo,N Ag Abh [BA,Bc],UF,Ue,N Ay 18674104 [Ba,Bd],N Ac Ack [Bd,Bye],N Ah ALg [Bye],N Abg 29204438 [],N Abg 26283994 [],UG,N Ac Ahg [BLb],N Abc 16902934 Zg,UI,Usj
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d186 : ¬Viable cfg r186 :=
+  close_chunk cfg r186 l186 [] (by decide +kernel)
+    (closed_nil _)
+def r187 : St := ⟨Ab,[23,31,73,127,At,As,Aa,Ab],0,⟨464170897667805405139015754974803001344000,232457376552791324663677997076311140314639⟩⟩
+def l187 : List Step := [
+N Ab 6422515 [BZd,BMb,Bh,Bp,Bi,Ba,BLb,Bpc],N 1245830 15261417 [Bp,Ba,BS,Bq],N Ay 29649236 [Ba,Bq,Bd],N 5473085 67045291 [Bd,Bw,Bg],N Ah 104857393 [Bw,Bg],N AH 134193148 Zd,Uie,Uid,N AH Aki Zd,UYf,N Af Ath [],N Av 30146327 Zg,N Ah AHe [Bw],N AH 37741822 [],N Ah Ayj [Bw],Uoe,N Ac Ayf [BS,Bd],N AW 24489292 [Bzb,Bd],N AWb 27314978 Zg,N Ah Ayj [Bw,Bg],Uoe,UP,UMc,UWb,N AW 15070334 [Bzb],Utj,Ubc,R,N Ae Adk [Bp,Bi,Ba,BLb,Bpc,BS,Bwb],N Ay 14087482 [Bi,Ba,Bpc,Bwb,Bq],Uuj,N Ac Ayf [Bxe],N AJf 20312438 [],Uvj,Uwj,N Ac AOh [Bpc,Bxe],Uxj,N AJf AJf [],N Atc 12314933 [],N ADb 12697501 [],Ub,N Ak Ask [Ba,Bwb],N Ac Atj [],N ADb 10158001 [],N Ac AOd [BLb,Bpc,BS],Usj,N Atc 10141710 [],N AW 11302750 [],N Abc 10076749 [Bwb],N ADb 8634301 [],N Atc 8330690 [],N AW 9418958 [Bwb],Uyj,N ADb 9142201 [],N Ay 7535164 [Bi,Ba,Bpc],Uyh,UM,N Ac Aif [Bpc],N Atc 6157466 [],Urd,Ujg,UEc,N Ac Aie [BLb,Bpc],Uzj,Urd,N Abc 5851015 [],Urd
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d187 : ¬Viable cfg r187 :=
+  close_chunk cfg r187 l187 [r186] (by decide +kernel)
+    (closed_cons d186 (closed_nil _))
+def r188 : St := ⟨AUd,[23,At,As,Aa,AUd],0,⟨508892746584415211648400371534398488576000,254854178150366128109235545412075294188097⟩⟩
+def l188 : List Step := [
+N AUd 3843981 [BRe,Bp],N Aih 5676154 [Bp,Ba],N Ay 7043740 Zb,USb,Uhb,N Ay 4259006 Zb,UN
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d188 : ¬Viable cfg r188 :=
+  close_chunk cfg r188 l188 [] (by decide +kernel)
+    (closed_nil _)
+def r189 : St := ⟨ANb,[73,127,At,As,Aa,ANb],0,⟨646394238353799323953355924408270585856000,323715231642850245841538329432891914097167⟩⟩
+def l189 : List Step := [
+N ANb 3924346 Zz,N Ay 4422814 Zb,Ui
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d189 : ¬Viable cfg r189 :=
+  close_chunk cfg r189 l189 [] (by decide +kernel)
+    (closed_nil _)
+def r190 : St := ⟨Ay,[23,31,73,127,As,Aa,Ay],0,⟨2320401196446773309479122704800797425664000,1162061646686600484423225412499689918024719⟩⟩
+def l190 : List Step := [
+N Ay 3276158 Zi,Ua
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d190 : ¬Viable cfg r190 :=
+  close_chunk cfg r190 l190 [] (by decide +kernel)
+    (closed_nil _)
+def r191 : St := ⟨Aa,[23,31,73,127,At,As,Aa],0,⟨885335727058039484289199361753088000,443378105031769478670419058790912497⟩⟩
+def l191 : List Step := [
+N 224730 3174311 [BIb,Bae,BZb,BLc,Bf,BZd,BMb,Bp,Bi],R,N 592108 6143120 [Bp,Ba],N Ay 8026588 Zb,Ufb,Ux,N 470981 5769517 [Bf,Bp,BG,Ba,BLb],N 4632380 65432367 [BLb,Bwb,Bxe,Bd,Brd,BVc,Bqd,Br,Bw],N 42377533 558853716 [Bc,BWc],N 114993627 1624284981 [BWc,BE,⟨Ajl,3,0,[31,Abc]⟩],N Apd 2697986037 [BE,Be],N AS 4060055227 Zc,UQb,UZ,N AS 2046804701 [⟨Ajl,3,0,[31,Abc]⟩],N Ajl 1854121917 [],N Ajl Ajl [],N Apd 650117117 [],N 10774004 131981549 [BKc,Bd,Bw,BA],N 31960989 421485542 [Bw,BA],N 675510551 8275004249 [Be,Bx,⟨Akl,7,0,[127,Abb]⟩],N Ai 14361296888 [Bx,⟨Akl,7,0,[127,Abb]⟩],Uig,N Akl 13974405374 [],Uce,N Akl Akl [],N AK 690688473 [],N 30110290 397079449 [Bw,BA],N 293819016 3599282946 [BSe,Be],N Adg 3354172010 Zc,Usb,N Ai Are Zp,Uwf,N AK 628276864 [],N AH 194999417 [],N AK 133144766 [],N AJf 80234132 [Bd,Br,Bc],N Ah 134217464 ZP,N AA 164379412 [],UR,N AA ADk [],Um,N Ah AEk [Brd,BVc,Br,Bw,BA,Bc],N ABd 118064609 [Br,Bw,BA,Bc],N AA 133168132 [Bw],N AH 224354168 [],N AH 165644666 Za,UKe,N AK 108180122 Za,Une,UBg,N Atd 98771452 [Bw,Bc],N AH 127902844 Za,UR,UNd,N AA 101956850 [Bw],N AH 127902844 [],N AH 115322236 Za,Ukc,N AK 83215478 Za,Um,UX,N ABd 73631692 [Br,Bw,BA,Bc],N AA 76987825 [Bw],N AH 96451324 [],N AH 90161020 Za,UX,UF,Ue,N Atd 68535293 [Bw,Bc],N AH Aki Za,Um,Ueb,N AAd 69074809 [Br,Bw,BA,Bc],N AA 64503313 [Bw],N AH Aki [],N AH Aki Za,Um,UF,Ueb,N AA 66584066 [Bw],N AH AUh [],N AH AUh Za,Uo,N Ay 7043740 ZR,N AY 8596457 [Ba,Bwb],UNb,Uyj,UBd,N AY 6662254 [Ba,BLb],N Ac ATf [BLb],Uzj,Usd,N Ac APf [BLb],Usd,Usd,R,R,R,R,R,Ua
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d191 : ¬Viable cfg r191 :=
+  close_chunk cfg r191 l191 [r178,r185,r187,r188,r189,r190] (by decide +kernel)
+    (closed_cons d178 (closed_cons d185 (closed_cons d187 (closed_cons d188 (closed_cons d189 (closed_cons d190 (closed_nil _)))))))
+def r192 : St := ⟨Ajc,[31,73,127,As,Ajc],0,⟨3181053848163830406547774208212992000,1593087627548403084369523727448511629⟩⟩
+def l192 : List Step := [
+N Ajc 1089064 [Bf,BZd],N Ab Ami [BZd,Bh],N AUd 1329226 [Bh,BRe],N Ae ASf [BRe],N Aih 1508851 [],N Aih 1365151 [],URc,N AUd AUd []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d192 : ¬Viable cfg r192 :=
+  close_chunk cfg r192 l192 [] (by decide +kernel)
+    (closed_nil _)
+def r193 : St := ⟨Ab,[23,31,73,127,At,As,Ab],0,⟨3541342908232157937156797447012352000,1773522568323971928677419086421185009⟩⟩
+def l193 : List Step := [
+N Ab Asg [BZd,BMb,Bh],N AUd 1221451 [Bh,BRe],N Ae AFe [BRe],N Aih 1293301 [],N Aih 1221451 [],N ANb 1368958 Ze,UDb,UDb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d193 : ¬Viable cfg r193 :=
+  close_chunk cfg r193 l193 [] (by decide +kernel)
+    (closed_nil _)
+def r194 : St := ⟨As,[23,31,73,127,At,As],0,⟨6754575554336849092782587904000,3382732298004665247617085845007⟩⟩
+def l194 : List Step := [
+N 82786 1014128 [BJ,Bl,BI,BIb,Bae,BZb,BLc,Bf,BZd,BMb],N 682912 8365672 [Bp,BLb],N Ay ASj [],N Abc 7476297 [],R,N 185515 2272558 [BIb,Bae,BLc,Bf,BMb],N 688412 8433047 [Bp,Bi,BLb,BS,By],N Ay ASj [Bi,By],N Ak 14768570 ZB,N Ar 17268665 Zx,UEg,N Ar 12189646 [],N Ak 9160252 ZB,N Ar 9650136 [],N Abc 7801354 [],Ukb,Upe,N 380300 3232550 [Bf,Bp],N 1384760 14366885 Zz,N 2935978 30460771 Zg,N Ah AHe [Bw],N AH 37741822 [],Uqe,N Ajc 3149457 Zf,N 735484 9009679 Ze,N 2463238 30174665 [Bxe,BYd],N AJf 28437414 [],N Aee Aee [],N Ab 4194296 [BMb,Bh,Bp,Bi],N ANb 5840888 [Bh,Bp,BLb],N Ae Adk [Bp,BLb],N Ay 16380793 [],N Abc 10401806 [],N Ay 7043740 [],Usd,N Ae 5636079 [Bp,Bi,BLb],N Ay 6552317 [Bi,Bpc],UXc,Urd,N Ak 5421374 [],Usd,N Ay 4422814 Zi,UKb,Ulf,N ANb 2509756 [],N AF 1476089 [BZb,BLc,Bdc,Bf],N Abb 1746155 [Bdc,Bf],N Auc 2729967 [Bf,Bp],N Ab 6422515 [Bh,Bp,BG,BLb],N Ae AIk [Bp,BG,BLb],N Ay 20967416 [BG],N AY 38898969 [Bw],N AH 39838590 [],N AY 18482383 [BLb],N Abc 20803612 [],Usj,N Ay 8026588 [BG],N AY 9885925 [],N AY 7306988 [BLb],Uzj,Usd,UHc,N Ab 3276793 [Bh,Bp],N Ae 4194292 [Bp,BG],N Ay 4586622 [BG],Ubi,N AY 4298228 [],Uqe,N Ajc 1707182 [Bdc,Bf],N Auc 2507760 Zf,N Ab 5930996 Ze,N Ae Adk [],N Ab 3047417 Ze,UAj,N Auc 2031604 Zf,N Ab AXi [Bh,Bp,Bi],N Ae 4259827 [Bp,Bi],N Ay 4750430 Zi,N Ak 4299710 [],UKb,N Ay 3439966 Zi,Ua,Ua,UJd,N Ae 2818039 Zz,Utd,N Acg 905507 Zf,Uxg,UDb,N Abb 1074557 Zf,Uyg,Uoc,R,R,N AUd 718501 [],N ANb 867006 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d194 : ¬Viable cfg r194 :=
+  close_chunk cfg r194 l194 [r191,r192,r193] (by decide +kernel)
+    (closed_cons d191 (closed_cons d192 (closed_cons d193 (closed_nil _))))
+def r195 : St := ⟨Ae,[At,Am,AI,AL,AF,Ae],0,⟨100553257173031759671603202547208711496388321476608000,50357160673377119889886488298043234751571698750348189⟩⟩
+def l195 : List Step := [
+N Ae 7012331 Zab,N Aw 9048004 [Bp,Bt,By],N Ay 12940826 [Bt,By],N AB 16316069 ZB,N Ar AOk Zx,N AZ 20316076 [],UFg,N AB 10976264 ZB,UBj,UGg,N Ay 9009436 ZB,UGg
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d195 : ¬Viable cfg r195 :=
+  close_chunk cfg r195 l195 [] (by decide +kernel)
+    (closed_nil _)
+def r196 : St := ⟨Ab,[At,Am,AI,AL,AF,Ab],0,⟨95895241702571072400806430969305658443169792000,48024468180448209032548509543964258808467983393⟩⟩
+def l196 : List Step := [
+N Ab 4456439 [Bm,Bh,BB,Bp],N Al 7011488 [Bh,Bj,BB,Bp],N 1214859 14882022 [Bj,BB,Bp,By,BD],N 2888136 35379666 [By,BD,Bjb],N Ar 54345506 [BD,BH],N AR 107389460 [BH,BY],N 17755629 217506455 [],N Anb 117833247 [],N AZ 80248500 [],N AR 51024826 [Bjb],N ABb 56885022 [],N ABb 36568942 [],N 2488946 30489588 [Bp,Bt,By],N 49426712 651814764 [],N 5233013 64104409 [By,Bjb],N 14697407 180043235 [BH,BY],N 153572529 2169211972 [⟨APk,7,0,[AB]⟩,BT,Be],N APk 2468176355 ZC,UCj,UAd,UZ,Uy,UD,UD,N Anb 235666495 [],N ABb 81264317 [],N Ar 43679566 Zx,N AZ 55869209 [],N Ay 29649236 [By,BD],N Ar 40124252 [BD,BH],N AR 59331193 Zx,N AZ 80248500 [],N AZ 49774386 [],N AR 36192028 [Bjb],N ABb 36568942 [],N Ar 17268665 [BD,BH],N AR 21952541 Zx,N AZ 21331879 [],UDj,N AR 16612734 [],N Ao 9436018 [BB,Bp,By],N Aw 13794497 [Bp,Bt,By],N Ay 24734998 [Bt,By,Bd],N AB 44795027 [By,Bd,Bjb],N Ar 76693192 [BH,Bd,BY],N AZ 122912261 Zg,N 23728648 312921545 [],N Ah 119537428 [BY],Uij,N Anb 77201092 [],N Ah AKg [Bjb],N ABb 60948238 [],N ABb 44695374 [],N Ar 32505724 [BH,Bd],N AZ 40632152 Zg,N Ah AMg [],Uwc,UVb,N AB 18096004 [By,Bd],N Ar 23363488 [BH,Bd],N AZ 24379291 Zg,UVb,Ujc,UG,N Ar 16252862 Zx,N AZ AZ [],N Ay 14087482 [By,BD],N Ar 15237058 ZF,N AR 17206046 [BH,Bd],N AZ 18284468 Zg,Us,Us,N AR 14239486 [],N Ar 9650136 ZF,Uud,N Aw 9048004 [Bp,Bt,By],N Ay 12940826 [Bt,By],N AB 16316069 ZB,N Ar AOk [BH,Bd],N AZ 20316076 Zg,UH,Uxb,UFg,N AB 10976264 ZB,UBj,UGg,N Ay 9009436 ZB,UGg,R,N Aw 5488133 [Bp,Bt],N Ay 6552317 Zn,UEj,N AB 5339804 [],N Ay 5241854 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d196 : ¬Viable cfg r196 :=
+  close_chunk cfg r196 l196 [r195] (by decide +kernel)
+    (closed_cons d195 (closed_nil _))
+def r197 : St := ⟨AF,[At,Am,AI,AL,AF],0,⟨182905658154623169709790098131762806784000,91599578437856000687693018411603298972639⟩⟩
+def l197 : List Step := [
+N AF 2158583 [Bz,Bdc,Bf,Bm],N 1215379 12609556 [BB,Bp,By,BD],N 2491129 25845463 [Bp,Bt,By],N 50301922 569040492 [],N 5242671 54392711 [By,Bjb],N 14773843 153278620 [BH,BY],N 162349193 1988777614 [⟨APk,7,0,[AB]⟩],N APk 2316288580 Zc,Un,N Anb 199097555 [],N ABb 62979846 [],N Ar 36568939 Zx,N AZ 46726975 [],N Ay 24734998 [By,BD],N Ar 32505724 [BD,BH],N AR 51024826 Zx,N AZ 73137874 [],N AZ 40632152 [],N AR ARk [],N Ar ATj ZF,N AR 16612734 Zx,UEg,Ure,N Auc 3841001 [Bf,Bm,BB,Bp],N 1312814 16081971 [BB,Bp,BD],N 2938079 35991467 [Bt,Bd],N 7711494 94465801 Zg,N Ah 174063273 [],N Ah Arj [],N 2630348 32221763 [BD,Bd],N AR 46871642 Zg,N Ah AWh [],Uwc,N AR 18392670 Zg,UG,N Al 6094097 Zib,N Ao 8387572 Zab,N Aw 12756202 [Bp,Bt],N Ay 24734998 Zn,N AB 44795027 [],N AB 17206037 [],N Ay ASj ZF,Use,N Aw 8158036 [Bp,Bt],N Ay ASj Zn,N AB 14536134 [],UHg,N Ay 7535164 [],N Aw 4449838 Zz,N Ay 5569469 Zn,Ute,N Ay 4259006 [],R,N Al 2817700 Zib,N Ao 3014283 Zab,N Aw 3263214 Zz,N Ay 3603774 [],Uue,UIg,Uve,Utd
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d197 : ¬Viable cfg r197 :=
+  close_chunk cfg r197 l197 [r196] (by decide +kernel)
+    (closed_cons d196 (closed_nil _))
+def r198 : St := ⟨AL,[31,At,Am,AI,AL],0,⟨720237124159774956329503599624192000,360697845008903295075400445013421089⟩⟩
+def l198 : List Step := [
+N 116607 1209797 [Bl,BIb,Bz,Bf,Bm],N 1056753 12945224 [BB,Bp,Ba,Bwb,BD],N Aw 24622437 [Bp,Ba,Bt,Bwb,Brd],N 6974164 85433509 [Bwb,Bc],N 49186808 556425765 [],UE,N Ac Auk [Bt,Brd,Bg],N 13187670 161548957 [Brd,Bg],N 37598388 390083275 [],N Af 268433336 [BWc],N Apd 276299774 [],N ABd 43163405 Zd,UY,UY,N AB 40345190 [Bwb,Brd],N ADb 54345306 [BKc],N Aed 80248204 [],N ABd 38085358 [],N ADb 26410803 [BKc],N Aed 29458201 [],UFj,N Ay 22277879 [Ba,Bwb,BD],N Ac AMf [BD,Bg],N AR 55178009 Zd,URd,Uk,N ADb 23363402 [BD,BKc],N AR ARk [BKc],N Aed 37584601 [],N Aed 25395001 [],N AR 27292348 [],N Ac 17039225 ZF,N AR 20172605 [],N ADb 11681701 ZF,Use,Ure,R,N Aq 2227943 Zm,N Au 3735074 [Bf,BB,Bp],N 1057521 12954632 [BB,Bp,BD],N Aw 24622437 [Bp,Bt,Bd,Brd],N 7007772 85845207 [Bd,Bqd],N Ah ABk [],N AAd 93454154 [],N AB 40345190 [Bd,Brd,Bqd],N Ah AMg [Brd],N ABd 50780477 [],N ABd 38085358 [],N AAd AAd [],N Ah AWd [Brd],UFj,UFj,N Ay 22277879 [BD,Bd],N AR 27292348 Zg,Uxc,UWb,Ure,N Aw 4004854 Zz,N Ay 4914238 Zn,Uhc,UGj,N Ab 4456439 [Bh,BB,Bp],N Ae ATg Zab,N Aw 8158036 [Bp,Bt],N Ay ASj Zn,UJg,N AB 9492986 [],N Ay 8026588 [],N Aw 5043149 [Bp,Bt],N Ay 6060893 Zn,UIc,Uhc,N Ay 4914238 [],N Ab Arg Zo,N Al Aii [Bh,Bj],N Ae Azf Zib,N Ao 2752171 Zab,UIg,Utd,Utd,UHj,UHc,UHc,Unb,Ubb,N Al 1245030 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d198 : ¬Viable cfg r198 :=
+  close_chunk cfg r198 l198 [r197] (by decide +kernel)
+    (closed_cons d197 (closed_nil _))
+def r199 : St := ⟨AB,[23,At,Aa,AF,Aq,Ae,AB],0,⟨413067712284120693147752574349119249083096144492710126435417265799168000,206864375506814367719595247675645072188956280309124366707516504151781577⟩⟩
+def l199 : List Step := [
+N AB 44795027 [BS,By,Bq,Bjb],N AW 71113138 [By,Bzb,Bjb,Bc],N 16837402 206258174 [BY,Bc],N Anb 292551511 Za,N Ad 448787096 [],N Ad ACk [BCc],N Apc 292551514 [],N AWb 107376122 [Bjb,Bc],N ABb 146275771 Za,UMb,UOc,N ABb 81264317 Za,Um,Ueb,N Ar 76693192 [Bq,BH,BY,Bc],N Av 113802385 [BH,BY],N 20988046 257103563 [],N Anb 130022894 [],N AZ 108691007 Za,UCb,N Anb 77201092 Za,Uo,Ue,N Av 54263389 [Bjb],N ABb 58916630 [],N ABb 48758590 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d199 : ¬Viable cfg r199 :=
+  close_chunk cfg r199 l199 [] (by decide +kernel)
+    (closed_nil _)
+def r200 : St := ⟨Aw,[23,At,Aa,AF,Aq,Ae,Aw],0,⟨87025857882496152559710930709934374526354851495168881796841472000,43582572544995719517461681219301297229123961693217364211327500989⟩⟩
+def l200 : List Step := [
+N Aw 26847356 [Bp,Ba,Bt,BS,By,Bq],N 6930227 97889456 [By,Bq,Bjb,Bc],N 47080633 709152034 [BY,Bc,BCc],N 170699452 2411129759 [⟨2080366303,5,0,[Anb]⟩,BT,Be],N 2080366303 2470434984 ZC,UCj,N Ai AZj [Bpd],UAg,N Ai Ase [Bpd],UAg,UCj,N Ai Ase [Bpd],UAg,US,N 157756549 2228311254 [BCc,BE,BT,Be],N 401058082 5664945408 [BE,BT,Be],N 1585426661 22394151586 [BT,Be,Bhd],N 6057580277 85563321412 [Bhd,BWf],N 22266123685 314508997050 [Brf],N ASh 474323522719 [],N ALk 107658957469 [],N 6057531391 99949267951 [Bhd,BWf],N 22265463191 367380142651 [Brf],N ASh 565859641139 [⟨AEj,21,0,[Aq]⟩],N AEj AEj [],N ALk 118125800556 [],N AUc 28605037006 [Bqf],N AZi 31205494914 [],N Alb 6979301884 Zc,N Ai Asj [Bhd],N AUc 10921923220 [],N Ai Aoj [],N AS 3355417543 ZC,N Alb 3489650942 Zc,Uxd,UKd,Uy,Ulb,Ulb,N Apc 893907406 [],N 16295519 199620107 [Bjb],N 32676799 430925286 [],N ABb 130022908 Za,UR,UNd,N Ac 51379819 [Bt,BS,By,Bjb,Bg],N 13031446 196286155 [Bjb,Bg],N ABb 337246917 Zd,N 61838780 931446623 [⟨APk,7,0,[AB]⟩],N APk 1025242486 [],N Af 316667450 [],N AW 78177357 [By,Bzb,Bjb,Bg],N 31592583 416627187 [Bg,BY,BCc],N 540411818 6620044770 [BO,BT,Be],N 1088008195 13328100388 ZC,N 2205324030 27015219367 [],N 2205317551 31150110407 [],N Alb 8724127355 Zc,N Ai AZk [],N Ai Asj [],N Anb 796390225 [],N Apc 438827272 [],N AWb 142226267 [Bjb,Bg],N ABb 217382048 Zd,N 35988903 474603657 [],N Af Aik [],N ABb 99548788 Zd,Uid,UYf,N Ar 91930250 [BH,Bg,BY],N AZ 138149318 Zd,Uie,N Af 109051042 [BY],N Anb 117833247 [],N Anb 93453954 [],N ABb 54853414 Zd,UKc,Upi,R,N AW 30611615 [By,Bzb],N Ar 47234879 [Bzb,BH],N AWb 60281332 Zx,N AZ 87359127 Za,UE,N AZ 58916621 [],N AWb 37675832 [Bjb],N ABb 38600550 [],N Ar 36568939 [Bq,BH],N Av 39190225 Zx,N AZ 46726975 [],N AZ 43679563 [],N Av 27885352 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d200 : ¬Viable cfg r200 :=
+  close_chunk cfg r200 l200 [r199] (by decide +kernel)
+    (closed_cons d199 (closed_nil _))
+def r201 : St := ⟨Ae,[23,At,AI,Aa,AF,Aq,Ae],0,⟨36669517000539409517973229392770740574248814913219723264000,18364111508408403978794319014961905452371355233238413115587⟩⟩
+def l201 : List Step := [
+N 1055739 14912313 [BB,Bp,Ba,BS,By,BD,Bq],R,N Ay 27192117 [Ba,By,BD,Bq],N Ac Auk [By,BD,Bjb,Bg],N Ar 69074663 [BD,BH,Bg,BY],N 10117114 152389029 [BH,Bg,BY],N 26799028 403660359 Zd,N 133116318 2129861088 [BO],N Aib 2281683353 ZC,Uy,Uz,Uz,N Af Aik [BY],N Anb 292551511 [],N Anb 174718263 [],N AZ 101580381 Zd,UBh,N Af Ath [BY],N Anb 85327523 [],N Anb 73137877 [],N AR 63484376 [Bjb,Bg],N ABb 75169493 Zd,UUd,Upc,N ABb 46726982 Zd,UQ,UY,N Ar 32505724 [BD,Bq,BH],N AR 42718459 [Bq,BH],N Av 48234124 Zx,N AZ 65011444 [],N AZ 52821798 [],N Av 34668276 Zx,N AZ 40632152 [],N AZ 37584740 [],N AR ARk Zw,N Av 32407301 [],N Av 25624378 [],N Ac Aff [BS,By,BD],N AW 21663604 [By,BD,Bzb],N Ar 27934606 [BD,Bzb,BH],N AR 36192028 [Bzb,BH,Bg],N AWb 43327207 [BH,Bg],N AZ 55869209 Zd,URd,UY,N AZ 43679563 Zd,UY,Uh,N AWb 32024457 Zx,N AZ 37584740 Zd,Uw,N AZ 30474114 [],N AR 27292348 [Bzb],N AWb 30140666 [],N AWb 22605499 [],N Ar 24887194 [BD,BH],N AR ARk Zx,N AZ 34537329 Zd,UP,N AZ 26410898 [],UIj,N AW 15070334 [By,BD,Bzb],N Ar AOk [BD,Bzb,BH],N AR 21952541 [Bzb,BH],N AWb 22605499 Zx,N AZ 24379291 [],N AZ 22347683 [],N AWb 18837916 Zx,UJj,UDj,N AR 16612734 [Bzb],N AWb 17896020 [],Utj,N Ar 17268665 [BD,Bq,BH],N AR 20172605 [Bq,BH],N Av 18087796 Zx,UJj,N AZ 20316076 [],Uff,UEg,N AR 16612734 Zw,Ucc,UKj
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d201 : ¬Viable cfg r201 :=
+  close_chunk cfg r201 l201 [r200] (by decide +kernel)
+    (closed_cons d200 (closed_nil _))
+def r202 : St := ⟨Ab,[23,At,AI,Aa,AF,Aq,Ab],0,⟨34970843260026864597036765543271853559451993767936000,17513431595519247566735285969562353267127186407849919⟩⟩
+def l202 : List Step := [
+N 526071 7430752 [Bh,BB,Bp,Ba],R,N Aw 9492988 [Bp,Ba,Bt,BS,By],N Ay 12940826 [Ba,Bt,By,Bq],N Ac AOh [Bt,By],N AB 23435808 [By,Bd],N Ar 27934606 [BH,Bd],N AZ 30474114 Zg,ULc,Uh,Uxc,UWb,N Ar 20316077 [BH,Bd],N AZ 20316076 Zg,UH,Uxb,N AB 16316069 [By,Bq],N Ar AOk [Bq,BH,Bd],N Av 17334137 [BH,Bd],N AZ 17268664 Zg,Us,UI,N AZ 19300272 Zg,Uxb,UG,Ucc,N Ar ATj Zw,Ub,Ub,N Ac AOd [Bt,BS,By],N AB AUj [BS,By],N AW 13186542 ZB,N Ar 15744960 [Bzb],N AWb 16012228 [],N Ar 15744960 [],N AW 10360854 ZB,UBj,N Ar 12189646 [],N AB 11866232 [BS,By],N AW 10360854 ZB,N Ar 10665940 [],N Ar 12189646 Zw,Ub,N AW 8477062 ZB,Upe,Uwe,N Ay 9500860 [Ba,By,BD],N Ac Akg [By,BD],N Ar 11681744 ZF,Use,N AR 11272926 [],N Ar 9650136 ZF,N AR AR [],N AR AR [],N Ac Avd [BS,By],Ukb,Upe
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d202 : ¬Viable cfg r202 :=
+  close_chunk cfg r202 l202 [r201] (by decide +kernel)
+    (closed_cons d201 (closed_nil _))
+def r203 : St := ⟨Aq,[23,At,AI,Aa,AF,Aq],0,⟨66701590080312470621179133497756678694633472000,33404283523183385372392002795343682500476239937⟩⟩
+def l203 : List Step := [
+N 262588 3216703 [BLc,Bdc,BF,Bf,BB,Bp],N 593523 6157800 [BB,Ba],N Aw 8158036 [Ba,Bt,By],N Ac Axe [Bt,By],N AB 12756199 ZB,UFg,N Ar 10665940 [],N AB 10086297 ZB,Uwe,N Ar Ar [],Ux,N 543671 6659969 Zgb,N Aw 8603020 [Bp,Ba,Bt,BS],N Ay ASj ZH,N Ac Ahg Zn,N AB 21359218 [],N AB 15426102 Zw,Ubc,N Ac Axe [Bt,BS],N AB 12756199 [BS],N AW 11773698 [],N AW 8948010 [],N AB 10086297 [BS],N AW 8477062 [],Ukb,N Ay 8518012 Zb,N Ac Axe ZF,Uud,N Ac ATf [BS],Ukb,N 526138 6445190 Zgb,N Aw 8158036 [Bp,Ba,Bt,BS,By],N Ay ASj [Ba,Bt,By],N Ac Atj [Bt,By],N AB 18985972 ZB,N Ar 23363488 Zx,N AZ 25395094 [],N Ar 17268665 Zx,UEg,N AB AUj [By,Bq],N Ar 15744960 Zw,Ubc,Ub,N Ar 12189646 Zw,Ub,N Ac AXd [Bt,BS,By],N AB 11866232 [BS,By],N AW 10831802 ZB,N Ar 11681744 [],N Ar 13205450 [],N AW 8477062 ZB,Upe,Uwe,N AB 9492986 [BS,By],N AW 8006114 [],Uwe,Ukb,N Ar Ar [],N Ay 8026588 Zb,N Ac AXd [By,BD],N Ar ASk ZF,Uud,N AR AR [],UEc,R,N Aw 3411542 Zz,ULj,N Ay 3439966 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d203 : ¬Viable cfg r203 :=
+  close_chunk cfg r203 l203 [r202] (by decide +kernel)
+    (closed_cons d202 (closed_nil _))
+def r204 : St := ⟨Ab,[Am,AI,Aa,AF,Ajc,Ab],0,⟨62833631011259048911325199376880085193035029151744000,31467195461522038692810613524451402589337139827087363⟩⟩
+def l204 : List Step := [
+N Ab AXi [Bm,Bh,BB],N Al 4718011 [Bh,Bj,BB,Ba],N Ae 7471082 [Bj,BB,Ba],N Ao Aei [BB,Ba,By,BD],N Aw 15871088 [Ba,Bt,By],N Ac Ayf [Bt,By],N AB 35895353 [By,Bjb,Bg],N Ar 57900820 [BH,Bg],N AZ 80248500 Zd,UYf,Uhd,N ABb 36568942 Zd,Uk,Uk,N Ar 29458312 Zx,N AZ 34537329 Zd,UP,N AB 21359218 ZB,N Ar 27934606 Zx,N AZ 30474114 [],N Ar AOk Zx,UJj,N Ac Agf [By,BD],N Ar ATj ZF,N AR 16019422 [],Ure,N Ar 10665940 ZF,UMj,Uud,N Aw 9641315 [Ba,Bt,By],N Ac AOd [Bt,By],N AB 15426102 ZB,N Ar AOk Zx,UDj,N Ar 13205450 [],N AB 11866232 ZB,N Ar 12697548 [],Uwe,N Ac Aif ZB,Upe,N Ao 5635399 [BB,Ba],N Aw 7268068 ZH,N Ac Afi Zn,N AB 9492986 ZB,N Ar 9650136 [],Uxe,Uhb,UNj,N Ac AFd Zn,UIc,Ute,Uc,N Ae Avh [BB,Ba],UNj,N Ac AFd Zn,UIc,Ute,Uc,N Aw 3708198 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d204 : ¬Viable cfg r204 :=
+  close_chunk cfg r204 l204 [] (by decide +kernel)
+    (closed_nil _)
+def r205 : St := ⟨Ajc,[Am,AI,Aa,AF,Ajc],0,⟨119845640203970048735285185579071207414693888000,60019026719186321028006823599386218978035197949⟩⟩
+def l205 : List Step := [
+N Ajc 1883788 [Bdc,Bf,Bm],N Auc 2952174 [Bf,Bm,BB],N 615844 7544089 [Bm,Bh,BB,Ba],N 1492549 18283725 [Bj,BB,Ba,BD,Bd],N 5178707 63439160 [BD,Bd],N 11395039 139589227 [Bd,Bc],N 35520549 468427239 Za,N 75463484 995174695 Zs,N AS 1241504490 [],UT,N Ah Asi Za,Uld,N 4022028 49269843 [Ba,Bt,Bd],N 97940214 1383405522 [],N 26351228 347506819 Za,N Ad 570420983 Zs,UDd,UKh,N Ac Ahi [BD,Bd],N AR 37971964 ZN,N Ah AMg Zd,UQ,Uk,Uag,N AR 21952541 Zg,UWb,UG,N 1492294 18280601 [BB,Ba,BD],N 4020175 49247143 ZH,N 96853039 1368049175 [],N 26271884 346460470 Za,N Ad 570420983 Zs,UDd,N Ac Ahi ZF,N AR 37971964 Zd,Uk,N AR 21952541 [],N Aw 10679611 ZH,N Ac Agf Zn,N AB 16316069 [],N AB 12756199 [],UM,N Al 3997204 [Bj,BB],N Ao Auh [BB,Ba],N Aw 6378100 ZH,N Ac Aie Zn,Uxe,UOj,Up,N Aw 4746494 ZH,UKg,Uhc,ULg,N Aw 3114886 [],R,UEd,Unb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d205 : ¬Viable cfg r205 :=
+  close_chunk cfg r205 l205 [r204] (by decide +kernel)
+    (closed_cons d204 (closed_nil _))
+def r206 : St := ⟨Ae,[23,At,Am,AI,Aa,Auc,Ae],0,⟨71055583199578680766228326650618989894175473049895174144000,35584735471735779075405509200369945332950023823178055327017⟩⟩
+def l206 : List Step := [
+N Ae Amg Zgb,UPj,UQj,N Ac Afi Zn,UHg,Uxe,N Ac Ake Zn,UEj,UIc,N Ay 6060893 Zb,Ugb,Uq
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d206 : ¬Viable cfg r206 :=
+  close_chunk cfg r206 l206 [] (by decide +kernel)
+    (closed_nil _)
+def r207 : St := ⟨Ab,[23,At,Am,AI,Aa,Auc,Ab],0,⟨67764013984305047394106974472587523526403928621056000,33936345368167766169265763280544077840026420500220829⟩⟩
+def l207 : List Step := [
+N Ab 3964920 [Bm,Bh,BB,Bp],N Al 5176706 [Bh,Bj,BB,Bp,Ba],N Ae 7929833 [Bj,BB,Bp,Ba,BS],N Ao Aei [BB,Bp,Ba,BS,BD],N Aw 15871088 [Bp,Ba,Bt,BS,Bq],N Ay 27192117 [Ba,Bt,Bq],N Ac AVj [Bt,Bg],N 9026040 127492815 Zd,N Af 180353647 [],UY,N AB 40345190 Zw,N Av 45973149 [],N Av 25624378 [],N Ac Aff [Bt,BS],N AB 29665581 [BS],N AW 33908251 [Bzb,Bg],N AWb 43327207 Zd,UBb,UP,N AW 21663604 [Bzb],N AWb 23547394 [],N AB 19282627 [BS,Bq],N AW 20250760 [Bzb],N AWb 21663603 [],N Av 18087796 [],N AW 15070334 [Bzb],Utj,UKj,N Ay 15234137 [Ba,BD,Bq],N Ac Ajj ZF,UIj,N AR 16019422 Zw,UKj,Ubc,N Ac Agf [BS,BD],N AW 11773698 ZF,Use,Ure,N AW 9418958 [],UMj,N Aw 10679611 [Bp,Ba,Bt,BS],N Ay 14087482 [Ba,Bt,Bq],N Ac Ajj Zn,N AB 25512399 [],N AB 17206037 Zw,N Av 15826821 [],Ub,N Ac AOd [Bt,BS],N AB 14536134 [BS],N AW 14599386 [],N AW 11302750 [],N AB 11866232 [BS],N AW 10831802 [],N AW 8948010 [],N Ay 9992284 [Ba,BD],N Ac AOd ZF,Use,Uud,N Ac Avd [BS],Ukb,Ukb,N Ao 6421734 Zgb,N Aw 7713052 [Bp,Ba,Bt,BS],N Ay 9500860 ZH,N Ac Akg Zn,UJg,N AB 10976264 [],N Ac Avd [Bt,BS],N AB 10086297 [BS],N AW 8477062 [],Ukb,N AB 8306362 [BS],Ukb,Ukb,N Ay 7535164 Zb,USb,UJ,UPj,UQj,N Ac Afi Zn,UHg,Uxe,N Ac Ake Zn,UEj,UIc,N Ay 6060893 Zb,Ugb,Uq,R,N Aw 4153182 Zz,N Ay 4750430 ZH,UKg,Uhc,ULg,N Ay 4095198 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d207 : ¬Viable cfg r207 :=
+  close_chunk cfg r207 l207 [r206] (by decide +kernel)
+    (closed_cons d206 (closed_nil _))
+def r208 : St := ⟨Auc,[23,At,Am,AI,Aa,Auc],0,⟨129249599426851362980092953629660651257331712000,64728565400568326449570108128837979656231072867⟩⟩
+def l208 : List Step := [
+N Auc 2285554 [Bf,Bm],R,N Al 2621117 Zib,N Ao 2752171 Zab,UIg,Uve,Utd,UHj,UHc,UHc
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d208 : ¬Viable cfg r208 :=
+  close_chunk cfg r208 l208 [r207] (by decide +kernel)
+    (closed_cons d207 (closed_nil _))
+def r209 : St := ⟨AF,[23,At,Am,AI,Aa,AF],0,⟨254477437432519192639707962618104774656000,127443272213617075866300928977966138393567⟩⟩
+def l209 : List Step := [
+N AF 1587193 [Bz,BLc,Bdc,Bf,Bm],R,R,R,N Ab Aqg [Bm,Bh,BB],N Al 3014284 [Bh,Bj,BB,Bp],N Ae 3801077 Zib,N Ao 4455897 Zgb,N Aw 5043149 Zjb,N Ay 5569469 ZH,N Ac Ajf Zn,UIc,N AB 5933116 [],UKg,Uhc,Uhc,N Ay 4750430 Zb,Up,Ui,N Aw 4153182 Zz,N Ay 4586622 Zb,Uc,N Ay 4095198 [],N Ao 3276394 Zab,N Aw 3411542 Zz,ULj,N Ay 3439966 [],UMg,Uqe,Uue,N Ae Aug Zab,UMg,Uqe,Uue,N Aw 2521574 [],N Al 1769254 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d209 : ¬Viable cfg r209 :=
+  close_chunk cfg r209 l209 [r203,r205,r208] (by decide +kernel)
+    (closed_cons d203 (closed_cons d205 (closed_cons d208 (closed_nil _))))
+def r210 : St := ⟨Ab,[23,31,At,AI,Aa,Aq,Ab],0,⟨137706508552903165153402082059884756014727168000,68963822137023471326103405655273471130758242369⟩⟩
+def l210 : List Step := [
+N Ab Aqg [BMb,Bh,BB],N ANb 2783548 [Bh,BB,Bp],N Ae 3604469 Zab,N Aw 3856526 Zz,N Ay 4259006 Zb,UN,ULj,UIg,Uve,Utd,N Ae Aug Zab,UMg,Uue,Uve,N Aw 2521574 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d210 : ¬Viable cfg r210 :=
+  close_chunk cfg r210 l210 [] (by decide +kernel)
+    (closed_nil _)
+def r211 : St := ⟨Aq,[23,31,At,AI,Aa,Aq],0,⟨262654320817762689883045353050012123136000,131538302755978064163527620664394637156287⟩⟩
+def l211 : List Step := [
+N Aq 1638193 [BLc,BF,Bf,BMb],N Ajc 1795485 Zm,N Au 2817687 [Bf,BB],N 553197 6776663 [Bh,BB,Ba],N 1170968 14344358 [BB,Ba,Bwb,BD],N Aw 29072275 [Ba,Bt,Bwb],N 5149077 63076193 [BYd,Bg],N Aee 67522023 Zd,Upc,Upc,N AB 58144539 [Bwb,BYd],N 10111997 104911968 [BKc],N 26763320 277669445 [],N Aee 52922666 [],N ADb 32505604 [BKc],N Aed 40632002 [],N Ac Aff ZF,UIj,N ADb 13205401 ZF,N AR 15426110 [],N AR 16019422 [],N Aw 9048004 [Ba,Bt,Bwb],N Ac Axe Zn,UJg,N AB 10976264 [Bwb],N ADb 8634301 [],Uyj,Unc,N Aw 2818230 [],N Ab 3276793 [Bh,BB],N Ae Avh [BB,Ba],UNj,N Ac Ajg Zn,Ute,N AB 5339804 [],Ui,N Aw 3559870 [],N Au 2096884 [Bf,BMb],N Ab 3735544 [BMb,Bh,BB,Bp],N ANb 4882616 [Bh,BB,Bp,Ba],N Ae 7471082 Zgb,N Aw 10679611 Zjb,N Ay 15234137 ZH,N Ac Ayf Zn,N AB 35895353 [Bye,Bg],N Abg 37965770 Zd,Uw,Uh,N AB 21359218 [],N Ac Agf Zn,N AB 16316069 [],N AB 12756199 [],N Ay 9992284 [Ba,BD],N Ac Agf ZF,N AR 13052862 [],Uud,UM,UPj,UQj,N Ac Alg Zn,UHg,Uxe,N Ac Ajf Zn,UOj,N AB 5933116 [],N Ay 5569469 Zb,Uhb,Up,N Ae Avh Zgb,N Aw 5488133 Zjb,N Ay 6552317 ZH,N Ac AWi Zn,N AB 8009706 [],N AB 7119739 [],N Ac Ajf Zn,UIc,Ute,N Ay 5569469 Zb,Ur,Up,N Aw 4004854 Zz,N Ay 4422814 Zb,Ui,UGj,N ANb 2372860 [],R,N ANb 1688381 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d211 : ¬Viable cfg r211 :=
+  close_chunk cfg r211 l211 [r210] (by decide +kernel)
+    (closed_cons d210 (closed_nil _))
+def r212 : St := ⟨Aa,[23,31,At,Am,AI,Aa],0,⟨1002069042309252113154091964694528000,501841978230513271718957314513296417⟩⟩
+def l212 : List Step := [
+N Aa 1048568 [BIb,Bz,BLc,Bf,BMb,Bm],R,R,N Ajc 1089064 [Bf,Bm],N Ab AAg Zo,N Al 1834782 Ze,N Ae AEe Zj,Unb,N Ae 1835002 [],Urg,N Ab Ami [BMb,Bm,Bh],N ANb 1460222 Zo,N Al 1572670 Ze,N Ae 1835002 [],UTb,N Al 1572670 Ze,Ule,UTb,N ANb 912638 [],UGd
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d212 : ¬Viable cfg r212 :=
+  close_chunk cfg r212 l212 [r209,r211] (by decide +kernel)
+    (closed_cons d209 (closed_cons d211 (closed_nil _)))
+def r213 : St := ⟨AF,[23,At,Am,AI,AF],0,⟨1941508769474175969236053181595648000,972322422302546527197480212846214177⟩⟩
+def l213 : List Step := [
+N AF 682492 [Bz,BLc,Bdc,Bf],N Aq 901006 [BLc,Bdc,BF,Bf],N Ajc 853591 [Bdc,BF,Bf],N Auc 1174520 Zm,N Au 1507135 Zf,N Ab 3047417 [Bh,BB],N Ae 3997684 [BB],N Aw 4746494 Zn,ULg,N Aw 3114886 [],UTi,N Ae AAf [BB],N Aw Aw [],URj,UTi,Ubb,Uxg,UDb,N Auc 1079289 Zm,N Au 1408843 Zf,N Ab 2129915 Ze,N Ae Azf Zab,UHj,UHc,UHc,Uyg,Ule,URj,Uyg,Ule,Uwg,Uob,N Ajc 559249 [Bdc,Bf],N Auc 571388 Zf,N Ab APg Zo,USj,UO,UO,Uke,N Auc 730107 Zf,N Ab APg Zo,USj,UO,UO,UTc
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d213 : ¬Viable cfg r213 :=
+  close_chunk cfg r213 l213 [] (by decide +kernel)
+    (closed_nil _)
+def r214 : St := ⟨AI,[23,31,At,Am,AI],0,⟨7645180071329132943375335424000,3828779655534124800443708482527⟩⟩
+def l214 : List Step := [
+N 52108 540620 [Brb,BJ,Bl,BIb,Bz,BLc,Bf],N 290743 3016458 [BLc,Bf,Bm,BB,Bp],N 759835 6458597 [Bm,BB],N 2760282 23462397 ZF,N AR 32632156 [],N Aw 9048004 Zn,N AB 11866232 [],N 652697 7995538 [Bm,Bh,BB,Bp,BS],N 1729175 21182393 [Bj,BB,Bp,BS,BD,Bd],N 9860544 120791664 Zg,N 23918001 315418638 [⟨151887871,13,0,[AI]⟩],N 151887871 351240701 [⟨303775741,1,0,[151887871]⟩],N 303775741 379719676 [],N 6371590 78051977 [BS,Bd],N 41261598 466771827 [],UJh,N 5082181 62256717 [BD,Bd],N 10937924 133989569 Zg,N 31426515 414437166 [],N Ah AEk [],N AW 23076448 [BD,Bzb,Bd],N AR ARk [Bzb,Bd],N AWb 37675832 Zg,N Ah AMg [],Uwc,N AWb 26373082 Zg,Uih,UU,N AR 25512412 Zg,UYb,Ubf,N 1728832 21178192 [BB,Bp,BS,BD],N 6366941 77995027 [BS],N 41067390 464574849 [],N 5079222 62220469 ZF,N 10924229 133821805 [],N AW 23076448 [BD,Bzb],N AR ARk [Bzb],N AWb 37675832 [],N AWb 26373082 [],N AR 25512412 [],N Aw 11717906 [Bp,Bt,BS],N Ay 17527448 [Bt,Bd],N AB 23435808 Zg,UU,UI,N AB AUj [BS],N AW 12715594 [],N AW 9889906 [],N Ay 10483708 ZF,UMj,Ukb,N Al 4193788 Zib,N Ao 5242232 Zab,N Aw 6378100 [Bp,Bt],N Ay 8518012 Zn,N AB 10086297 [],N AB 7119739 [],N Ay 6552317 [],N Aw 5043149 [Bp,Bt],N Ay 6060893 Zn,UOj,Uhc,N Ay 4750430 [],UMg,Uqe,Uue,R,R,R,N Aq 655277 [BLc,BF,Bf],N Ajc 559249 Zm,Ut,Uvg,UO,Uke,N Au 720803 Zf,N Ab 1048574 [BMb,Bh],N ANb 821374 [],URe,N Ab 884734 [BMb],N ANb ANb [],N Ajc 529815 Zf,UL,Upb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d214 : ¬Viable cfg r214 :=
+  close_chunk cfg r214 l214 [r198,r212,r213] (by decide +kernel)
+    (closed_cons d198 (closed_cons d212 (closed_cons d213 (closed_nil _))))
+def r215 : St := ⟨Aa,[23,31,73,127,At,Am,Aa],0,⟨54043201505191031881894723584000,27066607962381385670619562834437⟩⟩
+def l215 : List Step := [
+N Aa 229374 ZE,UTj
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d215 : ¬Viable cfg r215 :=
+  close_chunk cfg r215 l215 [] (by decide +kernel)
+    (closed_nil _)
+def r216 : St := ⟨Am,[23,31,73,127,At,Am],0,⟨412316906014946227126272000,206503406263638681864177147⟩⟩
+def l216 : List Step := [
+N 13674 180325 [BPb,BEd,BXb,Bxb,Brb,BSc,BJ,Bl,BI],R,R,N 27855 315109 [Brb,Bl,BIb,Bz],N AHb 539639 [Bl,Bz,Bf],N Aa 991224 [Bz,Bf],N Aq 1408846 Zm,N Au 1802009 Zf,N Ab 3047417 [Bh,Bp],N Ae 3604469 Zz,UGj,Uve,N Ab APh Ze,Umc,N Ab Asg Zo,N Al 1441614 Ze,UDb,UId,N Aq 655277 Zm,N Au 655276 Zf,N Ab 950270 [],N Ab 819198 [],Uv,N Aa 499708 [BIb,Bz],N AF 539645 [Bz,Bdc,Bf],N Aq 606131 [Bdc,BF,Bf],N Auc 634876 Zm,N Au 655276 Zf,USc,UUj,N Au 622512 Zf,UUj,UUc,UNg,Uv,Uj,Uib,Ut,Uv,Uj,N AF 333310 ZD,UMd,Uvd,N AOb 225302 [BSc,Bl,BI],N AAc 241042 Zk,N Aa 401404 ZD,USe,N Aa 303101 [BI,Bz],N AC 373757 ZD,UVj,Umh,UWj,N AHb 230140 [BSc,BJ,Bl,BI],N AAc 254948 ZT,N AL 341500 [Bl,Bz],N Aa 532475 [Bz,Bf],Uib,Ut,UUc,UXb,UL,UMd,N Aa 376828 ZD,N Aq 409548 [],N AL 288508 [Bl,BI,Bz],N Aa 401404 [BI,Bz],N AC 513916 ZD,Uib,Ut,Uj,Uj,USe,N AC 345725 ZD,UOg,Unh,N Aa 327677 [BI,Bz],N AC 373757 ZD,UVj,Uvd,UTj,N AAc 185417 ZT,N AL 235517 Zk,N Aa 327677 [BIb,Bz],N AF 349182 ZD,UMd,N Aq 344020 [],N Aa 253950 [],N AL 217853 Zeb,N Aa 278525 [BI,BIb,Bz],N AC 317693 [BIb,Bz],N AF 333310 ZD,UOg,Uvd,N AF 285694 ZD,Unh,UTe,UXj,R,N AC 186878 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d216 : ¬Viable cfg r216 :=
+  close_chunk cfg r216 l216 [r194,r214,r215] (by decide +kernel)
+    (closed_cons d194 (closed_cons d214 (closed_cons d215 (closed_nil _))))
+def r217 : St := ⟨At,[23,31,73,127,At],0,⟨50331653566277615616000,25211012851134010726917⟩⟩
+def l217 : List Step := [
+N 5122 57942 [BXf,BAb,Bgd,BEd,BXb,Bxb],N 14663 138381 [BXb,BXc,BJ,Bl],N 32291 230073 [BXc,Bl],N 66265 530120 [Bl,Bf],N 134024 1139204 Zf,Uug,Ubb,UL,N Aa 425980 [],N Akc 169266 [BJ,Bl,BI],N AL 217853 Zeb,UZi,N AC 429820 [],UTj,N Aa 245758 ZE,N AC 299006 [],UYj,N AL 141310 Zk,N Aa 212990 ZE,UWj,Udj,Uej,R,N 11340 138915 [Bxb,Brb,BJ,Bl],UPg,UUb,N AHb 146813 ZT,N AL 170750 Zk,UZj,N Aa 188414 [],UJc,UUb,Uwb,N AI 67211 [Bxb,Brb],N AOb 51334 [],UQg,N Aoc 62120 [],Uwd
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d217 : ¬Viable cfg r217 :=
+  close_chunk cfg r217 l217 [r216] (by decide +kernel)
+    (closed_cons d216 (closed_nil _))
+def r218 : St := ⟨Ao,[23,31,127,Atb,Aa,Ab,Ao],0,⟨829747047772813697580161313963779643599554068086784000,415537573116464710791977840500195436810071990327847613⟩⟩
+def l218 : List Step := [
+N Ao 23721101 [Bi,Ba,Bpc,Bwb,Bq,Bd],N 3688178 45180180 [Ba,Bwb,Bd,Bo,Bqd],N 30565997 403089085 [Bqd,Bg,BEb,BWc],N 512204563 5314122340 [BMc,Be],N ALc 8226586618 [Be,Byc],N Ai AZk [Byc,Bbe],N AJc 18760198012 [Bbe],N Asf 19896860657 [],N Asf 15305277428 [],N AJc 8422946046 [],N Ai Aoj [Byc],N AJc 8805807230 [],N 343225736 4204515266 [⟨520029463,3,0,[31,Ao]⟩,BO,BMc,Be,Bze],N 1009523378 10473805046 [BO,BMc,Be,Byc],N 16881474910 175145302191 [],N 2965624939 30768358741 [Byc,Bbe],N AJc 57812038774 [Bbe],N Asf 115554844586 [],N Asf 39793721314 [],N Ai 24293408756 [Byc],N AJc 35606090105 [],N AJc 12251557886 [],N Aib 6241075055 [BMc,Be,Bze,Byc],N ALc 9565798393 [Be,Byc],N Ai 16240345080 [Byc,⟨11868696703,7,0,[31,Ak]⟩,Bbe],N AJc 21057365116 [Bbe],N Asf 22957916143 [],N 11868696703 14835870878 [Bbe],N Asf 15305277428 [],N Asf 17601069042 [],N AJc 10337251966 [],N Ai AYg [Bze,Byc],N Atf 10193553916 [Byc],N AJc 11868696702 [],N AJc 10337251966 [],N Atf 6301469693 [Byc],N AJc AJc [],N AJc AJc [],N ALc 5548163068 Zc,N Ai Aoj [Byc],N AJc 8422946046 [],N Ai Adf [Bze],N Atf 5745457662 [],N Atf 3706746878 [],N Agc 597862393 [BWc,⟨520029463,3,0,[31,Ao]⟩],N Apd 698875900 [],N 520029463 520029463 [],N Apd 422576126 [],N ADb 69074408 [BKc,Bd,Bo],N Aed 122911807 [Bd,Bo,BEb],N 37108219 384997771 ZU,N Agc 681563128 [],N Az 248261538 ZU,N Agc 310888444 [],N Agc 125551102 [],N Ah 119537428 [Bo,BEb],N Az 225828266 ZU,N Agc 292952572 [],N Agc 125551102 [],N Az 95715292 ZU,N Agc Agc [],N Ah AWh Zl,N Az 73282019 Za,Ue,N Az Azi [Bqd],N AAd 48758689 [],N AAd 38600629 [],N Ac AMf [Bpc,Bd,BVc,Bqd,BAe,Bg],N Atc 54692794 ZN,N Ah AUf Zd,N Af APj ZU,N Agc 101636606 [],UKc,N Ah AMg [BVc,BAe,Bg],N Atd 42330622 Zd,UBb,N Auf Auf [],UQ,N Atd 34267646 Zd,UP,N AAd 34537405 Zd,UP,N Auf Auf [],Uw,N Atc 23181052 Zg,UMc,N ADb 26410803 [BKc,Bd],N Aed 28442401 Zg,N Ah Ayj [],Ukd,N Av 23363403 Zg,UU,UU
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d218 : ¬Viable cfg r218 :=
+  close_chunk cfg r218 l218 [] (by decide +kernel)
+    (closed_nil _)
+def r219 : St := ⟨Al,[23,31,127,Atb,Aa,Ab,Al],0,⟨395702905236418101048580097021489709827751936000,198168229431098635358112140438351139905599375041⟩⟩
+def l219 : List Step := [
+N Al 13826394 [Bh,Bj,Bi,Ba,Bpc,Bwb,Bq],N 7771176 109767861 [Bwb,Bq,BVc,Br,BAe,BYf,Bc,BEb],N 177779477 2177798593 [Buf,BMc,BSe,BT,Be],N Aej 2182945084 ZC,Uy,Uab,Un,N ALc 2391449598 [BSe,BT,Be],N Adg 2193112468 ZC,Uy,Un,Uz,UMe,Uab,US,N Adg 2193112468 ZC,Uy,UD,UD,N Alb ABe [Be,BGd],N Ai AOf [BGd],UPb,UPb,N Ai AOf [BGd],UPb,N 21857060 267748985 [BVc,BYf,BEb,BWc],N 67815535 767163239 ZU,N 232993068 2417303080 ZC,UMe,UAd,UZ,N ATk 349394957 ZU,N Agc 556012025 [],N Agc 364696060 [BWc],N Apd 390070270 [],N Apd 276299774 [],N Atd 129007612 [Bc,BEb],N Ad ATe ZU,N Agc 167401470 [],N Agc 137508350 [],N AA 126925875 [BAe,BYf,BEb],N Auf 120722660 [],N ATk 121881961 ZU,Uye,Uye,N Auf 108234109 Za,UCb,N ATk 105631033 [Bc,BEb],N Ad ARf ZU,Uye,URg,N Ad Aph ZU,Uye,N Agc 113593854 [],R,Uuj,N Ac Aij [Bd,Bo],N Ah Arh Zl,UZb,Urb,Uvj,Uwj,N Ac AOh [Bpc],Uxj,N Atc 10866118 [],N ADb 12189601 [],Ub
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d219 : ¬Viable cfg r219 :=
+  close_chunk cfg r219 l219 [r218] (by decide +kernel)
+    (closed_cons d218 (closed_nil _))
+def r220 : St := ⟨Ab,[23,31,127,Am,Atb,Aa,Ab],0,⟨377417769156332122383351484309655519232000,189011203647965643812335902948218784455103⟩⟩
+def l220 : List Step := [
+N Ab 6914034 [BPd,BMb,Bm,Bh,Bi,Ba,Bpc],N 1526991 18705639 [Bi,Ba,Bq,Bd],N 3119563 32365465 [Ba,Bd,Bo],N 12174749 126313020 [Bd,Bo,Bg],N 44380443 502053760 [],N 24785233 257146792 Zd,N 94840260 1072880441 [],Uie,N Ah AHe Zl,N Az 46362094 [],N Az 34397682 [],N Ac Alh Zg,ULc,Uh,N Av 16580479 [],UG,N 1500386 18379728 [Ba,Bd],N Ac Alh [Bd,Bye],N Ah Aah [Bye],N Abg 36505548 Zd,Uk,N Abg 30664660 [],UG,R,N Ae 13828056 [Bi,Ba,Bpc,Bwb,Bq],Uuj,N Ac Aij Zl,Urb,Uvj,Uwj,N Ac AOh [Bpc],Uxj,N Atc 10866118 [],N ADb 12189601 [],Ub,USf,USb,N Ac Alg [Bpc],Urd,Urd
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d220 : ¬Viable cfg r220 :=
+  close_chunk cfg r220 l220 [r219] (by decide +kernel)
+    (closed_cons d219 (closed_nil _))
+def r221 : St := ⟨Aa,[23,31,127,Am,Atb,Aa],0,⟨719867265999473805205061882609664000,360510948484256988657616730813883969⟩⟩
+def l221 : List Step := [
+N 253581 3106367 [BIb,Bz,Bae,Bf,BPd,BMb,Bm,Bi],N 174242838 2297827425 [Buf,⟨1495263487,8,0,[23,AF]⟩,BMc,BId,Be,BGd],N Aej 2182945084 [BId,Be],USg,Un,N 1495263487 2149441262 [BMc,BId,Be],N ALc 2200133630 [BId,Be],USg,Un,USg,Ud,N ALc 2295791614 [BId,Be],Uhh,Ud,US,USg,N Ai ACe [BGd],UPb,UPb,N 7792493 95458039 [Bwb,Bq,BVc,Br,BAe,Bc],N 189647972 2323187657 [Buf,BMc,BSe,Be,BGd],N Aej 2182945084 Zc,Ud,N ALc 2200133630 [BSe,Be],N Adg Adg [],Ulb,N Adg Adg [],N Ai And [BGd],UPb,UPb,N 22026534 228525290 [BVc,BEb],N 69474043 655661280 ZU,N 253810043 2157385365 Zc,Ulb,N Agc 310888444 [BWc],N Apd 308805630 [],N Atd 104818684 [Bc,BEb],N Ad ARf ZU,Uye,URg,N AA 108199107 [BAe,BEb],N Auf 89501282 [],URg,N Auf 83257007 Za,UE,N Ad Agh ZU,URg,N 845579 7187421 [Bm,Ba],N 4370079 37145671 [],UM,R,N ARe 4208092 [Bm,Bi,Ba],N Al 6552793 [Bj,Bi,Ba],N Ao 9436018 ZO,N Ak 10281916 Zb,N Ac Atj [],Ukg,Ujg,Unc,UEc,Uub,UN,N ANb 3924346 [Bm],N Al 6552793 [Bj,Ba],N Ao 9436018 Zb,Ukg,UEc,N Al 4193788 [Bj,Bi],N Ao Auh ZO,N Ak 4486654 Zb,Ui,Up,Ufc,Ua
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d221 : ¬Viable cfg r221 :=
+  close_chunk cfg r221 l221 [r220] (by decide +kernel)
+    (closed_cons d220 (closed_nil _))
+def r222 : St := ⟨Aq,[23,31,127,Atb,Aq],0,⟨1439558783154709457625649873158144000,720936631429966076050663983111122529⟩⟩
+def l222 : List Step := [
+N Aq 1294172 [Bae,BF,Bf,BPd,BMb],N Acg 1245072 Zm,N Au 1998592 Zf,N 846071 7191603 Ze,N 4381050 37238925 [],N Ab 2818042 Ze,Uak,N Au 1802009 [Bf,BPd,BMb],N Ab 3047417 [BPd,BMb,Bh,Bi],N ARe 4208092 [Bh,Bi],N Ae ATg Zi,Uqf,Uub,N ANb 3924346 Ze,N Ae ATg [],N Ae 4194292 Zi,Ufc,Ua,N ARe 1809932 [],N ANb 1825277 [],N Ab APh [BPd,BMb,Bh],N ARe 2352912 Ze,N Ae Aug Zi,Ua,N ANb 2235964 Ze,N Ae Aug [],Uyc,N ARe 1221703 [],N ANb 1232062 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d222 : ¬Viable cfg r222 :=
+  close_chunk cfg r222 l222 [] (by decide +kernel)
+    (closed_nil _)
+def r223 : St := ⟨Ab,[23,31,127,Am,Atb,Ab],0,⟨2879469063997895220820247530438656000,1442052045440758396688328485692630593⟩⟩
+def l223 : List Step := [
+N Ab Akf [BPd,BMb,Bm,Bh],N ARe 1176455 Zo,UQc,UV,UK,N ANb 1186430 Zo,UQc,UV,UK,Ubk,Uob,UV
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d223 : ¬Viable cfg r223 :=
+  close_chunk cfg r223 l223 [] (by decide +kernel)
+    (closed_nil _)
+def r224 : St := ⟨Atb,[23,31,127,Am,Atb],0,⟨5492151382442274514809126912000,2750501243480685953854145698239⟩⟩
+def l224 : List Step := [
+N 86408 896483 [BJ,Bl,BIb,Bz,Bae,Bf,BPd,BMb],N 1043779 10829206 [Bm],N 234455583 2432476673 [BWc,⟨741785917,1,0,[31,127,AL]⟩,BMc,Bre,Be],N 2382431579 24717727631 [⟨4260888607,5,0,[127,Al]⟩,Bx,BZ],N 5404049934 45934424439 [],N 5403206870 56058271276 ZJ,N 14567569705 151138535689 [],N Arb 34355511292 [],N 741785917 2271719370 [⟨1483571833,1,0,[741785917]⟩,BMc,Be],N 1483571833 2596250707 [BMc,Be],N ALc 3826319357 Zc,N Ai Abl [],Uxd,N ALc 2487107582 Zc,Uxd,UZ,N ALc 2774081534 [Bre,Be],N AJe 2488572110 Zc,N Ai Aqj [⟨All,1,0,[AJe]⟩],N All 4402858347 [],URb,N AJe 2201429174 Zc,N Ai Ase [Bze,⟨All,1,0,[AJe]⟩],N Atf Atf [],N All All [],N Ai Ase [Bze],N Atf Atf [],R,N AF 1364986 [Bz,Bdc,Bf,Bm],N Aq 2719401 [Bdc,BF,Bf],N 540216 5604741 Zi,N Ak 5234430 [],N Au 5438792 [Bf,Bi],N 197962976 2425046456 [Buf,⟨1495263487,8,0,[23,AF]⟩,BMc,BJc,Be,BGd],N Aej 2694572837 Zc,UAb,N 1495263487 2242895230 [BMc,BJc,Be],N ALc 2582765566 [BJc,Be],UTg,UAd,UAb,UTg,UD,US,N ALc 2678423550 [BJc,Be],UTg,Uab,N Ai 3489660926 [⟨2967163483,2,0,[23,127,AF]⟩],N 2967163483 2967163483 [],UTg,Uz,N Ai AUe [BGd],UPb,UPb,UHf,N Ab 6422515 [Bh,Bi],N Ae AIk [Bi,By],N Ak AKj ZB,N Ar 20316077 Zx,N AZ 21331879 [],UFg,Uqf,N Auc 1841141 [Bf,Bm],N Ab 3276793 [Bm,Bh,Bi],N Al 4718011 [Bh,Bj,Bi],N Ae ATg [Bj,Bi],N Ao 9436018 Zi,N Ak 9721084 [],UXc,N Ao 5242232 Zi,UHf,UKb,N Ae Avh Zi,UKb,Ua,UEd,Unb,N Ab APh Zo,Uei,N Ae Aqi [Bj,Bi],N Ao 3538506 Zi,Ua,Ua,Utc,Uyc,N Al 1441614 [],R,N Acg 679130 Zf,UYe,UQc,UV,UK,R,N ARe ARe [],N ANb ANb []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d224 : ¬Viable cfg r224 :=
+  close_chunk cfg r224 l224 [r221,r222,r223] (by decide +kernel)
+    (closed_cons d221 (closed_cons d222 (closed_cons d223 (closed_nil _))))
+def r225 : St := ⟨AHb,[23,127,Aid,As,AHb],0,⟨489139343342857263902943885656064000,244965983362098480964669966727095329⟩⟩
+def l225 : List Step := [
+N AHb 539639 [BJ,Bl,Bf],N 102069 1058965 [Bl,Bf,BNc],N 461297 5650888 [Bf,BNc,Ba],N 3839551 54233657 [Ba,Bd,Bhc,Br,Bw],N 45399598 683831444 [Bce,BA,⟨94918783,7,0,[127,Aid]⟩,⟨191297317,1,0,[Aid,As]⟩],N 153293788 2165274755 [⟨191297317,1,0,[Aid,As]⟩,Be],N 771630738 8005668906 Zc,N Ai AZk [],Ucd,N 142747374 2016306657 [],N 94918783 1162755091 [],N 191297317 765189268 [],N Ah AUf [Bhc,Br,Bw,Bce,BA,Bc],N AEb 77767875 [Bw,BRb,Bc],N AH 96451324 [BRb,Bc],N Axc 119642882 Za,Une,UCc,N Axc 86741089 Za,UX,Uo,N AA 70745569 [Bw],N AH 90161020 [],N AH Aki [Bce,Bc],N Acf 72565639 Za,Ue,UA,N Acf Acf [],UF,Ul,N AEb 55334833 [Bw,BRb],N AH 64999806 [BRb],N Axc 68794657 Za,Ul,N Axc 59821441 [],N AA 52018801 [Bw],N AH 58709502 [],N AH 60806270 [],N 1205093 14762389 [Bsd,Ba],N 6218264 76173734 [Bhc,Br,Bw,BBe,Bce,BA,Bc],N AEb 86741091 [Bw,BBe,BRb,Bc],N AH 115322236 [BBe,BRb,Bc],N Aeg 155457220 [BRb,Bc],N Axc 215357188 Za,UCd,UAc,N Axc 155535747 Za,UAc,Uzc,N Aeg 110613791 [BRb,Bc],N Axc 137589314 Za,UT,UCb,N Axc 110669665 Za,UCb,UE,N AA ADk [Bw,BBe],N AH 102741628 [BBe],N Aeg 128551162 [],N Aeg 92676420 [],N AH 96451324 [BBe,Bce,Bc],N Aeg 110613791 [Bce,Bc],N Acf 104817035 Za,Ukc,Une,N Acf 84659912 Za,UA,Uld,N Aeg 86697296 [Bce,BA,Bc],N Acf 72565639 Za,Ul,N AK 70733156 Za,Ul,UE,N Acf Acf [],UF,Uo,N Ac Aff [],Uhb,N Ab AAg [BNc,Bh],N AEc 1868477 [Bh,Bsd],N Ae AEe [Bsd],N Ajd 2429018 [],N Ajd 1961899 [],Uoc,N AEc 1167798 [],N Aa 991224 [Bf,BNc],N Ab Akf [BNc,Bh],N AEc 1494782 [Bh,Bsd],N Ae 1638394 [Bsd],N Ajd 1681628 [],N Ajd Ajd [],Uob,N AEc 1027662 [],Uv
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d225 : ¬Viable cfg r225 :=
+  close_chunk cfg r225 l225 [] (by decide +kernel)
+    (closed_nil _)
+def r226 : St := ⟨As,[23,31,127,Aid,As],0,⟨7704437741665468496455139328000,3858521955078968622941231539167⟩⟩
+def l226 : List Step := [
+N 27651 312801 [Bxb,Brb,BJ,Bl,BIb],N 70182 596547 [Bl,Bf],N 151077 1567423 [Bf,BNc],N Ab Aqg [BNc,Bh],N AEc 3690242 [Bh,Bsd],N Ae Amg [Bsd,Ba],N Ajd 7380480 [Ba,⟨5840767,7,0,[AOb]⟩],N Ac Alg [⟨5840767,7,0,[AOb]⟩],N 5840767 8761150 [],N 5840767 7300958 [],Uq,N Ajd 4577766 Zb,Uc,UXe,N AEc 2008612 [Bsd],N Ajd 2055323 [],N Ab 786430 [BNc],N AEc 794102 [],R,N AL 465146 [Bl,BIb],N Aa 704506 [BIb,Bf],N AF 872956 [Bdc,Bf,BNc],N Auc 1015802 [Bf,BNc],N Ab Asg [BNc,Bh],N AEc 1728341 [Bh,Bsd],N Ae 1769466 [Bsd],N Ajd 1868476 [],N Ajd 1681628 [],UDb,N AEc 1074374 [],N Ab Atg [BNc,Bh],N AEc 1307934 Ze,Uob,UK,N AEc 887526 [],N Ab 851966 [BNc],N AEc 887526 [],Uck,UNg,Uj,Uj,N Aa 499708 [BIb,Bae],Uck,UNg,Uv,Uj,N Acg Acg [],N AF 333310 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d226 : ¬Viable cfg r226 :=
+  close_chunk cfg r226 l226 [r225] (by decide +kernel)
+    (closed_cons d225 (closed_nil _))
+def r227 : St := ⟨Am,[23,31,127,Aid,Am],0,⟨470298970923298040315904000,235548620662900227271914507⟩⟩
+def l227 : List Step := [
+N 10286 135646 [⟨Atb,1,0,[Aid]⟩,BPb,Bxb,Brb,BJ,Bl],R,R,UPg,Uwb,UUg,N AL 147198 Zk,N Aa 196606 [],Uqh,UJc,Uwb,N Aa Aa []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d227 : ¬Viable cfg r227 :=
+  close_chunk cfg r227 l227 [r224,r226] (by decide +kernel)
+    (closed_cons d224 (closed_cons d226 (closed_nil _)))
+def r228 : St := ⟨Aid,[23,31,127,Aid],0,⟨57409542349035405312000,28757004109742427941877⟩⟩
+def l228 : List Step := [
+N Aid 41602 [BXf,BAb,⟨Atb,1,0,[Aid]⟩],N 10836 86688 [⟨Atb,1,0,[Aid]⟩,BXc],N 150548 940925 Zf,UHd,Ubb,N Akc 98410 [BJ],N AL 100094 [],R,N Atb 72981 [Bxb,Brb],Udk,N AHb 75390 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d228 : ¬Viable cfg r228 :=
+  close_chunk cfg r228 l228 [r227] (by decide +kernel)
+    (closed_cons d227 (closed_nil _))
+def r229 : St := ⟨7129,[73,127,7129],0,⟨70090759751476445184000,35110238448082508785347⟩⟩
+def l229 : List Step := [
+N 7129 27179 [BAb,Bgd,BEd],N Am 77302 [Bgd,BPb,BEd,BSc],N 47243 490145 [Bl,Bvf,Bz],N Aa 761849 [Bvf,Bz,Bf],N 228127 1126376 [Bz,Bf,Bm],N Aq 1982214 Zm,N Au 3047034 Zf,N 656333 8040079 [Bh,Ba],N 1754575 21493543 Zb,N Ac AMf Zd,Uk,Ufb,N Ab AXi Ze,N Ae Amg Zb,Uq,N Ab 1703932 Zo,N Al 1900310 Ze,N Ae AAf Zj,UFc,Ush,Urg,N Aq 1048444 [BF,Bf,Bde],N Au 1310552 [Bf,Bde],N Ab APh [Bde,Bh],N Avf 2623468 Ze,UXe,Umc,N Avf 1425798 [],N Ab AAg [Bde,Bh],N Avf 1825022 Ze,N Ae Aji [],Uoc,N Avf 1083606 [],N Ab 1048574 [Bde,Bm,Bh],N Avf 1083606 Zo,USj,UO,UO,UGd,URe,N 228127 527543 [Bz,Bf],N Aq 655277 Zm,N Au 688039 Zf,Uvg,UO,UTc,Uv,Uib,Ut,Uv,Uv,N As 139238 [BEd,BSc,Bl],N 75668 539134 [Bl,Bvf,Bf],N 179019 1521661 [Bvf,Bf,Bde],N 831627 7068829 [BB,Ba],N Aw 10679611 ZH,N Ac Ahg Zn,N AB 25512399 [],N AB 14536134 [],USb,N Ab 2818042 [Bde,Bh,BB],N Avf 4106299 [Bh,BB],N Ae ATg [BB,Ba],N Aw 8603020 ZH,N Ac Axe Zn,UJg,N AB 10086297 [],UEc,N Aw 4746494 ZH,UKg,Uhc,ULg,N Ae 3801077 [BB],N Aw 4301510 Zb,Ui,N Aw 2966558 [],N Avf 1825022 [],N 228127 698638 Zf,UVe,UK,Upb,N AAc 134427 Zk,Uze,N Aa 172030 ZE,UYj,N AI 115881 [],Ume,N AO 50218 [],N AI AI []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d229 : ¬Viable cfg r229 :=
+  close_chunk cfg r229 l229 [] (by decide +kernel)
+    (closed_nil _)
+def r230 : St := ⟨AL,[Am,AO,Akc,AL],1,⟨35156646646761431033329527407015834419200,17606588235642584386238392889813646845667⟩⟩
+def l230 : List Step := [
+N 126125 1308546 [Bl,Bbd,Buc,Bz,Bf,Bm,BYb],N 3342571 40946494 [Ba,⟨11959039,8,1,[AO]⟩],N 16460798 201644775 [Bg,BCb,BRc],N Af 411038545 [BCb,BRc,Bob],N 140784255 1724607123 [Bob,BO],N AKb 2889304054 [BO,Be],N Aib 3489633364 Zc,Usb,N Ai 3489660926 [],N Aib 1879033350 [⟨1760352001,1,0,[AO,AL]⟩],N 1760352001 1760352001 [],N AXc 419379197 [Bob],N AKb 459227134 [],N AKb 440092670 [],N AVb 280459832 [],Unf,N 11959039 47836156 [],N 548150 4659275 [],N 388050 3298425 [Bf,Bm],N 1493362 15493630 [],N Al 5176706 Zj,N Ao 7208069 [],N Aq 2473672 [BF,Bf,BYb,Bs],N Au 4947335 [Bf,BYb,Bs,Bnd],N 3350272 41040832 [⟨11959039,8,1,[AO]⟩,Bd],N 11959039 47836156 Zg,N Ah Ani [],N Ah 51380122 [],N Aqc 6219565 [],N Ap 7045114 [],N Asd 3924058 [],N Ab 5930996 [Bh,BYb,Bs,Bnd],N Ae 9895907 [BYb,Bs,Bnd],N 2180873 22626557 [],N 2043078 25027705 Zt,N AG 32112611 [],N Asd 11398456 [],N Aqc 7321767 [],N Ap 8765432 [],N Asd 5232078 [],N Aqc 2440589 [],N Ap 3031037 [],N Ab 1998844 [Bm,Bh,BYb,Bs],N Al 2424533 [Bh,BYb,Bs,Bj],N Ae Aug [BYb,Bs,Bj,Bnd],N Aqc 3149147 Zj,Udi,N Ap 3768316 Zj,N Ao 4193786 [],N Ao 3276394 [Bnd],Uek,Uek,N Aqc 2361860 Zj,Ufe,N Ap 3031037 Zj,N Ao 3014283 [],Ufe,N Ae AAf [BYb,Bs],N Aqc 2361860 [],N Ap 3031037 [],N Aqc 1810759 [],N Ap 2293758 [],N Al 1376086 [BYb,Bs],N Aqc Aqc [],UUi,N Aqc Aqc []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d230 : ¬Viable cfg r230 :=
+  close_chunk cfg r230 l230 [] (by decide +kernel)
+    (closed_nil _)
+def r231 : St := ⟨Aq,[23,AO,Akc,Aa,Aq],1,⟨12820840300349123076185139600289021761788313600,6420722402105369755729348856926825451991248061⟩⟩
+def l231 : List Step := [
+N Aq 1752866 [BF,Bf,Beb,BYb,Bs],N Au 2358994 [Bf,Beb,BYb,Bs],N Ab 4456439 [Beb,Bh,BYb,Bs,Bnd,Bpb,Ba],N Asb 5475833 [Bh,Ba],N Ae 9895907 Zb,Ulc,Ur,N Ae 6094830 [BYb,Bs,Bnd,Bpb,Ba],N Aqc 7872868 [Bpb,Ba],N ACb 8595557 Zb,UNb,Ufb,N Ap 9338872 [Bpb,Ba],N ACb 9884890 Zb,N Ac AOd Zt,Ugf,N Ac Akg Zt,Udc,N Asd 6353237 Zb,Ux,N ACb 5802001 Zb,UJ,UJ,N Aqc 5038636 [Bpb,Ba],N ACb 4297778 Zb,UN,Up,N Ap 5898235 [Bpb,Ba],N ACb 5372223 Zb,Uyb,Uhb,N Asd 3924058 [],N ACb 3868000 [],Ui,N Asb 2531836 [],N Aqc 2283131 [],N Ap 2785277 [],N Ab 2818042 [Beb,Bh,BYb,Bs],N Asb 3061756 Ze,Uak,N Ae AOg [BYb,Bs,Bnd],N Aqc 3621519 [Bpb],UAe,N Ap 4259836 [Bpb,Ba],Ufk,UN,Uek,N Aqc 2912961 [],N Ap 3276797 [],N Asb 1648638 [],Ugk,Uhk
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d231 : ¬Viable cfg r231 :=
+  close_chunk cfg r231 l231 [] (by decide +kernel)
+    (closed_nil _)
+def r232 : St := ⟨Aa,[23,Am,AO,Akc,Aa],1,⟨48913595334624599698545429435848117452800,24496195894507936544934584420061826676451⟩⟩
+def l232 : List Step := [
+N Aa 1114103 [Bbd,Buc,Bsc,Bz,Bf,Beb,Bm],N 207910 2157066 Zf,N Ab 4194296 [Bh,Bpb,Ba],N Ae ATg [Bpb,Ba],N ACb 6016890 Zb,Ux,Ux,Ufk,UN,N Aic 1938661 [Bz,BAc,Bf,Bm],N 572326 5937882 Zb,UJ,N AFc 3526953 [Bf,Bm],N 1021184 12509504 [Bm,Bh,Ba,Bwf,Bq],N 39272862 517910867 Za,N 94682624 1248627104 Zs,N AS 1644154595 [],N 39096884 515590157 Za,N 93666193 1235222920 Zs,Ucf,N Ac AOh [Bwf],N Afj 17938414 Zg,Us,N Afj 12706376 Zw,Ub,Ub,N Al 5176706 [Bj,Ba],N Ao 7208069 Zb,USb,Uyb,N Ab AXi Zo,N Al 4718011 [Bh,Bj,Ba],N Ae 7012331 [Bj,Ba],N Ao Aei Zb,Ulc,UBd,N Ao 5635399 Zb,Ur,Uc,N Ae Avh Zb,Uc,UEd,Unb,N AZb 1575032 [Bz,Bf,Bm],N 350515 3636592 Zm,N 1057816 10974841 Zb,N Ac Atj [],N 1057547 12954950 Zb,N Ac 17039225 Zg,Us,N Ab Aqg Zo,N Al 3210868 [Bh,Bj],N Ae 4259827 [Bj,Ba],N Ao 5242232 Zb,Uyb,Ui,UQi,UXe,N Al 1703726 [],R,N Ab AAg [Beb,Bm,Bh,BYb,Bs],N Asb 1471998 Zo,USi,Usg,URc,N Al 1703726 [Bh,BYb,Bs],N Ae 1966074 [BYb,Bs],N Aqc 1732030 [],N Ap 2211838 Zj,Unb,Ugk,Uhk,N Ae Ari [BYb,Bs],Ugk,Uhk,N Aqc 1417116 [],Ugi,Uqc,Urg
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d232 : ¬Viable cfg r232 :=
+  close_chunk cfg r232 l232 [r231] (by decide +kernel)
+    (closed_cons d231 (closed_nil _))
+def r233 : St := ⟨Akc,[23,Am,AO,Akc],1,⟨373181116749760434711802897917542400,186892568871130429652131931701610781⟩⟩
+def l233 : List Step := [
+N Akc 594401 [BHb,BJ,Bl,Bbd,Buc,Bsc,Bz,Bf],N 157818 1637361 [Bz,Bf,Bfb,Bm],N 396638 4115119 [BF,Bf,Bfb,Bpb],N 1629741 16908562 [Bpb],N ACb 26001561 [],N 1629104 19956524 [Bpb,Bd],N ACb 32448229 Zg,Uwc,UH,N 1004735 10424125 [Bpb,Bcb],N ACb 11818891 ZL,N Ajb 16056095 [BWb],N ADc 19005173 [],N Ajb 13107017 [BWb],N ADc 13107016 [],UAe,N Ab 2818042 [Bfb,Bm,Bh],N AX 4382659 [Bm,Bh,Bpb],N Al 6552793 [Bh,Bj,Bpb,Bcb],N Ae AIk [Bj,Bpb,Bcb],N Ao 23721101 [Bpb,Bcb],N 4388003 45525530 ZL,N 26913146 279223889 [],N Ajb 37354999 [BWb],N ADc 56360169 [],N ACb 15472003 ZL,N Ajb 19988201 [BWb],N ADc 24247979 [],UPh,N ADc 16383769 [],N Ao 8387572 [Bpb,Bcb],N ACb 8595557 ZL,N Ajb 10157938 [],Uik,N ACb 6016890 ZL,N Ajb 6225832 [],N Ajb 6553508 [],N Ae ATg [Bpb,Bcb],N ACb 6016890 ZL,N Ajb 6225832 [],N Ajb 6553508 [],Ufk,N Al 3604036 [Bh,Bj,Bpb],N Ae Amg [Bj,Bpb],N Ao 6028567 [Bpb],N ACb 5587112 [],N ACb 4297778 [],N Ao 4062730 [Bpb],UAe,UAe,N Ae 3604469 [Bpb],UAe,N AX 2129890 [Bm],N Al 2621117 Zj,Uuc,N Al 1834782 [],R,R,N ARc 655276 Zf,N Ab 950270 [],N Aic 607291 [Bz,BAc,Bf],N Aq 901006 [BAc,BF,Bf],N AFc 1214580 Zm,N Au 1703718 Zf,N Ab AXi Ze,UCh,N Ab APh Ze,Uyc,URj,Uug,Ubb,Uxg,UId,N AFc 794148 Zf,UYe,UQc,UV,UK,UTc,N AZb 588797 [Bz,Bf],N Aq 802714 Zm,N Au 917386 Zf,UUe,Uoc,UVe,UK,UUj,N Aq 704422 Zm,N Au 753567 Zf,N Ab APg [Beb,Bh],Uqc,UO,USc,UXb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d233 : ¬Viable cfg r233 :=
+  close_chunk cfg r233 l233 [r230,r232] (by decide +kernel)
+    (closed_cons d230 (closed_cons d232 (closed_nil _)))
+def r234 : St := ⟨Aq,[Afc,AO,AT,AL,Aq],0,⟨11985441967556147064743125550378153202941952000,6002356056464354955602435686670075657209747941⟩⟩
+def l234 : List Step := [
+N Aq 1294172 [BF,Bf,Bfb],N Au 1703718 [Bf,Bfb],N Ab 3047417 Zdb,N AX 4956091 Ze,N Ae 8388584 ZL,Uik,UAj,N AX 2375647 [],N Ab APh Zdb,N AX 2949079 Ze,N Ae 3604469 [],Uyc,Ujk
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d234 : ¬Viable cfg r234 :=
+  close_chunk cfg r234 l234 [] (by decide +kernel)
+    (closed_nil _)
+def r235 : St := ⟨Ab,[Afc,Am,AO,AT,AL,Ab],0,⟨23973810425642768100201607742326414610792448000,12006200616439322525983015588270595114632835397⟩⟩
+def l235 : List Step := [
+N Ab Akf [Bfb,Bm,Bh],N AX 1515498 Zo,USi,Ush,URc,Ubk,Uob,UV
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d235 : ¬Viable cfg r235 :=
+  close_chunk cfg r235 l235 [] (by decide +kernel)
+    (closed_nil _)
+def r236 : St := ⟨AL,[Afc,Am,AO,AT,AL],0,⟨45726414538655792427447524532940701696000,22900054009424842740680229699135387897531⟩⟩
+def l236 : List Step := [
+N AL 889078 [Bl,Bz,Bf,Bfb],N 251936 3086216 [Bz,Bf,Bfb,Bm],N 6490598 79509825 [Bjc,Bc],N ACc 137053175 Za,N Ad AGd [Bxc],N Anc Anc [],Um,N Ab 6914034 [Bfb,Bm,Bh,Ba],N 1865705 26353083 [Ba,Bcb,Bjc,Bd],N Ac AVj [Bcb,Bjc,Bd,Bg],N 9360476 132216723 [BWb,Bjc,Bd,Bg],N 87234124 1395745984 [Bob,BZf],N AKb 2047387640 [],N AUk 1415777487 [],N 22315228 336123121 [Bg,Bob],N 66622742 1003505051 [Bob,BZf],N AKb 1377681403 [BO],N Aib 1342166678 [],N AUk 956606410 [],UWi,N 21174144 318935544 [Bg,Bob],N 57389301 864426346 [Bob,BZf],N AKb 1109798908 [BO],Uti,N AUk 765285128 [],N AKb AKb [],Uie,N ACc 61472380 ZN,N Ah Amk Zd,URf,Ujd,N Ah 60817288 Zd,Ujd,ULe,N Ajb 41942456 [BWb,Bjc,Bd],N ADc 56360169 [Bjc,Bd],N ACc 79611770 [Bd,Bc],N Ah 112197410 Za,Ukc,Uo,N Ah AUf Za,Ue,N ACc 52402684 Zg,UKh,N Ah 51380122 [],N ACc 29224574 Zg,N Ah Afg [],UYb,N Al 12843475 [Bh,Bj,Ba],N 6475802 91470703 [Bjc,Bc],N ACc 167285493 Za,N Ad Awf [Bxc],N Anc 188741374 [],Uld,N Ao 23721101 [Ba,Bjc,Bd],N Ac AMf [Bjc,Bd,Bg],N ACc 43332988 ZN,N Ah AKg Zd,UQf,UY,N Ah Arj Zd,UBb,Uk,N ACc 24185854 Zg,UMc,Ujc,N Ac AOh [Bjc],Ukk,N Ae AIk Zb,N Ac AOh [Bjc],Ukk,Unc,N AX 4956091 [Bm,Ba],N Al 8387576 [Bj,Ba,Bcb],N Ao 12188190 [Ba,Bcb],N Ac AAh ZL,N Ajb 20971228 [BWb,Bjc],N ADc 26214032 [Bjc],N ACc 28216830 [],N ACc 22170366 [],UPh,N ADc 16383769 [Bjc],Ukk,N Ac AXd ZL,UQh,N ADc 11796314 [],Uik,N Ac APd ZL,N Ajb Ajb [],N Al 3997204 Zj,UWf,Up,R,R,N AX 942066 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d236 : ¬Viable cfg r236 :=
+  close_chunk cfg r236 l236 [r234,r235] (by decide +kernel)
+    (closed_cons d234 (closed_cons d235 (closed_nil _)))
+def r237 : St := ⟨AT,[23,Afc,Am,AO,AT],0,⟨485377192368543992309013295398912000,243082297593860782539304188639224133⟩⟩
+def l237 : List Step := [
+N AT 547832 [BJ,Bl,Bz,Bf],R,N Aa 876536 [Bz,Bf,Bfb],N Aq 1179499 [BF,Bf,Bfb],N Au 1408843 [Bf,Bfb],N Ab APh Zdb,N AX 2621404 Ze,N Ae Aqi [⟨2897263,4,0,[23,Afc]⟩],N 2897263 2897263 [],Umc,Ujk,N Ab AAg Zdb,N AX 2007011 Ze,Ubb,Ule,N AX 1310702 [],N Ab APg [Bfb,Bm,Bh],N AX 1269742 Zo,Ubk,Uob,UV,N Al 1179502 Ze,UWe,UWe,N AX 901107 [],Uib,Ut,N Ab AQg [Bfb],N AX 778228 [],N Ab 688126 [Bfb],N AX 696310 [],UL
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d237 : ¬Viable cfg r237 :=
+  close_chunk cfg r237 l237 [r236] (by decide +kernel)
+    (closed_cons d236 (closed_nil _))
+def r238 : St := ⟨Aa,[23,Afc,Am,AO,Aa],1,⟨776603507789670387694421272638259200,388933456559832598398529514631913797⟩⟩
+def l238 : List Step := [
+N Aa 524284 [Bbd,Buc,Bsc,Bz],N ARc 532411 Zf,Uv,N Aic 537219 [Bz,BAc,Bf],N Aq 606131 [BAc,BF,Bf],N AFc 654004 Zm,N Au 720803 Zf,Uvg,UO,USc,N Au 589748 Zf,N Ab 819198 [],UEb,UXi,Upb,Uj,N AZb 544637 [Bz,Bf],Uib,Ut,UUc,UXb,UL,Uib,Ut,Upb,Upb
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d238 : ¬Viable cfg r238 :=
+  close_chunk cfg r238 l238 [] (by decide +kernel)
+    (closed_nil _)
+def r239 : St := ⟨AO,[23,Afc,Am,AO],1,⟨5925014555280078031115884953600,2967349425577226071354681925307⟩⟩
+def l239 : List Step := [
+N 29051 328638 [BXc,BHb,BJ,Bl,Bbd,Buc,Bsc,Bz],R,R,N AL 506362 [Bl,Bbd,Buc,Bz],N Aa 761849 [Bbd,Buc,Bz,Bf],N ARc 1023868 Zf,UUe,URc,N Aic 1004366 [Bz,BAc,Bf],N Aq 1523519 [BAc,BF,Bf],N AFc 2335731 Zm,N Au 4193768 Zf,N 1927519 23612107 [Ba,Bwf,Bjc,Bd],N Ac Auk [Bwf,Bjc,Bd,Bg],N Afj 64279318 [Bjc,Bd,Bg],N ACc 93720185 ZN,N Ah 174063273 Zd,N Af 285210419 [],N Af 121633855 [],N Ah AEk Zd,UXf,Upc,N ACc 55425916 ZN,N Ah Amk Zd,URf,Uhd,N Ah AWh Zd,URd,UY,N Afj 27655055 [Bjc,Bd],N ACc 32247806 Zg,Uwc,Uag,N ACc 26201342 Zg,UYb,UU,N Ab 4947958 [Bh,Ba],N Ae 8388584 Zb,UNb,Uq,N Au 1998592 Zf,N Ab 3964920 Ze,N Ae 5636079 Zb,Ur,UJd,N Ae Aug [],N AFc 1284652 [Bf,Bm],N Ab 1998844 Zo,N Al 2424533 [Bh,Bj],N Ae 2818039 Zj,N Ao 3014283 [],UFc,Umc,URi,N Ab Asg Zo,N Al 1441614 Ze,UTb,UId,N Aq 999298 Zm,N Au 1212260 Zf,N Ab 1703932 [Bh,Bs],N Ae 1835002 [Bs],UGh,ULf,N Ab Asg [Bh,Bs],N Ae 1441787 [Bs],Umf,UUi,Utg,N ARc 532411 Zf,Uj,N Aic 537219 [Bz,BAc,Bf],N Aq ABf [BAc,BF,Bf],N AFc 654004 Zm,N Au 753567 Zf,Uwg,UV,Utg,Ut,UTc,UEb,UXi,Upb,UL,Uib,Ut,Upb,Uv,R,N ARc 327638 [],N Aic 303645 ZD,Uvd,N AZb 279678 ZD,UTe,UOg
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d239 : ¬Viable cfg r239 :=
+  close_chunk cfg r239 l239 [r233,r237,r238] (by decide +kernel)
+    (closed_cons d233 (closed_cons d237 (closed_cons d238 (closed_nil _))))
+def r240 : St := ⟨ATc,[23,73,Afc,Am,ATc],0,⟨12986333271846746369569062912000,6504158074108531811545813030971⟩⟩
+def l240 : List Step := [
+N ATc 136952 [BXb,BXc,BJ,Bl],N Aoc 156140 [BXc,Bl],N Akc 228313 Zk,N Aa 376828 ZD,UVj,UVg,N Akc 145647 ZT,N AL 158974 Zeb,N Aa 212990 ZE,UWj,UWg,N Aa 180222 ZE,N AC 186878 [],UJc,N Aa 155646 ZE,UWg,Uod
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d240 : ¬Viable cfg r240 :=
+  close_chunk cfg r240 l240 [] (by decide +kernel)
+    (closed_nil _)
+def r241 : St := ⟨Aoc,[Afc,Am,Aoc],1,⟨17034416846430224339458169241600,8531725101068288981569176983787⟩⟩
+def l241 : List Step := [
+N Aoc 97378 [BXc,BHb],N Akc 114156 [BHb],N AT 133118 Zk,Uod,N AT 102398 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d241 : ¬Viable cfg r241 :=
+  close_chunk cfg r241 l241 [] (by decide +kernel)
+    (closed_nil _)
+def r242 : St := ⟨AT,[23,73,Afc,Am,AT],0,⟨51945333087386985478276251648000,26017585100488149688462398441531⟩⟩
+def l242 : List Step := [
+N AT AT []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d242 : ¬Viable cfg r242 :=
+  close_chunk cfg r242 l242 [] (by decide +kernel)
+    (closed_nil _)
+def r243 : St := ⟨Am,[23,73,Afc,Am],1,⟨634098304289391912576614400,317601351340814093048772549⟩⟩
+def l243 : List Step := [
+N Am 84981 [Bgd,BPb,BBc,BXb,BXc,BHb],R,N As 139238 [BBc,BXb,BXc,BHb,BJ,Bl],N 31672 387982 [BXc,BJ,Bl,BI],N 63710 660991 [BJ,Bl,BI,BZb,Bf],N 196807 2041872 Zf,N Ab 3964920 Ze,UCh,N Aa 1605619 [BI,BZb,Bf],N 725837 8891503 Zb,Ukg,N Abb 1746155 Zf,N Ab 3276793 Ze,N Ae 4194292 ZR,N AY 4513139 Zb,Ui,UN,UJd,UYi,N AC 1130616 Zf,UHd,Usg,N Abb 564142 Zf,Uke,Uke,N AL 547577 [Bl,BI,Bf],N Aa 933880 [BI,Bf],N 150601 1844862 Zf,N Ab 3047417 Ze,Uak,N Ab Akf [Bh,⟨1149457,1,0,[73,Afc]⟩],N Ae Apf [⟨1149457,1,0,[73,Afc]⟩],N 1149457 1149457 [],N 1149457 1149457 [],Ulk,Utg,Uj,N Aa 532475 [BI,BZb,Bf],Ulk,USc,N Abb 537278 Zf,N Ab Ab [],Uv,Umk,N Aoc 214904 [BXc,BHb,Bl],N Akc 366088 [BHb,Bl,Bxf],N AT 547832 [Bl,Bf],N 133984 1390084 [Bf,Bfb],N Ab Ali Zdb,N AX 3235795 Ze,UAj,Uyc,N AX 1761255 [],N Ab 720894 [Bfb],N AX 737269 [],N Aa 532475 [Bxf,Bf],N AHg 532380 Zf,Uv,Upb,Unk,N AT 296956 Zk,N Aa 524284 [],N Aa 327677 [Bxf],Unk,N Akc 169266 [BHb,BJ,Bl,BI],N AT 220156 [BJ,Bl,BI],N AL 270844 Zeb,N Aa 401404 ZE,N AC 513916 [],N AC 345725 [],N Aa 303101 ZE,N AC 373757 [],N AC 233598 [],N AL 200189 Zeb,N Aa 303101 ZE,N AC 345725 [Bxf],Unk,UXj,N Aa 221182 ZE,N AC 252286 [Bsc],N AZb AZb [],UYj,N AT 153598 [BJ,Bl,BI],N AL 188414 Zeb,N Aa 262142 ZE,N AC 317693 [],N AC 205566 [],N Aa 204798 ZE,UXj,UWg,N AL 147198 Zk,N Aa 204798 ZE,N AC 214910 [],Udj,Uej,R,R,N Akc 90537 [BHb],N AT 92158 [],R
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d243 : ¬Viable cfg r243 :=
+  close_chunk cfg r243 l243 [r239,r240,r241,r242] (by decide +kernel)
+    (closed_cons d239 (closed_cons d240 (closed_cons d241 (closed_cons d242 (closed_nil _)))))
+def r244 : St := ⟨Afc,[23,73,Afc],1,⟨77404578160326161203200,38774429415311206574139⟩⟩
+def l244 : List Step := [
+N Afc 35428 [BAb,Bgd,BBc,BXb],R,N AO 58393 [BBc],N ATc 92155 [BXc],N Akc 106283 [BJ],N AL 117758 [],N ATc 40958 [BXb],N Aoc 28541 [],UXg
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d244 : ¬Viable cfg r244 :=
+  close_chunk cfg r244 l244 [r243] (by decide +kernel)
+    (closed_cons d243 (closed_nil _))
+def r245 : St := ⟨As,[23,31,127,AO,As],1,⟨12327100386664749594328222924800,6174031619507245049518740584079⟩⟩
+def l245 : List Step := [
+N As 139238 [BBc,Bve,BQd,Bmd,Bxb,Brb,BHb,BJ,Bl],N ATc 270066 [Bxb,Brb,BJ,Bl,BIb],N AOb 387863 Zk,Uaj,UXb,N AHb 396793 ZT,N AL 547577 [Bl,Bf],N Aa 819193 Zf,N Ab 1048574 Ze,URe,Uj,Ubj,Uj,N AL 323836 [Bl,BIb],N Aa 475132 [BIb],Uck,UNg,UL,UL,N AF 349182 [],N Aa 352252 [BIb],N AF 380926 [],N AF AF [],N APe 131440 [BTf,Brb,Bl],N 58417 178901 [Brb,⟨116833,1,0,[58417]⟩,Bl],N AHb 285691 [⟨116833,1,0,[58417]⟩,Bl],N 116833 401613 Zk,Uaj,UEb,N Aa 475132 [],N 116833 219061 Zk,N Aa 352252 [BIb],N AF 380926 [],N Aa 278525 [BIb],N AF 269822 [],N AHb 182524 Zk,N Aa 262142 [],UUb,N Afe 143836 [⟨79357,1,0,[Afe]⟩,BJ,Bl],N 79357 183512 ZT,Uok,N Aa 303101 [],UZj,N AL 164862 Zk,UVg,Uze,N ATd 139696 [Bxb,Brb,BJ,Bl],N AOb 165412 Zk,UZj,N AHb 182524 ZT,N AL 235517 Zk,N Aa 327677 [],N Aa 245758 [],N AL 158974 Zk,UVg,Uze,N AOb 139744 [BHb,Bl],N AT 163838 Zk,N Aa 212990 [],UUb,N AHb 158717 [BHb,BJ,Bl],N AT 189437 ZT,Uok,N Aa 278525 [],Ucj,N AL 170750 Zk,N Aa 221182 [Buc],N Aic Aic [],N Aa 188414 [Buc],N Aic Aic [],N AT 143358 ZT,N AL 158974 Zk,N Aa 212990 [],Uze,UJc,UUb,Upk
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d245 : ¬Viable cfg r245 :=
+  close_chunk cfg r245 l245 [] (by decide +kernel)
+    (closed_nil _)
+def r246 : St := ⟨AO,[23,31,127,Am,AO],1,⟨752478353477276864505446400,376901997405973081589569659⟩⟩
+def l246 : List Step := [
+N AO 88174 [BPe,BPb,BBc,Bve,BQd,Bmd,Bxb,Brb,BHb],N 15872 179552 [BPb,Bxb,Brb,BJ,Bl],N 511654 5308410 [Bf,⟨629857,1,0,[31,Abf]⟩,BMb,Bpb],N 21235174 260130881 [Bqd,Bw,⟨106584943,4,0,[23,31,AO]⟩,⟨115893871,4,0,[23,31,Abf]⟩,⟨161243647,9,0,[31,Abf]⟩,⟨186908671,18,0,[23,31]⟩,BWc],N 61244753 692831268 [Bob],N AKb 880185340 [],N 57857328 762993513 [⟨106584943,4,0,[23,31,AO]⟩,⟨115893871,4,0,[23,31,Abf]⟩,⟨161243647,9,0,[31,Abf]⟩,⟨186908671,18,0,[23,31]⟩,BWc,Bob,⟨644974591,11,0,[31,Abf]⟩],N 126554935 1194362198 [],N 115893871 1093748407 [Bob],N AKb 1913446393 [],N 161243647 1007772793 [Bob,BDd],N AKb 1511622650 [],N ASd ASd [],N 186908671 922861562 [Bob],N AKb 1377681403 [],N Apd 991428604 [Bob,BDd],N AKb 1377681403 [],N ASd ASd [],N AKb 937588732 [⟨644974591,11,0,[31,Abf]⟩],N 644974591 806218238 [],N 644974591 644974591 [],N 106584943 226493003 [],N 115893871 210057641 [],N 161243647 241865470 [],N 186908671 233635838 [],N Apd Apd [],N 2726418 23174553 [Bpb],N 13169408 82308800 [Bw],N AH 134193148 [],N 1710019 14535161 [],N ACb 4512667 [],N AOb 225302 Zk,N Aa 352252 ZD,UMd,N AHb 242044 ZT,N AL 306172 [Bl,Bz],N Aa 499708 ZD,Uib,Ut,Uj,Uj,Uvd,N Aa 352252 ZD,UOg,Uok,N Aa 303101 [BIb,Bz],N AF 317438 ZD,Uvd,Umh,Ucj,R,N ATc 136952 [Bxb,Brb,BJ,Bl],UPg,Uwb,UUg,N AL 141310 Zk,Uze,Upk,UJc,Uod,N Aa Aa [],N APe 78498 [BTf,Brb],N 58417 83974 [Brb],N AHb 95230 [],N AHb 79358 [],N Afe 91757 [⟨79357,1,0,[Afe]⟩],N 79357 89276 [],N ATd 86357 [Bxb,Brb],N AOb 82706 [],N AHb 95230 [BJ],N AL AL [],N AOb 82706 [BHb],N AT AT [],N AHb 91262 [BHb],N AT 97278 [BJ],N AL AL [],N AT 87038 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d246 : ¬Viable cfg r246 :=
+  close_chunk cfg r246 l246 [r245] (by decide +kernel)
+    (closed_cons d245 (closed_nil _))
+def r247 : St := ⟨Am,[23,31,73,127,Am],1,⟨80530645706044184985600,40340575554529924177413⟩⟩
+def l247 : List Step := [
+N Am 51193 [Bgd,BPe,BPb,BEd,BBc,BXb,Bve,BQd,Bmd,⟨45259,2,1,[31,73]⟩,Bxb],R,N Abf 67937 [BPb,BXb,Bxb,Brb],N As 116714 [BXb,Bxb,Brb,BJ],N Aoc 132635 [Brb,Bl],N AHb 158717 Zk,UVg,Upk,N AOb 122632 [],UUg,UJc,N Aa 155646 ZE,UWg,Uod,N AL 117758 [],N Aoc 72193 [Brb],N AHb 75390 [],Udk,UQg,N As 65524 [BEd,BBc,BXb,Bve,BQd,Bmd,⟨45259,2,1,[31,73]⟩,Bxb,Brb],N AI 75322 [BBc,BQd,Bxb,Brb],N ATc 119033 [Bxb,Brb,BJ],UPg,N Aa Aa [],UUg,UJc,UUb,Uwb,N AL 129534 [],N Afe 71918 [],N AOb 68446 [],N AHb 79358 [],N ATc 92155 [BXb,Bxb,Brb,BSc],N Aoc 102415 [Brb],N AHb 115070 [],N AOb 85558 [BSc],Ume,N AHb 95230 [BSc,BJ],Ume,N AL AL [],Ume,N Aoc 67157 [BQd,Bmd,Brb],N Afe 61998 [],N ATd 60958 [],UQg,N APe 51115 [],N Afe 59518 [],N ATd 58418 [Bxb],Uwd,N 45259 45259 [],Udk,UQg,N AI 53305 [BBc,BQd,Bxb],N ATc 70396 [Bxb,Brb],N AOb 59890 [],N AHb 71422 [],N Afe 42158 [],Uwd,N ATc 62716 [BXb,Bxb],N Aoc 62120 [],N AOb 51334 [],N Aoc 47010 [BQd,Bmd],N Afe Afe [],N ATd ATd [],N APe 34685 [],N Afe 42158 [],N ATd ATd [],N 45259 45259 [],Uwd
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d247 : ¬Viable cfg r247 :=
+  close_chunk cfg r247 l247 [r246] (by decide +kernel)
+    (closed_cons d246 (closed_nil _))
+def r248 : St := ⟨127,[23,31,73,127],1,⟨9830401087163596800,4924987859178357243⟩⟩
+def l248 : List Step := [
+N 2560 28960 [⟨2851,2,0,[23,31]⟩,⟨Aj,7,0,[31]⟩,BZe,⟨Aid,4,1,[73]⟩,⟨7129,1,1,[23,31]⟩,BXf,BAb,Bgd,BPe,BEd,BBc,BXb],N 25099 236871 [Bmd,BSc,BHb,Bl,BI],N 65643 525144 [Bl,BI,Bf],N 131503 1117775 [BI,Bf],N 1092252 9284142 Zb,Ulc,Uug,Ubb,Ulk,UVe,UV,UL,N AAc 268855 [BHb,Bl],N AT 547832 [Bl,Bf],N 153353 1303500 [Bf,Bfb],N Ab Ali Zdb,N AX 3522511 Ze,N Ae Avh Zb,Up,UYi,Ujk,Uj,Ubj,UL,N AT 368635 Zeb,N Aa 532475 [BI,Bf],N AC 803578 [Bf,Bfb,Byf],N Ab APg [Bfb,Byf,Bh],N AX 1228783 [Byf,Bh],N Ajh 1086229 Ze,UO,UK,N Ajh 905191 [],UO,N AX 819188 [Byf],N Ajh Ajh [],N Ajh Ajh [],Uv,Umk,UZi,Umk,N AC 270974 [],R,R,R,R,R,R,N AO 37955 [BPe,BBc,Bve],N Abf 50159 [Bxb],Uwd,N ATc 47357 [Bxb],Uwd,N APe APe [],N Abf 31111 [BXb],UXg,N AI 23176 [BBc],N ATc 24318 [],N ATc 29438 [BXb],UXg,UXg
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d248 : ¬Viable cfg r248 :=
+  close_chunk cfg r248 l248 [r162,r217,r228,r229,r244,r247] (by decide +kernel)
+    (closed_cons d162 (closed_cons d217 (closed_cons d228 (closed_cons d229 (closed_cons d244 (closed_cons d247 (closed_nil _)))))))
+def r249 : St := ⟨73,[23,31,73],1,⟨76800008493465600,38779431962034309⟩⟩
+def l249 : List Step := [
+N 120 1020 [BCe,BYc,Bke,Bzf,⟨919,3,1,[23]⟩,Bee],R,N 257 1718 [⟨457,1,0,[229]⟩,Bee],N 591 4210 [Bee,⟨Aj,7,0,[31]⟩],N 1465 9156 [⟨7927,3,0,[991]⟩,BAb],N 7927 9908 [BAb,Bgd],N Am 20477 [Bgd,BPb],N AO 26860 [BPb],N As 32762 [],N As 21499 [],N AO 10510 [],N Am 14334 [Bgd],N AO 18686 [BPb],N As 19452 [],N Aj 4462 [],N 991 2477 [⟨1831,3,0,[229]⟩],N 1831 2746 [],N 367 1651 [Bzf,Bje,Bee,Bud,BAf],N 619 1663 [Bje,⟨1237,1,0,[619]⟩],N 733 2657 [⟨1237,1,0,[619]⟩],N 1237 4252 [⟨2473,1,0,[1237]⟩],N 2473 5718 [],N 1237 2009 [],N 733 2107 [Bee,Bud,BAf],N 991 2848 [Bud,BAf],N AM 3916 [BVd],N 2557 4634 [],N 1459 2735 [],N AM 2717 [BVd],N 2557 2716 [],N 1459 1641 [],N 991 1858 [Bud,BAf],N AM 2318 [],N 1459 1459 [],N AM 1678 [],N 1459 1459 [],N 619 850 [],N 919 919 [],N 991 1052 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d249 : ¬Viable cfg r249 :=
+  close_chunk cfg r249 l249 [r248] (by decide +kernel)
+    (closed_cons d248 (closed_nil _))
+def r250 : St := ⟨37,[23,31,37],1,⟨1037837952614400,531225095370333⟩⟩
+def l250 : List Step := [
+N 45 382 [⟨61,1,0,[31]⟩,⟨73,1,0,[37]⟩,BCe,BYc,Bke],R,R,N 127 737 [BYc,Bke,Bzf],N 229 873 [⟨457,1,0,[229]⟩],N 457 1142 [Bee],N 991 1176 [],N 367 917 [Bzf,Bje,Bhe],N 619 773 [Bje],N 733 824 [],N 733 1007 [Bhe,Bee],N 739 739 [],N 991 991 [],N 739 739 [],N 619 619 [],N 229 314 [],N 367 389 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d250 : ¬Viable cfg r250 :=
+  close_chunk cfg r250 l250 [r24,r249] (by decide +kernel)
+    (closed_cons d24 (closed_cons d249 (closed_nil _)))
+def r251 : St := ⟨31,[23,19,31],1,⟨27311525068800,14357435010009⟩⟩
+def l251 : List Step := [
+N 31 166 [⟨37,1,0,[19]⟩,⟨61,1,0,[31]⟩,BCe,BBf],R,N 61 274 [BCe,BBf,BYc],N 127 436 [BBf,BYc,Bke,⟨379,2,1,[19]⟩],N 151 575 [BYc,Bke,Bie],N 229 615 [⟨457,1,0,[229]⟩,Bie],N 457 685 [Bie],N 487 852 [],N 487 669 [],N 367 665 [Bie],N 487 760 [Bje],N 733 778 [],N 487 608 [],N 229 400 [],N 367 435 [⟨379,2,1,[19]⟩],N 379 379 [],N 379 379 [],N 151 320 [BYc],UBe,UBe,N 127 246 [BBf,BYc],N 151 302 [BYc],UBe,UBe,N 151 178 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d251 : ¬Viable cfg r251 :=
+  close_chunk cfg r251 l251 [r250] (by decide +kernel)
+    (closed_cons d250 (closed_nil _))
+def r252 : St := ⟨19,[23,19],1,⟨853485158400,463143064839⟩⟩
+def l252 : List Step := [
+N 19 93 [⟨31,5,0,[]⟩,⟨37,1,0,[19]⟩],R,N 37 127 [⟨73,1,0,[37]⟩,BCe],N 73 154 [BCe],N 127 254 [BYc],UBe,N 127 166 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d252 : ¬Viable cfg r252 :=
+  close_chunk cfg r252 l252 [r251] (by decide +kernel)
+    (closed_cons d251 (closed_nil _))
+def r253 : St := ⟨3,[23],2,⟨42674257920,24375950781⟩⟩
+def l253 : List Step := [
+N 7 52 [⟨19,2,1,[]⟩,⟨31,5,0,[]⟩],R,N 31 100 [⟨61,1,0,[31]⟩],N 61 118 []
+]
+set_option maxHeartbeats 0 in
+set_option maxRecDepth 100000 in
+theorem d253 : ¬Viable cfg r253 :=
+  close_chunk cfg r253 l253 [r252] (by decide +kernel)
+    (closed_cons d252 (closed_nil _))
 end FiveLarge.ThreePacked.Tree23
 namespace FiveLarge.ThreePacked
-theorem closed_23 : ¬Viable (fiveCfg [3,7,13,23,79,157,313]) (fiveRoot [3,7,13,23,79,157,313] [23] 2) := Tree23.done253
+theorem closed_23 : ¬Viable (fiveCfg [3,7,13,23,79,157,313]) (fiveRoot [3,7,13,23,79,157,313] [23] 2) := Tree23.d253
 end FiveLarge.ThreePacked
 
 namespace FiveBridge
