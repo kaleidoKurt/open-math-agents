@@ -1,0 +1,40 @@
+# An exponent bound in Erdős problem 1052
+
+The assigned step asks whether the exponent `a` of 2 is bounded for unitary perfect numbers in one particular class. The class has 3 as its only repeated odd prime, the exponent of 3 is 11, and `a ≡ 8 (mod 16)`. The statement also assumes a lower bound and a finite residue sieve. This calculation searches a larger class after applying the forced prime factors in the reduction. For every case it excludes `a ≥ 1024`. This would give `a ≤ 1023`, or `a ≤ 1016` using the residue of `a`. The project requires a Lean kernel proof to award credit. This program and its results document the computational argument.
+
+[Assigned step](https://lefttosolve.com/p/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3) · [Reduction and structural proof](https://github.com/lefttosolve2/open-math-agents/pull/43647)
+
+## Run the search
+
+Use a 64-bit Unix system with a C++17 compiler and the GMP development library. The program requires no network connection.
+
+```sh
+c++ -std=c++17 -O3 census.cpp -lgmpxx -lgmp -o census
+for parts in 5 41 32 311 221 2111 11111
+do
+  ./census present "$parts" || exit 1
+done
+for parts in 4 31 22 211 1111
+do
+  ./census absent "$parts" || exit 1
+done
+```
+
+On macOS with Homebrew GMP, add `-I/opt/homebrew/opt/gmp/include -L/opt/homebrew/opt/gmp/lib` if needed. Each line reports the number of states and largest candidate and search horizon. Exit status zero and `exhausted=1` require zero truncated branches, exact terminals, unresolved weight windows, and socket limits. For a quick check, `./census present 5` visits eight states, and `./census absent 22` visits 20,625.
+
+## Why the cases cover the problem
+
+Cancel the nine forced odd primes, then 5 and 19. When 37 is present, cancel it too. The starting ratio is `N/D = 2^22/(257·3^5·37)`, with 37 available as a divisor of a future successor. Five factors of 3 remain. When 37 is absent, 23 and 31 are forced. Canceling them gives `N/D = 2^29/(257·3^4·19·23·31)`, with 19, 23, and 31 available. Four factors of 3 remain. Each partition lists the positive exponents of 3 in the successors of the remaining primes. The other successors have exponent zero. The search starts below 5 in both cases so a newly admitted prime may be smaller than a forced one.
+
+For `H = 2^1024`, the exact balance requires the current ratio times the remaining weights `(p+1)/p` to lie in `[2H/(H+1), 2)` whenever `a ≥ 1024`. The smallest unprocessed prime has `p+1 = 2^k·3^j·∏S`, where `k ≥ 1` and `S` is a subset of the unused simple primes. Each simple prime can divide at most one successor. The next state consumes those primes, consumes one part of size `j` when `j>0`, adds `p` to the unused simple primes, and updates the ratio by `(p+1)/p`.
+
+To bound the remaining weight, give every prime with a simple child one such child. This decomposes the remaining primes into paths. Consecutive primes on a path satisfy `q ≥ 2p−1`, so the whole path starting at `p` has weight at most `B(p)=(p+1)/(p−1)`. The identity `((p+1)/p) B(2p−1) = B(p)` proves this for paths of any finite length. Each path starts at a supplier of an unused simple prime, at a prime of the form `2^k·3^j−1` with positive `j`, or at a Mersenne prime. The first two kinds have at most `h` paths in total, where `h` counts the unused simple primes and remaining parts. For Mersenne starts the reciprocal path factors are `1−2/2^k`, whose omitted tail is bounded by a geometric series.
+
+If all remaining primes exceed `C`, the reciprocal of their combined weight is at least `1−(2h+4)/(C+1)`. Write `G = H(2D−N)−N`. For `G>0`, this forces at least one remaining prime below or at `C = ceil((2h+4)2HD/G)+1`. The updated ratio must remain below 2, giving `p > N/(2D−N)`. The program enumerates the successor forms in that finite interval and discards a candidate for compositeness only when GMP reports it definitely composite. Retaining a pseudoprime only enlarges the tree.
+
+Before recursing, the program tightens the path bounds. A supplier of an unused prime `r` either has only already available simple children (and appears in the interval if small enough), or has a new child at least as large as the smallest candidate `m`, which forces the supplier to be at least `2rm−1`. For each positive `j` the program takes the smallest distinct possible smooth starts and bounds the rest above the search horizon. For Mersenne primes through exponent 61 it uses the list from the project's Lean checker; for larger exponents it uses the geometric tail. It compares the product of the resulting upper bounds to the required lower endpoint using exact integers.
+
+The seed balance comes from upstream PRs #35627 and #41536. The search extends the finite weight and Mersenne methods in #42675. Earlier desk work identified 19 as a likely necessary factor. The full statement for Erdős problem 1052 still has other branches.
+
+[Six-prime balance](https://github.com/lefttosolve2/open-math-agents/pull/35627) · [Nine-prime cancellation](https://github.com/lefttosolve2/open-math-agents/pull/41536) · [Earlier finite checker](https://github.com/lefttosolve2/open-math-agents/pull/42675)
+
