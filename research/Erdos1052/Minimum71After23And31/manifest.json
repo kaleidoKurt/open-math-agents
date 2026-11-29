@@ -1,0 +1,20 @@
+{
+  "listed_target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R1.H2.R1.H3.R1.H3",
+  "theorems": {
+    "OMA.solution": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R1_H3_R3_H2_R1_H2_R1_H3_R1.H3"
+  },
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "modules": [
+    "Pair71Checked"
+  ],
+  "lean": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "states_in_direct_terminal_or_minimum_certificate": 94704,
+  "sha256": {
+    "Pair71Checked.lean": "1943bf4519ae2764beea2f750947f1cfd903fe8bca9b51ef242f075041e99992"
+  }
+}
