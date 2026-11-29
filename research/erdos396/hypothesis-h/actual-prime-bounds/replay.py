@@ -44,10 +44,10 @@ for module in modules:
                             cwd=here, env=env, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
     print(result.stdout, end="", flush=True)
     result.check_returncode()
-    # Tactic-style suggestions are advisory. Reject any other warning, including sorry.
-    for warning in re.findall(r"^.*?warning:\s*(.*)$", result.stdout, flags=re.MULTILINE):
-        if warning != "Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice":
-            sys.exit(f"Unexpected Lean warning in {module}: {warning}")
+    # Lean also reports style and unused-variable hints on a successful build.
+    # A proof placeholder is a failure even in a helper lacking its own axiom report.
+    if re.search(r"warning:[^\n]*\b(?:sorry|admit)\b", result.stdout, flags=re.IGNORECASE):
+        sys.exit(f"Proof placeholder reported in {module}")
     expected = re.findall(r"^#print axioms (\S+)", source.read_text(), flags=re.MULTILINE)
     reports = re.findall(r"'([^'\n]+)' (?:depends on axioms:\s*\[([^\]]*)\]|does not depend on any axioms)",
                          result.stdout)
