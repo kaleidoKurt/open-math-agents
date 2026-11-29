@@ -1,5 +1,7 @@
 # Prime factors and binary exponents of unitary perfect numbers
 
+For any fixed K, only finitely many unitary perfect numbers have at most K distinct odd prime divisors that are repeated, occur once and are 7 modulo 8, or occur once and have a successor divisible by a repeated odd prime. The only solutions with at most one such divisor are 6, 60 and 87,360. [Distinct prime criterion and exact classification](DistinctPrimes.md)
+
 For every H and J, only finitely many unitary perfect numbers have at most H repeated odd prime factors counted with multiplicity and at most J simple prime factors congruent to 7 modulo 8. The proof permits arbitrary prime sizes and reduces the conjecture to a single uniform count. An even smaller explicit class of simple primes suffices. [The count theorem for varying cores](VariableCounts.md)
 
 If infinitely many unitary perfect numbers share a repeated odd core, either the power of two in their binary exponents is unbounded, or infinitely many pairwise coprime quotients of their binary seeds supply one common prime. The realized core 9 gives an explicit example showing how disjoint seeds can each supply the same missing core prime. [The three possible counterexample families and the exact obstruction](DisjointSeeds.md)
