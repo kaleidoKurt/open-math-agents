@@ -3,8 +3,8 @@ import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1
 /-! Suppliers of three when five is the only repeated odd prime.
 
 Suppose e, the exponent of five, is two modulo four. For a unitary perfect
-number with e at least ten and binary exponent at least twenty, one of eleven
-listed primes q divides the number and supplies its single factor of three
+number with e greater than two, one of five
+listed primes (11, 23, 29, 47 or 59) q divides the number and supplies its single factor of three
 through q+1. This q in turn comes from a larger simple prime r with
 r+1=(6j+4)q. The results include a modulo-four restriction on the binary
 exponent and a modulo-eight restriction on its odd divisors.
@@ -1221,4 +1221,914 @@ theorem eleven_suppliers {n : ℕ} (hn : Erdos1052.IsUnitaryPerfect n)
     Nat.dvd_of_mem_primeFactors (Finset.mem_of_mem_erase (Finset.mem_filter.mp hx).1)
   exact ⟨q,r,chosen,(hP q hq).1,divides hq,three,(hP r hr).1,divides hr,edge⟩
 
+end EvenFiveSuppliers
+/- A uniform correction for the one supplier of 3 when it is at least 149. -/
+namespace EvenCapRules
+open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1 hiding H1 H2 H3 main
+open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1 hiding H1 H2 H3 H4 main
+
+theorem edge {a e q p : ℕ} {P : Finset ℕ} (hP : ∀r∈P,r.Prime ∧ r≠2)
+    (h5 : 5∉P) (E : OddFiveSupply.balance a e P) (hm : a%4=2) (ev : e%4=2)
+    (qP : q∈P) (qd : 3∣q+1) (hql : 149≤q) (pP : p∈P) (dp : q∣p+1) :
+    (1+1/(q:ℚ))*(((p:ℚ)+1)/((p:ℚ)-1))≤125/124 := by
+  obtain ⟨r,_,⟨j,hj⟩,_,unique⟩ := EvenMarkedThirteen.source_of_supplier hP h5 E hm ev qP qd
+  have same := unique p pP dp
+  subst r
+  have low4 : 4*q≤p+1 := hj ▸ Nat.mul_le_mul_right q (show 4≤6*j+4 by omega)
+  have qb : (149:ℚ)≤q := by exact_mod_cast hql
+  by_cases large : 187≤q
+  · have a1 := one_div_le_one_div_of_le (by norm_num : (0:ℚ)<187) (show (187:ℚ)≤q by exact_mod_cast large)
+    have b1 := B_anti (by decide : 2≤747) (show 747≤p by omega)
+    calc
+      _ ≤ (1 + 1/187)*(((747:ℚ)+1)/(747-1)) :=
+        mul_le_mul (by linarith only [a1]) b1 (B_nonneg (hP p pP).1.one_lt.le) (by norm_num)
+      _ ≤ _ := by norm_num
+  have q3 : q%3=2 := by omega
+  have qpr := (hP q qP).1
+  have listed : q=149 ∨ q=167 ∨ q=173 ∨ q=179 := by
+    have h : ∀i : Fin 38,(149+i.val).Prime → (149+i.val)%3=2 →
+        149+i.val=149 ∨ 149+i.val=167 ∨ 149+i.val=173 ∨ 149+i.val=179 := by decide +kernel
+    have z := h ⟨q-149,by omega⟩
+    dsimp only at z
+    rw [show 149+(q-149)=q by omega] at z
+    exact z qpr q3
+  have q173 : q≠173 := by
+    rintro rfl
+    obtain ⟨f,_,un,_,_,_,_,_⟩ := facts hP (hK5 e) E
+    have x := f 29 (by decide) (by decide) (by decide) 173 qP (by decide)
+    exact (by decide : 29≠173) (un 3 (by decide) (by decide) (by decide) 29 x 173 qP (by decide) qd)
+  have jo : j≠0 := by
+    rintro rfl
+    have z : ¬(4*q-1).Prime := by
+      rcases listed with h|h|h|h
+      · rw [h]; norm_num
+      · rw [h]; norm_num
+      · exact (q173 h).elim
+      · rw [h]; norm_num
+    have ep : p=4*q-1 := by simp at hj; omega
+    exact z (ep ▸ (hP p pP).1)
+  have low10 : 10*q≤p+1 := hj ▸ Nat.mul_le_mul_right q (show 10≤6*j+4 by omega)
+  have a1 := one_div_le_one_div_of_le (by norm_num : (0:ℚ)<149) qb
+  have b1 := B_anti (by decide : 2≤1489) (show 1489≤p by omega)
+  calc
+    _ ≤ (1 + 1/149)*(((1489:ℚ)+1)/(1489-1)) :=
+      mul_le_mul (by linarith only [a1]) b1 (B_nonneg (hP p pP).1.one_lt.le) (by norm_num)
+    _ ≤ _ := by norm_num
+
+end EvenCapRules
+
+/- A finite rational Graham weight table for even five-exponents. -/
+namespace EvenCaseHigh
+open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1 hiding H1 H2 H3 main
+open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1 hiding H1 H2 H3 H4 main
+set_option maxHeartbeats 0
+set_option maxRecDepth 12000
+private def B (p : ℕ) : ℚ := ((p:ℚ)+1)/((p:ℚ)-1)
+private def W (p : ℕ) : ℚ :=
+  if p=3 then 125/93 else
+  if p=7 then 16/13 else
+  if p=13 then 14/13 else
+  if p=19 then 70400/64173 else
+  if p=31 then 5120/4869 else
+  if p=37 then 66880/64173 else
+  if p=61 then 4960/4869 else
+  if p=73 then 65120/64173 else
+  if p=79 then 10240/10011 else
+  if p=127 then 22016/21831 else
+  if p=157 then 10112/10011 else
+  if p=199 then 6400/6351 else
+  if p=313 then 10048/10011 else
+  if p=397 then 6368/6351 else
+  if p=487 then 4880/4869 else
+  if p=499 then 8800/8769 else
+  if p=997 then 43912/43845 else
+  if p=1249 then 12500/12489 else
+  if p=1279 then 20480/20451 else
+  if p=1459 then 64240/64173 else
+  if p=1993 then 43868/43845 else
+  if p=1999 then 1600/1599 else
+  if p=2503 then 10016/10011 else
+  if p=2539 then 21844/21831 else
+  if p=2557 then 20464/20451 else
+  if p=2917 then 64196/64173 else
+  if p=4999 then 4750/4749 else
+  if p=5077 then 109177/109155 else
+  if p=5113 then 20456/20451 else
+  B p
+
+private theorem wf {p : ℕ} (hp : 2≤p) : 1+1/(p:ℚ)≤W p ∧ W p≤B p := by
+  by_cases hx : p∈({3,7,13,19,31,37,61,73,79,127,157,199,313,397,487,499,997,1249,1279,1459,1993,1999,2503,2539,2557,2917,4999,5077,5113} : Finset ℕ)
+  · simp only [Finset.mem_insert,Finset.mem_singleton] at hx
+    rcases hx with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+    all_goals norm_num [W,B]
+  · simp only [Finset.mem_insert,Finset.mem_singleton,not_or] at hx
+    obtain ⟨h3,h7,h13,h19,h31,h37,h61,h73,h79,h127,h157,h199,h313,h397,h487,h499,h997,h1249,h1279,h1459,h1993,h1999,h2503,h2539,h2557,h2917,h4999,h5077,h5113⟩ := hx
+    simpa [W,B,h3,h7,h13,h19,h31,h37,h61,h73,h79,h127,h157,h199,h313,h397,h487,h499,h997,h1249,h1279,h1459,h1993,h1999,h2503,h2539,h2557,h2917,h4999,h5077,h5113] using And.intro (one_add_le_B hp) (le_refl (B p))
+
+private theorem nonneg {p : ℕ} (hp : 2≤p) : 0≤W p := by
+  have h₁ := (wf hp).1
+  have h₂ : (0:ℚ)≤1/(p:ℚ) := by positivity
+  linarith
+
+private def Good (p : ℕ) : Prop :=
+  p.Prime ∧ ¬3∣p+1 ∧ ¬13∣p+1 ∧ (7∣p+1 → p=13)
+
+private theorem lw {p c q : ℕ} (X : Finset ℕ) (hc : 0<c) (hp : Good p) (hd : c∣p+1)
+    (chk : ∀k : Fin (q/c+1),Good (c*k.val-1) → c*k.val-1∈X) : p∈X ∨ q≤p := by
+  by_cases hl : q≤p
+  · exact Or.inr hl
+  obtain ⟨k,he⟩ := hd
+  have hle : k≤q/c := (Nat.le_div_iff_mul_le hc).mpr (by rw [Nat.mul_comm]; omega)
+  have heq : c*k-1=p := by omega
+  have z := chk ⟨k,by omega⟩
+  change Good (c*k-1) → c*k-1∈X at z
+  rw [heq] at z
+  exact Or.inl (z hp)
+
+private theorem step {p c : ℕ} (hp : Good p) (hd : c∣p+1) (hs : W c≠B c) :
+    (1+1/(c:ℚ))*W p≤W c := by
+  by_cases hx : c∈({3,7,13,19,31,37,61,73,79,127,157,199,313,397,487,499,997,1249,1279,1459,1993,1999,2503,2539,2557,2917,4999,5077,5113} : Finset ℕ)
+  · simp only [Finset.mem_insert,Finset.mem_singleton] at hx
+    rcases hx with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+    · exact (hp.2.1 hd).elim
+    · rw [hp.2.2.2 hd]; norm_num [W,B]
+    · exact (hp.2.2.1 hd).elim
+    · rcases lw (q:=151) {37} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤151) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/19)).trans (by norm_num [W,B])
+    · rcases lw (q:=619) {61} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤619) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/31)).trans (by norm_num [W,B])
+    · rcases lw (q:=739) {73} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤739) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/37)).trans (by norm_num [W,B])
+    · rcases lw (q:=1951) {487} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤1951) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/61)).trans (by norm_num [W,B])
+    · rcases lw (q:=5839) {1459} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤5839) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/73)).trans (by norm_num [W,B])
+    · rcases lw (q:=631) {157} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤631) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/79)).trans (by norm_num [W,B])
+    · rcases lw (q:=7873) {2539} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤7873) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/127)).trans (by norm_num [W,B])
+    · rcases lw (q:=5023) {313} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤5023) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/157)).trans (by norm_num [W,B])
+    · rcases lw (q:=6367) {397} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤6367) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/199)).trans (by norm_num [W,B])
+    · rcases lw (q:=15649) {2503} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤15649) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/313)).trans (by norm_num [W,B])
+    · rcases lw (q:=12703) ∅ (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · exact (Finset.notMem_empty p h).elim
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤12703) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/397)).trans (by norm_num [W,B])
+    · rcases lw (q:=9739) ∅ (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · exact (Finset.notMem_empty p h).elim
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤9739) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/487)).trans (by norm_num [W,B])
+    · rcases lw (q:=30937) {997} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤30937) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/499)).trans (by norm_num [W,B])
+    · rcases lw (q:=43867) {1993} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤43867) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/997)).trans (by norm_num [W,B])
+    · rcases lw (q:=24979) ∅ (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · exact (Finset.notMem_empty p h).elim
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤24979) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/1249)).trans (by norm_num [W,B])
+    · rcases lw (q:=25579) {2557} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤25579) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/1279)).trans (by norm_num [W,B])
+    · rcases lw (q:=29179) {2917} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤29179) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/1459)).trans (by norm_num [W,B])
+    · rcases lw (q:=87691) ∅ (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · exact (Finset.notMem_empty p h).elim
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤87691) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/1993)).trans (by norm_num [W,B])
+    · rcases lw (q:=15991) ∅ (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · exact (Finset.notMem_empty p h).elim
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤15991) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/1999)).trans (by norm_num [W,B])
+    · rcases lw (q:=20023) ∅ (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · exact (Finset.notMem_empty p h).elim
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤20023) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/2503)).trans (by norm_num [W,B])
+    · rcases lw (q:=126949) {5077} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤126949) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/2539)).trans (by norm_num [W,B])
+    · rcases lw (q:=112507) {5113} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤112507) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/2557)).trans (by norm_num [W,B])
+    · rcases lw (q:=128347) ∅ (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · exact (Finset.notMem_empty p h).elim
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤128347) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/2917)).trans (by norm_num [W,B])
+    · rcases lw (q:=189961) ∅ (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · exact (Finset.notMem_empty p h).elim
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤189961) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/4999)).trans (by norm_num [W,B])
+    · rcases lw (q:=436621) ∅ (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · exact (Finset.notMem_empty p h).elim
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤436621) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/5077)).trans (by norm_num [W,B])
+    · rcases lw (q:=40903) ∅ (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · exact (Finset.notMem_empty p h).elim
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤40903) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/5113)).trans (by norm_num [W,B])
+  · simp only [Finset.mem_insert,Finset.mem_singleton,not_or] at hx
+    obtain ⟨h3,h7,h13,h19,h31,h37,h61,h73,h79,h127,h157,h199,h313,h397,h487,h499,h997,h1249,h1279,h1459,h1993,h1999,h2503,h2539,h2557,h2917,h4999,h5077,h5113⟩ := hx
+    exact (hs (by simp [W,h3,h7,h13,h19,h31,h37,h61,h73,h79,h127,h157,h199,h313,h397,h487,h499,h997,h1249,h1279,h1459,h1993,h1999,h2503,h2539,h2557,h2917,h4999,h5077,h5113])).elim
+
+private theorem fixed_slice {u K : ℕ} (Q X : Finset ℕ) (hu : 3≤u)
+    (hp : ∀ p∈Q, p.Prime) (hf : ∀ p∈Q, ∃ k, 1≤k ∧ p+1=2^k*u)
+    (hx : ∀ k : Fin (K+1), 1 ≤ k.val → (2^k.val*u-1).Prime → 2^k.val*u-1 ∈ X)
+    (hx2 : ∀ p∈X, 2≤p) :
+    ∏ p∈Q,W p ≤ (∏ p∈X,W p) * (((2^K*u:ℕ):ℚ)/(((2^K*u:ℕ):ℚ)-2)) := by
+  classical
+  choose! KP h using hf
+  let S := Q.filter (fun p => KP p ≤ K)
+  let T := Q.filter (fun p => ¬ KP p ≤ K)
+  have hsub : S ⊆ X := by
+    intro p hs
+    obtain ⟨hq,hk⟩ := Finset.mem_filter.mp hs
+    obtain ⟨hpos,he⟩ := h p hq
+    have heq : 2^(KP p)*u-1 = p := by omega
+    have hh := hx ⟨KP p,by omega⟩ hpos
+    change (2^(KP p)*u-1).Prime → 2^(KP p)*u-1∈X at hh
+    rw [heq] at hh
+    exact hh (hp p hq)
+  have hsmall := Finset.prod_le_prod_of_subset_of_one_le (f:=W) hsub
+    (fun p hs => nonneg (hp p (Finset.mem_filter.mp hs).1).two_le)
+    (fun p hp' _ => by
+      have hq := (wf (hx2 p hp')).1
+      have ho : (0:ℚ)≤1/(p:ℚ) := by positivity
+      exact (show (1:ℚ)≤1+1/(p:ℚ) by linarith).trans hq)
+  have hpow : 1≤(2:ℕ)^K := Nat.one_le_pow _ _ (by decide)
+  have hu' : 3≤2^K*u := by nlinarith
+  have htail := fiber_bound hu' T (by
+    intro p ht
+    obtain ⟨hq,hk⟩ := Finset.mem_filter.mp ht
+    obtain ⟨_,he⟩ := h p hq
+    refine ⟨KP p-K,by omega,?_⟩
+    have hadd : KP p=(KP p-K)+K := by omega
+    conv_lhs => rw [he,hadd,pow_add]
+    ring)
+  have wt : (∏ p∈T,W p) ≤ ∏ p∈T,B p := Finset.prod_le_prod (fun p ht => by
+    have h₁ := (wf (hp p (Finset.mem_filter.mp ht).1).two_le).1
+    have h₂ : (0:ℚ)≤1/(p:ℚ) := by positivity
+    linarith) (fun p ht => (wf (hp p (Finset.mem_filter.mp ht).1).two_le).2)
+  have hh := mul_le_mul hsmall (wt.trans htail)
+    (Finset.prod_nonneg fun p ht => nonneg (hp p (Finset.mem_filter.mp ht).1).two_le)
+    (Finset.prod_nonneg fun p hx => nonneg (hx2 p hx))
+  change (∏ p ∈ Q with KP p ≤ K, W p)*(∏ p ∈ Q with ¬ KP p ≤ K,W p) ≤ _ at hh
+  rwa [Finset.prod_filter_mul_prod_filter_not] at hh
+
+private def Bound (i : ℕ) (A : ℚ) : Prop :=
+  ∀ Q : Finset ℕ, (∀ p∈Q,p.Prime) →
+    (∀ p∈Q,∃ k j,1≤k ∧ i≤j ∧ p+1=2^k*5^j) → ∏p∈Q,W p ≤ A
+
+private theorem merge {i : ℕ} {A C : ℚ} (hA : 0≤A)
+    (first : ∀ Q : Finset ℕ, (∀p∈Q,p.Prime) →
+       (∀p∈Q, ∃ k,1≤k ∧ p+1=2^k*5^i) → ∏ p∈Q,W p ≤ A)
+    (rest : Bound (i+1) C) : Bound i (A*C) := by
+  intro Q hp hf
+  choose! K J h using hf
+  let S := Q.filter (fun p => J p=i)
+  let T := Q.filter (fun p => ¬J p=i)
+  have hs := first S (fun p hh => hp p (Finset.mem_filter.mp hh).1) (by
+    intro p hh
+    obtain ⟨hq,hj⟩ := Finset.mem_filter.mp hh
+    exact ⟨K p, (h p hq).1, by rw [←hj]; exact (h p hq).2.2⟩)
+  have ht := rest T (fun p hh => hp p (Finset.mem_filter.mp hh).1) (by
+    intro p hh
+    obtain ⟨hq,hj⟩ := Finset.mem_filter.mp hh
+    obtain ⟨hk,hj',he⟩ := h p hq
+    exact ⟨K p,J p,hk,by omega,he⟩)
+  have hh := mul_le_mul hs ht
+    (Finset.prod_nonneg fun p hh => nonneg (hp p (Finset.mem_filter.mp hh).1).two_le) hA
+  change (∏p ∈ Q with J p=i,W p)*(∏p ∈ Q with ¬J p=i,W p) ≤ _ at hh
+  rwa [Finset.prod_filter_mul_prod_filter_not] at hh
+
+private theorem smooth : Bound 1 ((2597301565578304867532800000000/2310142739198343090412726181853)*((107374182400000000/106530248164928049)*((1802240000000/1794754746369)*((190000000000000000/189785718027990261)*((250000000000000/249985000224999)*((244140625/244123047)*((312500/312499)*((781250/781249)*(1953125/1953122))))))))) := by
+  apply merge (by norm_num)
+  · intro Q hp hf
+    have h := fixed_slice (K:=16) Q {19,79,1279,5119,20479,81919} (by decide : 3≤5^1) hp hf (by intro k; fin_cases k <;> norm_num) (by decide)
+    exact h.trans (by norm_num [W,B])
+  apply merge (by norm_num)
+  · intro Q hp hf
+    have h := fixed_slice (K:=13) Q {199,12799,51199} (by decide : 3≤5^2) hp hf (by intro k; fin_cases k <;> norm_num) (by decide)
+    exact h.trans (by norm_num [W,B])
+  apply merge (by norm_num)
+  · intro Q hp hf
+    have h := fixed_slice (K:=11) Q {499,1999} (by decide : 3≤5^3) hp hf (by intro k; fin_cases k <;> norm_num) (by decide)
+    exact h.trans (by norm_num [W,B])
+  apply merge (by norm_num)
+  · intro Q hp hf
+    have h := fixed_slice (K:=8) Q {1249,4999,79999} (by decide : 3≤5^4) hp hf (by intro k; fin_cases k <;> norm_num) (by decide)
+    exact h.trans (by norm_num [W,B])
+  apply merge (by norm_num)
+  · intro Q hp hf
+    have h := fixed_slice (K:=6) Q {49999,199999} (by decide : 3≤5^5) hp hf (by intro k; fin_cases k <;> norm_num) (by decide)
+    exact h.trans (by norm_num [W,B])
+  apply merge (by norm_num)
+  · intro Q hp hf
+    have h := fixed_slice (K:=4) Q {31249} (by decide : 3≤5^6) hp hf (by intro k; fin_cases k <;> norm_num) (by decide)
+    exact h.trans (by norm_num [W,B])
+  apply merge (by norm_num)
+  · intro Q hp hf
+    have h := fixed_slice (K:=3) Q ∅ (by decide : 3≤5^7) hp hf (by intro k; fin_cases k <;> norm_num) (by decide)
+    exact h.trans (by norm_num [W,B])
+  apply merge (by norm_num)
+  · intro Q hp hf
+    have h := fixed_slice (K:=2) Q ∅ (by decide : 3≤5^8) hp hf (by intro k; fin_cases k <;> norm_num) (by decide)
+    exact h.trans (by norm_num [W,B])
+  intro Q hp hf
+  have wt : (∏ p∈Q,W p) ≤ ∏ p∈Q,B p := Finset.prod_le_prod (fun p hh => by
+    have h₁ := (wf (hp p hh).two_le).1
+    have h₂ : (0:ℚ)≤1/(p:ℚ) := by positivity
+    linarith) (fun p hh => (wf (hp p hh).two_le).2)
+  exact (wt.trans (zleaf_bound (z:=5) (by decide) 9 (by decide) Q hf)).trans (by norm_num)
+
+theorem impossible {a e q : ℕ} {P : Finset ℕ} (hP : ∀p∈P,p.Prime ∧ p≠2)
+    (h5 : 5∉P) (E : OddFiveSupply.balance a e P) (hm : a%4=2) (ev : e%4=2)
+    (ha : 20≤a) (he : 10≤e) (qP : q∈P) (qd : 3∣q+1) (hcase : 149≤q) : False := by
+  classical
+  let C : ℚ := 125/124
+  let V (p : ℕ) : ℚ := if p=q then min (B p) C else W p
+  have q3 : q%3=2 := by omega
+  have qn : q≠3 := by omega
+  have wq : W q=B q := by simp [W,show q≠3 by omega,show q≠7 by omega,show q≠13 by omega,show q≠19 by omega,show q≠31 by omega,show q≠37 by omega,show q≠61 by omega,show q≠73 by omega,show q≠79 by omega,show q≠127 by omega,show q≠157 by omega,show q≠199 by omega,show q≠313 by omega,show q≠397 by omega,show q≠487 by omega,show q≠499 by omega,show q≠997 by omega,show q≠1249 by omega,show q≠1279 by omega,show q≠1459 by omega,show q≠1993 by omega,show q≠1999 by omega,show q≠2503 by omega,show q≠2539 by omega,show q≠2557 by omega,show q≠2917 by omega,show q≠4999 by omega,show q≠5077 by omega,show q≠5113 by omega]
+  have qcost : 1+1/(q:ℚ)≤C := by
+    have z := one_div_le_one_div_of_le (by norm_num : (0:ℚ)<149) (show (149:ℚ)≤q by exact_mod_cast hcase)
+    dsimp [C]
+    linarith
+  have vlow (p : ℕ) (hp : 2≤p) : 1+1/(p:ℚ) ≤ V p ∧ V p≤B p := by
+    by_cases h : p=q
+    · subst p
+      simp only [V,if_pos rfl]
+      exact ⟨le_min (one_add_le_B hp) qcost, min_le_left _ _⟩
+    · simpa [V,h] using wf hp
+  have vw (p : ℕ) : V p≤W p := by
+    by_cases h : p=q
+    · simpa [V,h,wq] using (min_le_left (B q) C)
+    · simp [V,h]
+  have hpos (p : ℕ) (hp : p∈P) : 0<V p := lt_of_lt_of_le (by positivity) (vlow p (hP p hp).1.two_le).1
+  have d13 : 13∣1+5^e := (by decide : 13∣1+5^2).trans (one_add_pow_dvd_of_odd_mul ev)
+  obtain ⟨_,_,uniq,_,_,_,root,used⟩ := facts hP (hK5 e) E
+  have c13 := root 13 (by decide) (by decide) (by decide) d13
+  have good {p : ℕ} (hp : p∈P) (h3 : ¬3∣p+1) : Good p := by
+    refine ⟨(hP p hp).1,h3,used 13 (by decide) (by decide) (by decide) d13 p hp,?_⟩
+    · exact fun d => uniq 7 (by decide) (by decide) (by decide) p hp 13 c13 d (by decide)
+  obtain ⟨L,hLP,hl,hmass⟩ := master_gen hP (hK5 e) (by positivity) E V (fun p hp => vlow p (hP p hp).1.two_le) (fun p hp c hc hd least hsp => by
+    by_cases d3 : 3∣p+1
+    · have pq := uniq 3 (by decide) (by decide) (by decide) p hp q qP d3 qd
+      have cap := least 3 (by decide) (by decide) (by decide) d3
+      have c2 := (hP c hc).1.two_le
+      have cn := (hP c hc).2
+      have ce : c=3 := by omega
+      subst c
+      rw [pq,show V q=min (B q) C by simp [V],show V 3=W 3 by simp [V,Ne.symm qn]]
+      exact (mul_le_mul_of_nonneg_left (min_le_right (B q) C) (by norm_num : (0:ℚ)≤1+1/3)).trans (by norm_num [C,W,B])
+    · by_cases cq : c=q
+      · subst c
+        have vb : V q=min (B q) C := by simp [V]
+        rw [vb] at hsp ⊢
+        have bc : C≤B q := le_of_not_ge (fun h => hsp (min_eq_left h))
+        rw [min_eq_right bc]
+        exact (mul_le_mul_of_nonneg_left (vlow p (hP p hp).1.two_le).2 (by positivity)).trans
+          (EvenCapRules.edge hP h5 E hm ev qP qd hcase hp hd)
+      · have cw : V c=W c := by simp [V,cq]
+        rw [cw] at hsp ⊢
+        exact (mul_le_mul_of_nonneg_left (vw p) (by positivity)).trans (step (good hp d3) hd hsp))
+  let M := L.filter (fun p => ∃ k, p+1=2^k)
+  let Z := L.filter (fun p => ¬ ∃ k, p+1=2^k)
+  have hmP (p : ℕ) (hh : p∈M) := hLP (Finset.mem_filter.mp hh).1
+  have hzP (p : ℕ) (hh : p∈Z) := hLP (Finset.mem_filter.mp hh).1
+  have hM := mersenne_bound W M (fun p hh => (hP p (hmP p hh)).1)
+    (fun p hh => (Finset.mem_filter.mp hh).2)
+    (fun p hh => ⟨lt_of_lt_of_le (hpos p (hmP p hh)) (vw p),(wf (hP p (hmP p hh)).1.two_le).2⟩) (by norm_num [W,B])
+  have hZ := smooth Z (fun p hh => (hP p (hzP p hh)).1) (fun p hh =>
+    zleaf_form (by decide) (by decide) (hP p (hzP p hh)).1 (hP p (hzP p hh)).2
+      (hl p (Finset.mem_filter.mp hh).1) (Finset.mem_filter.mp hh).2)
+  have hfull := mul_le_mul hM hZ
+    (Finset.prod_nonneg fun p hh => ((hpos p (hzP p hh)).trans_le (vw p)).le) (by norm_num [W,B])
+  change (∏ p ∈ L with ∃ k, p+1=2^k, W p) * (∏ p ∈ L with ¬ ∃ k,p+1=2^k, W p) ≤ _ at hfull
+  rw [Finset.prod_filter_mul_prod_filter_not] at hfull
+  have hpow2 := pow_le_pow_right₀ (by norm_num : (1:ℚ)≤2) ha
+  have hpow5 := pow_le_pow_right₀ (by norm_num : (1:ℚ)≤5) he
+  have ht : (1:ℚ)+1/2^a ≤ 1048577/1048576 := by
+    have := one_div_le_one_div_of_le (by norm_num : (0:ℚ)<2^20) hpow2
+    norm_num [one_div] at this ⊢
+    linarith only [this]
+  have hs : ((1+5^e:ℕ):ℚ)/(5^e:ℕ) ≤ 9765626/9765625 := by
+    push_cast
+    rw [div_le_iff₀ (by positivity)]
+    norm_num at hpow5
+    linarith
+  have allVW := Finset.prod_le_prod (s:=L) (f:=V) (g:=W) (fun p hp => (hpos p (hLP hp)).le) (fun p _ => vw p)
+  have z := hmass.trans (mul_le_mul (mul_le_mul ht hs (by positivity) (by norm_num)) (allVW.trans hfull)
+    (Finset.prod_nonneg fun p hh => (hpos p (hLP hh)).le) (by norm_num))
+  norm_num [W,B] at z
+
+
+end EvenCaseHigh
+
+/- A finite rational Graham weight table for even five-exponents. -/
+namespace EvenCaseOneThirteen
+open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1 hiding H1 H2 H3 main
+open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1 hiding H1 H2 H3 H4 main
+set_option maxHeartbeats 0
+set_option maxRecDepth 12000
+private def B (p : ℕ) : ℚ := ((p:ℚ)+1)/((p:ℚ)-1)
+private def W (p : ℕ) : ℚ :=
+  if p=3 then 19/14 else
+  if p=7 then 16/13 else
+  if p=13 then 14/13 else
+  if p=19 then 20/19 else
+  if p=31 then 5120/4869 else
+  if p=37 then 760/729 else
+  if p=61 then 4960/4869 else
+  if p=73 then 740/729 else
+  if p=79 then 1280/1251 else
+  if p=127 then 1280/1269 else
+  if p=157 then 1264/1251 else
+  if p=199 then 6400/6351 else
+  if p=313 then 1256/1251 else
+  if p=397 then 6368/6351 else
+  if p=487 then 4880/4869 else
+  B p
+
+private theorem wf {p : ℕ} (hp : 2≤p) : 1+1/(p:ℚ)≤W p ∧ W p≤B p := by
+  by_cases hx : p∈({3,7,13,19,31,37,61,73,79,127,157,199,313,397,487} : Finset ℕ)
+  · simp only [Finset.mem_insert,Finset.mem_singleton] at hx
+    rcases hx with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+    all_goals norm_num [W,B]
+  · simp only [Finset.mem_insert,Finset.mem_singleton,not_or] at hx
+    obtain ⟨h3,h7,h13,h19,h31,h37,h61,h73,h79,h127,h157,h199,h313,h397,h487⟩ := hx
+    simpa [W,B,h3,h7,h13,h19,h31,h37,h61,h73,h79,h127,h157,h199,h313,h397,h487] using And.intro (one_add_le_B hp) (le_refl (B p))
+
+private theorem nonneg {p : ℕ} (hp : 2≤p) : 0≤W p := by
+  have h₁ := (wf hp).1
+  have h₂ : (0:ℚ)≤1/(p:ℚ) := by positivity
+  linarith
+
+private def Good (p : ℕ) : Prop :=
+  p.Prime ∧ ¬3∣p+1 ∧ ¬13∣p+1 ∧ (7∣p+1 → p=13) ∧ ¬19∣p+1
+
+private theorem lw {p c q : ℕ} (X : Finset ℕ) (hc : 0<c) (hp : Good p) (hd : c∣p+1)
+    (chk : ∀k : Fin (q/c+1),Good (c*k.val-1) → c*k.val-1∈X) : p∈X ∨ q≤p := by
+  by_cases hl : q≤p
+  · exact Or.inr hl
+  obtain ⟨k,he⟩ := hd
+  have hle : k≤q/c := (Nat.le_div_iff_mul_le hc).mpr (by rw [Nat.mul_comm]; omega)
+  have heq : c*k-1=p := by omega
+  have z := chk ⟨k,by omega⟩
+  change Good (c*k-1) → c*k-1∈X at z
+  rw [heq] at z
+  exact Or.inl (z hp)
+
+private theorem step {p c : ℕ} (hp : Good p) (hd : c∣p+1) (hs : W c≠B c) :
+    (1+1/(c:ℚ))*W p≤W c := by
+  by_cases hx : c∈({3,7,13,19,31,37,61,73,79,127,157,199,313,397,487} : Finset ℕ)
+  · simp only [Finset.mem_insert,Finset.mem_singleton] at hx
+    rcases hx with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+    · exact (hp.2.1 hd).elim
+    · rw [hp.2.2.2.1 hd]; norm_num [W,B]
+    · exact (hp.2.2.1 hd).elim
+    · exact (hp.2.2.2.2 hd).elim
+    · rcases lw (q:=619) {61} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤619) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/31)).trans (by norm_num [W,B])
+    · rcases lw (q:=739) {73} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤739) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/37)).trans (by norm_num [W,B])
+    · rcases lw (q:=1951) {487} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤1951) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/61)).trans (by norm_num [W,B])
+    · rcases lw (q:=1459) ∅ (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · exact (Finset.notMem_empty p h).elim
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤1459) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/73)).trans (by norm_num [W,B])
+    · rcases lw (q:=631) {157} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤631) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/79)).trans (by norm_num [W,B])
+    · rcases lw (q:=2539) ∅ (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · exact (Finset.notMem_empty p h).elim
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤2539) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/127)).trans (by norm_num [W,B])
+    · rcases lw (q:=5023) {313} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤5023) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/157)).trans (by norm_num [W,B])
+    · rcases lw (q:=6367) {397} (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · simp only [Finset.mem_insert,Finset.mem_singleton] at h
+        rcases h with rfl <;> norm_num [W,B]
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤6367) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/199)).trans (by norm_num [W,B])
+    · rcases lw (q:=2503) ∅ (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · exact (Finset.notMem_empty p h).elim
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤2503) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/313)).trans (by norm_num [W,B])
+    · rcases lw (q:=12703) ∅ (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · exact (Finset.notMem_empty p h).elim
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤12703) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/397)).trans (by norm_num [W,B])
+    · rcases lw (q:=9739) ∅ (by decide) hp hd (by intro k; fin_cases k <;> norm_num [Good]) with h|h
+      · exact (Finset.notMem_empty p h).elim
+      · have z := (wf hp.1.two_le).2.trans (B_anti (by decide : 2≤9739) h)
+        exact (mul_le_mul_of_nonneg_left z (by norm_num : (0:ℚ)≤1+1/487)).trans (by norm_num [W,B])
+  · simp only [Finset.mem_insert,Finset.mem_singleton,not_or] at hx
+    obtain ⟨h3,h7,h13,h19,h31,h37,h61,h73,h79,h127,h157,h199,h313,h397,h487⟩ := hx
+    exact (hs (by simp [W,h3,h7,h13,h19,h31,h37,h61,h73,h79,h127,h157,h199,h313,h397,h487])).elim
+
+private theorem fixed_slice {u K : ℕ} (Q X : Finset ℕ) (hu : 3≤u)
+    (hp : ∀ p∈Q, p.Prime) (hf : ∀ p∈Q, ∃ k, 1≤k ∧ p+1=2^k*u)
+    (hx : ∀ k : Fin (K+1), 1 ≤ k.val → (2^k.val*u-1).Prime → 2^k.val*u-1 ∈ X)
+    (hx2 : ∀ p∈X, 2≤p) :
+    ∏ p∈Q,W p ≤ (∏ p∈X,W p) * (((2^K*u:ℕ):ℚ)/(((2^K*u:ℕ):ℚ)-2)) := by
+  classical
+  choose! KP h using hf
+  let S := Q.filter (fun p => KP p ≤ K)
+  let T := Q.filter (fun p => ¬ KP p ≤ K)
+  have hsub : S ⊆ X := by
+    intro p hs
+    obtain ⟨hq,hk⟩ := Finset.mem_filter.mp hs
+    obtain ⟨hpos,he⟩ := h p hq
+    have heq : 2^(KP p)*u-1 = p := by omega
+    have hh := hx ⟨KP p,by omega⟩ hpos
+    change (2^(KP p)*u-1).Prime → 2^(KP p)*u-1∈X at hh
+    rw [heq] at hh
+    exact hh (hp p hq)
+  have hsmall := Finset.prod_le_prod_of_subset_of_one_le (f:=W) hsub
+    (fun p hs => nonneg (hp p (Finset.mem_filter.mp hs).1).two_le)
+    (fun p hp' _ => by
+      have hq := (wf (hx2 p hp')).1
+      have ho : (0:ℚ)≤1/(p:ℚ) := by positivity
+      exact (show (1:ℚ)≤1+1/(p:ℚ) by linarith).trans hq)
+  have hpow : 1≤(2:ℕ)^K := Nat.one_le_pow _ _ (by decide)
+  have hu' : 3≤2^K*u := by nlinarith
+  have htail := fiber_bound hu' T (by
+    intro p ht
+    obtain ⟨hq,hk⟩ := Finset.mem_filter.mp ht
+    obtain ⟨_,he⟩ := h p hq
+    refine ⟨KP p-K,by omega,?_⟩
+    have hadd : KP p=(KP p-K)+K := by omega
+    conv_lhs => rw [he,hadd,pow_add]
+    ring)
+  have wt : (∏ p∈T,W p) ≤ ∏ p∈T,B p := Finset.prod_le_prod (fun p ht => by
+    have h₁ := (wf (hp p (Finset.mem_filter.mp ht).1).two_le).1
+    have h₂ : (0:ℚ)≤1/(p:ℚ) := by positivity
+    linarith) (fun p ht => (wf (hp p (Finset.mem_filter.mp ht).1).two_le).2)
+  have hh := mul_le_mul hsmall (wt.trans htail)
+    (Finset.prod_nonneg fun p ht => nonneg (hp p (Finset.mem_filter.mp ht).1).two_le)
+    (Finset.prod_nonneg fun p hx => nonneg (hx2 p hx))
+  change (∏ p ∈ Q with KP p ≤ K, W p)*(∏ p ∈ Q with ¬ KP p ≤ K,W p) ≤ _ at hh
+  rwa [Finset.prod_filter_mul_prod_filter_not] at hh
+
+private def Bound (i : ℕ) (A : ℚ) : Prop :=
+  ∀ Q : Finset ℕ, (∀ p∈Q,p.Prime) →
+    (∀ p∈Q,∃ k j,1≤k ∧ i≤j ∧ p+1=2^k*5^j) → ∏p∈Q,W p ≤ A
+
+private theorem merge {i : ℕ} {A C : ℚ} (hA : 0≤A)
+    (first : ∀ Q : Finset ℕ, (∀p∈Q,p.Prime) →
+       (∀p∈Q, ∃ k,1≤k ∧ p+1=2^k*5^i) → ∏ p∈Q,W p ≤ A)
+    (rest : Bound (i+1) C) : Bound i (A*C) := by
+  intro Q hp hf
+  choose! K J h using hf
+  let S := Q.filter (fun p => J p=i)
+  let T := Q.filter (fun p => ¬J p=i)
+  have hs := first S (fun p hh => hp p (Finset.mem_filter.mp hh).1) (by
+    intro p hh
+    obtain ⟨hq,hj⟩ := Finset.mem_filter.mp hh
+    exact ⟨K p, (h p hq).1, by rw [←hj]; exact (h p hq).2.2⟩)
+  have ht := rest T (fun p hh => hp p (Finset.mem_filter.mp hh).1) (by
+    intro p hh
+    obtain ⟨hq,hj⟩ := Finset.mem_filter.mp hh
+    obtain ⟨hk,hj',he⟩ := h p hq
+    exact ⟨K p,J p,hk,by omega,he⟩)
+  have hh := mul_le_mul hs ht
+    (Finset.prod_nonneg fun p hh => nonneg (hp p (Finset.mem_filter.mp hh).1).two_le) hA
+  change (∏p ∈ Q with J p=i,W p)*(∏p ∈ Q with ¬J p=i,W p) ≤ _ at hh
+  rwa [Finset.prod_filter_mul_prod_filter_not] at hh
+
+private theorem smooth : Bound 1 ((214748364800000/198960646860711)*((20480000/20316849)*((1000000000/994755249)*((488281250/487207539)*((12500/12499)*((244140625/244117188)*(78125/78122))))))) := by
+  apply merge (by norm_num)
+  · intro Q hp hf
+    have h := fixed_slice (K:=11) Q {19,79,1279,5119} (by decide : 3≤5^1) hp hf (by intro k; fin_cases k <;> norm_num) (by decide)
+    exact h.trans (by norm_num [W,B])
+  apply merge (by norm_num)
+  · intro Q hp hf
+    have h := fixed_slice (K:=8) Q {199} (by decide : 3≤5^2) hp hf (by intro k; fin_cases k <;> norm_num) (by decide)
+    exact h.trans (by norm_num [W,B])
+  apply merge (by norm_num)
+  · intro Q hp hf
+    have h := fixed_slice (K:=6) Q {499,1999} (by decide : 3≤5^3) hp hf (by intro k; fin_cases k <;> norm_num) (by decide)
+    exact h.trans (by norm_num [W,B])
+  apply merge (by norm_num)
+  · intro Q hp hf
+    have h := fixed_slice (K:=4) Q {1249,4999} (by decide : 3≤5^4) hp hf (by intro k; fin_cases k <;> norm_num) (by decide)
+    exact h.trans (by norm_num [W,B])
+  apply merge (by norm_num)
+  · intro Q hp hf
+    have h := fixed_slice (K:=3) Q ∅ (by decide : 3≤5^5) hp hf (by intro k; fin_cases k <;> norm_num) (by decide)
+    exact h.trans (by norm_num [W,B])
+  apply merge (by norm_num)
+  · intro Q hp hf
+    have h := fixed_slice (K:=2) Q {31249} (by decide : 3≤5^6) hp hf (by intro k; fin_cases k <;> norm_num) (by decide)
+    exact h.trans (by norm_num [W,B])
+  intro Q hp hf
+  have wt : (∏ p∈Q,W p) ≤ ∏ p∈Q,B p := Finset.prod_le_prod (fun p hh => by
+    have h₁ := (wf (hp p hh).two_le).1
+    have h₂ : (0:ℚ)≤1/(p:ℚ) := by positivity
+    linarith) (fun p hh => (wf (hp p hh).two_le).2)
+  exact (wt.trans (zleaf_bound (z:=5) (by decide) 7 (by decide) Q hf)).trans (by norm_num)
+
+theorem impossible {a e q : ℕ} {P : Finset ℕ} (hP : ∀p∈P,p.Prime ∧ p≠2)
+    (h5 : 5∉P) (E : OddFiveSupply.balance a e P) (hm : a%4=2) (ev : e%4=2)
+    (ha : 20≤a) (he : 10≤e) (qP : q∈P) (qd : 3∣q+1) (hcase : q=113) : False := by
+  classical
+  let C : ℚ := 57/56
+  let V (p : ℕ) : ℚ := if p=q then min (B p) C else W p
+  have q3 : q%3=2 := by omega
+  have qn : q≠3 := by omega
+  have wq : W q=B q := by simp [W,show q≠3 by omega,show q≠7 by omega,show q≠13 by omega,show q≠19 by omega,show q≠31 by omega,show q≠37 by omega,show q≠61 by omega,show q≠73 by omega,show q≠79 by omega,show q≠127 by omega,show q≠157 by omega,show q≠199 by omega,show q≠313 by omega,show q≠397 by omega,show q≠487 by omega]
+  have qcost : 1+1/(q:ℚ)≤C := by
+    rw [hcase]; norm_num [C]
+  have vlow (p : ℕ) (hp : 2≤p) : 1+1/(p:ℚ) ≤ V p ∧ V p≤B p := by
+    by_cases h : p=q
+    · subst p
+      simp only [V,if_pos rfl]
+      exact ⟨le_min (one_add_le_B hp) qcost, min_le_left _ _⟩
+    · simpa [V,h] using wf hp
+  have vw (p : ℕ) : V p≤W p := by
+    by_cases h : p=q
+    · simpa [V,h,wq] using (min_le_left (B q) C)
+    · simp [V,h]
+  have hpos (p : ℕ) (hp : p∈P) : 0<V p := lt_of_lt_of_le (by positivity) (vlow p (hP p hp).1.two_le).1
+  have d13 : 13∣1+5^e := (by decide : 13∣1+5^2).trans (one_add_pow_dvd_of_odd_mul ev)
+  obtain ⟨_,_,uniq,_,_,_,root,used⟩ := facts hP (hK5 e) E
+  have c13 := root 13 (by decide) (by decide) (by decide) d13
+  have good {p : ℕ} (hp : p∈P) (h3 : ¬3∣p+1) : Good p := by
+    refine ⟨(hP p hp).1,h3,used 13 (by decide) (by decide) (by decide) d13 p hp,?_,?_⟩
+    · exact fun d => uniq 7 (by decide) (by decide) (by decide) p hp 13 c13 d (by decide)
+    · intro d
+      have same := uniq 19 (by decide) (by decide) (by decide) p hp q qP d (by rw [hcase]; decide)
+      exact h3 (same ▸ qd)
+  obtain ⟨L,hLP,hl,hmass⟩ := master_gen hP (hK5 e) (by positivity) E V (fun p hp => vlow p (hP p hp).1.two_le) (fun p hp c hc hd least hsp => by
+    by_cases d3 : 3∣p+1
+    · have pq := uniq 3 (by decide) (by decide) (by decide) p hp q qP d3 qd
+      have cap := least 3 (by decide) (by decide) (by decide) d3
+      have c2 := (hP c hc).1.two_le
+      have cn := (hP c hc).2
+      have ce : c=3 := by omega
+      subst c
+      rw [pq,show V q=min (B q) C by simp [V],show V 3=W 3 by simp [V,Ne.symm qn]]
+      exact (mul_le_mul_of_nonneg_left (min_le_right (B q) C) (by norm_num : (0:ℚ)≤1+1/3)).trans (by norm_num [C,W,B])
+    · by_cases cq : c=q
+      · subst c
+        have vb : V q=min (B q) C := by simp [V]
+        rw [vb] at hsp ⊢
+        have bc : C≤B q := le_of_not_ge (fun h => hsp (min_eq_left h))
+        rw [min_eq_right bc]
+        have eq : B q=C := by rw [hcase]; norm_num [B,C]
+        exact (hsp (show min (B q) C = B q from min_eq_left eq.le)).elim
+      · have cw : V c=W c := by simp [V,cq]
+        rw [cw] at hsp ⊢
+        exact (mul_le_mul_of_nonneg_left (vw p) (by positivity)).trans (step (good hp d3) hd hsp))
+  let M := L.filter (fun p => ∃ k, p+1=2^k)
+  let Z := L.filter (fun p => ¬ ∃ k, p+1=2^k)
+  have hmP (p : ℕ) (hh : p∈M) := hLP (Finset.mem_filter.mp hh).1
+  have hzP (p : ℕ) (hh : p∈Z) := hLP (Finset.mem_filter.mp hh).1
+  have hM := mersenne_bound W M (fun p hh => (hP p (hmP p hh)).1)
+    (fun p hh => (Finset.mem_filter.mp hh).2)
+    (fun p hh => ⟨lt_of_lt_of_le (hpos p (hmP p hh)) (vw p),(wf (hP p (hmP p hh)).1.two_le).2⟩) (by norm_num [W,B])
+  have hZ := smooth Z (fun p hh => (hP p (hzP p hh)).1) (fun p hh =>
+    zleaf_form (by decide) (by decide) (hP p (hzP p hh)).1 (hP p (hzP p hh)).2
+      (hl p (Finset.mem_filter.mp hh).1) (Finset.mem_filter.mp hh).2)
+  have hfull := mul_le_mul hM hZ
+    (Finset.prod_nonneg fun p hh => ((hpos p (hzP p hh)).trans_le (vw p)).le) (by norm_num [W,B])
+  change (∏ p ∈ L with ∃ k, p+1=2^k, W p) * (∏ p ∈ L with ¬ ∃ k,p+1=2^k, W p) ≤ _ at hfull
+  rw [Finset.prod_filter_mul_prod_filter_not] at hfull
+  have hpow2 := pow_le_pow_right₀ (by norm_num : (1:ℚ)≤2) ha
+  have hpow5 := pow_le_pow_right₀ (by norm_num : (1:ℚ)≤5) he
+  have ht : (1:ℚ)+1/2^a ≤ 1048577/1048576 := by
+    have := one_div_le_one_div_of_le (by norm_num : (0:ℚ)<2^20) hpow2
+    norm_num [one_div] at this ⊢
+    linarith only [this]
+  have hs : ((1+5^e:ℕ):ℚ)/(5^e:ℕ) ≤ 9765626/9765625 := by
+    push_cast
+    rw [div_le_iff₀ (by positivity)]
+    norm_num at hpow5
+    linarith
+  have allVW := Finset.prod_le_prod (s:=L) (f:=V) (g:=W) (fun p hp => (hpos p (hLP hp)).le) (fun p _ => vw p)
+  have z := hmass.trans (mul_le_mul (mul_le_mul ht hs (by positivity) (by norm_num)) (allVW.trans hfull)
+    (Finset.prod_nonneg fun p hh => (hpos p (hLP hh)).le) (by norm_num))
+  norm_num [W,B] at z
+
+
+end EvenCaseOneThirteen
+
+/- Five candidates for the prime supplying three in the large even-exponent family. -/
+namespace EvenFiveSuppliers
+open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1 hiding H1 H2 H3 H4 main
+
+theorem five_suppliers {n : ℕ} (hn : Erdos1052.IsUnitaryPerfect n)
+    (hs : ∀p, p.Prime ∧ p≠2 ∧ p^2∣n ↔ p=5)
+    (he : 10≤n.factorization 5) (ev : n.factorization 5%4=2) (ha : 20≤padicValNat 2 n) :
+    ∃q r : ℕ, q∈([11,23,29,47,59] : List ℕ) ∧
+      q.Prime ∧ q∣n ∧ 3∣q+1 ∧ r.Prime ∧ r∣n ∧ ∃j : ℕ, r+1=(6*j+4)*q := by
+  obtain ⟨hP,h5,E⟩ := setup hn hs
+  obtain ⟨q,hq,three,bound⟩ := EvenMarkedThirteen.small_three hP E (by omega) (by omega) ev
+  have hm := EvenMarkedThirteen.two_mod_four hn hs (by omega) ev (by omega)
+  have small : q<149 := lt_of_not_ge (EvenCaseHigh.impossible hP h5 E hm ev ha he hq three)
+  have n113 : q ≠ 113 := EvenCaseOneThirteen.impossible hP h5 E hm ev ha he hq three
+  have part := filter_supplier hP E ev hq (fun e => h5 (e ▸ hq)) three (by omega)
+  have chosen : q∈([11,23,29,47,59] : List ℕ) := by
+    simp only [feasible,List.mem_cons,List.not_mem_nil,or_false] at part ⊢
+    rcases part with h|h|h|h|h|h|h|h|h|h|h|h|h|h|h|h|h|h <;> omega
+  obtain ⟨r,hr,edge,_,_⟩ := EvenMarkedThirteen.source_of_supplier hP h5 E hm ev hq three
+  have divides {x : ℕ} (hx : x∈(n.primeFactors.erase 2).filter (fun p => p∉({5}:Finset ℕ))) : x∣n :=
+    Nat.dvd_of_mem_primeFactors (Finset.mem_of_mem_erase (Finset.mem_filter.mp hx).1)
+  exact ⟨q,r,chosen,(hP q hq).1,divides hq,three,(hP r hr).1,divides hr,edge⟩
+
+end EvenFiveSuppliers
+/- The five small odd exponents of two are excluded directly by squarefreeness. -/
+
+namespace SpentThreeAnchor
+open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1 hiding H1 H2 H3 main
+open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1 hiding H1 H2 H3 H4 main
+
+/-- Odd exponents of 2 below 10 never occur, for any exponent of 5. -/
+theorem odd_two_at_least_eleven {a e : ℕ} {P : Finset ℕ}
+    (hP : ∀ p ∈ P, p.Prime ∧ p ≠ 2)
+    (E : (2^a+1)*(1+5^e)*∏ p ∈ P,(p+1) = 2^(a+1)*5^e*∏ p ∈ P,p)
+    (ha : Odd a) : 11 ≤ a := by
+  classical
+  by_contra! small
+  have odda := Nat.odd_iff.mp ha
+  obtain ⟨follows,from2,_,used,_,_,_,_⟩ := facts hP (hK5 e) E
+  have h3 := three_dvd_two_pow_add_one odda
+  have h3P := from2 3 (by decide) (by decide) (by decide) h3
+  have none3 := used 3 (by decide) (by decide) (by decide) h3
+  have reject9 (h9 : 3*3∣2^a+1) : False :=
+    S_sq hP (hK5 e) E Nat.prime_three (by decide) (by decide)
+      ((h9.mul_right _).mul_right _)
+  obtain h|h|h|h|h : a = 1 ∨ a = 3 ∨ a = 5 ∨ a = 7 ∨ a = 9 := by omega
+  · subst a
+    have h4 : 4 ∣ ∏ p ∈ P, (p+1) := Finset.dvd_prod_of_mem (fun p : ℕ => p+1) h3P
+    obtain ⟨k,hk⟩ := (show Odd (5^e) from (by decide : Odd 5).pow)
+    have h2 : 2 ∣ 1+5^e := ⟨k+1, by omega⟩
+    have h8 : 8 ∣ (2^1+1)*(1+5^e)*∏ p∈P,(p+1) := by
+      rw [Nat.mul_assoc]
+      exact (mul_dvd_mul h2 h4).mul_left _
+    rw [E] at h8
+    have h8' : 4*2 ∣ 4*(5^e*∏p∈P,p) := by norm_num [Nat.mul_assoc] at h8 ⊢; exact h8
+    have hprod := Nat.dvd_of_mul_dvd_mul_left (by decide : 0<4) h8'
+    rcases Nat.prime_two.dvd_mul.mp hprod with h5 | hcomp
+    · exact (by decide : ¬2∣5) (Nat.prime_two.dvd_of_dvd_pow h5)
+    · obtain ⟨p,hp,hd⟩ := (Prime.dvd_finsetProd_iff Nat.prime_two.prime _).mp hcomp
+      exact (hP p hp).2 (((hP p hp).1.eq_one_or_self_of_dvd 2 hd).resolve_left (by decide)).symm
+  · subst a
+    exact reject9 (by decide)
+  · subst a
+    exact none3 11 (from2 11 (by decide) (by decide) (by decide) (by decide)) (by decide)
+  · subst a
+    have h43 := from2 43 (by decide) (by decide) (by decide) (by decide)
+    exact none3 11 (follows 11 (by decide) (by decide) (by decide) 43 h43 (by decide)) (by decide)
+  · subst a
+    exact reject9 (by decide)
+
+
+end SpentThreeAnchor
+
+/- Complete the small-exponent cases for the even-five Graham estimate. -/
+namespace EvenMarkedThirteen
+open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1 hiding H1 H2 H3 main
+open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1 hiding H1 H2 H3 H4 main
+
+theorem all_two_mod_four {n : ℕ} (hn : Erdos1052.IsUnitaryPerfect n)
+    (hs : ∀p, p.Prime ∧ p≠2 ∧ p^2∣n ↔ p=5) (he : 2<n.factorization 5)
+    (ev : n.factorization 5%4=2) : padicValNat 2 n%4=2 := by
+  let a := padicValNat 2 n
+  by_cases hi : 10≤a
+  · exact two_mod_four hn hs (by omega) ev hi
+  obtain ⟨hP,_,E⟩ := setup hn hs
+  have even : a%2=0 := by
+    by_contra h
+    have := SpentThreeAnchor.odd_two_at_least_eleven hP E (Nat.odd_iff.mpr (show a%2=1 by omega))
+    change 11≤a at this
+    omega
+  have pos : 0<a := by
+    simpa [a,Nat.factorization_def _ Nat.prime_two] using
+      Nat.prime_two.factorization_pos_of_dvd hn.2.ne' (two_dvd_of_isUnitaryPerfect hn)
+  obtain ⟨_,_,_,_,_,_,v2,v3,_⟩ := H2_two_adic_classes hn (by decide : Nat.Prime 5) (by decide) (by decide) hs
+  have not4 : a%8≠4 := v2 (by decide)
+  have not8 : a%16≠8 := v3 (by decide) (by decide) (by decide)
+  change a%4=2
+  omega
+
+end EvenMarkedThirteen
+
+/- The five-supplier conclusion also covers all small exponents. -/
+namespace EvenFiveSuppliers
+open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1 hiding H1 H2 H3 main
+open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1 hiding H1 H2 H3 H4 main
+
+/-- The weight estimates apply at every possible pair of exponents in this family. -/
+theorem lower_exponents {n : ℕ} (hn : Erdos1052.IsUnitaryPerfect n)
+    (hs : ∀p, p.Prime ∧ p≠2 ∧ p^2∣n ↔ p=5) (he : 2<n.factorization 5)
+    (ev : n.factorization 5%4=2) : 20≤padicValNat 2 n ∧ 10≤n.factorization 5 := by
+  let a := padicValNat 2 n
+  let e := n.factorization 5
+  let P := (n.primeFactors.erase 2).filter (fun p => p∉({5}:Finset ℕ))
+  obtain ⟨hP,_,E⟩ := setup hn hs
+  have bal : (2^a+1)*(1+5^e)*∏p∈P,(p+1)=2^(a+1)*5^e*∏p∈P,p := E
+  obtain ⟨follows,bin,uniq,_,_,_,five,_⟩ := facts hP (hK5 e) bal
+  have e6 : e%12≠6 := (core5_residues hP bal).2.1
+  change 2<e at he
+  change e%4=2 at ev
+  have m : a%4=2 := EvenMarkedThirteen.all_two_mod_four hn hs he ev
+  have root13 : 13∣1+5^e := (by decide : 13∣1+5^2).trans (one_add_pow_dvd_of_odd_mul ev)
+  have h13 := five 13 (by decide) (by decide) (by decide) root13
+  have h7 := follows 7 (by decide) (by decide) (by decide) 13 h13 (by decide)
+  change 20≤a ∧ 10≤e
+  refine ⟨?_,by omega⟩
+  by_contra! small
+  have twice : ¬13∣2^a+1 := fun h => S_sq hP (hK5 e) bal (by decide : Nat.Prime 13)
+    (by decide) (by decide) ((mul_dvd_mul h root13).mul_right _)
+  rcases (show a=2 ∨ a=6 ∨ a=10 ∨ a=14 ∨ a=18 by omega) with h|h|h|h|h
+  · have p8 : 8∣∏p∈P,(p+1) := Finset.dvd_prod_of_mem (fun p : ℕ => p+1) h7
+    obtain ⟨k,hk⟩ := (show Odd (5^e) from (by decide : Odd 5).pow)
+    have e2 : 2∣1+5^e := ⟨k+1,by omega⟩
+    have p16 : 16∣(2^a+1)*(1+5^e)*∏p∈P,(p+1) := by
+      rw [Nat.mul_assoc]
+      exact (mul_dvd_mul e2 p8).mul_left _
+    rw [bal,h] at p16
+    have d : 8*2 ∣ 8*(5^e*∏p∈P,p) := by norm_num [Nat.mul_assoc] at p16 ⊢; exact p16
+    rcases Nat.prime_two.dvd_mul.mp (Nat.dvd_of_mul_dvd_mul_left (by decide : 0<8) d) with hd|hd
+    · exact (by decide : ¬2∣5) (Nat.prime_two.dvd_of_dvd_pow hd)
+    · obtain ⟨p,hp,pd⟩ := (Prime.dvd_finsetProd_iff Nat.prime_two.prime _).mp hd
+      exact (hP p hp).2 ((Nat.prime_dvd_prime_iff_eq Nat.prime_two (hP p hp).1).mp pd).symm
+  · exact twice (by rw [h]; decide)
+  · have h41 := bin 41 (by decide) (by decide) (by decide) (by rw [h]; decide)
+    exact (by decide : 13≠41) (uniq 7 (by decide) (by decide) (by decide) 13 h13 41 h41 (by decide) (by decide))
+  · have h29 := bin 29 (by decide) (by decide) (by decide) (by rw [h]; decide)
+    have h113 := bin 113 (by decide) (by decide) (by decide) (by rw [h]; decide)
+    exact (by decide : 29≠113) (uniq 3 (by decide) (by decide) (by decide) 29 h29 113 h113 (by decide) (by decide))
+  · exact twice (by rw [h]; decide)
+
+theorem five_suppliers_unconditional {n : ℕ} (hn : Erdos1052.IsUnitaryPerfect n)
+    (hs : ∀p, p.Prime ∧ p≠2 ∧ p^2∣n ↔ p=5) (he : 2<n.factorization 5)
+    (ev : n.factorization 5%4=2) :
+    ∃q r : ℕ, q∈([11,23,29,47,59] : List ℕ) ∧
+      q.Prime ∧ q∣n ∧ 3∣q+1 ∧ r.Prime ∧ r∣n ∧ ∃j : ℕ, r+1=(6*j+4)*q := by
+  obtain ⟨ha,e⟩ := lower_exponents hn hs he ev
+  exact five_suppliers hn hs e ev ha
 end EvenFiveSuppliers
