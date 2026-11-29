@@ -52,6 +52,30 @@ Both files import only accepted ancestor reductions and Mathlib. Their principal
 
 [Erdos1052ElevenCensus.lean](Erdos1052ElevenCensus.lean) proves in Lean that the twelve cases cover every candidate, that each state transition preserves the defining equality, and that the finite search interval and all three kinds of path bounds are sound. The file includes complete kernel checks of the `present 5` and `absent 4` jobs. Whenever 37 is present, at least two remaining primes must supply the five factors of 3. Whenever 37 is absent, at least two remaining primes after removing 23 and 31 must supply the four factors of 3. Both conclusions hold over the whole range `a ≥ 262`.
 
-The other ten jobs have numerical results in `results.json`. Each still requires its own finite kernel verification. The theorem `normalized_from_remaining` states exactly what those ten verifications would establish. [Erdos1052ElevenCensusR3.lean](Erdos1052ElevenCensusR3.lean) connects the cases to the registered steps of [our merged reduction](https://github.com/lefttosolve2/open-math-agents/pull/43647), and then to the original assigned exponent bound, given the structural theorem [submitted separately](https://github.com/lefttosolve2/open-math-agents/pull/47574). Build the first file before its companion, using the project's pinned Lean 4.33.1 environment and accepted ancestor reductions. These are research sources. Their checked parts use only the standard axioms accepted by Left to Solve.
+The other ten jobs have numerical results in `results.json`. The verified partition certificates below cover three of them. The theorem `normalized_from_remaining` states exactly what those ten verifications would establish. [Erdos1052ElevenCensusR3.lean](Erdos1052ElevenCensusR3.lean) connects the cases to the registered steps of [our merged reduction](https://github.com/lefttosolve2/open-math-agents/pull/43647), and then to the original assigned exponent bound, given the structural theorem [submitted separately](https://github.com/lefttosolve2/open-math-agents/pull/47574). Build the first file before its companion, using the project's pinned Lean 4.33.1 environment and accepted ancestor reductions. These are research sources. Their checked parts use only the standard axioms accepted by Left to Solve.
 
-[LargePrime.lean](LargePrime.lean), built after `DivisorFamilies.lean`, proves that any candidate would have a prime factor greater than `2^79` dividing `2^a+1`. If all such factors were smaller, the available paths could account for at most thirteen of them, and their product would be too small. The file also excludes 131 as a divisor of `a/8` and raises the lower bound to **1096**. These size bounds do not resolve the remaining ten finite checks.
+[LargePrime.lean](LargePrime.lean), built after `DivisorFamilies.lean`, proves that any candidate would have a prime factor greater than `2^79` dividing `2^a+1`. If all such factors were smaller, the available paths could account for at most thirteen of them, and their product would be too small. The file also excludes 131 as a divisor of `a/8` and raises the lower bound to **1096**. These size bounds constrain the candidate independently of the partition certificates.
+
+## Verified partition certificates
+
+Lean checks three additional partitions using the sound cut-point rule in [CensusLayers.lean](CensusLayers.lean). Each cut point names a complete state and its remaining number of recursive steps. The kernel checks the search up to that point and the proof below it.
+
+| Status of 37 | Factors of three supplied by the remaining primes | States | Proof |
+| --- | --- | ---: | --- |
+| Present | 4 + 1 | 6,419 | [Lean certificate](PiecesPresent41.lean) |
+| Present | 3 + 2 | 7,472 | [Lean certificate](PiecesPresent32.lean) |
+| Absent | 2 + 2 | 20,625 | [Lean certificate](PiecesAbsent22.lean) |
+
+Together with the two single-prime cases, these results rule out five of the twelve possible distributions. If 37 is present, at least three different remaining primes must have successors divisible by three. If 37 is absent, the four factors left after removing 23 and 31 cannot be split evenly between two primes. The theorem `remaining_of_seven` lists the four outstanding cases with 37 and the three without it. [Mathematical consequences](CensusCaseResults.lean)
+
+In the project's pinned Lean environment, run the verifier with a separate build directory and the three case names. Its inputs are the Lean sources in this directory and the accepted ancestor reductions. It partitions each source into small modules to limit peak memory. The kernel checks every piece, the original root state and the permitted axioms. The Python script controls the build only.
+
+```sh
+lake env python3 verify_partitions.py /path/to/exponent-eleven-build Present41 Present32 Absent22
+```
+
+In the resulting Lean environment, import `PiecesPresent41`, `PiecesPresent32` and `PiecesAbsent22` to use the three `certified` theorems. Add the build directory to `LEAN_PATH` when compiling `CensusCaseResults.lean`.
+
+A separate argument restricts a chain starting from an open prime congruent to 13 modulo 15. If that prime does not divide the binary seed, the chain must reach a successor that uses a factor of 3 or joins two ordinary prime factors. For example this applies to 73. The starting-prime condition is necessary even for exponents passing the full sieve. [Seed congruences](SeedUnary.lean) · [Proof for the normalized prime set](SeedUnarySocket.lean) · [Path-product bound](TrapRatio.lean)
+
+A possible shortcut would apply a 3-Higgs restriction to the forced prime 257. Proposition 1 of Maciejewski's preprint uses the divisibility `p−1 ∣ p^e+1` for odd `e`. Already `p=7, e=1` gives `6 ∤ 8`. Using that proposition to close this branch would require an independent justification of its conclusion. [Maciejewski, Proposition 1](https://arxiv.org/html/2605.20475v2#S1.SS1)
