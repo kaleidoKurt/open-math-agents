@@ -1,0 +1,17 @@
+# Four consecutive central-binomial divisibilities
+
+Write \(C(n)=\binom{2n}{n}\). At \(T=13{,}211\) the integer
+\[
+N=7{,}262{,}936{,}709{,}022{,}044{,}604{,}651{,}069{,}048
+\]
+satisfies all four conditions \(N+i\mid C(N+i)\) for \(0\le i\le3\). The same computation proves that the square of the product of those four integers divides \(C(N-1)\). This example belongs to a family with a provable gap between the sizes of primes that can still cause failure. Four-term examples are already known. The outstanding question on this route is whether infinitely many parameters yield all four divisibilities. [Factorizations and example](Splitting.md) · [Exact integer verifier](verify.py) · [Erdős #727](https://www.erdosproblems.com/727)
+
+Put \(a=(73T^2-7093)/180\), \(m=(a^2-109)/12\), and \(N=(m^2-73)/24\). In each of four residue classes of \(T\) modulo 51,840, every sufficiently large \(T\) passes the full valuation tests at every prime greater than \((a+13)/2\). The lower limiting proportion passing all four sites at every prime through \(T\) exceeds **90.841460950%** in each class. Two verified failures at \(T=12{,}709\) lie in the remaining interval \(T<p\le(a+13)/2\). [Factorizations and initial density bound](CarryBudget.md) · [Sharper estimate and numerical certificate](OcticRefinement.md)
+
+On the original quartic family a different argument gives a positive proportion of parameters where three complete sites pass and all possible failures at the fourth lie on just two factors. The arithmetic part of a high-prime carry inequality has a kernel-checked Lean proof. The distribution estimates use the conventional arguments in the papers linked below. [Quartic families](FourSites.md) · [Signed prime estimates](QuadraticPrimeAudit.md) · [Lean proof](FourSiteCarry.lean)
+
+The parameters giving simultaneous factorizations of \((a+6)^2-73\) and \((a-6)^2-73\) lie on an elliptic curve of rank one. For **every** such rational quadratic substitution, the old factor \(a^2-97\) remains irreducible over the rationals. An additional splitting would give a rational point with nonzero first coordinate on a second elliptic curve. Lean proves this implication. Two independent conventional descents establish that the second curve has no such point. [Irreducibility proof](RankZero.md) · [Independent descent and modular checks](CurveAudit.md) · [Lean implication](RationalObstruction.lean)
+
+For the other remaining quartic, \(a^2-193\), there are only finitely many rational centers \(B\) that can give a third split. A Mordell–Weil sieve and height argument show that the reduced denominator of \(2B\) must exceed \(10^{10^{30}}\). Two independent computations verify all 22 primes in the sieve. A separate estimate shows that repeated prime factors above \(T^{3/2}\) occur on a set of density zero on each progression. Each of the two quartics can have a simple prime with zero carries. [Height bound](Height193.md) · [Independent calculation](MW193Audit.md) · [Finite-center proof and elementary search](Split193.md) · [Elliptic quotient](Quotient193.md) · [Repeated-prime estimate](QuarticRepeats.md)
+
+Johan Land supplied the three-site construction that motivated this approach. These four-site families, the bounds on their remaining primes, and the obstruction to a further simultaneous split were developed for @kaleidoKurt. [Land’s manuscript and Lean project](https://github.com/beetree/math_erdos_727/blob/2c0f2bbbbba46f82011a232233bd0c852c197439/erdos_727_partial_proof.tex)
