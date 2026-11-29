@@ -1,0 +1,23 @@
+# A rich pencil can contain at most three rays of any one projective motion
+
+Fix positive integers \(k,m\). There are \(k\) centers, \(m\) common roots, and two private marks on each of the \(km\) lines joining a center to a root, all in the rational plane. Each of these lines contains exactly four points. Every other line contains at most two points. For each of the \(k\) centers, every nonidentity projective transformation fixing each line through that center setwise can move points of this set to other points of the set on at most three rays. In particular it moves at most nine points back into the set. Each center has \(m\) complete spokes among \((2k+1)m+k\) points.
+
+Choose the centers and the roots in rational general position, including no three collinear. The designated lines are different. The two private marks on each such line are free parameters on that line. Exclude coincidences and unintended collinear triples. Each exclusion is proper: when a private point occurs in a triple with a pair off its designated line, vary that point on its line. If the two other points are private marks on the same designated line, a third point from another line can move off it, unless the third point is fixed there as one of its endpoints. Varying the independent choices, or making them successively, avoids all unintended incidences.
+
+Fix one center as the affine origin and use a rational chart with all its designated rays of finite, distinct slope \(t_j\). A marked point on ray \(j\) has coordinates \(s(1,t_j)\), with \(s\ne0\). Write \(u=1/s\). A projectivity preserving every line of this pencil acts in these coordinates by
+\[
+                           u\longmapsto c u+a+b t_j,\qquad c\ne0.
+\]
+Indeed its linear action on the two-dimensional quotient by the center's homogeneous vector is a scalar, which can be normalized to one. In homogeneous coordinates its first two rows then fix the two direction coordinates, and its last row is \((a,b,c)\).
+
+Prescribe one ordered pair of distinct noncenter marks to be matched on each of four distinct designated rays. Denote the source and target reciprocals by \(u_j,v_j\). A single projectivity producing all four matches would require
+\[
+                     \det[(1,t_j,u_j,v_j)]_{j=1}^4=0.
+\]
+This determinant is a nonzero polynomial in the private mark parameters on those rays. If a source in one row and a target in another are private, the coefficient of the product of these two independent variables is, up to sign, the difference of the remaining two slopes. It is nonzero. In the remaining cases either all four sources or all four targets are the fixed root marks. To see the dichotomy, each row has at least one private entry and its two entries designate different marks. In the all-source case the coefficient of a private target is a minor with columns \(1,t,u\) for the other three roots. If it vanished then \(u=A+Bt\) on those roots, so their affine coordinates would satisfy \(Ax+By=1\), contradicting general position. The all-target case follows by interchanging columns.
+
+For each center there are finitely many match prescriptions on four distinct rays. In its rational chart the reciprocal coordinates of its private marks vary independently. Changing to any other chosen rational parameter on each line preserves properness of each exceptional equation after excluding denominators. There is therefore one simultaneous rational choice of the private marks avoiding all exceptional equations for all centers, as well as the accidental incidences above. One can choose them strictly between the center and root because those restrictions specify nonempty open intervals. On an ordinary line through a center only one point can move, and it has no possible distinct image on that line in the set: the center is itself fixed. Only points on the at most three designated rays can give a successful move, proving the bound.
+
+This gives the obstruction even with shared roots and an arbitrarily prescribed fixed number of centers. The proportion \(m/((2k+1)m+k)\) decreases with \(k\). The construction does not produce a positive density of marked opposite pairs. A reduction from general four-point lines to rich projective motions would need to use the repeated use of witnesses across *many* centers, beyond the density of each individual pencil.
+
+The exact integer verifier constructs two centers and six shared roots among 32 rational points. It checks all 12 complete spokes and excludes all 19,440 four-ray match prescriptions at each center by their determinants. [Finite verification](check_private_projective_spokes.py)

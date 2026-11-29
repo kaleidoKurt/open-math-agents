@@ -1,0 +1,14 @@
+# Two fixed division parameters give induced matchings
+
+Let \(Q\) be a finite set of roots in a real vector space with no three distinct collinear points. Let \(W_1,W_2\) be two finite output sets. Fix nonzero unequal reals \(a,b\). For each shift \(s\) consider the eligible inputs \(I_s=\{x\in Q:x+as\in W_1,\ x+bs\in W_2\}\). Build a bipartite graph on disjoint copies of \(W_1,W_2\), using all edges \((x+as,x+bs)\) for eligible pairs \((x,s)\).
+
+**Every shift gives an induced matching of size \(|I_s|\), and distinct shifts have disjoint edges.** Within a shift, translation is injective on both sides. An edge \((y,z)\) specifies its shift by \(z-y=(b-a)s\). For \(x_i\ne x_j\) in \(I_s\), a cross edge \((x_i+as,x_j+bs)\) would have to come from the root
+\[
+ x'=\frac{b(x_i+as)-a(x_j+bs)}{b-a}
+    =\frac{b x_i-a x_j}{b-a}.
+\]
+The three roots \(x_i,x_j,x'\) are distinct and collinear. This proves the induced property.
+
+Consequently, \(h\) shifts with at least \(\delta n\) eligible inputs each, on output sets of size at most \(n\), give a graph on at most \(2n\) vertices decomposing into \(h\) induced matchings of size \(\lfloor\delta n\rfloor\). If needed, truncate each matching to that size and retain just its surviving edges. The argument extends to a partition of the roots into \(L\) sets each having no collinear triple: for each shift choose a class with at least \(\delta n/L\) eligible roots and keep at least \(h/L\) shifts choosing one common class. Use only edges coming from this class. The argument also works on arbitrary subsets of the original eligible pairs.
+
+The [sign-lattice construction](popular-translations-sign-lattice.md) has \(a=1,b=2\) and a root set meeting every line in at most two points. In the four-height realization this gives the two intermediate marks on every prescribed spoke after rescaling the two output layers. The resulting \(h=\exp(\Omega(\log n/\log\log n))\) has the same asymptotic order as the classical lower bound for the unrestricted induced-matching problem at a constant fraction of the vertices. A construction with \(h\ge n^\varepsilon\) at fixed \(\delta>0\) in this geometric model would in particular advance that general problem. To put \(n^{19/10}\) marked opposite pairs on \(h\) such endpoints would require \(h\ge\sqrt{2}\,n^{19/20}\), by counting possible pairs. This necessary condition only concerns this particular construction strategy. The four-line conjecture and its registered logarithmic step allow the two division parameters to vary from spoke to spoke. [Fischer, Lehman, Newman, Raskhodnikova, Rubinfeld and Samorodnitsky, STOC 2002](https://doi.org/10.1145/509907.509977) · [Fox, Huang and Sudakov, linear induced matchings](https://arxiv.org/abs/1512.07852) · [Parameter comparison in Catalytic Communication, §4](https://doi.org/10.4230/LIPIcs.ITCS.2025.79)
