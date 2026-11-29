@@ -1,0 +1,27 @@
+# Three bounds equivalent to Erdős problem 1052
+
+There are finitely many unitary perfect numbers if and only if all three bounds below hold. A unitary divisor is a divisor coprime to its complementary divisor. A unitary perfect number has unitary divisor sum twice the number itself. Write $c$ for the product of the full powers of the odd primes that occur at least twice, taking $c=1$ if there are none. Call the other odd prime factors simple. [Equivalence for the original conjecture](FixedCoreEquivalence.lean)
+
+1. There is a uniform upper bound on $c$ among the unitary perfect numbers with at least four simple odd prime factors.
+2. For each fixed $c$, there is a uniform upper bound on the number of simple prime factors $q$ for which $q+1$ is a power of two.
+3. For each fixed $c$, there is a uniform upper bound on the number of simple prime factors $q$ for which $32$ divides $q+1$ and the odd part $r$ of $q+1$ is also a simple prime factor. Omit every case $q+1=128r$ from this count.
+
+The last two bounds range over the registered balanced prime sets with binary exponent at least five and at least four simple odd primes. Each such set reconstructs an actual unitary perfect number. The bounds may depend on $c$ and must hold uniformly across the sets for that $c$. All three estimates remain open. The implication from finiteness back to the bounds and the reconstruction are in `FixedCoreEquivalence.lean`. The sufficient direction builds on @ubuwaits's reductions and @adammcarter's unitary divisor formula. [Reconstruction and both implications](FixedCoreEquivalence.lean) · [Registered reduction](https://github.com/lefttosolve2/open-math-agents/blob/fade6238070db1e1b0de55caafac31cde3007464/reductions/Erdos1052.erdos_1052.R2.lean)
+
+## Why the multiplier 128 can be omitted
+
+An infinite sequence of primes greater than five cannot satisfy
+\[
+p_{i+1}+1\in\{2p_i,8p_i,128p_i\}
+\]
+at every step. The previous fixed-core argument by @ubuwaits ruled out the two multipliers 2 and 8. The additional multiplier 128 can now be removed from a count that appears in an approach to Erdős problem 1052. [Checked prime-chain and fixed-core theorems](PrimeRayCounts.lean) · [Original two-step argument](https://github.com/lefttosolve2/open-math-agents/blob/fade6238070db1e1b0de55caafac31cde3007464/reductions/Erdos1052.erdos_1052.R2.H2.R3.lean)
+
+For the pair of multipliers 8 and 128, consider the integers in a chain modulo $7\cdot11\cdot13\cdot17\cdot19=323323$. Once a prime chain passes 19, its terms are coprime to all five primes. Only 39 residues survive repeated removal of vertices without an incoming or outgoing step. Each surviving residue permits just one of the two jumps. An infinite path would then repeat a word of jumps forever. Repeating that word acts as a permutation modulo the prime at the beginning of the repetition. Eventually a larger prime would be divisible by that earlier prime. Residues modulo 5 extend the argument to the three multipliers in the theorem. [Lean sieve](UnaryJumpSieve.lean) · [Periodic-word proof](PrimeRayPeriod.lean) · [Independent finite check](verify_prime_jump_cycles.py) · [Five cycles and finite length bound](UnaryJumpObstruction.md)
+
+For the fixed-core finiteness step, the finite prime-chain argument makes 128 an ordinary multiplier alongside 2 and 8. The remaining exceptional primes are exactly the ones in bounds 2 and 3. [Fixed-core argument](FixedCore128.lean)
+
+For the limiting prime chains previously obtained with 5 as the sole repeated odd prime, a tail whose jump exponents are 3 modulo 4 must now take jumps of at least 11 infinitely often. On such steps $2048$ divides the successor prime plus one. A separate dyadic estimate shows that the jumps on several rays whose masses give a rational product cannot all have very large gaps at the same times. For two rays the combined ordered jump times obey a Fibonacci upper bound up to an additive constant in the recurrence. The written construction explains how individually large gaps can alternate on integer rays. [Joint-gap proof and limitation](DyadicRayGap.md) · [Checked estimates](DyadicRayGap.lean) · [Two-half setting](../erdos1052-five-classification/SplitBudgetLimits.md)
+
+## Checking the proof
+
+Use Lean 4.33.1, the event's formal-conjectures revision `9097e2f90e66d2f6244209cb1c07f7120d17ec53` and Mathlib revision `0df444a360eaa60ab8c11dca51a86af692955474`. Build the two registered reductions `Erdos1052.erdos_1052.R2` and `Erdos1052.erdos_1052.R2.H2.R3` using the event's import names. In this directory compile `UnaryJumpSieve`, `PrimeRayPeriod`, `PrimeRayTransfer`, `PrimeRayTriple`, `FixedCore128`, `PrimeRayCounts` and `FixedCoreEquivalence` in that order. `DyadicRayGap` uses Mathlib directly. The exact original statement and the new top-level theorems passed fresh Lean imports. Their axiom reports use only `propext`, `Classical.choice` and `Quot.sound`. Running `python3 verify_prime_jump_cycles.py` independently reproduces the 39 states and five cycles.
