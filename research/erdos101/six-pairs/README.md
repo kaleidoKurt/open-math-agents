@@ -12,6 +12,12 @@ Four directions give at least $m^2$ selected origin circles on at most $20m$ mar
 
 The four-direction parameter construction had already appeared in @itsrainingmani's report on the R13 polar step. The present work applies it to the different canonical R8 declarations. The direct disproof files import their registered parent reductions. Each target, its checked dependencies and its exact negation are listed in the accompanying account. The site accepts positive proofs for reduction steps. [Prior construction](https://github.com/lefttosolve2/open-math-agents/issues/63965) · [R8 statements and counterexamples](eligible/registered-targets.md) · [Independent finite check](eligible/check_four_rays.py)
 
+## The registered curve-overlap estimate
+
+On a fixed-degree irreducible plane curve of degree at least four, one can remove only $O_d(n)$ ordered center pairs so that each remaining pair has large overlap with only $O_d(1)$ other remaining pairs. The full geometric proof uses monodromy of inner projections, branch values of the two linked projections and Bézout. A separate proof bounds the number of possible last vertices by $16d^5$, even before removing exceptional center pairs. Lean checked the finite counting and its implication for both exact registered declarations from the stated geometric certificate. The construction of that certificate is proved in writing. [Full proof and constants](curve-overlap.md) · [Last-vertex proof](closing-curves.md) · [Checked implication](CurveOverlapCertificate.lean)
+
+The broader fixed-curve four-line bound also follows from earlier work. After discarding marks on linear components, Corollary 6.3 of Raz, Sharir and de Zeeuw bounds collinear quadruples by $O_d(n^{11/6})$. The cap leaves at most $4d$ discarded marks. Each lies on $O(n)$ spanned lines. The missing step is to find a curve of degree depending only on the density that contains a positive fraction of the heavily incident marks in an *arbitrary* real configuration. [Published bound](https://arxiv.org/pdf/1504.05012#page=30) · [Exact extraction target](https://lefttosolve.com/p/Erdos101.erdos_101.R1.H1)
+
 ## Restrictions on a counterexample
 
 - A fixed finite field cannot encode quadratically many real four-point lines while preserving collinearity and keeping labels distinct, even when its projective dimension grows. A density theorem for combinatorial lines would force a four-net that cannot be realized over the reals. The field size matters. [Written proof and references](char3-lifts.md) · [Finite checks](char3_check.py)
