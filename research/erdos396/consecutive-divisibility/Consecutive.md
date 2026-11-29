@@ -72,6 +72,8 @@ $$
 
 Every off-diagonal tends to zero by the covariance statement on $t\le X/\max(a,b)$. The diagonal has limsup at most $\lambda\|R_X\|_\infty^2$. Divide by $\lambda$, let $X\to\infty$ with $\mathcal P$ fixed, then enlarge $\mathcal P$ so that $\lambda\to\infty$. This proves (2). The bound on $H_X$ is uniform in $X$ for fixed trimmed bands, since their primes divide an integer of order $X$.
 
+The general deduction from the fixed-pair covariance hypothesis to (2), including the finite prime variance and the order of limits, has a standalone Lean 4.33.1 proof using Mathlib. The affine prime-tuple estimate in Section 2 is the separate arithmetic input. [Checked prime-dilation theorem](./ShiftedKatai.lean)
+
 For the neighbor $N=m+1$ count one-copy failures up to $X^{1/3}$. First retain primes of exponent $z\ge\eta>0$, omitting short strips at the reciprocal-integer boundaries. Multiply by $W_X$. If the failed prime differs from both tags, the total upper exponent is at most $0.079+0.087+1/3<1/2$. Equation (2) gives at most $\rho(u)M T$, where
 
 $$ T=\int_0^{1/3} b(z)\,\frac{dz}{z}
@@ -124,4 +126,4 @@ $$
 
 Exact rational lower bounds for this expression exceed $6.69\cdot10^{-18}$ for $d=2,e=.171$ and $1.09\cdot10^{-17}$ for $d=2,\ldots,17,e=.1075$. [Window bounds and prime ranges](./window_bounds.py)
 
-Erdős 396 asks for a successful descending product at every width. At width 18 this calculation leaves primes above the stated cutoff at the last sixteen positions uncontrolled. Those primes could still obstruct every candidate it counts. The 18-term witness and the registered induction in width remain open. [Erdős 396](https://www.erdosproblems.com/396)
+Erdős 396 asks for a successful descending product at every width. Our density estimate leaves primes above the stated cutoff at the last sixteen positions uncontrolled. Independently, Salofe supplied an explicit 18-term witness, $n=70{,}020{,}105{,}129{,}170{,}771{,}310{,}930{,}252$. Left to Solve merged the certificate on November 29, 2026 at 05:31 UTC. This settles the finite base case. On the registered route the induction from width 18 remains open. [Salofe's width-18 proof](https://github.com/lefttosolve2/open-math-agents/pull/58665) · [Erdős 396](https://www.erdosproblems.com/396)
