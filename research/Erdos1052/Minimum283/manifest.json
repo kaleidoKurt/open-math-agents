@@ -1,0 +1,123 @@
+{
+  "listed_target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R1.H4.R1.H4.R1.H4.R1.H4",
+  "parent_registration": "https://github.com/lefttosolve2/open-math-agents/pull/76797",
+  "submitted_reduction": "https://github.com/lefttosolve2/open-math-agents/pull/109296",
+  "registered_parent_blob": "e0ef7b521d3cdaffa2e7e3f0e8b8c49d79462530",
+  "lean": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "checked_components": [
+    {
+      "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R1.H4.R1.H4.R1.H4.R1.H4.R2.lean",
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R1.H4.R1.H4.R1.H4.R1.H4.R2",
+      "sha256": "7ee20cab8f03e32c2dc5f099ab53902b314d5ee76bdd36368f38e657719a3ca0",
+      "bytes": 4875,
+      "kernel_seconds": 7.66,
+      "states": null,
+      "type": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R1_H3_R3_H2_R1_H4_R1_H4_R1_H4_R1.H4",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R1.H4.R1.H4.R1.H4.R1.H4.R2.H2.R1.lean",
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R1.H4.R1.H4.R1.H4.R1.H4.R2.H2.R1",
+      "sha256": "8292c6ef1fd7928f5bac1582f5e1ae416e8b25ead4bb85fbf996f17d46da94e2",
+      "bytes": 5487,
+      "kernel_seconds": 5.55,
+      "states": null,
+      "type": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R1_H3_R3_H2_R1_H4_R1_H4_R1_H4_R1_H4_R2.H2",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R1.H4.R1.H4.R1.H4.R1.H4.R2.H1.lean",
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R1.H4.R1.H4.R1.H4.R1.H4.R2.H1",
+      "sha256": "77812decdbd77a8d3e946061202780ceb9ebbf957146ca3f89759ca7d975630b",
+      "bytes": 361453,
+      "kernel_seconds": 446.31,
+      "states": 8935,
+      "type": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R1_H3_R3_H2_R1_H4_R1_H4_R1_H4_R1_H4_R2.H1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R1.H4.R1.H4.R1.H4.R1.H4.R2.H3.lean",
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R1.H4.R1.H4.R1.H4.R1.H4.R2.H3",
+      "sha256": "d4a96541787e1a35a4c4dc1af56a55bebd1780ef9370286fabf0760e0ee2a4ae",
+      "bytes": 456219,
+      "kernel_seconds": 1150.45,
+      "states": 29935,
+      "type": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R1_H3_R3_H2_R1_H4_R1_H4_R1_H4_R1_H4_R2.H3",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R1.H4.R1.H4.R1.H4.R1.H4.R2.H2.R1.H1.lean",
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R1.H4.R1.H4.R1.H4.R1.H4.R2.H2.R1.H1",
+      "sha256": "1c794ef5fd25a2ac4656e53ee647274c708212999c301d5611b1db41a0301898",
+      "bytes": 440884,
+      "kernel_seconds": 1111.95,
+      "states": 32662,
+      "type": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R1_H3_R3_H2_R1_H4_R1_H4_R1_H4_R1_H4_R2_H2_R1.H1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R1.H4.R1.H4.R1.H4.R1.H4.R2.H2.R1.H2.lean",
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R1.H4.R1.H4.R1.H4.R1.H4.R2.H2.R1.H2",
+      "sha256": "6f97e081cb8442745bf143e690dff2fa99f66501593296536beb3fd00ed41936",
+      "bytes": 350928,
+      "kernel_seconds": 498.41,
+      "states": 13627,
+      "type": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R1_H3_R3_H2_R1_H4_R1_H4_R1_H4_R1_H4_R2_H2_R1.H2",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R1.H4.R1.H4.R1.H4.R1.H4.R2.H2.R1.H3.lean",
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R1.H4.R1.H4.R1.H4.R1.H4.R2.H2.R1.H3",
+      "sha256": "d19d2df02e3cb84caf0be11a01cd173fe3cc8787c72167c07cfedc297bf14a59",
+      "bytes": 349098,
+      "kernel_seconds": 480.82,
+      "states": 12782,
+      "type": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R1_H3_R3_H2_R1_H4_R1_H4_R1_H4_R1_H4_R2_H2_R1.H3",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R1.H4.R1.H4.R1.H4.R1.H4.R2.H2.R1.H4.lean",
+      "target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R1.H4.R1.H4.R1.H4.R1.H4.R2.H2.R1.H4",
+      "sha256": "5956063dbbb96ae75fc676be55b650c2a99577bd6927e104ce14991f1aecb19c",
+      "bytes": 449571,
+      "kernel_seconds": 1144.07,
+      "states": 35370,
+      "type": "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H1_R1_H2_R1_H1_R1_H3_R3_H2_R1_H4_R1_H4_R1_H4_R1_H4_R2_H2_R1.H4",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "composition_sha256": "aef76f27d05172177dcc19dd1d90e3b71b3c56087d27e1f21550f97e694059bd"
+}
