@@ -1,5 +1,7 @@
 # Prime factors and binary exponents of unitary perfect numbers
 
+Every divisor of an odd ratio of binary exponents between two same-core solutions gives an intermediate solution. Each proper divisor also forces a distinct Mersenne prime, and the sum of the charges at two bounds the ordinary divisor sum of the ratio. [Interpolation, prime divisors and exact tests](ExponentIntervals.md)
+
 The only two unitary perfect numbers with identical repeated odd prime powers and an odd ratio of binary exponents divisible by three are 60 and 87,360. The prime-factor comparison also bounds a divisor of the smaller exponent for each odd prime dividing the ratio. [Classification, prior work and proof](CorePairs.md)
 
 The original conjecture is equivalent to two bounds on actual numbers. One bounds the product of their repeated odd prime powers. The other bounds the count of prime factors belonging to one set determined by a prime and its successor alone. The publication includes a second equivalent bound on the primes that supply these factors and a sharp obstruction to counting only distinct suppliers. [Current theorem and open bounds](TwoBounds.md) · [Lean proof](IntrinsicPrimeCount.lean)
