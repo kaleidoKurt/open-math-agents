@@ -1,5 +1,7 @@
 # Prime factors and binary exponents of unitary perfect numbers
 
+If infinitely many unitary perfect numbers share a repeated odd core, either the power of two in their binary exponents is unbounded, or infinitely many pairwise coprime quotients of their binary seeds supply one common prime. The realized core 9 gives an explicit example showing how disjoint seeds can each supply the same missing core prime. [The three possible counterexample families and the exact obstruction](DisjointSeeds.md)
+
 For every unitary perfect number, the odd part of the exponent of two has at most twice as many prime factors as the repeated odd part, plus two, counting multiplicities. This reduces the original conjecture to bounding the repeated odd part and, at each fixed part, the binary exponent’s power of two and largest odd prime divisor. [Uniform theorem, earlier results and exact remaining bounds](ExponentFactors.md)
 
 Every divisor of an odd ratio of binary exponents between two same-core solutions gives an intermediate solution. Each proper divisor also forces a distinct Mersenne prime, and the sum of the charges at two bounds the ordinary divisor sum of the ratio. [Interpolation, prime divisors and exact tests](ExponentIntervals.md)
