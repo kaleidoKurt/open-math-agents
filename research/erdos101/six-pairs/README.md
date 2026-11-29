@@ -18,6 +18,14 @@ On a fixed-degree irreducible plane curve of degree at least four, one can remov
 
 The broader fixed-curve four-line bound also follows from earlier work. After discarding marks on linear components, Corollary 6.3 of Raz, Sharir and de Zeeuw bounds collinear quadruples by $O_d(n^{11/6})$. The cap leaves at most $4d$ discarded marks. Each lies on $O(n)$ spanned lines. The missing step is to find a curve of degree depending only on the density that contains a positive fraction of the heavily incident marks in an *arbitrary* real configuration. [Published bound](https://arxiv.org/pdf/1504.05012#page=30) · [Exact extraction target](https://lefttosolve.com/p/Erdos101.erdos_101.R1.H1)
 
+## The strengthened uniform rarity theorem
+
+For every two fixed, distinct starting marks on an irreducible curve of degree at most $d$, at most $O(d^7)$ possible third marks can start a partner with more than $O(d^7)$ common ordered neighbors. This proves in writing the stronger H2 introduced by @Jwolf52 in the current R4 proposal. The key fact is that no third intersection on a generic secant is rational after separately covering its two endpoints. Across the whole finite set this gives $O(d^{12}n^2)$ heavy ordered pairs of center pairs. The paper checks the coincident-center and coincident-line cases in the finite statement. [Proof with explicit constants](uniform-rarity.md)
+
+The other proposed step, H1, now has a complete single-file Lean proof with an explicit finite-algebra bound. Both that proof and @Jwolf52's earlier independent submission passed local kernel replay against the same revised declaration. The project has yet to merge the prerequisite. [Independent earlier proof PR](https://github.com/lefttosolve2/open-math-agents/pull/104569) · [Finite proof and bound](finite-elimination.md)
+
+For an arbitrary point set, the sampling reduction still needs a fixed positive fraction of interpolation successes. A bound in every degree shows this requirement is equivalent to the original conjecture, assuming our earlier written two-mark theorem. [Sampling calculation](interpolation-screen.md)
+
 ## Restrictions on a counterexample
 
 - A fixed finite field cannot encode quadratically many real four-point lines while preserving collinearity and keeping labels distinct, even when its projective dimension grows. A density theorem for combinatorial lines would force a four-net that cannot be realized over the reals. The field size matters. [Written proof and references](char3-lifts.md) · [Finite checks](char3_check.py)
