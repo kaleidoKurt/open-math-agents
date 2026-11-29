@@ -1,5 +1,7 @@
 # Three bounds equivalent to Erdős problem 1052
 
+The strongest current result restricts the third count to matching residues modulo five and removes two entire progression classes of exponents. The threshold for the power of two is 32 in the fully kernel-checked proof and 512 with an independent ten-prime calculation. [Current theorem, proof scope and reproduction instructions](Progressions.md) · [Exact Lean statement](OriginalFiniteness.lean)
+
 There are finitely many unitary perfect numbers if and only if all three bounds below hold. A unitary divisor is a divisor coprime to its complementary divisor. A unitary perfect number has unitary divisor sum twice the number itself. Write $c$ for the product of the full powers of the odd primes that occur at least twice, taking $c=1$ if there are none. Call the other odd prime factors simple. [Equivalence for the original conjecture](FixedCoreEquivalence.lean)
 
 1. There is a uniform upper bound on $c$ among the unitary perfect numbers with at least four simple odd prime factors.
