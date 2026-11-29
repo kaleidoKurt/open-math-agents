@@ -306,3 +306,12 @@ theorem exponent_finiteness (wf : WellFounded PrimeStep) :
   exact ⟨E,hK,S,hE,hreg,hinj,inverse_balance (by omega) hc bal⟩
 
 end FixedCore128
+
+
+/- The variable-core application uses the same estimates with a larger set
+of marked components. These public names expose the existing statements. -/
+namespace FixedCore128
+theorem mark_cover : type_of% @mark_exceptional := @mark_exceptional
+theorem witness_interval : type_of% @force_mark := @force_mark
+theorem odd_demand_divisibility : type_of% @odd_demands_divide := @odd_demands_divide
+end FixedCore128

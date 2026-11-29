@@ -212,3 +212,10 @@ end LiftedPrimes
 #print axioms LiftedPrimes.restore
 #print axioms LiftedPrimes.root_iff_32
 #print axioms LiftedPrimes.root_iff_512
+
+
+/- Uniform versions in which the count is allowed to vary with the
+number use the explicit pointwise estimate from the proof above. -/
+namespace LiftedPrimes
+theorem pointwise_count : type_of% @marked_count := @marked_count
+end LiftedPrimes
