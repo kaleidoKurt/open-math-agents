@@ -116,3 +116,43 @@ theorem augmented_seed_product {n : ℕ} (hn : Erdos1052.IsUnitaryPerfect n)
 end FiveRemainder
 #print axioms FiveRemainder.two_seed_product
 #print axioms FiveRemainder.augmented_seed_product
+
+namespace FiveRemainder
+open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1 hiding H1 H2 H3 main
+open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1 hiding H1 H2 H3 H4 main
+
+/-- Preserve both seed factors together with any part coprime to ten of
+the shifted product of a finite set of known simple prime divisors. -/
+theorem known_shift_product {n k : ℕ} (hn : Erdos1052.IsUnitaryPerfect n)
+    (hs : ∀p, p.Prime ∧ p≠2 ∧ p^2∣n ↔ p=5) (H : Finset ℕ)
+    (members : ∀ p ∈ H, p.Prime ∧ p≠2 ∧ p≠5 ∧ p∣n)
+    (ck2 : Nat.Coprime 2 k) (ck5 : Nat.Coprime 5 k)
+    (hk : k ∣ ∏ p ∈ H, (p+1)) :
+    let a := padicValNat 2 n
+    let e := n.factorization 5
+    2^a*5^e*((2^a+1)/5^((2^a+1).factorization 5))*((1+5^e)/2)*k ∣ n := by
+  classical
+  have two : 2∈n.primeFactors := Nat.mem_primeFactors.mpr
+    ⟨Nat.prime_two,two_dvd_of_isUnitaryPerfect hn,hn.2.ne'⟩
+  have fiv : 5∈n.primeFactors := Nat.mem_primeFactors.mpr
+    ⟨by decide,(simple_of_unique_repeated hn.2.ne' hs).1,hn.2.ne'⟩
+  have all : H ⊆ n.primeFactors := fun p hp =>
+    Nat.mem_primeFactors.mpr ⟨(members p hp).1,(members p hp).2.2.2,hn.2.ne'⟩
+  have no2 : 2∉H := fun h => (members 2 h).2.1 rfl
+  have no5 : 5∉H := fun h => (members 5 h).2.2.1 rfl
+  have sub : insert 2 (insert 5 H) ⊆ n.primeFactors :=
+    Finset.insert_subset_iff.mpr ⟨two,Finset.insert_subset_iff.mpr ⟨fiv,all⟩⟩
+  have localProduct : ∏ p ∈ H, (1+p^n.factorization p) = ∏ p ∈ H, (p+1) := by
+    apply Finset.prod_congr rfl
+    intro p hp
+    have one := (simple_of_unique_repeated hn.2.ne' hs).2 p (all hp)
+      (members p hp).2.1 (members p hp).2.2.1
+    rw [one,pow_one,Nat.add_comm]
+  have raw := Finset.prod_dvd_prod_of_subset _ _ (fun p => 1+p^n.factorization p) sub
+  rw [prod_eq_two_mul hn,Finset.prod_insert (by simp [no2]),Finset.prod_insert no5,localProduct] at raw
+  apply restore hn ck2 ck5
+  simpa only [Nat.factorization_def n Nat.prime_two, Nat.add_comm 1 (2^_), Nat.mul_assoc] using
+    (Nat.mul_dvd_mul_left (1+2^n.factorization 2) (Nat.mul_dvd_mul_left (1+5^n.factorization 5) hk)).trans raw
+
+end FiveRemainder
+#print axioms FiveRemainder.known_shift_product

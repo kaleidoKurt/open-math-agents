@@ -119,3 +119,12 @@ theorem decimal_lower_bound43 {n a e : ℕ} (hn : 0<n) (ha : 43≤a) (he : 556�
   decimal_precision43.1.trans (lower_bound43 hn ha he hd)
 
 end FourSeedMagnitude
+
+namespace FourSeedMagnitude
+
+/-- A lower bound at one index propagates to all later binary indices. -/
+theorem binary_lower_from {A C a : ℕ} (start : 0<A) (base : 5*A*C≤2^A*2^A) (ha : A≤a) :
+    C ≤ 2^a*((2^a+1)/5^((2^a+1).factorization 5)) :=
+  binary_of_coarse (start.trans_le ha) (coarse start base ha)
+
+end FourSeedMagnitude
