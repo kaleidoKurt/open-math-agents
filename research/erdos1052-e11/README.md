@@ -112,3 +112,32 @@ To reproduce the connection, run `python3 prepare_structural.py PATH_TO_THE_PROO
 For an admissible exponent `a`, a test `a mod (2d) = d` can hold only at `d = 8` or `d = a`. Any finite collection of indices other than 8 therefore bounds the exponents it catches by the largest index on the list. On the complement, proving a uniform bound is equivalent to proving the original bound. This holds on either prime-multiplier branch and on every further restriction of the candidates.
 
 There is also a direct obstruction to obtaining a bounded seed from the geometric numerator alone. For every odd prime multiplier `p ≠ 257`, every prime dividing `(2^(8p)+1)/257` is at least `32p+1`, regardless of its residue modulo three. The exceptional prime is accounted for by the identity `(2^(8p)+1)/257 ≡ p (mod 257)`. An upper bound on a seed must therefore use the unitary-perfect balance or another restriction on the candidates. Compile `PrimeWindows.lean` after `BoundedSeed.lean` and `PrimeSeedEscape.lean`. [Checked statements and proofs](PrimeWindows.lean)
+
+## Five outstanding partitions
+
+With 37 absent, Lean excludes the distribution 3 + 1. Once 23 and 31 are removed, at least three different remaining primes must now have successors divisible by three. The two possibilities are 2 + 1 + 1 and 1 + 1 + 1 + 1. On the side with 37, the three distributions listed above remain. [Three-prime consequence and the exact five-case implication](CensusFiveRemaining.lean)
+
+Seven of the twelve distributions have kernel proofs. The five outstanding ones account for 65,730,478 states in the independent C++ enumeration. The theorem `assigned_from_five` proves the original registered exponent bound under precisely five finite-check hypotheses. The C++ enumeration found no candidates in these five cases. Each still needs a Lean certificate or an argument that replaces its search.
+
+The kernel-checked 3 + 1 traversal visits 375,543 states. The C++ traversal visits 348,728. Lean retains two composites that pass its two Fermat tests, 49,141 = 157 × 313 and 226,801 = 337 × 673. Their subtrees account for 24,692 and 2,094 extra states, respectively. The weaker weight cutoff allows 29 more elsewhere. Both traversals exhaust the case. [Lean checks of the filter and one affected cutoff](Divergence31.lean)
+
+The [case certificate](PiecesAbsent31.lean.gz) is a losslessly compressed Lean source file. The [parallel verifier](verify_independent.py) reads it directly. After building the census and earlier certificates in the same pinned Lean environment, run the following command. It checks all 8,099 component certificates, the root and the axioms. The uncompressed source has 3,523,800 bytes and SHA-256 `768eb6c759fcd0ef380b8192b1aff5e021e7fac3717f731e4713815201a0050e`.
+
+```sh
+lake env python3 verify_independent.py /path/to/exponent-eleven-build Absent31 --jobs 3
+```
+
+Import `PiecesAbsent31` to use `OMA.ElevenPiecesAbsent31.certified`. With the modules from the six-case build on `LEAN_PATH`, compile `CensusFiveRemaining.lean` for the mathematical consequence and the implication for the original exponent bound.
+
+## The first split for either prime multiplier
+
+Tracing the stripped source down the chain of odd divisors now locates a split into two different prime factors of the actual candidate integer. The split occurs within the first seven positions for a prime multiplier congruent to 2 modulo 3, or the first fifteen for a prime multiplier congruent to 1 modulo 3. Every preceding number on the path is a prime divisor of the candidate. The proof uses 83 and 13: both successors contain 7, but each ordinary prime can occur in only one successor. Thus 13 cannot divide a candidate already forced to contain 83. Compile the new module after `PrimeTopFork.lean` and `BoundedSeed.lean`. [Exact statements for both branches](PrimeFirstSplit.lean)
+
+The factor sizes at the split can still grow. An early split also need not spend any of the remaining factors of three just from the source arithmetic. The genuine stripped sources at prime multipliers 79 and 83 each have two coprime nontrivial factors, and every prime divisor in either source is 1 modulo 3. An explicit cubic-root witness certifies this for all prime divisors, including the large cofactors. These are examples of source arithmetic. A unitary-perfect candidate must satisfy the full product balance as well. The small source factors were identified in the [Cunningham tables](https://homes.cerias.purdue.edu/~ssw/cun/pmain1126.txt); the numerical witnesses are checked directly by Lean. [Verified arithmetic examples](PrimeFirstSplit.lean)
+
+
+## Wider supplier search
+
+The same weight estimate can look four times as far for a possible supplier while keeping the original bound on the smallest remaining prime. Its soundness holds for every admissible state. Two successful wider evaluations imply the registered branch without 37, and three imply the branch with 37. Together they imply the original exponent-eleven step. [Lean implications and proof of the bound](WideFiveRemaining.lean)
+
+A C++ run using the same two-base composite filter exhausts 2,636,692 states for the 2 + 1 + 1 distribution and 18,987,607 for the 1 + 1 + 1 + 1 distribution without 37. The control case with 37, 23 and 47 reproduces the 49,818 states of the compiled Lean traversal. These two larger arithmetic checks still need kernel certificates. Build the supplied program with GMP and run it with `absent 211` or `absent 1111`. [Reproducible search](wide_census.cpp)
