@@ -1,0 +1,36 @@
+{
+  "listed_target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3",
+  "theorems": {
+    "OMA.ElevenOneSeed.normalizedPrime": "The multiplier a/8 is prime in the nine-prime normalized equation with 5 and 19 present.",
+    "OMA.ElevenOneSeed.residualPrime": "The multiplier a/8 is prime in the residual equation after removing 5 and 19.",
+    "OMA.ElevenOneSeed.dividesGap": "For each residual prime q dividing 2^a+1, 4*a divides q-1.",
+    "OMA.ElevenOneSeed.commonFactor": "For two such primes q and r, 4*a divides gcd(q-1,r-1).",
+    "OMA.ElevenOneSeed.separated": "If q<r are such primes, 4*a is at most r-q.",
+    "OMA.ElevenOneSeed.oneSeedPresent": "The registered bound H2 of PR 43647 is equivalent to BoundOnePresent.",
+    "OMA.ElevenOneSeed.oneSeedAbsent": "The registered bound H3 of PR 43647 is equivalent to BoundOneAbsent."
+  },
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "modules": [
+    "ReusableSquare",
+    "EvenShapeTests",
+    "NormalizedNoSquare",
+    "OneSeed"
+  ],
+  "lean": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "sha256": {
+    "ReusableSquare.lean": "56ef0e40073945b2441029b5fcfa6ec25e303332092d165ad8115ac6e24c647e",
+    "EvenShapeTests.lean": "9593cc99cf416b68d7fd66f1fbe623161c60308820380cffcda68ab9b3213142",
+    "NormalizedNoSquare.lean": "13fff7b78f87530d529e1ce54cc88fa2e57f49631a65f090a06053b78685ca49",
+    "OneSeed.lean": "9388d05e2b1b015db33d8775042ad0e4aceba835e2ef23075e41e2203c1da010"
+  },
+  "upstream_commit": "1dfc7052d4c757de0d677a8842ed7d4ef9e24cf8",
+  "registered_reduction_blobs": {
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R2.H2.R1": "e0a655ab32c676838f4a90a2abd908f7df6de9ce",
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H3.R1": "f3a5dbb83da642d4cac6d41761bfa6cf7f29d076"
+  }
+}
