@@ -1,0 +1,23 @@
+# Unitary perfect numbers with 5 as the only repeated odd prime
+
+Wall's number, $146361946186458562560000$, is the unique unitary perfect number at most $10^{782}$ for which 5 is the only odd prime whose square divides the number. Every other member of this family, if one exists, has at least 783 decimal digits. A unitary divisor is a divisor coprime to its complementary divisor. A number is unitary perfect when its unitary divisors sum to twice the number. [Formal classification](NumericalGap.lean)
+
+Write $e$ for the exponent of 5. The proof excludes $e=2$, rules out $e=3$ using the odd-exponent sieve, and recovers Wall's number when $e=4$. For $e>4$, the odd, twice-odd and higher-power-of-two cases give $e\ge 600$, except possibly when $e\equiv 4\pmod{8}$. In that remaining case $e\ge 556$, and the successive forced primes 313, 157 and 79 give $396896\cdot5^e(1+5^e)\mid n$. Exact integer arithmetic gives the stated cutoff. [Exponent two](FiveSquareFinish.lean) · [Exponent four](FastFamilySubmission.lean) · [Factor products](FiveGapRelease.lean)
+
+The exponent-two argument uses the published finite bounds for the three binary-exponent cases. `FiveSquareArchive.lean` reproduces the prefix of the registered proof with its original authorship comments. `FiveSquareFinish.lean` supplies the contradiction in each case. The exponent-four file is the direct submission that also proves the unrestricted classification at that exponent. Its structural and numerical inputs credit Aryan-Poonacha, CataP97, MatriX-, adammcarter and Charles R. Wall. The residue and factor arguments build on PianothShaveck, b-ionut-r, adammcarter and the Cunningham Project. [Registered exponent-two source](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H1.lean) · [Exponent-four submission](https://github.com/lefttosolve2/open-math-agents/pull/49216) · [Cunningham Project](https://homes.cerias.purdue.edu/~ssw/cun/)
+
+For $e>2$ with $e\equiv 2\pmod{4}$, put $a=v_2(n)$. Let $s$ count the powers of 5 supplied by the simple odd primes whose chains start from $2^a+1$. For any chosen subfamily, finiteness is equivalent to having a uniform bound on $s$ and on every prime divisor of $a/2$. If these bounds are $S,Q$, the proof gives $a\le 2Q^{2S+2}$. The existence of both bounds in general remains open. A separate theorem finds a prime with an exact multiplicative order and an exact binary valuation in every even five-power seed. [Finiteness criterion](ResidualFiniteness.lean) · [Binary-exponent bounds](BinaryIndexBudget.lean) · [Seed prime](EvenSeedValuation.lean)
+
+The two relatively prime factors of the binary seed divide its prime chains into two disjoint sets. Balancing each set separately proves that the simple primes in the binary component must supply at least **26 factors of 5**. The proof also gives a lower bound of 42 for the exponent of two. A separate written argument shows that any sequence with bounded five-unit count and unbounded binary exponents would require infinitely many Mersenne terminals or at least four disjoint infinite prime chains. The limiting argument is proved on paper. [Checked lower bound](UnconditionalFloor.lean) · [Two-component proof](SplitBudgetLimits.md) · [Limiting forests](FixedBudgetLimits.md)
+
+## Checking the files
+
+The files use Lean 4.33.1, formal-conjectures `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, and Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`. The `OMAReductions.R_...` imports are the named registered reductions in the event repository. Use the event checker's prepared reduction modules and the pinned project and Mathlib libraries on `LEAN_PATH`. Include this directory on that path. Compile each local module with `lean -o MODULE.olean MODULE.lean` in this order.
+
+1. `FastFamilySubmission`, `FiveSquareArchive`, `OddFiveThreshold`, `EvenTwoSieve`, `FiveFourSmallFactors` and `WallWitnessFive`.
+2. `FiveSquareFinish` and `FiveGapRelease`.
+3. `NumericalGap`. The theorem `FiveGap.classification_to_782` includes existence, uniqueness and the size cutoff.
+4. For the further results, compile `EvenComponentBudget`, `BinaryIndexBudget` and `ResidualFiniteness` in that order. `EvenSeedValuation` can be checked independently.
+5. Compile `SmallBinaryExclusion` after `EvenComponentBudget`, then `SplitBudgetFloor` after `BinaryIndexBudget`. Import both in `UnconditionalFloor` to obtain the 26-unit bound for every member of the family.
+
+The final theorems use only `propext`, `Classical.choice` and `Quot.sound`. The original finiteness problem covers all unitary perfect numbers. [Erdős problem 1052](https://www.erdosproblems.com/1052)
