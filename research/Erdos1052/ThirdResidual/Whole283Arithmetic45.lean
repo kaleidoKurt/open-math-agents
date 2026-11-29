@@ -1,0 +1,10 @@
+import Whole283Data
+
+namespace LTSMinimum283
+namespace OMA.ElevenResidual283Trees
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+theorem g270 : ((G x270 [] ∧ (G x271 [] ∧ G x272 [])) ∧ (G x273 [] ∧ (G x274 [] ∧ G x275 [x273,x274]))) := ⟨⟨(by decide +kernel),⟨(by decide +kernel),(by decide +kernel)⟩⟩,⟨(by decide +kernel),⟨(by decide +kernel),(by decide +kernel)⟩⟩⟩
+end OMA.ElevenResidual283Trees
+
+end LTSMinimum283
