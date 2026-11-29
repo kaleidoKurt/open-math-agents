@@ -20,7 +20,7 @@ def main():
                  *sorted(tree.glob(".lake/packages/*/.lake/build/lib/lean"))]
     env = {**os.environ, "LEAN_PATH": os.pathsep.join(map(str, libraries))}
     allowed = {"propext", "Classical.choice", "Quot.sound"}
-    for module in ("LocalPermutation", "PellOrbit", "PellFinite", "OrbitGuard", "SquareDigits"):
+    for module in ("LocalPermutation", "PellOrbit", "PellFinite", "OrbitGuard", "SquareDigits", "EqualWidthPell"):
         path = source / (module + ".lean")
         result = subprocess.run([lean, "-o", out / (module + ".olean"), path],
                                 cwd=source, env=env, text=True, stdout=subprocess.PIPE,
