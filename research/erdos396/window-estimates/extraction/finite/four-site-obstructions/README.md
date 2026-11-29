@@ -1,0 +1,19 @@
+# Both remaining quartics are irreducible
+
+There is no rational number \(t\) for which all four numbers
+\[
+          t,\quad t-4,\quad 9t+37,\quad 9t^2-156t+772
+\]
+are rational squares. The obstruction comes from an elliptic curve over \(\mathbb Q(\sqrt{-6})\). Four simultaneous squares would give a point with nonzero second coordinate. The curve has exactly four points over that field, all of order dividing two. [Complete conventional proof](RankZero193.md) · [Independent local descent](LocalCertificate.md) · [Independent pairing computation](Cassels193Audit.md)
+
+This determines the outcome of a construction for four neighboring integers dividing their respective central binomial coefficients. Let \(a=AT^2+B\) with rational \(A\ne0,B\). Suppose both \((a+6)^2-73\) and \((a-6)^2-73\) split into rational quadratics. **Both \(a^2-97\) and \(a^2-193\) are then irreducible over the rationals.** Completing the square extends this to any nonconstant rational quadratic for \(a\). The outside splitting conditions have infinitely many rational solutions. The new result rules out a third split for every one of them. [Outside splittings](../four-sites/Splitting.md) · [Proof for 97](../four-sites/RankZero.md) · [Earlier height bound for 193](../four-sites/Height193.md)
+
+In the four-site construction, the result identifies two polynomial factors on which larger primes can still cause failure. Integer values of either polynomial can factor. Infinitely many complete four-site successes and the original Erdős #396 are still open. [Four-site theorem and integer examples](../four-sites/README.md) · [Erdős #396](https://www.erdosproblems.com/396)
+
+In fact no rational \(B\) makes \((B-6)^2-73,(B+6)^2-73,B^2-d\) all squares, for either \(d=97\) or \(193\). The resulting two genus-five curves each have exactly eight rational points, all at infinity. This also rules out three simultaneous reflected factorizations for every nonconstant rational polynomial substitution. [Square selection, rational points and polynomial consequence](ThreeSquares.md)
+
+Two local descent programs use different coordinates and compute the same 16-element Selmer group. A nontrivial Cassels pairing forces the rank to be zero. A second proof uses Hilbert reciprocity directly. For each of the three remaining coverings, every possible residue at the prime above two yields sign \(-1\), and every other place yields \(+1\). From this directory, run `python3 -S -B pairing193.py`, `python3 -IBS local_certificate.py` and `python3 -IBS reciprocity193.py`. [Reciprocity proof and complete local counts](Reciprocity193.md) · [Independent source on the pairing](https://www.dpmms.cam.ac.uk/~taf1000/papers/casselspairing.pdf)
+
+Lean checks the selection of square roots and the construction of a common rational quadratic from the two outside square conditions. With the stated squareclass and elliptic-curve inputs it also proves literal polynomial irreducibility and excludes the two triples of rational squares. The accompanying papers prove the number-field inputs. Compile `RationalObstruction.lean`, `Discriminant193.lean`, `Irreducible193.lean` `OutsideConstants.lean` and `ReflectedFactors.lean` in this order, with their outputs on the Lean search path. [Reflected factor theorem](ReflectedFactors.lean) · [Common quadratic and three-square statements](OutsideConstants.lean) · [Irreducibility theorem](Irreducible193.lean) · [First imported module](../four-sites/RationalObstruction.lean)
+
+A separate restriction applies to primitive three-square progressions in the construction. Write \(H\) for the common difference of the squares. If every compatible prime class passes the prescribed second carry at each irreducible factor, the squarefree part of \(H\) divides 210. The proof classifies the exceptional branch using the complete \(\{2,3,5,7\}\)-unit equation table. [Proof and finite certificate](Squareclass.md)
