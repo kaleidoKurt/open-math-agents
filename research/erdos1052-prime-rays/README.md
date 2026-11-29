@@ -1,8 +1,10 @@
-# Three bounds equivalent to Erdős problem 1052
+# Prime factors and binary exponents of unitary perfect numbers
+
+The only two unitary perfect numbers with identical repeated odd prime powers and an odd ratio of binary exponents divisible by three are 60 and 87,360. The prime-factor comparison also bounds a divisor of the smaller exponent for each odd prime dividing the ratio. [Classification, prior work and proof](CorePairs.md)
 
 The original conjecture is equivalent to two bounds on actual numbers. One bounds the product of their repeated odd prime powers. The other bounds the count of prime factors belonging to one set determined by a prime and its successor alone. The publication includes a second equivalent bound on the primes that supply these factors and a sharp obstruction to counting only distinct suppliers. [Current theorem and open bounds](TwoBounds.md) · [Lean proof](IntrinsicPrimeCount.lean)
 
-The strongest current result restricts the third count to matching residues modulo five and removes two entire progression classes of exponents. The threshold for the power of two is 32 in the fully kernel-checked proof and 512 with an independent ten-prime calculation. [Current theorem, proof scope and reproduction instructions](Progressions.md) · [Exact Lean statement](OriginalFiniteness.lean)
+The earlier three-bound theorem restricts the third count to matching residues modulo five and removes two entire progression classes of exponents. The threshold for the power of two is 32 in the fully kernel-checked proof and 512 with an independent ten-prime calculation. [Current theorem, proof scope and reproduction instructions](Progressions.md) · [Exact Lean statement](OriginalFiniteness.lean)
 
 There are finitely many unitary perfect numbers if and only if all three bounds below hold. A unitary divisor is a divisor coprime to its complementary divisor. A unitary perfect number has unitary divisor sum twice the number itself. Write $c$ for the product of the full powers of the odd primes that occur at least twice, taking $c=1$ if there are none. Call the other odd prime factors simple. [Equivalence for the original conjecture](FixedCoreEquivalence.lean)
 
