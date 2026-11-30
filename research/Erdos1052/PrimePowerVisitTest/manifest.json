@@ -1,0 +1,48 @@
+{
+  "listed_target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R2.H1",
+  "theorems": {
+    "OMA.ElevenTowerMass.tower_step": "Every eligible prime has a failing power. The single-file proof in PR 126960 takes exponent 16.",
+    "OMA.ElevenTowerMass.first_mass": "At an odd index d at least 7 passing the test, visits to 3, 37 and 257 equal 5, 1 and 1, and visits to 2 equal 8d-21.",
+    "OMA.ElevenTowerMass.physical_of_good": "Every such index yields an exact normalized 37-present configuration with exponent 8d.",
+    "OMA.ElevenTowerMass.good_index_prime": "If d is odd, at least 53, and has no prime factor below 53, passing the test implies that d is prime.",
+    "OMA.ElevenTowerMass.square_fails": "For every prime q at least 53, the index q\u00b2 fails the test.",
+    "OMA.ElevenTowerMass.first_power_equivalence": "H1 of PR 91041 is equivalent to the full 37-present bound H2 of PR 43647."
+  },
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "modules": [
+    "ReusableSquare",
+    "EvenShapeTests",
+    "NormalizedNoSquare",
+    "OneSeed",
+    "TowerMass",
+    "TowerLayer",
+    "TowerObstruction",
+    "TowerFirstMass",
+    "TowerPhysical",
+    "TowerFirstPrime"
+  ],
+  "lean": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "sha256": {
+    "ReusableSquare.lean": "56ef0e40073945b2441029b5fcfa6ec25e303332092d165ad8115ac6e24c647e",
+    "EvenShapeTests.lean": "9593cc99cf416b68d7fd66f1fbe623161c60308820380cffcda68ab9b3213142",
+    "NormalizedNoSquare.lean": "13fff7b78f87530d529e1ce54cc88fa2e57f49631a65f090a06053b78685ca49",
+    "OneSeed.lean": "9388d05e2b1b015db33d8775042ad0e4aceba835e2ef23075e41e2203c1da010",
+    "TowerMass.lean": "cc529c9a6ebeaab1cc764d37484aa476650d01f2574c72be1f15072c39d3ad56",
+    "TowerLayer.lean": "d2f9e1aefe7c912ce8d5645883a5c5cd3ccae1e58a111deda05b7f824c422d3a",
+    "TowerObstruction.lean": "32cc6212dd012c3de4f0cabf69058c2fbd53a90efa147836dccb225681dfc61c",
+    "TowerFirstMass.lean": "8ad58c75a08e6f2724f443a138eaea879fd2bd96ddc152ce6b78d7287cb227b5",
+    "TowerPhysical.lean": "7fe9c78253f1d5c78efbf84ff2f395917df36b39b5111472c58aeb8e45da1d29",
+    "TowerFirstPrime.lean": "c7f5f25cf23832315214e09392947cf2f7d79652d813ba2cfdc7a941cbb8748b"
+  },
+  "upstream_commit": "1dfc7052d4c757de0d677a8842ed7d4ef9e24cf8",
+  "registered_reduction_blobs": {
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R2.H2.R1": "e0a655ab32c676838f4a90a2abd908f7df6de9ce",
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H3.R1": "f3a5dbb83da642d4cac6d41761bfa6cf7f29d076",
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R2": "b2083a03462b33ef64d92c811d95e3613d81cb2c"
+  }
+}
