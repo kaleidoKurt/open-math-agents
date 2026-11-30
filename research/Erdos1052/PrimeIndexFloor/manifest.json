@@ -1,0 +1,83 @@
+{
+  "listed_target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3",
+  "theorems": {
+    "OMA.ElevenCunningham.seven_windows": "Seven entire exponent classes are impossible in the normalized balance, including all odd multiples of each base exponent.",
+    "OMA.ElevenCunningham.index_floor": "Any prime index passing the whole exponent-eleven test is at least 197.",
+    "OMA.ElevenCunningham.witness_floor": "Every reconstructed unitary perfect number in the tested prime range is at least 2^1576.",
+    "OMA.ElevenCunningham.remaining": "The registered target is equivalent to a uniform bound for passing prime indices starting at 197.",
+    "OMA.ElevenSeedClasses.seed_product_mod": "The product of the residual binary prime factors equals the prime index modulo 257.",
+    "OMA.ElevenSeedClasses.distinct_binary_primes": "In thirteen congruence classes, a passing prime index q requires two distinct residual binary primes, both 1 modulo 32q and at least 32q apart.",
+    "OMA.ElevenSeedClasses.odd_slots": "After cancelling the binary factors, the successor product has at most one occurrence of every odd prime other than 3, with exactly five occurrences of 3.",
+    "OMA.ElevenSeedClasses.seed_successor_gcd": "For distinct residual binary primes u and v the greatest common divisor of u+1 and v+1 divides 18."
+  },
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "modules": [
+    "ReusableSquare",
+    "EvenShapeTests",
+    "NormalizedNoSquare",
+    "OneSeed",
+    "TowerMass",
+    "TowerLayer",
+    "TowerObstruction",
+    "TowerFirstMass",
+    "TowerPhysical",
+    "TowerFirstPrime",
+    "TowerUnitary",
+    "TowerWhole",
+    "TowerStructural",
+    "TowerForward",
+    "TowerVisitSieve",
+    "TowerShortPath",
+    "TowerUniform",
+    "TowerSeedClasses",
+    "TowerSeedResidues",
+    "TowerSeedCapacity",
+    "TowerSmallIndices",
+    "TowerCunningham"
+  ],
+  "lean": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "sha256": {
+    "ReusableSquare.lean": "56ef0e40073945b2441029b5fcfa6ec25e303332092d165ad8115ac6e24c647e",
+    "EvenShapeTests.lean": "9593cc99cf416b68d7fd66f1fbe623161c60308820380cffcda68ab9b3213142",
+    "NormalizedNoSquare.lean": "13fff7b78f87530d529e1ce54cc88fa2e57f49631a65f090a06053b78685ca49",
+    "OneSeed.lean": "9388d05e2b1b015db33d8775042ad0e4aceba835e2ef23075e41e2203c1da010",
+    "TowerMass.lean": "cc529c9a6ebeaab1cc764d37484aa476650d01f2574c72be1f15072c39d3ad56",
+    "TowerLayer.lean": "d2f9e1aefe7c912ce8d5645883a5c5cd3ccae1e58a111deda05b7f824c422d3a",
+    "TowerObstruction.lean": "32cc6212dd012c3de4f0cabf69058c2fbd53a90efa147836dccb225681dfc61c",
+    "TowerFirstMass.lean": "8ad58c75a08e6f2724f443a138eaea879fd2bd96ddc152ce6b78d7287cb227b5",
+    "TowerPhysical.lean": "7fe9c78253f1d5c78efbf84ff2f395917df36b39b5111472c58aeb8e45da1d29",
+    "TowerFirstPrime.lean": "c7f5f25cf23832315214e09392947cf2f7d79652d813ba2cfdc7a941cbb8748b",
+    "TowerUnitary.lean": "be7ffb310449da23dc54c4ee8208e8857828a7aa55653d9e0fcc08b58814d506",
+    "TowerWhole.lean": "e8cdf3ec5c7b35eb80908e6f02c4177840aeb449fdf3a5c67e192d981ba3217f",
+    "TowerStructural.lean": "49aa463c8a2389a15bea9d4232de16295d17e175401fa0b8812ecd6b1628b777",
+    "TowerForward.lean": "5194618e8dd9af3373ba254e00954f94c1e5b5b55f8445174c6198e36276ff0d",
+    "TowerVisitSieve.lean": "fd415d0150a14550d88dd0120ae97166f61bdc39fae21300b91d62aa92c5b2d9",
+    "TowerShortPath.lean": "4dc820e16d294f645929fde07692082e5ffc7e4e2108df5ee781b2f5d60e27a9",
+    "TowerUniform.lean": "b08642fe8868695454c54f7c85a475bf2fbfa597ac737916612f43d8492c6be9",
+    "recount.py": "51901b35fc7f53f58472bad235fc0508b8d4d57f1c06b28c670af456fe334834",
+    "TowerSeedClasses.lean": "067f0d68440fe1bca79c1901de8d65115a9c8b172044fcd572bc796412a39e74",
+    "TowerSeedResidues.lean": "7a4208c15ba0c2bc7ca6420ea2bdac2a02c01618f924fa896d09adeaf6eb1498",
+    "TowerSeedCapacity.lean": "b530237c4198dd6f9f65ad53a5fcfb0fdcd801b94038d7022af13b1b44a3172e",
+    "TowerSmallIndices.lean": "03cc329d80ed715187d6303ad6b6d97367bd2f0396acb4a224e7e64978ea2b34",
+    "TowerCunningham.lean": "5ec98fa035b61c85caf45fa642f1fcaf60de5eb4b9600500a38f2ad660a89eb5"
+  },
+  "upstream_commit": "fcd91e83047fe88e4a50494f24711f411894d968",
+  "registered_reduction_blobs": {
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R2.H2.R1": "e0a655ab32c676838f4a90a2abd908f7df6de9ce",
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H3.R1": "f3a5dbb83da642d4cac6d41761bfa6cf7f29d076",
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R2": "b2083a03462b33ef64d92c811d95e3613d81cb2c",
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R4": "d6929b9d597f5f7858c0272c269a14fa0a71c7f6",
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R4.H1.R1": "6346fb9f55aa5d1e5847b1fccb59f9af2a456cd5",
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R4.H1.R1.H2.R1": "a02dc2c004acb0bc3f16107aed205525427b5244",
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3": "1884817f7ae255aaa352ffd7039b6956b56581da",
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1": "d56165b0e36d3e2b0769b7da4d5491bdec91a70c"
+  },
+  "registered_proof_blobs": {
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H1": "c317556520c47afa8c9bfa43234e11f743cb48a2"
+  }
+}
