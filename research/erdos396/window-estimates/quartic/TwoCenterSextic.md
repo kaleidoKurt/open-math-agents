@@ -1,0 +1,34 @@
+# A four-row factorial family with a positive margin for a marked-prime estimate
+
+Put $H=1{,}658{,}880{,}000$, take $x\equiv682{,}707{,}869\pmod H$, and define
+
+$$v=x^2-3961,\qquad n=(v^3-61\cdot240^2v-180\cdot240^3)/H-1.$$
+
+Among $X<x\le2X$ on this progression, the lower limiting proportion passing the exact factorial-square tests at every prime $p\le Y(x)=x\log x/\log\log x$ exceeds **75.124517%**. More than **19.338629%** pass simultaneously at every $p\le Y(x)$ and every $p>X^{9/5}$. More than **3.203999%** pass at every $p\le Y(x)$ and every $p>X^{7/4}$. A separate middle interval, $[X^{4/3},X^{3/2}]$, can be cleared along with the small primes on more than **4.1681%** of the progression. These are unconditional estimates. [Middle-prime proof](A61MiddleSieve.md) · [Rational numerical bounds](two_center_sextic.py)
+
+For the full width four, a precise sufficient input is an upper limiting mean below $0.75124517$ for deficient prime incidences at $p>Y(x)$ on the seven quadratic factors identified below. No condition on correlations between different factors is needed. The reference measure for prime divisors on these factors, with the moving base-$p$ digit coordinates independent and uniform at the actual primes, gives mean $0.63461888\ldots$. The resulting margin exceeds **0.11662629**. Establishing the needed upper bound for the arithmetic prime divisors is open. In the finite test $x=682707869+Ht$, $0\le t<80$, exactly 26 parameters give $((n+4)!)^2\mid(2n)!$. The first occurs at $t=2$, with $n=2470869157412521041635745298517705974873730383001$. The other 54 parameters have a positive deficit. The finite replay factors every relevant term, certifies the primes, and evaluates Legendre's formula. [Reproduction script](two_center_sextic.py)
+
+## The four consecutive terms
+
+The cubic $z^3-61z$ splits at the opposite levels $-180,180$ with roots $(-9,4,5)$ and $(-5,-4,9)$. The levels $-60,60$ have rational roots $1,-1$. Their remaining quadratic factors have centers $-1/2,1/2$ and common radicand $241/4$. To make both pairs split into quadratics after $z=(3961-x^2)/240$, observe that $3961-240(-1/2\pm\sqrt{241}/2)=(15\mp4\sqrt{241})^2$ and $3961-240(1/2\pm\sqrt{241}/2)=(60\mp\sqrt{241})^2$. The four products below follow, in increasing order of $n+i$.
+
+| $i$ | $H(n+i)$ |
+|---:|---|
+| 1 | $(x^2-6121)(x^2-3001)(x^2-2761)$ |
+| 2 | $(x-61)(x+61)(x^2-30x-3631)(x^2+30x-3631)$ |
+| 3 | $(x^2-4201)(x^2-120x+3359)(x^2+120x+3359)$ |
+| 4 | $(x^2-5161)(x^2-4921)(x^2-1801)$ |
+
+The Lean kernel verifies all four products and integrality on the progression against the pinned Erdős 727 import. Primes in the denominators, discriminants and resultants form a fixed finite set. Each passes eventually outside a density-zero subset by the fixed-prime argument for polynomial parameters. For all other primes above 8, the binomial recurrence at a single occupied position $q=n+i$ makes the exact requirement $v_p\binom{2q}{q}\ge v_p(q)$. A simple prime divisor passes precisely when doubling $q$ causes a carry. [Lean identities](CubicLiftChart.lean) · [Recurrence and digit criteria](TwoSextics.md)
+
+## Small primes and the large-prime margin
+
+At the eleven quadratic factors, the first five Taylor coefficient remainders have types DCDCD on the seven even factors and DDDDD on the four tilted factors, with D denoting a nonconstant remainder. The low-prime bounds per factor are $0.028193814$ and $0.008579552$. For each linear root, take its exact surviving fractions for the first one through five frozen carry levels. They are $(8/15,4/15,899/6750,1799/27000,451/13500)$ at $61$, and $(1/2,1/4,1/8,1/16,7/256)$ at $-61$. In each exponent band the unfrozen levels have the uniform distribution used in the polynomial root estimate. The integral of the resulting upper bound over the small-prime bands gives total loss below $0.24875483$, including the two linear roots. The script computes the finite unit sets and rational upper bounds on all logarithmic integrals. [Derivation of the low-prime estimate](TwoSextics.md) · [Calculation](two_center_sextic.py)
+
+For $p>Y(x)$ the linear factors are too small to be divisible by $p$. The even factors with constants $-2761,-4201,-5161,-4921$ force the second carry at every such prime, uniformly for sufficiently large $x$. Indeed in the expansion $Hq=f^3+(Ax+B)f^2+(Cx+E)f$ the even factors have $A=C=0$. If $p\mid f$, their second-level perturbation $E f/(Hp^2)$ is $o(1)$ uniformly at $p>Y(x)$, and the residue enumeration verifies a favorable sign also on the boundary. All eleven factors are $O(x^2)$, so $p^2$ cannot divide one in that range for large $x$. Resultants prevent an overlap. The seven remaining factors are the three even factors with constants $-6121,-3001,-1801$ and all four tilted factors.
+
+Let $t=\log p/\log X$. On the five successive cells with boundaries $1,6/5,4/3,3/2,5/3,2$, the sum $W(t)$ of the failure-box volumes at the remaining branches is respectively $7/16,7/8,7/8,5/4,5/4$. This includes the exact fractions of favorable prime residue classes when a level freezes. For a frozen second and third level the phase numerators are $f^2(f+Ax+B)p^{-2}$ and $f^3p^{-3}$ modulo $H$, respectively. The sign of the real perturbation decides the boundary at zero or one half. Every quadratic splitting character has conductor outside the divisors of $H$, so each reduced unit class is compatible with splitting. In particular $W=5/4$ in the top range, where five branches have adverse fraction $1/4$ each. [Full signed calculation and genuine prime upper bound](A61MiddleSieve.md)
+
+The switched Selberg sieve gives an upper limiting mean $2\int W(t)\,dt/(t-1)$ on compact subintervals of $(1,2]$. Above exponent $9/5$ this costs $(5/2)\log(5/4)$ and above $7/4$ it costs $(5/2)\log(4/3)$. Subtracting from the proved low-prime proportion yields the unconditional claims. Exponent endpoints including 2 can be covered by arbitrarily thin strips using the unmarked cofactor bound. Fixed multiples of $X^2$ give the same result. At exponent 1, the unmarked quadratic Type I estimate bounds the mean in $[1,1+\delta]$ by $O(\delta)$ for sufficiently small fixed $\delta$. That bound also justifies removal of the lower endpoint when comparing against a hypothesized prime measure on compact cells. [Endpoint estimates](PrimeWindow.md)
+
+If the actual marked prime upper measure is bounded by $W(t)\,dt/t$, including all seven branches in aggregate, its integral is less than $0.63461889$. This proves the claimed conditional implication to width four. The companion proof constructs an explicit distribution allowed by the available sieve inequalities with the same unmarked prime marginals and an adverse mass above $0.75124517$. The signs at the actual primes remain the missing arithmetic input. [Size of the remaining gap](A61MiddleSieve.md)
