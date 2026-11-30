@@ -1,0 +1,75 @@
+{
+  "listed_target": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3",
+  "theorems": {
+    "OMA.ElevenWhole.parent_iff_prime_bound": "The registered exponent-eleven target holds exactly when the primes q at least 53 passing the explicit test at exponent 8q are bounded.",
+    "OMA.ElevenWhole.original_index": "Every integer under the registered assumptions gives a passing exponent a, and a/8 is prime.",
+    "OMA.ElevenWhole.actual_iff": "For prime q at least 53, passing is equivalent to an actual unitary perfect number at exponent 8q with 3 to exponent eleven as its only repeated odd prime.",
+    "OMA.ElevenWhole.witness_size": "A passing index q at least 53 gives an integer of size at least 2^424, exceeding 146361946186458562560000.",
+    "OMA.ElevenWhole.unique_support": "The exponent determines the unique residual set, including which of the two cases for 37 it belongs to.",
+    "OMA.ElevenWhole.witness_of_pass": "The explicit integer built from the walk is unitary perfect and has the stated complete prime support and valuations.",
+    "OMA.ElevenVisitSieve.whole_prime_fails": "Every prime index from the two registered sieve tables fails the whole test.",
+    "OMA.ElevenVisitSieve.prime_fails": "Every prime index from those tables also fails the 37-present first-power test.",
+    "OMA.ElevenVisitSieve.index_multiple_fails": "An odd multiple of any registered table index fails the 37-present first-power test.",
+    "OMA.ElevenUnitaryWitness.from_test": "A passing 37-present first-power test constructs an actual unitary perfect number divisible by 37.",
+    "OMA.ElevenShortPath.short_path": "A residual divisor of 2^a+1 reaches a prime with composite half-successor after at most seven prime halvings, preserving divisibility of the predecessor by a/8."
+  },
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "modules": [
+    "ReusableSquare",
+    "EvenShapeTests",
+    "NormalizedNoSquare",
+    "OneSeed",
+    "TowerMass",
+    "TowerLayer",
+    "TowerObstruction",
+    "TowerFirstMass",
+    "TowerPhysical",
+    "TowerFirstPrime",
+    "TowerUnitary",
+    "TowerWhole",
+    "TowerStructural",
+    "TowerForward",
+    "TowerVisitSieve",
+    "TowerShortPath",
+    "TowerUniform"
+  ],
+  "lean": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "sha256": {
+    "ReusableSquare.lean": "56ef0e40073945b2441029b5fcfa6ec25e303332092d165ad8115ac6e24c647e",
+    "EvenShapeTests.lean": "9593cc99cf416b68d7fd66f1fbe623161c60308820380cffcda68ab9b3213142",
+    "NormalizedNoSquare.lean": "13fff7b78f87530d529e1ce54cc88fa2e57f49631a65f090a06053b78685ca49",
+    "OneSeed.lean": "9388d05e2b1b015db33d8775042ad0e4aceba835e2ef23075e41e2203c1da010",
+    "TowerMass.lean": "cc529c9a6ebeaab1cc764d37484aa476650d01f2574c72be1f15072c39d3ad56",
+    "TowerLayer.lean": "d2f9e1aefe7c912ce8d5645883a5c5cd3ccae1e58a111deda05b7f824c422d3a",
+    "TowerObstruction.lean": "32cc6212dd012c3de4f0cabf69058c2fbd53a90efa147836dccb225681dfc61c",
+    "TowerFirstMass.lean": "8ad58c75a08e6f2724f443a138eaea879fd2bd96ddc152ce6b78d7287cb227b5",
+    "TowerPhysical.lean": "7fe9c78253f1d5c78efbf84ff2f395917df36b39b5111472c58aeb8e45da1d29",
+    "TowerFirstPrime.lean": "c7f5f25cf23832315214e09392947cf2f7d79652d813ba2cfdc7a941cbb8748b",
+    "TowerUnitary.lean": "be7ffb310449da23dc54c4ee8208e8857828a7aa55653d9e0fcc08b58814d506",
+    "TowerWhole.lean": "e8cdf3ec5c7b35eb80908e6f02c4177840aeb449fdf3a5c67e192d981ba3217f",
+    "TowerStructural.lean": "49aa463c8a2389a15bea9d4232de16295d17e175401fa0b8812ecd6b1628b777",
+    "TowerForward.lean": "5194618e8dd9af3373ba254e00954f94c1e5b5b55f8445174c6198e36276ff0d",
+    "TowerVisitSieve.lean": "fd415d0150a14550d88dd0120ae97166f61bdc39fae21300b91d62aa92c5b2d9",
+    "TowerShortPath.lean": "4dc820e16d294f645929fde07692082e5ffc7e4e2108df5ee781b2f5d60e27a9",
+    "TowerUniform.lean": "b08642fe8868695454c54f7c85a475bf2fbfa597ac737916612f43d8492c6be9",
+    "recount.py": "51901b35fc7f53f58472bad235fc0508b8d4d57f1c06b28c670af456fe334834"
+  },
+  "upstream_commit": "e473a7273a9f2af0ebd0c68e27baae8174594fab",
+  "registered_reduction_blobs": {
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R2.H2.R1": "e0a655ab32c676838f4a90a2abd908f7df6de9ce",
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H3.R1": "f3a5dbb83da642d4cac6d41761bfa6cf7f29d076",
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H2.R2": "b2083a03462b33ef64d92c811d95e3613d81cb2c",
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R4": "d6929b9d597f5f7858c0272c269a14fa0a71c7f6",
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R4.H1.R1": "6346fb9f55aa5d1e5847b1fccb59f9af2a456cd5",
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R4.H1.R1.H2.R1": "a02dc2c004acb0bc3f16107aed205525427b5244",
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3": "1884817f7ae255aaa352ffd7039b6956b56581da"
+  },
+  "registered_proof_blobs": {
+    "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R3.H1": "c317556520c47afa8c9bfa43234e11f743cb48a2"
+  }
+}
